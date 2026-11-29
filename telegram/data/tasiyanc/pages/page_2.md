@@ -1,8 +1,142 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/09/08 17:01
+📅 آخرین بروزرسانی: 1405/09/09 01:07
 
 ---
+
+## tasiyanc — post 11588
+
+<div align="center"><video src="files/post_11588_tasiyanc_11588.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11588_tasiyanc_11588.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵یکی از عجیب‌ترین و ترسناکترین چیزی که انسان جدیدا ساخته این دستگاهه به راحتی فلز ، آلومینیوم رو ذوب می‌کنه فک کن چه بلایی سر گوشت انسان میاره!!
+
+عجیب‌تر اینجاست که خیل راحت توی مارکتی مثل علی‌بابا هم فروخته می‌شه ...
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11587
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G7🅰 🛒 ورود به سایت 👇 ✅ https://hkowkdix.shop/fa/affiliates/?bta…
+</div>
+
+## tasiyanc — post 11586
+
+<div align="center"><img src="files/post_11586_tasiyanc_11586.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
+
+💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
+
+✅ شرط رایگان دریافت کن
+
+💯 کد طرح تشویقی: 888
+
+💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
+
+🕔 همین حالا ثبت‌نام کن
+G7🅰
+🛒 ورود به سایت 👇
+✅ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+
+⚡️ کانال رسمی ما در تلگرام 👇
+✅ https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11585
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 صحنه‌ای هولناک و پشم‌ریزون از یک سرقت مسلحانه مرگبار در پرو از بزرگترین تاجر جواهرات این کشور🇵🇪!
+
+گروهی از سارقان مسلح با حمله به دو خودروی حامل یک تاجر جواهرات و تیم محافظانش، دست به جنایتی خونین زدند.
+در جریان این حمله، تمامی سرنشینان دو خودرو و محافظان به قتل رسیدند.
+مهاجمان پس از این کشتار، با دو چمدان حاوی شمش‌های طلا و جواهرات گران‌بها از محل گریختند.
+پلیس تاکنون موفق به دستگیری هیچ‌یک از عاملان این سرقت نشده است.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11584
+
+<div align="center"><video src="files/post_11584_tasiyanc_11584.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11584_tasiyanc_11584.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵یه خیر عجب‌شیری (استان آذربایجان شرقی) رو چندماه قبل جو گرفت و ۱۴۰میلیارد سرمایه‌اش رو وقف آموزش و پرورش کرده اما الان پشیمونه و میگه ببخشید پولمو پس بدید
+
+درس امروز : قبل از انجام کاری به عقل خود رجوع کنید نه شومبولتان
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11583
+
+<div align="center"><img src="files/post_11583_tasiyanc_11583.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+شات های جدید عشقتون سیدنی سویینی 🔥
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11582
+
+<div align="center"><video src="files/post_11582_tasiyanc_11582.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11582_tasiyanc_11582.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵درسی از زندگی که رادیو GTA بهمون یادآوری کرد؛ قدر لحظه‌هاتون رو بدونید!
+
+
+رادیو GTA یه حقیقت تلخ رو یادآوری کرد:
+«کسایی که دیروز از دنیا رفتن، برای صبح امروز برنامه داشتن؛ و کسایی که صبح امروز رفتن، برای امشب برنامه داشتن!»
+زندگی هیچ‌وقت قول فردا رو به ما نداده... پس بیشتر ببخش، با تمام قلبت عشق بورز، کمتر کینه به دل بگیر و هیچ لحظه‌ای رو دست‌کم نگیر.
+امروز شاید وقت داشته باشیم، فردا شاید انرژی نداشته باشیم و پس‌فردا شاید اصلاً فرصتی باقی نمونده باشه...
+🔺زندگی رو به فردا موکول نکن؛ همین امروز زندگی کن!
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11581
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ هامبورگ - بایرن مونیخ 🌎 ساعت ۱۸:۰۰ ⚽️ منچستر یونایند - برنتفورد 🌎 ساعت ۱۸:۳۰ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!…
+</div>
+
+## tasiyanc — post 11580
+
+<div align="center"><img src="files/post_11580_tasiyanc_11580.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet
+
+🔥 مسابقات امروز 👍
+⚽️ هامبورگ - بایرن مونیخ
+🌎 ساعت ۱۸:۰۰
+⚽️ منچستر یونایند - برنتفورد
+🌎 ساعت ۱۸:۳۰
+💸 ضرایب ویژه و رقابتی
+⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
+
+🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
+
+✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
+🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
+
+کانال سایت:
+✅ https://t.me/BerryBetOfficial
+آدرس سایت:🅰r7
+🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+</div>
 
 ## tasiyanc — post 11579
 
@@ -143,123 +277,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🚨با دو میلیون تومن 84 میلیون بردم 🚨 ⭐فقط رو فرمایی که می‌ذاره بکار صدرصد میگیره همه ی بازیاش لامصب ✔️💲 بیا تو قاب جا نمونی 📱🙂🅰r6 https://t.me/+RrGdOLHKcxVhNWM0
-</div>
-
-## tasiyanc — post 11565
-
-<div align="center"><img src="files/post_11565_tasiyanc_11565.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨با دو میلیون تومن 84 میلیون بردم 🚨
-
-⭐فقط رو فرمایی که می‌ذاره بکار صدرصد
-
-میگیره همه ی بازیاش لامصب ✔️💲
-
-بیا تو قاب جا نمونی 📱🙂🅰r6
-https://t.me/+RrGdOLHKcxVhNWM0
-</div>
-
-## tasiyanc — post 11564
-
-<div align="center"><img src="files/post_11564_tasiyanc_11564.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دوستان گلم این جزیره‌ها تخفیف بلک فرایدی خورده تا آخر امروز وقت دارید بخرید
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11563
-
-<div align="center"><video src="files/post_11563_tasiyanc_11563.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11563_tasiyanc_11563.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵دوسـت دخـترتون وقتی میخواد جاهای حــساس بدنش (مـ‌*مه و بالای کصـ‌*ش) تتو بزنه اینجوری شما رو می‌پیچونه :
-
-+ مجبور بودم پستش کنم تا سرتون نیاد 🤣
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11562
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-. 🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐 📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇 https://t.me/+vzPDG_6Rg9E5YmNk https://t.me/+vzPDG_6Rg9E5YmNk 🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰5
-</div>
-
-## tasiyanc — post 11561
-
-<div align="center"><img src="files/post_11561_tasiyanc_11561.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-.
-
-🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐
-
-📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇
-
-https://t.me/+vzPDG_6Rg9E5YmNk
-https://t.me/+vzPDG_6Rg9E5YmNk
-
-🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰5
-</div>
-
-## tasiyanc — post 11560
-
-<div align="center"><video src="files/post_11560_tasiyanc_11560.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11560_tasiyanc_11560.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵دیروز تو «دزفول» خوزستان پدر یکی از دانش‌آموزها بخاطر اینکه پسرش تو مدرسه دعوا کرده و کتک خورده بود؛ اينجوری وحشیانه به مدرسه حمله کرد و ۲ دانش‌آموز رو به شدید‌ترین شکل ممکن و تا حد مرگ کتک زد امروز این حرو*مزاده توسط پلیس توسط دستگیر شد.
-حاوی تصاویر دلخراش دلشو نداری نبین ⚠️
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11559
-
-<div align="center"><img src="files/post_11559_tasiyanc_11559.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💬 آپدیت جدید تلگرام؛ ممکنه طرف پیامتو دیده باشه ولی هنوز سین نخوره!
-
-تلگرام یه تغییر سمت سرور اعمال کرده که اگه با کسی چت می‌کنید و توی لیست مخاطب‌های همدیگه نیستید، تا وقتی طرف به پیامتون جواب نده، ممکنه همچنان پیام شما یک تیک باقی بمونه!
-
-یعنی طرف می‌تونه پیام رو ببینه، حتی ری‌اکشن بزنه، اما تا وقتی جوابتون رو نداده، برای شما همچنان یک تیک نمایش داده بشه و متوجه سین شدن پیام نشید.
-این تغییر به‌صورت سیستمی و سمت سرور برای کاربران اعمال شده، اما ظاهراً یه سری استثناها و شرط‌وشروط هم داره؛ از جمله برای شروع‌کننده چت و پیام‌های بعدی بین دو طرف. فعلاً منطق دقیق این قابلیت کاملاً مشخص نیست و به نظر می‌رسه تلگرام هنوز همه جزئیاتش رو روشن نکرده.
-پس از این به بعد، یه تیک تو تلگرام لزوماً به معنی ندیده شدن پیامت نیست!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11558
-
-<div align="center"><img src="files/post_11558_tasiyanc_11558.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 تکان‌دهنده ترین تصاویر دنیا؛ ۹۱۸ نفر در یکی از هولناک‌ترین خودکشی‌های دسته‌جمعی تاریخ، با سیـ‌انور جان خودشون رو از دست دادن!
-
-شاید با دیدن این عکس‌ها فکر کنید با انبوهی از زباله روبه‌رو هستید، اما این‌ها پیکر انسان‌هایی هستن که حدود ۴۰ سال پیش در فاجعه جونزتاون جان باختن.
-جیم جونز، رهبر یک فرقه، با سوءاستفاده از نفوذ و کنترل روانی اعضا، بهشون القا کرده بود که دنیا علیه اون‌هاست و راهی جز مرگ وجود نداره. در نهایت صدها نفر در یک خ*ودکشی دسته‌جمعی با س*یانور جان خودشون رو از دست دادن؛
-فاجعه‌ای که هنوز یکی از تلخ‌ترین نمونه‌های سوءاستفاده از قدرت و شست‌وشوی فکری در تاریخه.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11557
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵لـباس بانو دانیل یابلونکا، نماینده اسرائیل🇮🇱، در مسابقات دختر شایسته جهان در پورتوریکو واکنش‌برانگیز و جنجالی شد.
-
-دانیل روز شنبه، با لباسی که تصویر بیت‌المقدس و واژه «صلح» به زبان‌های انگلیسی، عربی و عبری روی آن نقش بسته بود روی صحنه رفت.
-اعتراضات حاضرین در این مسابقات بخاطر جنگ جدیدی هست که اسرائیل علیه غزه آغاز کرده
-
-
-💋﻿ @Tasiyanc
 </div>
 
