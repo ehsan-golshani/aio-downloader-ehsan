@@ -1,8 +1,182 @@
 # آرشیو کانال tasiyanc - صفحه 21
 
-📅 آخرین بروزرسانی: 1405/09/10 07:58
+📅 آخرین بروزرسانی: 1405/09/11 02:30
 
 ---
+
+## tasiyanc — post 11153
+
+<div align="center"><img src="files/post_11153_tasiyanc_11153.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵بلوای سیاسی در واشنگتن؛ دموکرات‌ها کنگره را قبضه کردند
+
+دموکرات‌ها در انتخابات آمریکا 🇺🇸 هم مجلس نمایندگان و هم سنا را گرفتند و کنترل کل کنگره را به دست آوردند؛ حتی در ایالت‌های جمهوری‌خواه مثل تگزاس و کانزاس هم پیروز شدند.
+
+مهم » این بزرگ‌ترین ضربه به ترامپ است؛ تصویب قوانین و بودجه و تأیید کابینه و قضات برایش سخت‌تر می‌شود. مهم‌تر برای ایران: تأمین بودجه برای ادامه تنش/جنگ با ایران خیلی دشوارتر می‌شود، هرچند لزوماً به معنای پایان تنش نیست.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11151
+
+<div align="center"><video src="files/post_11151_tasiyanc_11151.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11151_tasiyanc_11151.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵پشماتون بریزه همه چی برعکس شده، این پسر فکر می‌کرد رابطه‌شون با دختره جدیه. درباره پلن رابطه حرف زده بودن. اما، یه شب دختر باهاش سکس داشته یا همون «وان نایت» و بعد ترکش کرده.
+پسر الان درگیر افسردگی شده 😂
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11150
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📱 اپلیکیشن MelBet 🥇
+
+🎁 کد هدیه 100 دلاری: Sport100
+
+🔒 برای تعیین رمز ورود حداقل از 8 کاراکتر و حروف بزرگ و کوچک انگلیسی و اعداد انگلیسی استفاده کنید، مانند Hamid120
+
+🇮🇷 برای تغییر زبان برنامه، زبان موبایل خود را تغییر دهید.🅰r13
+✅ ورود به اپلیکیشن بدون فیلترشکن
+</div>
+
+## tasiyanc — post 11149
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔺 بانس‌های فوق خفن مل‌بت 🔺
+
+🫴 100 درصد پاداش اولین واریز
+😀 100 درصد بانس یکشنبه ها
+🎁 100 درصد بانس چهارشنبه ها
+🔹 هر روز 1 چرخش گردونه 1 یورویی
+😀 3 درصد باز پرداخت نقدی
+😀 بانس شرط رایگان 30 دلاری
+🎩 10 درصد باز پرداخت نقدی کازینو
+🎆 بانس هدیه روز تولد
+💵 و چندین بانس دیگر از جمله بانس خوش‌آمد گویی، بانس شرطبندی طولانی مدت، بانس 1750 یورویی کازینو و...
+
+💰 هنگام ثبت‌نام با وارد کردن کد هدیه Sport100 بانس 100 دلاری رایگان دریافت کنید!
+
+🆕 معرفی سایت و اپلیکیشن مل‌بت
+✅ ورود به سایت مل‌بت (فیلترشکن خاموش)
+</div>
+
+## tasiyanc — post 11148
+
+<div align="center"><video src="files/post_11148_tasiyanc_11148.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11148_tasiyanc_11148.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 کنگره به دموکرات‌ها رسید , شکست جمهوری‌خواهان (حزب ترامپ) در انتخابات میان‌دوره‌ای
+
+•بر اساس پیش‌بینی رسانه‌های آمریکایی، دموکرات‌ها در انتخابات میان‌دوره‌ای ۲۰۲۶ هم مجلس نمایندگان و هم سنا را فتح کرده‌اند. این یک شکست سنگین برای ترامپ در دو سال پایانی دوره‌اش محسوب می‌شود و قدرت قانون‌گذاری و نظارت بر کاخ سفید را به طرف مخالف منتقل می‌کند.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11147
+
+<div align="center"><video src="files/post_11147_tasiyanc_11147.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11147_tasiyanc_11147.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵علی دایی، اسطوره فوتبال ایران، در جریان مراسم خاکسپاری حمید علیدوستی، پیشکسوت فوتبال، هنگام پخش سرود جمهوری اسلامی از جای خود برنخاست.
+پی‌نوشت : برخی چهره های شناخته شده و محبوب مثل عادل فردوسی‌پور و جعفر پناهی هم بلند نشدن
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11146
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+فرصت محدود رفقا زود عضو شین 🆗
+اینجا خاص ترین و کم ریسک ترین اپشنا قرار میدن راحت سود میکنی🚀
+https://t.me/+gYDRnUG5OX03MWJk
+</div>
+
+## tasiyanc — post 11145
+
+<div align="center"><img src="files/post_11145_tasiyanc_11145.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+سود 19 میلیونی ما از میکس شب گذشته😍💵
+
+🔥توم میخوای هر شب سود کنی؟
+همین حالا بیا توی کانال انتن بت
+
+💵اگ هر شب با 500هزارتومن بیای کانال ما حداقل با 5 میلیون برمیگردی 😍
+
+🔥عضو کانال شو و ببین چطور همه دارن سود میکنن👌
+
+ادرس عضویت کانال👇🅰12
+https://t.me/+gYDRnUG5OX03MWJk
+https://t.me/+gYDRnUG5OX03MWJk
+</div>
+
+## tasiyanc — post 11144
+
+<div align="center"><video src="files/post_11144_tasiyanc_11144.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11144_tasiyanc_11144.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵برخورد مرگبار در مستطیل سبز؛ فوتبالیست ۳۰ ساله جان باخت!
+
+خسوس دِ میگل، مهاجم ۳۰ ساله باشگاه تنریف اسپانیا، در جریان دیدار مقابل اف‌سی آندورا (FC Andorra) پس از برخورد شدید با خسوس اوونو (Jesús Owono)، دروازه‌بان تیم آندورا که با لگد به قفسه سینه خسوس ضربه ای وارد کرد دچار ایست قلبی شد.
+این برخورد در دقایق پایانی مسابقه و هنگام تلاش دروازه‌بان برای دفع توپ رخ داد. اوونو با کارت قرمز مستقیم اخراج شد و بازی نیمه‌تمام ماند.
+دِ میگل پس از انتقال به بیمارستان و با وجود تلاش کادر پزشکی، درگذشت.
+فوتبال امروز یکی از تلخ‌ترین روزهای خود را تجربه کرد.
+
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11143
+
+<div align="center"><img src="files/post_11143_tasiyanc_11143.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ترند جدید عاشقانه بین پسرا حسابی وایرال شده!
+
+پسرا با کمک بازوهاشون شکل قلب درست می‌کنن و اینجوری عشقشون رو به دوست‌دختر یا کسی که دوستش دارن ابراز می‌کنن!
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11142
+
+<div align="center"><video src="files/post_11142_tasiyanc_11142.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11142_tasiyanc_11142.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 حمیده راسخی، بلاگر ایرانی ساکن خارج از کشور، تمامی ویدیو هایی که توشون اکثرا میمی های ۸۵ش رو به نمایش میزاشت رو از پیجش پاک کرد و با انتشار یک ویدیو اعلام کرد که به ایران اومده، توبه کرده ...
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11141
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✈️ اپلیکیشن اندروید Wepari 🥇
+
+🎁 کد هدیه 100 دلاری: Top100
+
+با ثبت یک میلیون شرط روی :
+برد بارسلونا⚽️
++ برد منچستریونایتد⚽️
+
+برنده 3.000.000 میلیون شوید ✔
+
+✍️ ورود به کانال اطلاع رسانی وی پاری ✈️
+</div>
 
 ## tasiyanc — post 11140
 
@@ -131,145 +305,5 @@
 یک شهروند ایرانی که به کره شمالی سفر کرده، ویدئویی از مشاهدات خود در این کشور منتشر کرده است.
 این تصاویر بخش‌هایی از فضای شهری و شرایط زندگی مردم در کره شمالی را نشان می‌دهد؛ کشوری که به‌دلیل محدودیت‌های شدید رسانه‌ای و ارتباطی، اطلاعات محدودی از زندگی روزمره مردم آن در دسترس افکار عمومی جهان قرار دارد.
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11132
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-. ❌ مثل آماتورا بت می‌زنی، بعد باختتو می‌ندازی گردن شانس؟ 😐 📊 آمار سیاوش جلو چشمته؛ ببین، بررسی کن، بعد تصمیم بگیر.✈️👇 https://t.me/+R2nwb5FUo0RjYTVk https://t.me/+R2nwb5FUo0RjYTVk 🎯 میکس مخصوص امشب لیگ نخبگان 💵🅰11
-</div>
-
-## tasiyanc — post 11131
-
-<div align="center"><img src="files/post_11131_tasiyanc_11131.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-.
-❌ مثل آماتورا بت می‌زنی، بعد باختتو می‌ندازی گردن شانس؟ 😐
-
-📊 آمار سیاوش جلو چشمته؛ ببین، بررسی کن، بعد تصمیم بگیر.✈️👇
-
-https://t.me/+R2nwb5FUo0RjYTVk
-https://t.me/+R2nwb5FUo0RjYTVk
-
-🎯 میکس مخصوص امشب لیگ نخبگان 💵🅰11
-</div>
-
-## tasiyanc — post 11130
-
-<div align="center"><img src="files/post_11130_tasiyanc_11130.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨فوری توییت فرماندهی تفنگداران ویژه دریایی ارتش ایالات متحده
-«آماده اعزام»
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11129
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-سلام و درود رفقا ، عزیزای دلم «درصورت قطعی-جنگ که ایشالا پیش نیاد تاسیان مثل قدیم کنارتون هست و رایگان وصلتون خواهیم کرد» مراقب خودتون باشید ایشالا که اتفاق بدی رقم نخوره ❤️ نوتیف 🔔 چنلو روشن کنید از الان در صورت نیاز اطلاع رسانی به موقع از طرفمون رو ببینید…
-</div>
-
-## tasiyanc — post 11127
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-سلام و درود رفقا ، عزیزای دلم
-«درصورت قطعی-جنگ که ایشالا پیش نیاد تاسیان مثل قدیم کنارتون هست و رایگان وصلتون خواهیم کرد»
-مراقب خودتون باشید ایشالا که اتفاق بدی رقم نخوره ❤️
-نوتیف 🔔 چنلو روشن کنید از الان در صورت نیاز اطلاع رسانی به موقع از طرفمون رو ببینید .
-</div>
-
-## tasiyanc — post 11126
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨طبق گزارشات صدای چندین انفجار در بندرعباس ، قشم شنیده شد
-</div>
-
-## tasiyanc — post 11125
-
-<div align="center"><video src="files/post_11125_tasiyanc_11125.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11125_tasiyanc_11125.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵رسانه های آمریکایی اعلام کردن اون بمب هسته ای که ترامپ میخواد در حمله احتمالی به ایران ازش استفاده کنه این هست :
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11124
-
-<div align="center"><img src="files/post_11124_tasiyanc_11124.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 جنایت هولناک در ارومیه؛ مانی زینالی پسر ۱۹ ساله به قتل رسید
-
-مانی دو روز پیش برای تفریح با دوستانش از خانه خارج شده بود که قربانی یک حادثه خشونت‌بار شد.
-گفته می‌شود دو مرد او را به خارج شهر برده‌اند و پس از مقاومت مانی در برابر تعرض، به او حمله کرده‌اند. مانی حتی موفق شده بود برای درخواست کمک با مادرش تماس بگیرد، اما مهاجمان دوباره به او دسترسی پیدا کردند و در نهایت جانش را گرفتند.
-حالا یک خانواده داغدار شده و یک مادر باید با جای خالی فرزند ۱۹ ساله‌اش زندگی کند...
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11123
-
-<div align="center"><video src="files/post_11123_tasiyanc_11123.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11123_tasiyanc_11123.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 ویدیویی وایرال‌شده احساسی از لحظه تولد یک نوزاد !
-
-نوزادی که هنوز چشم به دنیا باز نکرده، اما اولین واکنشش به ورود به این دنیا گریه است...
-انگار از همان لحظه اول فهمیده قرار نیست زندگی همیشه به کام آدم باشد؛
-گاهی اولین صدای ما در این دنیا، گریه‌ای برای تمام سختی‌های پیش روست...
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11122
-
-<div align="center"><img src="files/post_11122_tasiyanc_11122.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵خراطیان؛ تحلیلگر نزدیک به حکومت :
-
-وقتی تاکر کارلسون «مجری مشهور نزدیک به ترامپ» میگه میخوان به ایران حمله اتمی کنن و «کوه کلنگ» رو با سلاح هسته ای بزن؛
-یعنی واقعا هدفشون همینه و اینکار رو میکنن چون همین آدم ده روز قبل از جنگ ۱۲ روزه گفت اسرائیل به زودی به ایران حمله میکنه ولی کسی جدی نگرفت اون از پشت پرده ها مطلعه....
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11121
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکشن رسمی سایت دربی بت
-
-🌐 DerbyBet.com
-
-💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
-
-🆔 @DerbyBet
-</div>
-
-## tasiyanc — post 11120
-
-<div align="center"><img src="files/post_11120_tasiyanc_11120.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
-✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
-
-✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
-
-⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
-⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
-⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
-⬅️ برداشت‌های آنی و بدون معطلی
-⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰g11
-✅ https://DerbyBet.com
-📩 @Derbybet
 </div>
 

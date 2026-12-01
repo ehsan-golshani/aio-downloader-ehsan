@@ -1,8 +1,182 @@
 # آرشیو کانال tasiyanc - صفحه 24
 
-📅 آخرین بروزرسانی: 1405/09/10 07:58
+📅 آخرین بروزرسانی: 1405/09/11 02:30
 
 ---
+
+## tasiyanc — post 11088
+
+<div align="center"><img src="files/post_11088_tasiyanc_11088.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 بیانیه جدید و مهم سیدمجتبی خامنه‌ای🇮🇷:
+
+هر لحظه آمادگی کامل رو برای جنگ داریم، به محض شروع جنگ، پاسخ کوبنده‌ای خواهیم داد.
+این سری بدون هیچ محدودیت جغرافیایی پاسخ خواهیم داد! (اشاره به موشکای قاره پیما!)
+ایندفعه اگه آمریکا و اسرائیل دست به ترور بزنه، دیگه پایان جنگ دست خودشون نیست و ولشون نمی‌کنیم.
+در جنگ بعدی دارایی‌های مادی و غیرمادی آمریکا رو مورد حمله قرار میدیم!
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11087
+
+<div align="center"><video src="files/post_11087_tasiyanc_11087.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11087_tasiyanc_11087.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵کانال 14 اسرائیل🇮🇱: همه تو بالاترین سطح آماده‌باش هستن و خودشون رو برای 4 نوامبر (۱۳ آبان)، یعنی روز بعد از انتخابات میان‌دوره‌ای آمریکا، آماده می‌کنن.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11085
+
+<div align="center"><video src="files/post_11085_tasiyanc_11085.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11085_tasiyanc_11085.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 امروز 31 October، روز هالووینه! 🎃
+
+هالووین یکی از جشن‌های قدیمی و محبوب جهانه که هر سال در شب ۳۱ اکتبر برگزار می‌شه. مردم با لباس‌های ترسناک و عجیب، ماسک‌های خاص و تزئین کدوحلوایی، این شب رو جشن می‌گیرن.
+از رسم‌های معروفش هم خونه‌های ترسناک، قصه‌های وحشتناک و جمله معروف «شیرینی یا شیطنت؟» (Trick or Treat) هست!
+پی‌نوشت: چند تا ویدیو وایرال شده از هالووین تهران در ۲۴ ساعت گذشته 🎃
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11084
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🆕 اپلیکیشن MelBet 🔄
+
+🎁 کد هدیه 100 دلاری: Sport100
+
+🤝 اسپانسر رسمی جام جهانی
+🚨 کاملترین برنامه موبایل
+☄️ صرافی معتبر
+🤖 ربات راهنما
+
+🇮🇷 برای تغییر زبان برنامه، زبان موبایل خود را تغییر دهید.
+✅ ورود به اپلیکیشن بدون فیلترشکن
+</div>
+
+## tasiyanc — post 11083
+
+<div align="center"><img src="files/post_11083_tasiyanc_11083.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+▶️ دیدار فوق حسااااس بایرن مونیخ و دورتموند رو با آپشن های تخصصی در MelBet پیشبینی کنید! ✅
+
+💵 امکان شارژ کارت بکارت و هات ووچر
+🎁 قرعه کشی و آفر های جذاب با جوایز ویژه
+🌐 دانلود مستقیم اپلیکیشن اندروید
+🤝 اسپانسر رسمی لالیگا
+🇮🇷 پشتیبانی از زبان فارسی
+✍️ حرفه ای، مطمئن و در کلاس جهانی پیشبینی کنید!
+
+برای ورود به سایت فیلترشکن خود را خاموش کنید!
+‌🌐 Link 🔜 MelBet1.net
+🌐‌ Link 🔜 MelBet1.net
+</div>
+
+## tasiyanc — post 11082
+
+<div align="center"><video src="files/post_11082_tasiyanc_11082.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11082_tasiyanc_11082.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 اگه تلگرامتون رو آپدیت نکردین، حواستون باشه! یه حفره امنیتی خطرناک توی نسخه اندروید تلگرام کشف شده!
+
+طبق گزارش یه شرکت امنیت سایبری، این آسیب‌پذیری به هکرها اجازه می‌داده با یه اکانت معمولی تلگرام با قربانی تماس بگیرن و بعد از پاسخ دادن به تماس، کد مخرب رو داخل محیط برنامه اجرا کنن!
+البته تلگرام حدود یک ماه پیش این مشکل امنیتی رو برطرف کرده و نسخه‌های جدید دیگه در برابر این آسیب‌پذیری مشکلی ندارن.
+﻿
+🔴 اگه هنوز تلگرامتون رو آپدیت نکردین، همین الان برید سراغ آخرین نسخه؛ امنیت اکانتتون رو شوخی نگیرید!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11081
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+خیلی‌ها فکر می‌کنن پیش‌بینی فوتبال فقط شانسه... ولی ما اینجاییم تا ثابت کنیم بت حرفه‌ای، یعنی آمار، استراتژی و مغز متفکر! 🧠⚽️ در کانال پیش‌بینی و گروه همفکری ما خبری از فرم‌های الکی و ادعاهای توخالی نیست. اینجا چی داریم؟ ✅ تحلیل‌های دقیق و عمیق: بررسی فرم…
+</div>
+
+## tasiyanc — post 11080
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+خیلی‌ها فکر می‌کنن پیش‌بینی فوتبال فقط شانسه... ولی ما اینجاییم تا ثابت کنیم بت حرفه‌ای، یعنی آمار، استراتژی و مغز متفکر! 🧠⚽️
+
+در کانال پیش‌بینی و گروه همفکری ما خبری از فرم‌های الکی و ادعاهای توخالی نیست. اینجا چی داریم؟
+✅ تحلیل‌های دقیق و عمیق: بررسی فرم تیم‌ها، آمار، غایبان و نکات کلیدی بازی‌ها
+✅ پیش‌بینی‌های هوشمندانه: با ارزش بالا (Value Bets) برای رشد سرمایه
+✅ یک خانواده و گروه همفکری فعال: جایی که بت‌بازها و تحلیل‌گرهای قهار دور هم جمع شدن، نظر می‌دن، تبادل نظر می‌کنن و از تجربه‌های همدیگه سود می‌سازن 🤝
+
+اگر می‌خوایم امسال مسیرت رو تو دنیای پیش‌بینی تغییر بدی و از تفریح‌های زیان‌ده به سود مستمر برسی، جایت همینجاست 👇
+
+📌 عضویت در کانال و ورود به گروه اختصاصی:
+[لینک کانال/گروه شما]
+
+🔗 [ورود به گروه]
+https://t.me/+M_YAiGu22l05YzM0
+
+برای دریافت فرم‌های روزانه، وارد کانال VIP شو.
+🅰8
+فقط افراد اهل تحلیل و هدفمند!🚀
+</div>
+
+## tasiyanc — post 11079
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Tasiyan | تاسیان pinned «⭕️ ⭕️ دوستانی ک میپرسن در قطعی چنل در شبکه های ایرانی خواهیم داشت : پاسخ خیر چنین قصدی ندارم ، مراقب باشین از اسم «تـاسـیان» و تیم ما در جنگ و قطعی  در کانالهای روبیکا و برنامه های ایرانی سو استفاده نشه تنها راه ارتباطی  با ما در تلگرام خواهد بود @TSSUB…»
+</div>
+
+## tasiyanc — post 11078
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️ ⭕️ دوستانی ک میپرسن در قطعی چنل در شبکه های ایرانی خواهیم داشت :
+
+پاسخ خیر چنین قصدی ندارم ، مراقب باشین از اسم «تـاسـیان» و تیم ما در جنگ و قطعی  در کانالهای روبیکا و برنامه های ایرانی سو استفاده نشه
+
+تنها راه ارتباطی  با ما در تلگرام خواهد بود @TSSUB
+
+کانفیگای رایگان در قطعی و جنگ در این کانالهای تلگرامی بصورت رایگان منتشر خواهد شد :
+➡️ @Tasiyanc - @TasiyanProxy
+</div>
+
+## tasiyanc — post 11077
+
+<div align="center"><video src="files/post_11077_tasiyanc_11077.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11077_tasiyanc_11077.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 وفاداری‌ای که حتی مرگ هم نتونست از بین ببره، سگ مومیایی ۳۳۰۰ ساله پادشاه مصر پیدا شد!
+
+بیش از ۳۳۰۰ سال پیش، در آرامگاه سلطنتی فرعون آمنهوتپ دوم، مومیایی یک سگ کشف شد؛ سگی که ظاهراً جایگاهی ویژه در زندگی پادشاه داشته و حتی پس از مرگ هم در کنار او آرام گرفته است.
+انگار بعضی پیوندها، حتی با گذشت هزاران سال هم فراموش نمی‌شن...
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11076
+
+<div align="center"><img src="files/post_11076_tasiyanc_11076.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 مخدری که بدن انسان رو از درون نابود می‌کنه؛ اسمش کروکودیله! 🐊
+
+«کروکودیل» یکی از مخدرهای بسیار خطرناکه که مصرفش می‌تونه باعث تخریب شدید بافت‌های بدن، عفونت و حتی از بین رفتن بخش‌هایی از پوست و گوشت بشه!
+آسیب‌های این ماده به‌قدری وحشتناکه که در موارد شدید، ظاهر بدن مصرف‌کننده تغییر می‌کنه و زخم‌های عمیقی روی پوستش به وجود میاد.
+این مخدر به‌خاطر عوارض مخربش به اسم کروکودیل معروف شده؛ هشداری جدی درباره اینکه بعضی مواد چطور می‌تونن زندگی انسان رو به نابودی بکشن.
+⚠️ کروکودیل؛ فقط یک اسم ترسناک نیست، یک خطر جدی برای جان انسانه.
+﻿
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11075
 
@@ -131,136 +305,5 @@ https://t.me/+RwajvZ55XSo5OWM0
 📱 @Lenzbet_official
 
 📱 https://www.lenz7bet.online
-</div>
-
-## tasiyanc — post 11067
-
-<div align="center"><video src="files/post_11067_tasiyanc_11067.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11067_tasiyanc_11067.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 اگه آمریکا به «کوه کلنگ» حمله کنه، چطور از تشعشعات هسته‌ای جون سالم به در ببریم؟!
-
-این ویدئو رو ببینید تا بدونید تو چنین شرایطی چطور از خودتون محافظت کنید. ذخیره‌ش کنید و بفرستید واسه اشناهاتون .
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11066
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥 میکس سری‌آ وین شد ✅ آاس رم 🆚 کالیاری — برد رم ✅ ساسولو 🆚 لاتزیو — لاتزیو یا مساوی (X2) ✅ 📈 ضریب میکس: 1.808 🎉 هر دو انتخاب درست از آب درآمد؛ تبریک به همراهانی که با ما بودند🥳 نتایج گذشته تضمینی برای بردهای بعدی نیست؛ مسئولانه شرط‌بندی کنید.🅰7 @…
-</div>
-
-## tasiyanc — post 11065
-
-<div align="center"><img src="files/post_11065_tasiyanc_11065.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥 میکس سری‌آ وین شد ✅
-
-آاس رم 🆚 کالیاری — برد رم ✅
-ساسولو 🆚 لاتزیو — لاتزیو یا مساوی (X2) ✅
-
-📈 ضریب میکس: 1.808
-🎉 هر دو انتخاب درست از آب درآمد؛ تبریک به همراهانی که با ما بودند🥳
-
-نتایج گذشته تضمینی برای بردهای بعدی نیست؛ مسئولانه شرط‌بندی کنید.🅰7
-@Tipster_Persians
-</div>
-
-## tasiyanc — post 11064
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-بوی جنگ میاد
-</div>
-
-## tasiyanc — post 11063
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-بوی جنگ میاد
-</div>
-
-## tasiyanc — post 11062
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨🚨🚨🚨 فوری
-
-گویا بلو بانک هک شده ، و دیتابیس کاربران لو رفته
-</div>
-
-## tasiyanc — post 11061
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-بوی جنگ میاد
-</div>
-
-## tasiyanc — post 11060
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 صرافی بایننس هک شد؛ ۲.۶ میلیارد دلار به سرقت رفت و بازار کریپتو ریخت!
-
-بزرگ‌ترین صرافی ارز دیجیتال دنیا هدف یه حمله سایبری سنگین قرار گرفته و طبق گزارش‌ها، ۲.۶ میلیارد دلار از دارایی‌ها به سرقت رفته!
-📉 خبر این هک بازار ارزهای دیجیتال رو به لرزه انداخته و فشار فروش بالا رفته؛ حالا همه چشم‌ها به واکنش بایننس و وضعیت بازار دوخته شده!
-⚡@Tasiyanc
-</div>
-
-## tasiyanc — post 11059
-
-<div align="center"><img src="files/post_11059_tasiyanc_11059.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 کدوم مناطق تهران تو جنگ ۴۰ روزه بیشتر زیر حمله بودن؟
-
-+طبق آمار منتشرشده، منطقه 4 تهران با 298 بار اصابت در صدر مناطقی قرار گرفته که بیشترین حمله رو تجربه کردن!
-📍 این منطقه شامل محله‌هایی مثل تهرانپارس، حکیمیه، پاسداران، لویزان، مجیدیه، شمیران‌نو، هروی، نارمک شمالی و شمس‌آباده.
-آمار بقیه مناطق تهران رو هم توی تصویر ببینید
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11058
-
-<div align="center"><video src="files/post_11058_tasiyanc_11058.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11058_tasiyanc_11058.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵اتفاقی عجیب 4 نوجوان زیر 15 سال به اتهام آدم‌ربایی در بجنورد دستگیر شدند!
-
-این نوجوانان متهم‌اند که فردی را به خارج از شهر برده و پول و گوشی او را سرقت کرده‌اند. ماجرا زمانی عجیب‌تر شد که با همان گوشی سرقتی تماس گرفتند و قرار دعوا گذاشتند؛ غافل از اینکه رد گوشی، پلیس را به آن‌ها می‌رساند!
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11057
-
-<div align="center"><img src="files/post_11057_tasiyanc_11057.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 یکی از عجیب‌ترین پدیده‌های طبیعی ایران ؛ جزیره‌ای که جابه‌جا می‌شه!
-
-یکی از عجیب‌ترین جاذبه‌های طبیعی ایران، چمن متحرک چملی توی شهر تکاب استان آذربایجان غربیه؛ یه برکه که وسطش جزیره‌ای از چمن و گیاهان شناوره و با وزش باد جابه‌جا می‌شه!
-
-این عکس‌ها از یه زاویه، توی دو فصل متفاوت گرفته شدن؛ یکی بهار و یکی پاییز. ببین طبیعت ایران چه چیزایی تو دل خودش پنهون کرده!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11056
-
-<div align="center"><video src="files/post_11056_tasiyanc_11056.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11056_tasiyanc_11056.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو وایرال شده از یه استخر پارتی تو شمال تهران:
-
-
-
-💋 @Tasiyanc
 </div>
 
