@@ -1,8 +1,108 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/09/09 17:08
+📅 آخرین بروزرسانی: 1405/09/10 07:58
 
 ---
+
+## tasiyanc — post 11601
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G8🅰 🛒 ورود به سایت 👇 ✅ https://hkowkdix.shop/fa/affiliates/?bta…
+</div>
+
+## tasiyanc — post 11600
+
+<div align="center"><img src="files/post_11600_tasiyanc_11600.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
+
+💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
+
+✅ شرط رایگان دریافت کن
+
+💯 کد طرح تشویقی: 888
+
+💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
+
+🕔 همین حالا ثبت‌نام کن
+G8🅰
+🛒 ورود به سایت 👇
+✅ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+
+⚡️ کانال رسمی ما در تلگرام 👇
+✅ https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11599
+
+<div align="center"><video src="files/post_11599_tasiyanc_11599.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11599_tasiyanc_11599.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵رقص خاص و زیبای این عروس و داماد در ۲۴ ساعت اخیر در اینستاگرام حسابی دیده شده و میلیون‌ها بازدید گرفته است.
+
+
++شادباش به این زوج عزیز 💕
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11598
+
+<div align="center"><img src="files/post_11598_tasiyanc_11598.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵امروز November 29، روزِ ابراز عشق به کسیه که رابطه لانگ و از راه دور باهاش داریم.
+
+امروز روزِ بهانه‌ای قشنگ برای گفتنِ «دوستت دارم» به کسیه که شاید کیلومترها ازت فاصله داشته باشه، اما هنوز نزدیک‌ترین آدم به قلبته.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11597
+
+<div align="center"><video src="files/post_11597_tasiyanc_11597.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11597_tasiyanc_11597.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیو وایرال شده از یه کافه دار که روی در مغازه اش زده «با رقص وارد شوید قهوه رایگان میگیرید» و چنین شاهکاری رو خلق کرده:
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11596
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ آرسنال - منچسترسیتی 🌎 ساعت ۲۰:۰۰ ⚽️ بارسلونا - دپورتیوولاکرونیا 🌎 ساعت ۱۸:۴۵ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!…
+</div>
+
+## tasiyanc — post 11595
+
+<div align="center"><img src="files/post_11595_tasiyanc_11595.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet
+
+🔥 مسابقات امروز 👍
+⚽️ آرسنال - منچسترسیتی
+🌎 ساعت ۲۰:۰۰
+⚽️ بارسلونا - دپورتیوولاکرونیا
+🌎 ساعت ۱۸:۴۵
+💸 ضرایب ویژه و رقابتی
+⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
+
+🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
+
+✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
+🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
+
+کانال سایت:
+✅ https://t.me/BerryBetOfficial
+آدرس سایت:🅰r8
+🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+</div>
 
 ## tasiyanc — post 11594
 
@@ -185,108 +285,6 @@ G7🅰
 امروز شاید وقت داشته باشیم، فردا شاید انرژی نداشته باشیم و پس‌فردا شاید اصلاً فرصتی باقی نمونده باشه...
 🔺زندگی رو به فردا موکول نکن؛ همین امروز زندگی کن!
 
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11581
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ هامبورگ - بایرن مونیخ 🌎 ساعت ۱۸:۰۰ ⚽️ منچستر یونایند - برنتفورد 🌎 ساعت ۱۸:۳۰ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!…
-</div>
-
-## tasiyanc — post 11580
-
-<div align="center"><img src="files/post_11580_tasiyanc_11580.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-⚽️ هامبورگ - بایرن مونیخ
-🌎 ساعت ۱۸:۰۰
-⚽️ منچستر یونایند - برنتفورد
-🌎 ساعت ۱۸:۳۰
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r7
-🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-</div>
-
-## tasiyanc — post 11579
-
-<div align="center"><img src="files/post_11579_tasiyanc_11579.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵حادثه تلخ گازگرفتگی ویلا در اورمیه روستای تزخراب ، جاده‌ی سرو؛ جان‌باختن دو پسر و دو دختر
-
-🔺چهار نفر شب گذشته به ویلایی در جاده سرو مراجعه کرده بودند و بر اثر مسمومیت با گاز مونوکسیدکربن جان باخته‌اند.
-🔺پیکر بی‌جان این چهار جوان عصر امروز کشف شد و علت دقیق حادثه همچنان در دست بررسی است.
-مراقب قاتل خاموش باشید! اکثر ویلا ها و خانه باغ ها فاقد سیستم گرمایشی هستن، مونوکسیدکربن گازی بی‌رنگ و بی‌بو هست. حتماً وسایل گرمایشی و دودکش‌ها رو بررسی کنید و از تهویه مناسب محیط اطمینان داشته باشید. این خطر را جدی بگیرید؛ یک غفلت می‌تواند جبران‌ناپذیر باشد.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11578
-
-<div align="center"><img src="files/post_11578_tasiyanc_11578.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵هشدار پاول دورف به دارندگان آیفون؛ هرچه زودتر iOS رو به‌روز کنید!
-
-🔺پاول دورف، مدیرعامل تلگرام، هشدار داده کاربران آیفون با نسخه های قدیمی iOS در معرض حملات سایبری گسترده قرار دارن. به گفته دورف، حتی باز کردن یک وب سایت مخرب هم ممکنه برای نفوذ به گوشی و دسترسی به اطلاعاتش کافی باشه.
-
-🔺تلگرام هم اعلام کرده برای کاربران دارای نسخه های قدیمی iOS پیام هشدار ارسال میکنه و ازشون میخواد هرچه زودتر سیستم عامل گوشی رو به آخرین نسخه موجود به روزرسانی کنن.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11576
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏴󠁧󠁢󠁥󠁮󠁧󠁿برد شوت های چلسی🔄 🔝 ضریب:3.20 👀‼️سایت های شرط بندی به دنبال صاحب کانال ARON_TIP میگردن https://t.me/+6L9plEThEMk5YTJk آمار روزانه 90 درصد برد🔥✅ با آنالیز حرفه‌ای و تخصصی که روی ، فرم ها انجام میدیم میتونید به سود مد نظرتون برسید🅰6 🆔 @ARON_TIP      …
-</div>
-
-## tasiyanc — post 11575
-
-<div align="center"><img src="files/post_11575_tasiyanc_11575.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏴󠁧󠁢󠁥󠁮󠁧󠁿برد شوت های چلسی🔄
-
-🔝 ضریب:3.20
-
-👀‼️سایت های شرط بندی به دنبال صاحب کانال ARON_TIP میگردن
-
-
-https://t.me/+6L9plEThEMk5YTJk
-آمار روزانه 90 درصد برد🔥✅
-با آنالیز حرفه‌ای و تخصصی که روی ، فرم ها انجام میدیم میتونید به سود مد نظرتون برسید🅰6
-🆔 @ARON_TIP       @ARON_TIP
-🆔 @ARON_TIP       @ARON_TIP
-</div>
-
-## tasiyanc — post 11572
-
-<div align="center"><video src="files/post_11572_tasiyanc_11572.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11572_tasiyanc_11572.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵اسم این پروژه عادی سازی نیست شهر بشدت طبقاتی شده !!
-+ «ویدیو های وایرال شده از تهران»
-
-فقط کافیه به همین مناطق سر بزنید تا متوجه بشید یک ایران دیگه ای هم در کاره
-از همت به بالا تهران یه شهر دیگه است، حتی یه کشور دیگه است
 
 💋 @Tasiyanc
 </div>
