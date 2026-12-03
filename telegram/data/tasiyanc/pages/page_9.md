@@ -1,8 +1,145 @@
 # آرشیو کانال tasiyanc - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/09/11 21:40
+📅 آخرین بروزرسانی: 1405/09/12 23:19
 
 ---
+
+## tasiyanc — post 11491
+
+<div align="center"><img src="files/post_11491_tasiyanc_11491.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
+✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
+
+
+✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
+
+⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
+⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
+⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
+⬅️ برداشت‌های آنی و بدون معطلی
+⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r1
+✅ https://DerbyBet.com
+📩 @Derbybet
+</div>
+
+## tasiyanc — post 11490
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨ویدیو وایرال شده از تعقیب‌وگریز عجیب و وحشتناک چند نفر از جوان‌های اسالم در شمال، که به‌خاطر ریختن زباله توی خیابون دنبال یه پژو ۲۰۶ افتادن که طرف با زن بچه‌اس و رعب وحشت شدیدی راه انداختن!
+
+ماجرا جوری پیش رفته که اگه راننده
+۲۰۶ ماشین رو نگه می‌داشت، احتمالاً با اتفاق بسیار بدی روبه‌رو می‌شد در نهایتشم نزدیک بود ماشینو چپ کنه !
++مطمئناً کسی که زباله تو خیابون می‌ریزه کار اشتباهی کرده، اما این دلیل نمی‌شه یه عده اراذل و اوباش این‌طوری دنبال یه خانواده راه بیفتن و جونشون رو به خطر بندازن!
+امیدوارم این ماجرا پیگیری شده باشه و با این افراد برخورد بشه؛ وگرنه کلاً شمال رفتن رو کنسل کنید!
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11489
+
+<div align="center"><video src="files/post_11489_tasiyanc_11489.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11489_tasiyanc_11489.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵صحبت‌های جالب و وایرال‌شده‌ی یه دخترخانم گل‌فروش درباره مشتری‌های پسرش تو روز دختر که حسابی برا خرید گل هزینه کردن و برا پارتنرشون جمله عاشقانه گفتن، و مقایسه‌ش با روز پسر که ظاهراً حتی یه شاخه گل هم نصیب پسرا نشده و دخترا گفتن پسرا لیاقت ندارن!
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11488
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+. 🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐 📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇 https://t.me/+4iOoNe8EvMNkY2Vk https://t.me/+4iOoNe8EvMNkY2Vk 🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰30
+</div>
+
+## tasiyanc — post 11487
+
+<div align="center"><img src="files/post_11487_tasiyanc_11487.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+.
+
+🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐
+
+📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇
+
+https://t.me/+4iOoNe8EvMNkY2Vk
+https://t.me/+4iOoNe8EvMNkY2Vk
+
+🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰30
+</div>
+
+## tasiyanc — post 11486
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨وسط بزن‌بزن ایران و بحرین، یه خبر مهم هم به اطلاعتون برسونم!
+
+اگه از امشب تا ۷ روز آینده برای بچه‌دار شدن اقدام کنید، احتمالاً بچه‌تون سال آینده دقیقاً ۰۶/۰۶/۰۶ به دنیا میاد!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11484
+
+<div align="center"><video src="files/post_11484_tasiyanc_11484.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11484_tasiyanc_11484.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵شادی خیری، دانشجوی کارشناسی ترم آخر مهندسی شیمی دانشگاه شریف، با سقوط از طبقه دوم خوابگاه دانشگاه به زندگی خود پایان داد
+
+طبق روایت‌های منتشرشده، این دانشجو با فشارهای روحی و روانی شدیدی مواجه بوده و به همین دلیل خودکشی کرده
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11483
+
+<div align="center"><video src="files/post_11483_tasiyanc_11483.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11483_tasiyanc_11483.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 مدیرعامل دیوار: بابت انتشار آگهی‌های کفش و ماساژ به یک سال حبس محکوم شدم!
+
+آرمندهی می‌گوید بسیاری از این آگهی‌ها مربوط به خدمات جنسی بوده، اما امکان تشخیص نیت واقعی آگهی‌دهندگان را نداشته و با این حال، به اتهام فراهم‌کردن مکان فساد به یک سال حبس محکوم شده است.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11482
+
+<div align="center"><img src="files/post_11482_tasiyanc_11482.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 بعد از موج قتل دختران به دست پدرانشان، مجلس به فکر تغییر قانون افتاد!
+
+نمایندگان مجلس طرح دوفوریتی‌ای را مطرح کرده‌اند که بر اساس آن، حداقل مجازات قتل فرزند توسط پدر از ۳ تا ۱۰ سال حبس به ۲۵ سال زندان افزایش پیدا می‌کند و محکومان مشمول هیچ‌گونه بخششی نخواهند شد.
+حالا باید دید این طرح به تصویب می‌رسد یا نه...
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11481
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰g30 https://t.me/+yuNWNQ9zSYFhMWJk https://t.me/+yuNWNQ9zSYFhMWJk
+</div>
+
+## tasiyanc — post 11480
+
+<div align="center"><img src="files/post_11480_tasiyanc_11480.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷
+
+🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
+5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰g30
+https://t.me/+yuNWNQ9zSYFhMWJk
+https://t.me/+yuNWNQ9zSYFhMWJk
+</div>
 
 ## tasiyanc — post 11479
 
@@ -136,169 +273,5 @@ https://t.me/+4iOoNe8EvMNkY2Vk
 https://t.me/+4iOoNe8EvMNkY2Vk
 
 🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰29
-</div>
-
-## tasiyanc — post 11470
-
-<div align="center"><img src="files/post_11470_tasiyanc_11470.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-هم اکنون حرکت هم‌زمان ۳ نفتکش ایران به سمت محاصره دریایی آمریکا !!
-صداسیما : درصورت حمله به کشتی های نفتی ایران تمامی تاسیسات کشورهای عربی رو ایران مورد اصابت قرار خواهد داد
-❌میدل ایست خبر خودشو اصلاح کرد و گفت این نفتکش ها همگی ایستادن و درحال حرکت نیستن!
-گزارشات راجب حرکت دو نفتکش ایرانی صحيح نیست، دو شناور مذکور با نام آیناز و شناور با کد ١٢۴۲۵ به ترتیب یدک‌کش و قایق تفریحی هستن.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11469
-
-<div align="center"><img src="files/post_11469_tasiyanc_11469.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵شات های جدید بانو سیدنی سویینی با برند لباس زیرش 🔥
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11468
-
-<div align="center"><video src="files/post_11468_tasiyanc_11468.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11468_tasiyanc_11468.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو وایرال شده از خیابون فرشته تهران که ماشین‌های کاستوم‌شده به سبک «GTA» رو کنار هم جمع کردن و یه دورهمی با حال‌وهوای گیم و ماشین راه انداختن؛ انگار لس‌سانتوس اومده وسط تهران.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11467
-
-<div align="center"><img src="files/post_11467_tasiyanc_11467.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵پشماتون بریزه ایده تأسیس «اسرائیل 🇮🇱» رو ناصرالدین‌شاه 👑 داده!
-
-ناصرالدین‌شاه توی سفرش به فرانسه درسال 1873 روز 12 ژوئیه میلادی با چند نفر از خانواده روتشلید که خیلی ثروتمند بودن دیدار می‌کنه.
-روتشیلد شروع می‌کنه از یهودی‌های داخل ایران حمایت کردن.
-ناصرالدین‌شاه به تمسخر می‌گه:
-«خب که هزار کرور پول داری، پنجاه کرور بده و یه کشور بخر و هر چی یهودی توی دنیا هست جمع کن و یه کشور تشکیل بده.»
-اعضای روتشلید این حرفای ناصرالدین‌شاه رو جدی می‌گیره و چند سال بعد نخستین کنگره‌ی صهیونیستی ( اسم کنگره همین می‌باشد) تشکیل میشه که بعد ها منجر به تشکیل اسرائیل در سرزمین های فلسطین شد .
-منبع :
-The Diary of H.M. the Shah of Persia
-نویسنده: ناصرالدین‌شاه قاجار
-مترجم: جیمز ویلیام ردهاوس
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11466
-
-<div align="center"><video src="files/post_11466_tasiyanc_11466.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11466_tasiyanc_11466.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو وایرال شده از یه خانم روسی🇷🇺 که شوهرش ایرانیه ، از خصوصیات مردای ایرانی میگه؛ از تفاوت فرهنگ و رفتار مردای ایرانی گرفته تا چیزایی که بعد از ازدواج با یه ایرانی تجربه کرده
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11465
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-سود 19 میلیونی ما از میکس شب گذشته😍💵 🔥توم میخوای هر شب سود کنی؟ همین حالا بیا توی کانال انتن بت 💵اگ هر شب با 500هزارتومن بیای کانال ما حداقل با 5 میلیون برمیگردی 😍 🔥عضو کانال شو و ببین چطور همه دارن سود میکنن👌 ادرس عضویت کانال👇🅰g28 https://t.me/+gYDRnUG5OX03MWJk…
-</div>
-
-## tasiyanc — post 11464
-
-<div align="center"><img src="files/post_11464_tasiyanc_11464.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-سود 19 میلیونی ما از میکس شب گذشته😍💵
-
-🔥توم میخوای هر شب سود کنی؟
-همین حالا بیا توی کانال انتن بت
-
-💵اگ هر شب با 500هزارتومن بیای کانال ما حداقل با 5 میلیون برمیگردی 😍
-
-🔥عضو کانال شو و ببین چطور همه دارن سود میکنن👌
-
-ادرس عضویت کانال👇🅰g28
-https://t.me/+gYDRnUG5OX03MWJk
-https://t.me/+gYDRnUG5OX03MWJk
-</div>
-
-## tasiyanc — post 11463
-
-<div align="center"><video src="files/post_11463_tasiyanc_11463.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11463_tasiyanc_11463.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 این ویدیو گیم‌پلی GTA VI نیست، متروی تهرانه که وایرال شده!
-
-امروز توی مترو تهران دو نفر با هم درگیر می‌شن که یهو یکی‌شون چاقو درمیاره و ماجرا از یه دعوای معمولی به یه صحنه عجیب و پرتنش تبدیل می‌شه.
-تهران هر روز یه DLC جدید می‌ده بیرون
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11462
-
-<div align="center"><video src="files/post_11462_tasiyanc_11462.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11462_tasiyanc_11462.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 تو GTA 6 ظاهراً باید حواست به اعصاب زن‌ها وقتی پریود هستن باشه!
-
-اگه طرف پریود باشه و عصبی شده باشه، بهتره بی‌خیالش بشی و کاری به کارش نداشته باشی؛ حتی اگه قصد داری ماشینشو بدزدی 😂😂
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11461
-
-<div align="center"><img src="files/post_11461_tasiyanc_11461.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 معرفی «Defyx VPN 📱» یه فیلترشکن جدید برای تست بنر پست حتما باز کنید
-(برای دوستانی که نتونستن با سایفون وصل شن)
-
-اگه دنبال یه VPN جدید هستید، Defyx رو هم امتحان کنید.
-پایبند به حریم خصوصی و No-Logs
-متن‌باز با مجوز MIT
-از روش‌های اتصال مختلف پشتیبانی می‌کنه اگه تیک های زده شده در بنر براتون کار نکرد از پروتکل های دیگر استفاده کنید مثل WARP - MITM
-🔴تنظیمات پیشنهادی و راهنمای اتصال رو قدم به قدم داخل بنر گذاشتم؛ قبل از اتصال حتماً عکس رو ببینید.
-
-دانلود نسخه اندروید 🕹
-دانلود نسخه آیفون 📱
-
-اطلاعات تکمیلی درباره پروژه Defyx 📱
-
-توسعه‌دهنده: UnboundTech UG (haftungsbeschränkt)
-برلین، آلمان
-نظراتتون از طریق دایرکت کانال یا گروه به اشتراک بزارید
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11460
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکشن رسمی سایت دربی بت
-
-🌐 DerbyBet.com
-
-💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
-
-🆔 @DerbyBet
 </div>
 

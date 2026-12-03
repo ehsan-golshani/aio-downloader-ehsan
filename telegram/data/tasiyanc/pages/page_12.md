@@ -1,8 +1,168 @@
 # آرشیو کانال tasiyanc - صفحه 12
 
-📅 آخرین بروزرسانی: 1405/09/11 21:40
+📅 آخرین بروزرسانی: 1405/09/12 23:19
 
 ---
+
+## tasiyanc — post 11430
+
+<div align="center"><video src="files/post_11430_tasiyanc_11430.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11430_tasiyanc_11430.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 مردی به نام White Mask 2055 ادعا می‌کنه در سال ۲۰۵۵ زندگی می‌کنه و آخرین انسان زنده روی زمینه!
+
+اون هر روز ویدیوهای جدیدی از نقاط مختلف شهر منتشر می‌کنه؛ خیابون‌های کاملاً خالی، ساختمان‌هایی که هنوز پابرجان و هیچ اثری از انسان‌های دیگه دیده نمی‌شه!
+ویدیوهاش با این سناریوی عجیب حسابی در فضای مجازی وایرال شده؛
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11429
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✈️ اپلیکیشن اندروید Wepari 🥇
+
+🎁 کد هدیه 100 دلاری: Top100
+
+با ثبت یک میلیون شرط روی :
+برد ایران 🇮🇷
++ نباختن پرتغال 🇵🇹
+برنده 2.000.000 میلیون شوید ✔
+
+✍️ ورود به کانال اطلاع رسانی وی پاری ✈️
+</div>
+
+## tasiyanc — post 11428
+
+<div align="center"><img src="files/post_11428_tasiyanc_11428.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دیدارهای فوق حسااااس عراق🇾🇪 و ایران 🇮🇷 رو با آپشن های تخصصی در wepari پیشبینی کنید! 🔥
+
+🆕 واریز اول و دوم 2 برابر شارژ شوید🎁
+
+🔥شنبه بونوس 100%
+🔥 دوشنبه بونوس 50%
+
+🤖دانلود اپلیکیشن بدون فیلتر 🚀
+
+🎁 کد هدیه 100 دلاری: Top100
+
+🌐 آدرس ورود به سایت پیش بینی وی پاری
+🌐 آدرس ورود به سایت پیش بینی وی پاری
+🌐 آدرس ورود به سایت پیش بینی وی پاری
+
+بازپرداخت شرط میکس در صورت تک باخت شدن پیش‌بینی ها 💸 🅰26
+</div>
+
+## tasiyanc — post 11427
+
+<div align="center"><img src="files/post_11427_tasiyanc_11427.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 کیمیا حسینی، مدل ۲۴ ساله ایرانی، عنوان «زیباترین دختر ایران در سال ۲۰۲۶» رو به خودش اختصاص داد!
+
+
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11426
+
+<div align="center"><video src="files/post_11426_tasiyanc_11426.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11426_tasiyanc_11426.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تا حالا از این زاویه نعمت خدارو دیده بودید ؟ 😂
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11425
+
+<div align="center"><img src="files/post_11425_tasiyanc_11425.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 جلد جدید مجله اکونومیست برای سال 2027 منتشر شد
+
+اکونومیست از دنیای سال ۲۰۲۷ چه تصویری دارد؟
+
+🔸 پایان دوران ترامپ و حواشی زیاد آن و احتمال تشدید تنش‌های سیاسی آمریکا
+🔸 پیامدهای منطقه‌ای و جهانی جنگ ایران و خاورمیانه
+🔸 افزایش نگرانی‌ها درباره هوش مصنوعی و احتمال حباب سرمایه‌گذاری در این صنعت
+🔸 احتمال بحران در بازارهای مالی و کاهش آن و افزایش فشار بدهی دولت‌ها
+🔸 تشدید تنش میان چین و تایوان
+🔸 قدرت‌گیری جریان‌های راست‌گرا و پوپولیستی در اروپا
+🔸 تابستان داغ و ادامه رکوردشکنی دمای زمین و بحران‌های اقلیمی
+🔸 رقابت فضایی و گسترش فناوری‌های جدید
+🔸 تغییرات اقتصادی ناشی از داروهای کاهش وزن
+🔸 آینده هالیوود و پایان جذابیت برخی مجموعه‌های سینمایی قدیمی
+
+📌 نکته قابل‌توجه برای ایران، تأکید ویژه اکونومیست بر پیامدهای جنگ ایران است؛ موضوعی که به اعتقاد این نشریه می‌تواند فراتر از خاورمیانه، بازار انرژی و امنیت غذایی جهان را نیز تحت تأثیر قرار دهد.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11424
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دبل وین با دوتا «گل‌گل» ✅💚 ⚽️ اسپانیا – انگلیس | هر دو تیم گل می‌زنند ✅ ⚽️ بلژیک – ایتالیا | هر دو تیم گل می‌زنند ✅ 💵 مبلغ هر شرط: ۴۰ میلیون تومان 📈 ضریب هر دو: ۱.۵۶ 💰 دریافتی مجموع: ۱۲۴.۸ میلیون تومان 🔥 سود خالص دو شرط: ۴۴.۸ میلیون تومان g26🅰 مبارک رفقایی…
+</div>
+
+## tasiyanc — post 11423
+
+<div align="center"><img src="files/post_11423_tasiyanc_11423.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دبل وین با دوتا «گل‌گل» ✅💚
+⚽️ اسپانیا – انگلیس | هر دو تیم گل می‌زنند ✅
+⚽️ بلژیک – ایتالیا | هر دو تیم گل می‌زنند ✅
+💵 مبلغ هر شرط: ۴۰ میلیون تومان
+📈 ضریب هر دو: ۱.۵۶
+💰 دریافتی مجموع: ۱۲۴.۸ میلیون تومان
+🔥 سود خالص دو شرط: ۴۴.۸ میلیون تومان
+g26🅰
+مبارک رفقایی که همراه بودن 🤝💚
+🆔 @Tipster_Persians | تیپستر پرشین
+</div>
+
+## tasiyanc — post 11422
+
+<div align="center"><video src="files/post_11422_tasiyanc_11422.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11422_tasiyanc_11422.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵« فیلم وایرال شده » از یه دختر تهرانی که بعد از خوردن چند پیک مشروب، سر از جوی آب درآورده و دیگه توان بیرون اومدن ازش رو نداره!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11421
+
+<div align="center"><video src="files/post_11421_tasiyanc_11421.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11421_tasiyanc_11421.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵خبر تکمیلی از دختر کرمانشاهی که پدرش بی‌رحمانه بقتلش رساند آگهی ترحیم سوگند صیادی نکته جالب داره که اسم پدرش (قاتلش) هم روی اعلامیه هست!! همسایه خونه سوگند: تا یک ساعت بعد از اینکه بابای سوگند اونو از طبقه پنجم ساختمون پرت کرده بود پایین، اصلاً نرفت ببینه…
+</div>
+
+## tasiyanc — post 11420
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
 
 ## tasiyanc — post 11419
 
@@ -125,169 +285,5 @@ https://t.me/+yVBxmxCAtms5ZjBk
 https://t.me/+yVBxmxCAtms5ZjBk
 🅰g25
 🎯نمونه سود 5 ملیونی ما از فوتبال اروپا💵
-</div>
-
-## tasiyanc — post 11408
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 از هوش مصنوعی خواستم با توجه به چیزایی که ازم می‌دونه، زندگیم رو به یه سریال نتفلیکس تبدیل کنه؛ نتیجه جالب‌تر از چیزی شد که فکر می‌کردم!
-
-عکس خودتون رو آپلود کنید این پرامپت رو به ChatGPT 😺 بدید 👇
-از هرچی ازم میدونی داستان زندگیمو به یه سریال کامل نتفلیکس تبدیل کن با پوستر و خلاصه داستانمو ارسال کن
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11407
-
-<div align="center"><video src="files/post_11407_tasiyanc_11407.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11407_tasiyanc_11407.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 حادثه تلخ در ژاپن؛ مرگ دختر ۱۴ ساله هنگام لایو تیک‌تاک!
-
-یک دختر نوجوان ژاپنی که در حال برگزاری لایو در تیک‌تاک بوده، در اتفاقی تلخ از بالکن طبقه چهلم سقوط کرده و جانش رو از دست داده.
-﻿
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11406
-
-<div align="center"><video src="files/post_11406_tasiyanc_11406.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11406_tasiyanc_11406.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵پسره وسط خواستگاری، خیلی جدی به دوست‌دخترش پیام داده:
-«یه دونه بگوزم جو متشنج بشه؟»
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11405
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکشن رسمی سایت دربی بت
-
-🌐 DerbyBet.com
-
-💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
-
-🆔 @DerbyBet
-</div>
-
-## tasiyanc — post 11404
-
-<div align="center"><img src="files/post_11404_tasiyanc_11404.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
-✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
-
-✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
-
-⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
-⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
-⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
-⬅️ برداشت‌های آنی و بدون معطلی
-⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r25
-✅ https://DerbyBet.com
-📩 @Derbybet
-</div>
-
-## tasiyanc — post 11403
-
-<div align="center"><video src="files/post_11403_tasiyanc_11403.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11403_tasiyanc_11403.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵افتتاحیه‌ای که به ورشکستگی ختم شد؛ فلافلی آبادان زیر هجوم وحمله مردم به سلف سرویس دوام نیاورد!
-
-یه فلافلی تو آبادان به مناسبت افتتاح شعبه جدیدش، سلف‌سرویس رایگان راه انداخته بود؛ اما هجوم مردم به سلف سرویس و ساندویچ‌هایی که انگار با بیل پر شده بودن، کار رو به جایی رسوند که صاحب مغازه مجبور شد کل شعبه رو تعطیل کنه و اعلام ورشکستگی کنه!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11402
-
-<div align="center"><video src="files/post_11402_tasiyanc_11402.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11402_tasiyanc_11402.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیویی از یه زوج ایرانی وایرال شده که سال ۲۰۲۳ ازدواج کردن، سال ۲۰۲۴ صاحب اولین دخترشون شدن، سال ۲۰۲۶ هم دختر دومشون به دنیا اومده و حالا سومی‌ام تو راهه!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11401
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖سایت بین المللی ژتون بت💖 🎖️معتبرترین سایت روسی فعال در ایران🎖️ ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15%  شارژ اضافی برای شارژ ارزی ➕100…
-</div>
-
-## tasiyanc — post 11400
-
-<div align="center"><img src="files/post_11400_tasiyanc_11400.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖سایت بین المللی ژتون بت💖
-
-🎖️معتبرترین سایت روسی فعال در ایران🎖️
-
-⛔شارژ از طریق کارت بانکی،ارز،ووچر
-⛔تسویه حساب سریع و امن بدون احرازهویت
-
-💎هدایا سایت جهانی ژتون بت:
-➕واریز اول 100% بونوس😍
-➕15% فری بت هدیه برای شارژ بانکی
-➕15%  شارژ اضافی برای شارژ ارزی
-➕100 اسپین رایگان هفتگی
-➕20% برگشت باخت روزانه برای بازی های کازینویی
-➕20% برگشت باخت هفتگی برای شرط بندی ورزشی
-
-🤩دنیای هدایا بی نظیر در ژتون بت
-
-🖥️ادرس ورود به سایت:24🅰
-https://jhet0n.online/fa/?btag=2786270
-🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
-💖کانال اطلاع رسانی:👇
-🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 11398
-
-<div align="center"><img src="files/post_11398_tasiyanc_11398.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 «سوگند صیادی» دختر 16 ساله اهل کرمانشاه، به دست پدرش به قتل رسید!
-
-سوگند لزبین بود و با یک دختر رابطه عاطفی داشت. همکلاسی‌هایی که باهاش مشکل داشتن، موضوع رو به مدیر مدرسه اطلاع می‌دن و سوگند رو لو می‌دن.
-سوگند در دفتر مدیر بهش التماس می‌کنه که به پدرش چیزی نگه، چون می‌ترسیده پدرش جونش رو بگیره؛ اما مدیر با پدرش تماس می‌گیره و ماجرا رو کامل تعریف می‌کنه.
-پدر سوگند به مدرسه میاد و دخترش رو به خونه می‌بره، بعد از کتک زدن و شکنجه سوگند، اون رو از طبقه پنجم به پایین پرت می‌کنه و این دختر ۱۶ ساله جانش رو از دست می‌ده.
-تلخ‌تر اینکه ، پدرش گفته: «این دختر من نیست، شهرداری بیاد ببرتش و خاکش کنه!»
-فقط سه روز به تولد سوگند مونده بود...🖤
-
-💋@Tasiyanc
-</div>
-
-## tasiyanc — post 11397
-
-<div align="center"><img src="files/post_11397_tasiyanc_11397.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵مدال افتخار دولت لهستان🇵🇱 به زوج‌هایی که ۵۰ سال عاشق هم موندن!
-
-در لهستان، زوج‌هایی که بیش از ۵۰ سال زندگی مشترک داشته باشن، از طرف دولت با مدالی ویژه مورد تقدیر قرار می‌گیرن.
-این سنت از سال ۱۹۶۰ آغاز شده و تا امروز ادامه داره؛ نوعی قدردانی از زوج‌هایی که بیش از نیم‌قرن در کنار هم موندن و زندگی مشترکشون رو حفظ کردن.
-💋@Tasiyanc
 </div>
 
