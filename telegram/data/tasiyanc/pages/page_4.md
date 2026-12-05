@@ -1,8 +1,93 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/09/14 13:38
+📅 آخرین بروزرسانی: 1405/09/14 22:30
 
 ---
+
+## tasiyanc — post 11627
+
+<div align="center"><video src="files/post_11627_tasiyanc_11627.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11627_tasiyanc_11627.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵سطح دغـدغه‌ی بلاگرا : واسه تولد هفت سالگی سـگ فوت شده‌اش جشـن گرفته
+
+هنوزم این کسخلارو فالو میکنن ینی؟
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11626
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ بایرن مونیخ - هرتابرلین 🌎 ساعت ۲۳:۱۵ ⚽️ اینتر میلان - جنوا 🌎 ساعت ۲۳:۳۰ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪…
+</div>
+
+## tasiyanc — post 11625
+
+<div align="center"><img src="files/post_11625_tasiyanc_11625.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet
+
+🔥 مسابقات امروز 👍
+⚽️ بایرن مونیخ - هرتابرلین
+🌎 ساعت ۲۳:۱۵
+⚽️ اینتر میلان - جنوا
+🌎 ساعت ۲۳:۳۰
+
+💸 ضرایب ویژه و رقابتی
+⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
+
+🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
+
+✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
+🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
+
+کانال سایت:
+✅ https://t.me/BerryBetOfficial
+آدرس سایت:🅰r10
+🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+</div>
+
+## tasiyanc — post 11624
+
+<div align="center"><video src="files/post_11624_tasiyanc_11624.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11624_tasiyanc_11624.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴تو‌ ممسنی مانور زلزله برگزار کردن و این شاهکار خلق شده 😂
+
+همه‌اش سواله؛
+چرا به کلانتری زنگ زد…
+چرا گروهبانه در ماشین رو واسه سرباز وا کرد…
+چرا هلال احمر بی تفاوت از کنار مصدوم‌ها رد می‌شه…
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11623
+
+<div align="center"><img src="files/post_11623_tasiyanc_11623.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴حشری‌ترین پادشاه‌های تاریخ کیا بودن؟
+
+۱- «فتحعلی شاه قاجار» که بیشتر از ۱۰۰۰ تا زن و کنیز و حداقل ۲۶۰ تا بچه داشته.
+۲- «چنگیز خان مغول» که به هرشهری می‌رسید به زن ها رحم نمی‌کرد و بین ۱۰۰۰ تا ۲۰۰۰ تا بچه داشت، طبق تحقیقات ژنتیکی ۱۶ میلیون مرد یعنی از هر ۲۰۰ نفر ۱ نفر مستقیما از نسلش هستن.
+۳- «سلطان مولای اسماعیل» پادشاه مراکش رکورد دار رسمی کتاب گینس برای بیشترین بچه تاریخ هست و یه حرمسرا ۵۰۰ نفره و ۱۱۷۰ تا بچه داشته، دانشمندا شبیه سازی کردن و فهمیدن ایشون تو ۳۴ سال هر روز دوبار رابطه برقرار می‌کرده.
+۴- «آگوستوس قوی» پادشاه لهستان که بین ۳۶۵ تا ۳۸۲ تا بچه داشته.
+.۵- «رامسس دوم» فرعون مصر ده ها زن و بیشتر از ۱۶۰ تا بچه آورد، اون ۶۶ سال حکومت کرد و نهایتا بچه سیزدهمش جانشینش شد.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11622
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂 📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن! 🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد…
+</div>
 
 ## tasiyanc — post 11621
 
@@ -212,82 +297,5 @@ R9🅰
 
 🌐 کانال رسمی ما در تلگرام 👇🅰8
 🆗 https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11606
-
-<div align="center"><img src="files/post_11606_tasiyanc_11606.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 دیگه سفر به ترکیه و ارمنستان هم راه‌حل شرکت در آزمون تافل و GRE نیست!
-
-مؤسسه ETS با اعمال محدودیت‌های جدید اعلام کرده افرادی که ساکن ایران 🇮🇷 هستند، نمی‌تونن صرفاً با سفر موقت به کشورهای دیگه مثل ترکیه 🇹🇷 یا ارمنستان 🇦🇲 در آزمون‌های TOEFL و GRE شرکت کنن.
-
-بر اساس این قوانین، متقاضیان باید بتونن اقامت واقعی خودشون در خارج از ایران رو اثبات کنن.
-این محدودیت شامل آزمون‌های حضوری و حتی نسخه آنلاین و خانگی تافل (TOEFL Home Edition) هم می‌شه.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11605
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵به ســـیـرک خوش اومدید عمق فاجعه زندگی در این مملکت در ۷ روزه گذشته رو ببینید :
-
-حقوق ۲۰ میلیونی شنبه پیش ۷۴ دلار می‌شد
-امروز با دلار ۳۰۵ هزار تومانی شده ۶۵ دلار.
-طلای ۱۸ عیار هم از ۸۶ صدم گرم رسیده به ۷۵ صدم گرم.
-یعنی تو یه هفته بدون اینکه یه تومن از حسابت کم بشه،
-حقوقت به دلار ۱۱ درصد و به طلا ۱۳ درصد آب رفت!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11604
-
-<div align="center"><video src="files/post_11604_tasiyanc_11604.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11604_tasiyanc_11604.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو وایرال شده از نـخست وزیـر ایتالیـا🇮🇹 که در جلسه رسمی گوزید هم گردن گرفت وهم باعث خنده و خوشحالی حضار شد ولی اینا ریدن توی کشور گردن نمی‌گیرن !
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11603
-
-<div align="center"><img src="files/post_11603_tasiyanc_11603.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تسنیم :
-با توجه به برگزاری اجلاس سازمان همکاری‌های اقتصادی (اکو) تو تهران؛
-
-همه‌ی دستگاه‌های اجرایی، ادارات، بانک‌ها و نهادهای عمومی شهر تهران روز چهارشنبه 11 آذر تعطیل و مدارس و دانشگاه‌ها به صورت مجازی برگزار میشن.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11602
-
-<div align="center"><img src="files/post_11602_tasiyanc_11602.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵این مرد ترکیه‌ای🇹🇷 که ۲۰ سال سیگار می‌کشید، تصمیم میگیره سیگار رو ترک کنه و پولتو جمع کنه تا ماشین بخره
-
-بلاخره بعد ۸ سال تونست پولشو جمع کنه ماشین مورد علاقشو بخره ، که چند روز بعدش با همون ماشین تصادف شدیدی می‌کنه و میمیره
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11601
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G8🅰 🛒 ورود به سایت 👇 ✅ https://hkowkdix.shop/fa/affiliates/?bta…
 </div>
 
