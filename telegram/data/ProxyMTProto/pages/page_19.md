@@ -1,8 +1,44 @@
 # آرشیو کانال ProxyMTProto - صفحه 19
 
-📅 آخرین بروزرسانی: 1405/09/13 22:45
+📅 آخرین بروزرسانی: 1405/09/14 05:26
 
 ---
+
+## ProxyMTProto — post 53372
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 8443
+Secret: ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53371
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 443
+Secret: ddf0eeb0bd9adc4fd4a93994ee3b2a216b
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53370
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: harborwinter.velvetwindow.cc
+Port: 443
+Secret: eed09fb30e9ba945e3eb272875413c8c94686172626f7277696e7465722e76656c76657477696e646f772e6363
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53369
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: ving.mozitop.co.uk
+Port: 8443
+Secret: eeNEgYdJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 53368
 
@@ -149,42 +185,6 @@ Secret: eefa048bc9fcc498244c3c7c8b2c2388d562726f777365722e79616e6465782e7275
 Server: max.fastprx.top
 Port: 443
 Secret: eecfa453767a4b15622b61914eced5705164726976652e676f6f676c652e636f6d
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53352
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Strait-of-Hormuz.ir.bcsadwtgd.info.
-Port: 7443
-Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53351
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: teledomen.lol
-Port: 443
-Secret: ee47865459ee8e60d17b7374b5c7b53d086d6170792e636f6d
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53350
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: 91.107.180.53
-Port: 443
-Secret: 3XnnAQIAAQAH8AMDhuJMOt0
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53349
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: matrixxx.vip
-Port: 443
-Secret: eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
 @ProxyMTProto
 </div>
 

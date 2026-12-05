@@ -1,8 +1,52 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/13 22:47
+📅 آخرین بروزرسانی: 1405/09/14 05:28
 
 ---
+
+## tasiyanc — post 11680
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن 13🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/?…
+</div>
+
+## tasiyanc — post 11679
+
+<div align="center"><img src="files/post_11679_tasiyanc_11679.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
+
+💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
+
+✅ شرط رایگان دریافت کن
+
+💯 کد طرح تشویقی: 888
+
+💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
+
+🕔 همین حالا ثبت‌نام کن
+13🅰
+🛒 ورود به سایت 👇
+✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
+
+⚡️ کانال رسمی ما در تلگرام 👇
+✅ https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11677
+
+<div align="center"><img src="files/post_11677_tasiyanc_11677.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+هشدار سرمای شدید در راه ایران❄️!
+
+هواشناسی : توده هوای بسیار سرد سیبری در مسیر ورود به فلات ایران قرار گرفته و احتمال شکل‌گیری یک موج سرمای قطبی در کشور وجود دارد.
+بر اساس پیش‌بینی‌ها، از اواسط هفته آینده بسیاری از مناطق ایران می‌توانند شاهد افت محسوس دما، بارش برف و یخبندان باشند.
+ از اواسط هفته آینده، زمستان تماشایی‌تر از همیشه خواهد شد!
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11676
 
@@ -244,49 +288,5 @@
 نسبت خانوادگی، تضمین‌کننده امنیت نیست؛ مراقبت از کودکان مسئولیت ماست.
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11657
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🟡🚨  اینجا فوتبال از اون چیزی که فکر می‌کنی جذاب‌تره! 
-
-🚨✅سوژه‌های فوتبالی، حواشی داغ و محتواهایی که نمی‌ذارن از فوتبال عقب بمونی !!
-⚽️ اخبار دسته اول بقیه از این کانال بر میدارن.
-یه سر بزن، خودت می‌فهمی 🔽
-
-📣@SikimFootClub
-📣@SikimFootClub
-📣@SikimFootClub
-</div>
-
-## tasiyanc — post 11656
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G12🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/…
-</div>
-
-## tasiyanc — post 11655
-
-<div align="center"><img src="files/post_11655_tasiyanc_11655.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-G12🅰
-🛒 ورود به سایت 👇
-✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
 </div>
 
