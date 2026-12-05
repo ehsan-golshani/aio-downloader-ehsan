@@ -1,8 +1,112 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/09/14 05:28
+📅 آخرین بروزرسانی: 1405/09/14 13:38
 
 ---
+
+## tasiyanc — post 11666
+
+<div align="center"><video src="files/post_11666_tasiyanc_11666.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11666_tasiyanc_11666.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵مقایسه یک ماه حقوق ثابت در ترکیه🇹🇷 و ایران🇮🇷
+
+این دو بلاگر با یه مقایسه واقعی، هزینه‌های زندگی در ایران و ترکیه رو کنار هم گذاشتن؛ از خورد و خوراک و خرید خونه گرفته تا رفاه و قدرت خرید، اون هم با معیار یک ماه حقوق ثابت در هر کشور!
+تقدیم به اون دسته از دوستانی که مدام می‌گن اقتصاد ترکیه از ایران بدتره
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11664
+
+<div align="center"><video src="files/post_11664_tasiyanc_11664.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11664_tasiyanc_11664.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+امروز، ۱۳ آذرماه، زادروز جاویدنام دیانا بهادر، ملقب به «بیبی رایدر» است؛ دختری شجاع که نام و یادش برای همیشه در قلب‌مون زنده خواهد ماند.
+
+تولدت در آسمان‌ها مبارک، دختر قهرمان. 🖤
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11663
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂 📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن! 🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد…
+</div>
+
+## tasiyanc — post 11662
+
+<div align="center"><img src="files/post_11662_tasiyanc_11662.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂
+
+📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن!
+
+🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد تومانی در سطح ۲۵!
+
+☀️ ۸ سطح اصلی، ۲۵ زیرسطح و کلی جایزه برای بازیکنان وفادار!
+
+⚒️💡 امتیاز جمع کن، ارتقا بگیر و به قله گنجینه بری بت برس!
+
+✅ گنجینه بری بت؛ وفاداری تو، پاداش‌های بزرگ‌تر!
+📈 بالاترین حد مبلغ شرط📈
+
+📱 ورود به سایت 👇
+🆗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
+
+🌐 کانال رسمی ما در تلگرام 👇🅰12
+🆗 https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11660
+
+<div align="center"><video src="files/post_11660_tasiyanc_11660.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11660_tasiyanc_11660.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+این دختر چند وقت پیش مادرش رو از دست داده... اما یه اتفاق احساسی براش میوفته؛ یه پروانه🦋 میاد پیشش و لحظه‌ای خاص رو رقم می‌زنه...
+
+ادامه‌ش رو خودتون ببینید...
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11659
+
+<div align="center"><video src="files/post_11659_tasiyanc_11659.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11659_tasiyanc_11659.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+وضعیت اینستاگرام :
+فقط برام جای سوال شد ، اون تتوی وسط می‌می دختره براتون آشنا نیست؟؟ قطعا تو فیلمای وطنی دیدیمش 😐
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11658
+
+<div align="center"><img src="files/post_11658_tasiyanc_11658.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 آزار جنسی کودکان در محیط خانواده را جدی بگیرید!
+
+به گفته یک پرستار، شب گذشته دختری که بر اثر تجاوز دایی خود باردار شده بود، تحت عمل جراحی قرار گرفته است؛ خبری تلخ و تکان‌دهنده که بار دیگر اهمیت مراقبت از کودکان را یادآوری می‌کند.
+متأسفانه گاهی خطر از سوی کسانی است که به‌دلیل نسبت فامیلی به آن‌ها اعتماد داریم.
+فرزندانتان را با هیچ‌کس، حتی نزدیک‌ترین اعضای فامیل، بدون نظارت تنها نگذارید. به کودکان خود درباره حریم خصوصی بدن آموزش دهید و به آن‌ها اطمینان بدهید که می‌توانند هر اتفاقی را بدون ترس و خجالت با شما در میان بگذارند.
+نسبت خانوادگی، تضمین‌کننده امنیت نیست؛ مراقبت از کودکان مسئولیت ماست.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11657
 
@@ -187,120 +291,5 @@ G12🅰
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G11🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/…
-</div>
-
-## tasiyanc — post 11642
-
-<div align="center"><img src="files/post_11642_tasiyanc_11642.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-G11🅰
-🛒 ورود به سایت 👇
-✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11641
-
-<div align="center"><video src="files/post_11641_tasiyanc_11641.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11641_tasiyanc_11641.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 وارن بافت، غول سرمایه‌گذاری جهان در ۹۶ سالگی درگذشت
-
-شرکت برکشایر هاتاوی خبر درگذشت وارن بافت، سرمایه‌گذار سرشناس آمریکایی و یکی از ثروتمندترین مردان جهان را تأیید کرد.
-بافت که به «پیشگوی اوماها» شهرت داشت، مسیر ثروتمند شدنش را از کودکی آغاز کرد؛ زمانی که در ۶ سالگی با فروش آدامس و نوشابه پول درمی‌آورد. او در ۱۱ سالگی اولین سهام خود را خرید و بعدها با سرمایه‌گذاری‌های هوشمندانه به یکی از بزرگ‌ترین چهره‌های دنیای اقتصاد تبدیل شد.
-او با وجود ثروت میلیاردی، به زندگی ساده معروف بود و همچنان در خانه‌ای زندگی می‌کرد که در سال ۱۹۵۸ خریده بود.
-بافت همچنین متعهد شده بود بخش عمده ثروتش را صرف امور خیریه کند.
-علت دقیق درگذشت او هنوز در بیانیه رسمی اعلام نشده است.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11640
-
-<div align="center"><img src="files/post_11640_tasiyanc_11640.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵این بستنی می‌تونه آخرین چیزی باشه که می‌خوری !
-
-اسمش «نفس شیطان» (Devil’s Breath)ـه؛ یکی از تندترین بستنی‌های دنیاست که در اسکاتلند ساخته شده!
-این بستنی اون‌قدر تنده که حتی موقع سرو کردنش باید دستکش مخصوص بپوشن! جالب‌تر اینکه برای خوردنش باید یک برگه رضایت‌نامه امضا کنی و مسئولیت عواقبش رو بپذیری!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11639
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ لیورپول - ساندرلند 🌎 ساعت ۲۳:۰۰ ⚽️ برنتفورد - آرسنال 🌎 ساعت ۲۳:۴۵ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
-</div>
-
-## tasiyanc — post 11638
-
-<div align="center"><img src="files/post_11638_tasiyanc_11638.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-⚽️ لیورپول - ساندرلند
-🌎 ساعت ۲۳:۰۰
-⚽️ برنتفورد - آرسنال
-🌎 ساعت ۲۳:۴۵
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r11
-🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-</div>
-
-## tasiyanc — post 11636
-
-<div align="center"><video src="files/post_11636_tasiyanc_11636.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11636_tasiyanc_11636.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تصاویر شگفت انگیز از آسمان شب در سیاره مریخ 🪐
-
-«ناسا»
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11635
-
-<div align="center"><img src="files/post_11635_tasiyanc_11635.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵رنگ سال 2027 توسط کمپانی پنتون اعلام شد
-
-آبی فیروزه‌ای 💎
-
-
-💋@Tasiyanc
 </div>
 
