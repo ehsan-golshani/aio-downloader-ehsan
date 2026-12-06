@@ -1,8 +1,122 @@
 # آرشیو کانال tasiyanc - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/09/15 12:06
+📅 آخرین بروزرسانی: 1405/09/15 21:12
 
 ---
+
+## tasiyanc — post 11536
+
+<div align="center"><video src="files/post_11536_tasiyanc_11536.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11536_tasiyanc_11536.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 یک پرستار می‌گه دیشب با گریه شیفتش رو ترک کرده؛ از شدت تعداد مسمومیت‌ها با مشروبات تقلبی، به‌خصوص هوفنبرگ و جوجو، دیگه طاقت نیاورده.
+
+به گفته او، حتی یک دختر ۱۸ ساله هم در میان مسموم‌شدگان جانش رو از دست داده.
+این هشدار رو جدی بگیرید؛ متانول می‌تونه به کوری دائمی و مرگ ختم بشه.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11535
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵اخیراً دخترکشی انگار داره به یه اتفاق تکراری تبدیل می‌شه؛ یه سری پدر، مادر و برادر که نه لیاقت اسم خانواده رو دارن و نه حتی حق دارن درباره جون یه انسان تصمیم بگیرن.
+
+بچه هر چقدر هم خطا کنه، هیچ پدر، مادر یا برادری حق نداره حتی کوچک‌ترین آسیبی بهش بزنه، چه برسه به اینکه جونش رو بگیره.
+ننگ و لعنت به کسانی که با اسم خانواده، دست به قتل می‌زنن و بی‌رحمانه فرزند یا خواهر خودشون رو می‌کشن.
+هر خطایی، تأکید می‌کنم هر خطایی که از یک دختر سر بزنه، مجوز کشتن اون نیست. کاش قبل از بچه‌دار شدن، بعضی آدم‌ها از نظر روانی و صلاحیت فرزندپروری بررسی می‌شدن تا ما و بقیه ادمین‌ها مجبور نبودیم هر روز خبر این جنایت‌های دردناک رو منتشر کنیم.
+خدا می‌دونه فردا قراره خبر قتل کدوم دختر رو به شما مخابره کنیم. این وضعیت واقعاً دردناک و فاجعه‌باره و هیچ توجیهی نداره. تا وقتی قانون تغییر نکنه، برخورد جدی با قاتلان صورت نگیره و امنیت دختران تضمین نشه، این چرخه لعنتی ادامه پیدا می‌کنه.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11534
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+. ⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐 اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦 📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇 https://t.me/+Qej4hrwIZsU0NmQ0 https://t.me/+Qej4hrwIZsU0NmQ0 🎯نمونه سود…
+</div>
+
+## tasiyanc — post 11533
+
+<div align="center"><img src="files/post_11533_tasiyanc_11533.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+.
+⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐
+
+اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦
+
+📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇
+
+https://t.me/+Qej4hrwIZsU0NmQ0
+https://t.me/+Qej4hrwIZsU0NmQ0
+
+🎯نمونه سود 5 ملیونی ما از میکس فوتبال اروپا💵🅰3
+</div>
+
+## tasiyanc — post 11532
+
+<div align="center"><video src="files/post_11532_tasiyanc_11532.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11532_tasiyanc_11532.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 آدم‌ربایی وحشتناک در شیراز؛ دزدیدن آرتین ۹ ساله و درخواست ۲۰ میلیارد باج!
+
+چند فرد مسلح در روز روشن و جلوی چشم مادرش، آرتین کامکار ۹ ساله رو ربودن و حالا برای آزاد کردن این بچه، از خانواده‌اش ۲۰ میلیارد تومان پول می‌خوان!
+آدم چقدر باید بی‌شرف و سنگدل باشه ؟
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11531
+
+<div align="center"><video src="files/post_11531_tasiyanc_11531.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11531_tasiyanc_11531.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵صحنه‌های باورنکردنی از واکنش‌های عجیب حس ششم انسان!
+
+گاهی بدن انسان پیش از آنکه چشم فرصت دیدن و مغز فرصت تحلیل داشته باشد، خطر را تشخیص می‌دهد و واکنشی برق‌آسا نشان می‌دهد؛ انگار غریزه، چند قدم از بینایی جلوتر حرکت می‌کند!
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11530
+
+<div align="center"><video src="files/post_11530_tasiyanc_11530.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11530_tasiyanc_11530.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵یه پسر به شوخی زنگ می‌زنه به مادر دختره که بره «خواستگاری» ولی مادر دختر از همون اول چنان لیست توقعاتش رو می‌ذاره وسط که پسره نمی‌دونه داره خواستگاری می‌کنه یا پیش‌فاکتور خرید عروس می‌گیره!
+
+همین توقعات زیاد تو جامعه ای که اقتصادش داغونه باعث شده پسرا تن به ازدواج ندن.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11529
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💖سایت بین المللی ژتون بت
+💖 
+🎖️معتبرترین سایت روسی فعال در ایران
+🎖️ 
+⛔شارژ از طریق کارت بانکی،ارز،ووچر 
+⛔تسویه حساب سریع و امن بدون احرازهویت 
+💎هدایا سایت جهانی ژتون بت: 
+➕واریز اول 100% بونوس
+😍 
+➕15% فری بت هدیه برای شارژ بانکی 
+➕15%  شارژ اضافی برای شارژ ارزی 
+➕100…
+</div>
 
 ## tasiyanc — post 11528
 
@@ -195,113 +309,6 @@ https://t.me/+4iOoNe8EvMNkY2Vk
 🔵برای اولین‌بار، فیلمی منتسب به جلسه انتخاب «سیدمجتبی خامنه‌ای» به‌عنوان رهبر جمهوری اسلامی منتشر شده است.
 گفته می‌شود این جلسه ۱۷ اسفند ۱۴۰۴، در میانه جنگ و به‌صورت مخفیانه برگزار شده؛ چراکه اسرائیل و آمریکا به‌دنبال شناسایی محل برگزاری جلسه بودند.
 با این حال، انتشار این ویدئو با تردیدهایی هم همراه شده است؛ برخی معتقدند تصاویر ممکن است بعدها و حتی به‌تازگی ضبط شده باشند و صرفاً تاریخ اسفند ۱۴۰۴ به آن‌ها اضافه شده باشد.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11515
-
-<div align="center"><video src="files/post_11515_tasiyanc_11515.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11515_tasiyanc_11515.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵خانم دکتر: پیرمرد ۹۰ ساله با مصرف همزمان ۴ قرص سیلدنافیل (ویاگرا)، دچار سکته قلبی و مغزی شد!
-
-ظاهراً پیرمرد تصمیم گرفته بود دوباره به دوران جوونی برگرده، اما این بار کار به بیمارستان و سکته کشیده شد!
-
-خانم دکتر عزیز، بنظرم فرار کن 😂
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11514
-
-<div align="center"><video src="files/post_11514_tasiyanc_11514.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11514_tasiyanc_11514.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵شوک به دنیای طنز
-
-غلامرضا نیکخواه، بازیگر باسابقه سینما و تلویزیون ایران، امروز دوشنبه ۲ آذر ۱۴۰۵ در ۷۸ سالگی درگذشت.
-بر اساس گزارش‌های منتشرشده او امروز در خاکسپاری برادرش دچار سکته قلبی شده و جان باخته است
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11513
-
-<div align="center"><img src="files/post_11513_tasiyanc_11513.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⛔️ هشدار جدی؛ جان‌تان را با مشروبات تقلبی به خطر نیندازید!
-
-​در ۴۸ ساعت گذشته، فاجعه‌ای تلخ در سراسر کشور رخ داده:
-▪️ بیش از ۱۵ نفر فوتی
-▪️ بیش از ۵۰۰ نفر مسمومیت شدید، نابینایی و مرگ مغزی
-​
-لحظاتی پیش ۸ ساقی که این مشروبات مرگبار را پخش می‌کردند دستگیر شدند، اما هنوز ممکن است بخشی از این محموله‌ها در بازار باشد.
-لطفاً این پیام را برای دوستان و آشنایان خود بفرستید تا جلوی قربانی شدن افراد بیشتر گرفته شود.
-💋@Tasiyanc
-</div>
-
-## tasiyanc — post 11512
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰g2 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11511
-
-<div align="center"><img src="files/post_11511_tasiyanc_11511.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷
-
-🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
-5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰g2
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11510
-
-<div align="center"><video src="files/post_11510_tasiyanc_11510.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11510_tasiyanc_11510.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 ویدیو وایرال‌شده از یک مرد پاکستانی که تصمیم گرفته در یک شب با ۴ نفر ازدواج کنه؛ اما نکته عجیب ماجرا اینجاست که هر ۴ همسرش مرد هستن و شومبول دارن!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11509
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیوهای وایرال‌شده از غزه، رقص و شادی در یک جشن عروسی شبانه را نشان می‌دهد؛ مراسمی همراه با موسیقی زنده و نورپردازی که در میان ویرانی‌های جنگ برگزار شده است.
-
-طبق اطلاعات منتشرشده، عروسی محمد ابوعسوس از خانواده‌های ابوعسوس و الدیری، روزهای ۲۹ و ۳۰ آبان در محله صبره غزه برگزار شده است.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11508
-
-<div align="center"><img src="files/post_11508_tasiyanc_11508.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✈️ تلگرام قابلیت جالب تبدیل ویس به متن را قبل از ارسال اضافه کرد!
-
-از این به بعد می‌تونید بدون ارسال پیام صوتی، صدای ضبط‌شده رو مستقیماً روی گوشی به متن تبدیل کنید و فقط متنش رو برای طرف مقابل بفرستید.
-
-نحوه فعال‌سازی و استفاده:
-۱. گزینه On-device transcription رو فعال کنید.
-۲. مدل آفلاین زبان موردنظرتون رو دانلود کنید.
-۳. وارد چت بشید و دکمه ضبط ویس رو به بالا بکشید تا قفل بشه.
-۴. متن ویس به‌صورت زنده روی گوشی نمایش داده می‌شه.
-۵. بعد از بررسی، گزینه Send رو بزنید تا فقط متن ارسال بشه.
-حواستون باشه: دکمه آبی ارسال، ویس رو می‌فرسته، نه متن رو!
-
 💋 @Tasiyanc
 </div>
 
