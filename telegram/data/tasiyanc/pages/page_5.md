@@ -1,8 +1,43 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/09/15 04:26
+📅 آخرین بروزرسانی: 1405/09/15 12:06
 
 ---
+
+## tasiyanc — post 11612
+
+<div align="center"><img src="files/post_11612_tasiyanc_11612.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
+
+💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
+
+✅ شرط رایگان دریافت کن
+
+💯 کد طرح تشویقی: 888
+
+💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
+
+🕔 همین حالا ثبت‌نام کن
+R9🅰
+🛒 ورود به سایت 👇
+✅ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+
+⚡️ کانال رسمی ما در تلگرام 👇
+✅ https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11611
+
+<div align="center"><img src="files/post_11611_tasiyanc_11611.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵شات های جدید بانو دوالیپا بعد اینکه تصمیم گرفته اسکینی نباشه 🤌🏻
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11610
 
@@ -254,39 +289,5 @@ G8🅰
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔥🏆 یک گل جلو بیفت، برنده شو! ☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی! 🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده…
-</div>
-
-## tasiyanc — post 11591
-
-<div align="center"><img src="files/post_11591_tasiyanc_11591.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥🏆 یک گل جلو بیفت، برنده شو!
-
-☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی!
-
-🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده می‌شه! 🔝
-
-👍🔥 از لیگ برتر انگلیس تا لالیگا، سری آ و لیگ قهرمانان اروپا؛ هیجان برد زودهنگام رو تجربه کن!
-
-🎁 بری بت؛ یک گل تا برد فاصله داری!
-
-🌐 ورود به سایت 👇
-⭐️ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-
-🌐 کانال رسمی ما در تلگرام 👇🅰7
-⭐️ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11590
-
-<div align="center"><img src="files/post_11590_tasiyanc_11590.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-قیمت هر دلار 🇺🇸 302000 تومان
-
-
-
-💋 @Tasiyanc
 </div>
 

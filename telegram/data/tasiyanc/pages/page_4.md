@@ -1,8 +1,27 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/09/15 04:26
+📅 آخرین بروزرسانی: 1405/09/15 12:06
 
 ---
+
+## tasiyanc — post 11632
+
+<div align="center"><img src="files/post_11632_tasiyanc_11632.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵پشماتون بریزه / ماجرای مهریه خانم کرمانی یک میلیون شاخه گل رز !
+
+خرداد ماه سال 99، مهریه یه خانم کرمانی یک میلیون شاخه گل رز بود که پس از طلاق به این شکل در قالب 8 تا کامیون به کرمان فرستاده شد. اول ماجرا دادگاه و وکلای این خانوم تلاش کردن پول گل هارو که معادل 4 میلیارد بود رو به شکل ریالی (هرشاخه 4 هزار تومان) از این مرد بگیرن.
+اما قبول نکرد و گفت هر شاخه گل رز 500 تومان بیشتر نیست و قرار هم نیست پولی بده و همون گل هارو تهیه میکنه. آخرشم کل ایران رو گشت تا ارزان ترین گل رز بازار رو با قیمت هر شاخه 500 تومان پیدا کنه و نهایتا با 500 میلیون تومان پرونده طلاقش رو ببنده. آخرشم چقدر گل زیبا خراب شد!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11631
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G10🅰 🛒 ورود به سایت 👇 ✅ https://hkowkdix.shop/fa/affiliates/?bt…
+</div>
 
 ## tasiyanc — post 11630
 
@@ -269,40 +288,5 @@ G10🅰
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن R9🅰 🛒 ورود به سایت 👇 ✅ https://hkowkdix.shop/fa/affiliates/?bta…
-</div>
-
-## tasiyanc — post 11612
-
-<div align="center"><img src="files/post_11612_tasiyanc_11612.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-R9🅰
-🛒 ورود به سایت 👇
-✅ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11611
-
-<div align="center"><img src="files/post_11611_tasiyanc_11611.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵شات های جدید بانو دوالیپا بعد اینکه تصمیم گرفته اسکینی نباشه 🤌🏻
-
-
-💋 @Tasiyanc
 </div>
 

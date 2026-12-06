@@ -1,8 +1,36 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/09/15 04:26
+📅 آخرین بروزرسانی: 1405/09/15 12:06
 
 ---
+
+## tasiyanc — post 11677
+
+<div align="center"><img src="files/post_11677_tasiyanc_11677.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+هشدار سرمای شدید در راه ایران❄️!
+
+هواشناسی : توده هوای بسیار سرد سیبری در مسیر ورود به فلات ایران قرار گرفته و احتمال شکل‌گیری یک موج سرمای قطبی در کشور وجود دارد.
+بر اساس پیش‌بینی‌ها، از اواسط هفته آینده بسیاری از مناطق ایران می‌توانند شاهد افت محسوس دما، بارش برف و یخبندان باشند.
+ از اواسط هفته آینده، زمستان تماشایی‌تر از همیشه خواهد شد!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11676
+
+<div align="center"><video src="files/post_11676_tasiyanc_11676.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11676_tasiyanc_11676.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+عجیب اما واقعی !!!
+
+🔵 تو‌ برخی کشتی های کروز برای اینکه به هم علامت بدن که برای رابطه سویینگ (عوض کردن پارتنر) آمادگی دارن، پشت در استیکر آناناس برعکس‌ میچسبونن و طرف اوکی باشه می‌ره اتاق طرف باهم سک‌*س میکنن
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11675
 
@@ -250,44 +278,5 @@
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G12🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/…
-</div>
-
-## tasiyanc — post 11655
-
-<div align="center"><img src="files/post_11655_tasiyanc_11655.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-G12🅰
-🛒 ورود به سایت 👇
-✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11654
-
-<div align="center"><img src="files/post_11654_tasiyanc_11654.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵اوه اوه ، ریزش شدید بازار ارز های دیجیتال
-
-قیمت هر بیت کوین🤑 به 52000 هزار دلار رسیده
-از دیدگاه من حمایت مهم 58000 هزار دلار رو از دست داده و می‌تونه الان تا 49000 دلار بیاد پایین
-
-قیمت هر اتریوم🤑 هم 1500 دلار رسیده
-
-💋 @Tasiyanc
 </div>
 
