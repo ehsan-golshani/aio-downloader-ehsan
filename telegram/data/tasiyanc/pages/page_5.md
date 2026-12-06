@@ -1,8 +1,53 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/09/14 22:30
+📅 آخرین بروزرسانی: 1405/09/15 04:26
 
 ---
+
+## tasiyanc — post 11610
+
+<div align="center"><video src="files/post_11610_tasiyanc_11610.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11610_tasiyanc_11610.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵خلوت مادر و پسری و یک چرت بعد از شکار لذیذ « نــور » ماده پـلنـگ ایرانی و توله اش در یک روز آفتابی
+جنگلهای هیرکانی مازندران
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11608
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂 📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن! 🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد…
+</div>
+
+## tasiyanc — post 11607
+
+<div align="center"><img src="files/post_11607_tasiyanc_11607.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂
+
+📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن!
+
+🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد تومانی در سطح ۲۵!
+
+☀️ ۸ سطح اصلی، ۲۵ زیرسطح و کلی جایزه برای بازیکنان وفادار!
+
+⚒️💡 امتیاز جمع کن، ارتقا بگیر و به قله گنجینه بری بت برس!
+
+✅ گنجینه بری بت؛ وفاداری تو، پاداش‌های بزرگ‌تر!
+📈 بالاترین حد مبلغ شرط📈
+
+📱 ورود به سایت 👇
+🆗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+
+🌐 کانال رسمی ما در تلگرام 👇🅰8
+🆗 https://t.me/BerryBetOfficial
+</div>
 
 ## tasiyanc — post 11606
 
@@ -243,38 +288,5 @@ G8🅰
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11589
-
-<div align="center"><video src="files/post_11589_tasiyanc_11589.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11589_tasiyanc_11589.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵اینجا زندانِ جزیره «فوکوک» در ویتنامه؛ جایی که اسرای جنگی فقط با یه قاشق و قوطی حلبی تونستن زیرِ زمین تونل بزنن و از این جهنم فرار کنن.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11588
-
-<div align="center"><video src="files/post_11588_tasiyanc_11588.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11588_tasiyanc_11588.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵یکی از عجیب‌ترین و ترسناکترین چیزی که انسان جدیدا ساخته این دستگاهه به راحتی فلز ، آلومینیوم رو ذوب می‌کنه فک کن چه بلایی سر گوشت انسان میاره!!
-
-عجیب‌تر اینجاست که خیل راحت توی مارکتی مثل علی‌بابا هم فروخته می‌شه ...
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11587
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G7🅰 🛒 ورود به سایت 👇 ✅ https://hkowkdix.shop/fa/affiliates/?bta…
 </div>
 

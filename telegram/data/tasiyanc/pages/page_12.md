@@ -1,8 +1,58 @@
 # آرشیو کانال tasiyanc - صفحه 12
 
-📅 آخرین بروزرسانی: 1405/09/14 22:30
+📅 آخرین بروزرسانی: 1405/09/15 04:26
 
 ---
+
+## tasiyanc — post 11464
+
+<div align="center"><img src="files/post_11464_tasiyanc_11464.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+سود 19 میلیونی ما از میکس شب گذشته😍💵
+
+🔥توم میخوای هر شب سود کنی؟
+همین حالا بیا توی کانال انتن بت
+
+💵اگ هر شب با 500هزارتومن بیای کانال ما حداقل با 5 میلیون برمیگردی 😍
+
+🔥عضو کانال شو و ببین چطور همه دارن سود میکنن👌
+
+ادرس عضویت کانال👇🅰g28
+https://t.me/+gYDRnUG5OX03MWJk
+https://t.me/+gYDRnUG5OX03MWJk
+</div>
+
+## tasiyanc — post 11463
+
+<div align="center"><video src="files/post_11463_tasiyanc_11463.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11463_tasiyanc_11463.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 این ویدیو گیم‌پلی GTA VI نیست، متروی تهرانه که وایرال شده!
+
+امروز توی مترو تهران دو نفر با هم درگیر می‌شن که یهو یکی‌شون چاقو درمیاره و ماجرا از یه دعوای معمولی به یه صحنه عجیب و پرتنش تبدیل می‌شه.
+تهران هر روز یه DLC جدید می‌ده بیرون
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11462
+
+<div align="center"><video src="files/post_11462_tasiyanc_11462.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11462_tasiyanc_11462.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 تو GTA 6 ظاهراً باید حواست به اعصاب زن‌ها وقتی پریود هستن باشه!
+
+اگه طرف پریود باشه و عصبی شده باشه، بهتره بی‌خیالش بشی و کاری به کارش نداشته باشی؛ حتی اگه قصد داری ماشینشو بدزدی 😂😂
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11461
 
@@ -320,48 +370,5 @@ https://jhet0n.online/fa/?btag=2786270
 
 
 🚨 برای ورود به سایت، حتما از فیلترشکن با سرورهای آلمان، کانادا و سرورهای آسیایی استفاده نمایید.🅰r28
-</div>
-
-## tasiyanc — post 11444
-
-<div align="center"><img src="files/post_11444_tasiyanc_11444.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 165 هزار امضا ( در ساعت اشتراک گذاری پست در کانال ) برای اعدام پدر سوگند صیادی؛ کارزار مطالبه اجرای حکم به راه افتاد!
-
-بعد از قتل سوگند صیادی توسط پدرش، کارزاری برای مطالبه اجرای حکم اعدام او شکل گرفته که طبق اعلام سایت کارزار ، تا الان 165 هزار نفر امضاش کردن.
-
-اگه موافق این مطالبه‌اید، لینک کارزار رو توی گروه‌ها و کانال‌هاتون پخش کنید تا صدای این مطالبه بیشتر شنیده بشه و پرونده به فراموشی سپرده نشه.
-
-🔗 https://www.karzar.net/360146
-
-
-کمپین : #سوگند_تنها_نیست
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11443
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-. ⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐 اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦 📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇 🅰27 https://t.me/+gagcxCKK4QQzNGI8 https://t.me/+gagcxCKK4QQzNGI8 🎯نمونه سود…
-</div>
-
-## tasiyanc — post 11442
-
-<div align="center"><img src="files/post_11442_tasiyanc_11442.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-.
-⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐
-
-اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦
-
-📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇
-🅰27
-https://t.me/+gagcxCKK4QQzNGI8
-https://t.me/+gagcxCKK4QQzNGI8
-
-🎯نمونه سود 5 ملیونی ما از فوتبال اروپا💵
 </div>
 

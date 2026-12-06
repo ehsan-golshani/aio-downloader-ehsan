@@ -1,8 +1,32 @@
 # آرشیو کانال tasiyanc - صفحه 16
 
-📅 آخرین بروزرسانی: 1405/09/14 22:30
+📅 آخرین بروزرسانی: 1405/09/15 04:26
 
 ---
+
+## tasiyanc — post 11380
+
+<div align="center"><img src="files/post_11380_tasiyanc_11380.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⏺بابک زنجانی یه ویدیو از خودشو گربش گذاشت و اما کامنتای مردم دیدنیه:
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11379
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+شما هم ویروسی گرفتید خوب نمیشید؟ 😐 ۷ روزه درگیرم
+</div>
+
+## tasiyanc — post 11378
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+𝐓.𝐦𝐞__𝐓𝐚𝐬𝐢𝐲𝐚𝐧𝐜 🔥.zip
+</div>
 
 ## tasiyanc — post 11377
 
@@ -269,60 +293,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 #شرطبندی
 ♦️ آموزش شارژ حساب با کریپتو
 ♦️ آموزش شارژ حساب ریالی در ریتزوبت
-</div>
-
-## tasiyanc — post 11360
-
-<div align="center"><img src="files/post_11360_tasiyanc_11360.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡️ هیجان فوتبال رو با پیش‌بینی در یک پلتفرم حرفه ای جهانی چند برابر کن
-
-🇩🇪 آلمان 👊 🇷🇸 صربستان
-
-☑️چرا این دیدار حساس را در ریتزوبت شرطبندی کنیم ⁉️
-
-1️⃣ضرایب رقابتی با سایت های جهانی
-2️⃣داشتن گواهی نامه های معتبر اروپایی ریتزوبت
-3️⃣ 100% بونوس اولین واریز
-4️⃣ هدیه پروموکد هفتگی
-
-💳 درگاه کارت فعال برای کاربران ایرانی
-
-🚀همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
-
-📲اپلیکیشن موبایل برای اندروید
-
-🌐 https://RitzoBet.com
-
-پشتیبان فارسی سایت ریتزوبت 👇🅰g22
-⚡️@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11359
-
-<div align="center"><img src="files/post_11359_tasiyanc_11359.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵شات جدید بانو آنا دِ آرماس و پارتنرش :|
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11358
-
-<div align="center"><video src="files/post_11358_tasiyanc_11358.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11358_tasiyanc_11358.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵هر وقت احساس کردی زندگیت بی‌معنی شده، یادت باشه...
-
-یه پروتئین کوچیک به اسم «کینزین» هر روز بدون وقفه توی سلول‌های بدنت کار می‌کنه تا مولکول‌های شادی رو به مقصد برسونه🥹
-
-حتی وقتی تو خسته‌ای و انگیزه‌ای برای ادامه دادن نداری، توی بدنت میلیون‌ها اتفاق شگفت‌انگیز در جریانه! ❤️
-
-💋 @Tasiyanc
 </div>
 
