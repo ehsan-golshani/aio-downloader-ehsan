@@ -1,8 +1,41 @@
 # آرشیو کانال tasiyanc - صفحه 12
 
-📅 آخرین بروزرسانی: 1405/09/15 21:12
+📅 آخرین بروزرسانی: 1405/09/16 03:22
 
 ---
+
+## tasiyanc — post 11476
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
+
+## tasiyanc — post 11475
+
+<div align="center"><img src="files/post_11475_tasiyanc_11475.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
+✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
+
+✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
+
+⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
+⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
+⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
+⬅️ برداشت‌های آنی و بدون معطلی
+⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰29
+✅ https://DerbyBet.com
+📩 @Derbybet
+</div>
 
 ## tasiyanc — post 11474
 
@@ -274,35 +307,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 . 🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐 📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇 https://t.me/+QfLVEylr-2c2YzQ0 https://t.me/+QfLVEylr-2c2YzQ0 🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰28
-</div>
-
-## tasiyanc — post 11456
-
-<div align="center"><img src="files/post_11456_tasiyanc_11456.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-.
-
-🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐
-
-📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇
-
-https://t.me/+QfLVEylr-2c2YzQ0
-https://t.me/+QfLVEylr-2c2YzQ0
-
-🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰28
-</div>
-
-## tasiyanc — post 11455
-
-<div align="center"><img src="files/post_11455_tasiyanc_11455.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 فارس: ایران دیگه قصد وقت‌کشی نداره!
-
-به گفته خبرگزاری فارس، نفتکش‌ها در حال آماده‌سازی برای خروج از بنادر و حرکت به سمت چین هستن؛ و به کشور های حاشیه خلیج‌فارس هشدار داده شده هرگونه حمله به نفتکش‌ها می‌تونه آغازگر یک جنگ تمام‌عیار باشه.
-
-
-💋 @Tasiyanc
 </div>
 

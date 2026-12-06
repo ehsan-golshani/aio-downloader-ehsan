@@ -1,8 +1,32 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/09/15 21:12
+📅 آخرین بروزرسانی: 1405/09/16 03:22
 
 ---
+
+## tasiyanc — post 11688
+
+<div align="center"><video src="files/post_11688_tasiyanc_11688.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11688_tasiyanc_11688.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 این خانم بلاگر داشت فالوراشو نصیحت میکرد که یهو شوهرش با یه حرکت شاهکار، رید تو کل محتوای خانوم !
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11687
+
+<div align="center"><img src="files/post_11687_tasiyanc_11687.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+«ویکتور چیپولا»، همسر «دنی دیلز»، پو*رن‌استار معروف، مدتی از شغل همسرش ناراضی بوده و بارها از او خواسته بوده این حرفه رو کنار بذاره؛ اما وقتی دنی به خواسته‌اش توجهی نکرده، ویکتور خودکشی کرد و به زندگیش پایان داد!
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11686
 
@@ -249,46 +273,5 @@
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ پرسپولیس - سپاهان 🌎 ساعت ۱۶:۱۵ ⚽️ تولوز - پاری سن ژرمن 🌎 ساعت ۲۳:۱۵ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
-</div>
-
-## tasiyanc — post 11667
-
-<div align="center"><img src="files/post_11667_tasiyanc_11667.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-⚽️ پرسپولیس - سپاهان
-🌎 ساعت ۱۶:۱۵
-⚽️ تولوز - پاری سن ژرمن
-🌎 ساعت ۲۳:۱۵
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r13
-🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-</div>
-
-## tasiyanc — post 11666
-
-<div align="center"><video src="files/post_11666_tasiyanc_11666.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11666_tasiyanc_11666.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵مقایسه یک ماه حقوق ثابت در ترکیه🇹🇷 و ایران🇮🇷
-
-این دو بلاگر با یه مقایسه واقعی، هزینه‌های زندگی در ایران و ترکیه رو کنار هم گذاشتن؛ از خورد و خوراک و خرید خونه گرفته تا رفاه و قدرت خرید، اون هم با معیار یک ماه حقوق ثابت در هر کشور!
-تقدیم به اون دسته از دوستانی که مدام می‌گن اقتصاد ترکیه از ایران بدتره
-
-💋 @Tasiyanc
 </div>
 

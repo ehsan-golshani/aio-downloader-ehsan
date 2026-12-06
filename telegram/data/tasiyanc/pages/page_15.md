@@ -1,8 +1,35 @@
 # آرشیو کانال tasiyanc - صفحه 15
 
-📅 آخرین بروزرسانی: 1405/09/15 21:12
+📅 آخرین بروزرسانی: 1405/09/16 03:22
 
 ---
+
+## tasiyanc — post 11414
+
+<div align="center"><img src="files/post_11414_tasiyanc_11414.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+سود 19 میلیونی ما از میکس شب گذشته😍💵
+
+🔥توم میخوای هر شب سود کنی؟
+همین حالا بیا توی کانال انتن بت
+
+💵اگ هر شب با 500هزارتومن بیای کانال ما حداقل با 5 میلیون برمیگردی 😍
+
+🔥عضو کانال شو و ببین چطور همه دارن سود میکنن👌
+
+ادرس عضویت کانال👇🅰25
+https://t.me/+gYDRnUG5OX03MWJk
+https://t.me/+gYDRnUG5OX03MWJk
+</div>
+
+## tasiyanc — post 11413
+
+<div align="center"><img src="files/post_11413_tasiyanc_11413.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 «سوگند صیادی» دختر 16 ساله اهل کرمانشاه، به دست پدرش به قتل رسید! سوگند لزبین بود و با یک دختر رابطه عاطفی داشت. همکلاسی‌هایی که باهاش مشکل داشتن، موضوع رو به مدیر مدرسه اطلاع می‌دن و سوگند رو لو می‌دن. سوگند در دفتر مدیر بهش التماس می‌کنه که به پدرش چیزی…
+</div>
 
 ## tasiyanc — post 11412
 
@@ -260,40 +287,5 @@ https://t.me/+hyp2m5whNPg2Y2I8
 https://t.me/+hyp2m5whNPg2Y2I8
 
 بعد از پنج شب برد متوالی ، دیشب 5 میلیون باختم 😕
-</div>
-
-## tasiyanc — post 11392
-
-<div align="center"><img src="files/post_11392_tasiyanc_11392.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-.
-دیشب باختیم ، اونم سر تیمی که فقد بازیکناش ادعا بودن!!
-
-تقصیر پرتغال بود یا اشتباه خودم؟👇😞
-
-https://t.me/+hyp2m5whNPg2Y2I8
-https://t.me/+hyp2m5whNPg2Y2I8
-
-این همه گفتید سیاوش فقد میبری ، بلاخره باختم 🤦❌🅰g24
-</div>
-
-## tasiyanc — post 11391
-
-<div align="center"><video src="files/post_11391_tasiyanc_11391.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11391_tasiyanc_11391.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵امروز پرواز باشکوه پرنده «همای سعادت» در طالقان !
-
-امروز تصاویری از پرواز این پرنده زیبا در ارتفاعات طالقان ثبت شده که مورد توجه قرار گرفته.
-در باورهای ایران باستان، همای سعادت نماد خوش‌یمنی، بخت بلند و آمدن روزهای روشن بوده؛ پرنده‌ای افسانه‌ای که دیدنش را به فال نیک می‌گرفتند.
-این پرنده کلا سه بار دیده شده در ایران که :
-قبل جنگ ۱۲ روزه
-قبل اعتراضات دی ماه
-قبل از جنگ ۴۰ روز
-
-💋 @Tasiyanc
 </div>
 

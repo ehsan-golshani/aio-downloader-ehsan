@@ -1,8 +1,38 @@
 # آرشیو کانال tasiyanc - صفحه 13
 
-📅 آخرین بروزرسانی: 1405/09/15 21:12
+📅 آخرین بروزرسانی: 1405/09/16 03:22
 
 ---
+
+## tasiyanc — post 11456
+
+<div align="center"><img src="files/post_11456_tasiyanc_11456.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+.
+
+🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐
+
+📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇
+
+https://t.me/+QfLVEylr-2c2YzQ0
+https://t.me/+QfLVEylr-2c2YzQ0
+
+🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰28
+</div>
+
+## tasiyanc — post 11455
+
+<div align="center"><img src="files/post_11455_tasiyanc_11455.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 فارس: ایران دیگه قصد وقت‌کشی نداره!
+
+به گفته خبرگزاری فارس، نفتکش‌ها در حال آماده‌سازی برای خروج از بنادر و حرکت به سمت چین هستن؛ و به کشور های حاشیه خلیج‌فارس هشدار داده شده هرگونه حمله به نفتکش‌ها می‌تونه آغازگر یک جنگ تمام‌عیار باشه.
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11454
 
@@ -313,33 +343,5 @@ https://t.me/+gagcxCKK4QQzNGI8
 ادرس عضویت کانال👇🅰g27
 https://t.me/+gYDRnUG5OX03MWJk
 https://t.me/+gYDRnUG5OX03MWJk
-</div>
-
-## tasiyanc — post 11436
-
-<div align="center"><video src="files/post_11436_tasiyanc_11436.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11436_tasiyanc_11436.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵کوچک‌زاده، نماینده مجلس:
-هدف انقلاب ارزونی و سیر کردن شکم مردم نبوده
-گرسنگی و گرونی هم امتحان الهیه! همین که تو خیابون حضور داریم، یعنی پیروز شدیم!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11435
-
-<div align="center"><video src="files/post_11435_tasiyanc_11435.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11435_tasiyanc_11435.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 پشماتون بریزه! یه دختر جوون تو تهران برای شست‌وشوی معده رفته بیمارستان، اما دکترا موقع بررسی معده‌اش با یه دندون انسان روبه‌رو شدن!
-
-وقتی ازش پرسیدن این دندون چطوری وارد معده‌ات شده، گفته موقع لب گرفتن از شوگرددیم، یکی از دندون‌هاش افتاد دهنم و ناخواسته قورتش دادم !
-
-💋 @Tasiyanc
 </div>
 

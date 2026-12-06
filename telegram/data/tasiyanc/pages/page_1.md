@@ -1,8 +1,43 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/15 21:12
+📅 آخرین بروزرسانی: 1405/09/16 03:22
 
 ---
+
+## tasiyanc — post 11710
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
+</div>
+
+## tasiyanc — post 11709
+
+<div align="center"><img src="files/post_11709_tasiyanc_11709.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💎سایت بین المللی ژتون بت💎
+
+🆗معتبرترین سایت روسی فعال در ایران🆗
+
+⭐️شارژ از طریق کارت بانکی،ارز،ووچر
+⭐️تسویه حساب سریع و امن بدون احرازهویت
+
+➡️هدایا سایت جهانی ژتون بت:
+واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍
+5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی
+5️⃣1️⃣🔣  شارژ اضافی برای شارژ ارزی
+0️⃣0️⃣1️⃣ اسپین رایگان هفتگی
+0️⃣2️⃣🔣 برگشت باخت روزانه برای بازی های کازینویی
+0️⃣2️⃣🔣برگشت باخت هفتگی برای شرط بندی ورزشی
+
+🤩دنیای هدایا بینظیر در ژتون بت🙂
+
+🖥️ادرس ورود به سایت:
+https://jhet0n.online/fa/?btag=2786270
+🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
+💖کانال اطلاع رسانی:👇🅰15
+🔔https://t.me/+wZXhBXGTHmsxMTk0
+</div>
 
 ## tasiyanc — post 11708
 
@@ -45,8 +80,6 @@
 </div>
 
 ## tasiyanc — post 11706
-
-<div align="center"><a href="files/post_11706_1xbet_ir.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 1xbet_ir.apk</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️✅️✅️✅️
@@ -290,30 +323,6 @@ Https://1XBET.COM
 
 او طبق اعترافاتش، ماه‌ها برای اجرای این جنایت برنامه‌ریزی کرده و حتی بخشی از محل اقامتش را از قبل برای عملی کردن نقشه خود آماده کرده بود.
 در نهایت بنجامین‌دی به ۲۵ سال حبس محکوم شد
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11688
-
-<div align="center"><video src="files/post_11688_tasiyanc_11688.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11688_tasiyanc_11688.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 این خانم بلاگر داشت فالوراشو نصیحت میکرد که یهو شوهرش با یه حرکت شاهکار، رید تو کل محتوای خانوم !
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11687
-
-<div align="center"><img src="files/post_11687_tasiyanc_11687.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-«ویکتور چیپولا»، همسر «دنی دیلز»، پو*رن‌استار معروف، مدتی از شغل همسرش ناراضی بوده و بارها از او خواسته بوده این حرفه رو کنار بذاره؛ اما وقتی دنی به خواسته‌اش توجهی نکرده، ویکتور خودکشی کرد و به زندگیش پایان داد!
-
 
 💋 @Tasiyanc
 </div>
