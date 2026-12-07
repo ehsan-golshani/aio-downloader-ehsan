@@ -1,8 +1,21 @@
 # آرشیو کانال ProxyMTProto - صفحه 23
 
-📅 آخرین بروزرسانی: 1405/09/16 03:20
+📅 آخرین بروزرسانی: 1405/09/16 08:34
 
 ---
+
+## ProxyMTProto — post 53354
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😁 ЧЁРНАЯ ПЯТНИЦА В BLYATNET
+
+Свой MTProto-прокси для Telegram — без вечного «Connecting…».
+
+💥 −30% на 3 месяца — от 85⭐
+⚡ −15% на месяц
+
+⏳ Скидки — совсем ненадолго.
+</div>
 
 ## ProxyMTProto — post 53353
 
@@ -172,15 +185,6 @@ Secret: ee888877776666555544443333222211117474322e6d79726b612e6469676974616c
 Server: Unknown
 Port: 8443
 Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53334
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: yastreb-good.ru
-Port: 443
-Secret: dd28556adf3c66dae02e80b77d47d3086a
 @ProxyMTProto
 </div>
 

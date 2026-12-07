@@ -1,8 +1,17 @@
 # آرشیو کانال ProxyMTProto - صفحه 45
 
-📅 آخرین بروزرسانی: 1405/09/16 03:20
+📅 آخرین بروزرسانی: 1405/09/16 08:34
 
 ---
+
+## ProxyMTProto — post 52906
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 8443
+Secret: 7n3yZ_5IshU33VFu-RJW7fZ3d3cuYXBwbGUuY29t
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 52905
 
@@ -176,14 +185,5 @@ Secret: reserve your spot ↓
 
 👆 This is where your proxy could sit — a dedicated post at the time you pick.
 🎁 First slot 50% off.
-</div>
-
-## ProxyMTProto — post 52886
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 443
-Secret: dd920e6f73e0bff548ad5cced411ae044d
-@ProxyMTProto
 </div>
 

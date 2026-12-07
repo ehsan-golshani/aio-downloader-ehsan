@@ -1,8 +1,17 @@
 # آرشیو کانال ProxyMTProto - صفحه 22
 
-📅 آخرین بروزرسانی: 1405/09/16 03:20
+📅 آخرین بروزرسانی: 1405/09/16 08:34
 
 ---
+
+## ProxyMTProto — post 53374
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 443
+Secret: eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 53373
 
@@ -173,18 +182,5 @@ Server: gapolo64.kelpmoor.xyz
 Port: 443
 Secret: eefa048bc9fcc498244c3c7c8b2c2388d562726f777365722e79616e6465782e7275
 @ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53354
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😁 ЧЁРНАЯ ПЯТНИЦА В BLYATNET
-
-Свой MTProto-прокси для Telegram — без вечного «Connecting…».
-
-💥 −30% на 3 месяца — от 85⭐
-⚡ −15% на месяц
-
-⏳ Скидки — совсем ненадолго.
 </div>
 

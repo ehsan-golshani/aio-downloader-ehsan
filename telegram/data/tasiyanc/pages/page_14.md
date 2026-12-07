@@ -1,8 +1,27 @@
 # آرشیو کانال tasiyanc - صفحه 14
 
-📅 آخرین بروزرسانی: 1405/09/16 03:22
+📅 آخرین بروزرسانی: 1405/09/16 08:36
 
 ---
+
+## tasiyanc — post 11437
+
+<div align="center"><img src="files/post_11437_tasiyanc_11437.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+سود 19 میلیونی ما از میکس شب گذشته😍💵
+
+🔥توم میخوای هر شب سود کنی؟
+همین حالا بیا توی کانال انتن بت
+
+💵اگ هر شب با 500هزارتومن بیای کانال ما حداقل با 5 میلیون برمیگردی 😍
+
+🔥عضو کانال شو و ببین چطور همه دارن سود میکنن👌
+
+ادرس عضویت کانال👇🅰g27
+https://t.me/+gYDRnUG5OX03MWJk
+https://t.me/+gYDRnUG5OX03MWJk
+</div>
 
 ## tasiyanc — post 11436
 
@@ -286,13 +305,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11415
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-فرصت محدود رفقا زود عضو شین 🆗
-اینجا خاص ترین و کم ریسک ترین اپشنا قرار میدن راحت سود میکنی🚀
-https://t.me/+gYDRnUG5OX03MWJk
 </div>
 

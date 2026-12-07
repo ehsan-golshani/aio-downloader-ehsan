@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/09/16 03:22
+📅 آخرین بروزرسانی: 1405/09/16 08:36
 
 ---
+
+## tasiyanc — post 11602
+
+<div align="center"><img src="files/post_11602_tasiyanc_11602.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵این مرد ترکیه‌ای🇹🇷 که ۲۰ سال سیگار می‌کشید، تصمیم میگیره سیگار رو ترک کنه و پولتو جمع کنه تا ماشین بخره
+
+بلاخره بعد ۸ سال تونست پولشو جمع کنه ماشین مورد علاقشو بخره ، که چند روز بعدش با همون ماشین تصادف شدیدی می‌کنه و میمیره
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11601
 
@@ -264,26 +278,6 @@ G7🅰
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 شات های جدید عشقتون سیدنی سویینی 🔥
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11582
-
-<div align="center"><video src="files/post_11582_tasiyanc_11582.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11582_tasiyanc_11582.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵درسی از زندگی که رادیو GTA بهمون یادآوری کرد؛ قدر لحظه‌هاتون رو بدونید!
-
-
-رادیو GTA یه حقیقت تلخ رو یادآوری کرد:
-«کسایی که دیروز از دنیا رفتن، برای صبح امروز برنامه داشتن؛ و کسایی که صبح امروز رفتن، برای امشب برنامه داشتن!»
-زندگی هیچ‌وقت قول فردا رو به ما نداده... پس بیشتر ببخش، با تمام قلبت عشق بورز، کمتر کینه به دل بگیر و هیچ لحظه‌ای رو دست‌کم نگیر.
-امروز شاید وقت داشته باشیم، فردا شاید انرژی نداشته باشیم و پس‌فردا شاید اصلاً فرصتی باقی نمونده باشه...
-🔺زندگی رو به فردا موکول نکن؛ همین امروز زندگی کن!
 
 
 💋 @Tasiyanc

@@ -1,8 +1,17 @@
 # آرشیو کانال ProxyMTProto - صفحه 24
 
-📅 آخرین بروزرسانی: 1405/09/16 03:20
+📅 آخرین بروزرسانی: 1405/09/16 08:34
 
 ---
+
+## ProxyMTProto — post 53334
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: yastreb-good.ru
+Port: 443
+Secret: dd28556adf3c66dae02e80b77d47d3086a
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 53333
 
@@ -175,15 +184,6 @@ Secret: eebec6acb2a5464709485d7cbeedd8612b686f66662e7275
 Server: Unknown
 Port: 8443
 Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53314
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: mobile.prxtg.top
-Port: 443
-Secret: ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
 @ProxyMTProto
 </div>
 

@@ -1,8 +1,17 @@
 # آرشیو کانال ProxyMTProto - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/16 03:20
+📅 آخرین بروزرسانی: 1405/09/16 08:34
 
 ---
+
+## ProxyMTProto — post 53826
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 443
+Secret: d55cdbf3205c81b071755708c95a588e
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 53825
 
@@ -176,15 +185,6 @@ Secret: eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 Server: ir-ir.nis3.ro
 Port: 443
 Secret: ddbc7a4294965352b317357f5858fbd760
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53806
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 8443
-Secret: EERighJJvXrFGRMCIMJdCQ
 @ProxyMTProto
 </div>
 

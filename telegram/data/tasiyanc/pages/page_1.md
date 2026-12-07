@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/16 03:22
+📅 آخرین بروزرسانی: 1405/09/16 08:36
 
 ---
+
+## tasiyanc — post 11711
+
+<div align="center"><video src="files/post_11711_tasiyanc_11711.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11711_tasiyanc_11711.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵دختر بچه‌ای که استیکرش تو کل تلگرام معروف شده بود، حالا بزرگ شده و مامانش این ویدیو رو ازش پست کرده؛
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11710
 
@@ -310,20 +323,5 @@ Https://1XBET.COM
 
 🌐 کانال رسمی ما در تلگرام 👇🅰g14
 ⭐️ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11689
-
-<div align="center"><video src="files/post_11689_tasiyanc_11689.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11689_tasiyanc_11689.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵«بنجامین دی» پسر ۲۰ ساله اهل بریتانیا که به‌شدت به سریال جنایی «دکستر» علاقه داشت، با فریب زنی (سک‌/س ورکر) به نام ماریا ساچیانو ۲۴ ساله اهل رومانی که بریتانیا کار میکرد، او را به محل اقامت خود در Airbnb کشاند و به طرز فجیخ قتل رساند.
-
-او طبق اعترافاتش، ماه‌ها برای اجرای این جنایت برنامه‌ریزی کرده و حتی بخشی از محل اقامتش را از قبل برای عملی کردن نقشه خود آماده کرده بود.
-در نهایت بنجامین‌دی به ۲۵ سال حبس محکوم شد
-
-💋 @Tasiyanc
 </div>
 

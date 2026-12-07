@@ -1,8 +1,17 @@
 # آرشیو کانال ProxyMTProto - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/09/16 03:20
+📅 آخرین بروزرسانی: 1405/09/16 08:34
 
 ---
+
+## ProxyMTProto — post 53638
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: teledomen.lol
+Port: 443
+Secret: ee47865459ee8e60d17b7374b5c7b53d086d6170792e636f6d
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 53637
 
@@ -173,15 +182,6 @@ Secret: eeabde1be2accd3413ec8e8a0fa256287f64726976652e676f6f676c652e636f6d
 Server: 65.109.106.132
 Port: 443
 Secret: 3XnnAQIAAQAH8AMDhuJMOt0
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53617
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 443
-Secret: 94556c07f32d7b515d1340dc9abc394c
 @ProxyMTProto
 </div>
 

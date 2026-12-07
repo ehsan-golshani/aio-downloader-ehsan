@@ -1,8 +1,14 @@
 # آرشیو کانال tasiyanc - صفحه 13
 
-📅 آخرین بروزرسانی: 1405/09/16 03:22
+📅 آخرین بروزرسانی: 1405/09/16 08:36
 
 ---
+
+## tasiyanc — post 11457
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+. 🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐 📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇 https://t.me/+QfLVEylr-2c2YzQ0 https://t.me/+QfLVEylr-2c2YzQ0 🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰28
+</div>
 
 ## tasiyanc — post 11456
 
@@ -324,24 +330,5 @@ https://t.me/+gagcxCKK4QQzNGI8
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 سود 19 میلیونی ما از میکس شب گذشته😍💵 🔥توم میخوای هر شب سود کنی؟ همین حالا بیا توی کانال انتن بت 💵اگ هر شب با 500هزارتومن بیای کانال ما حداقل با 5 میلیون برمیگردی 😍 🔥عضو کانال شو و ببین چطور همه دارن سود میکنن👌 ادرس عضویت کانال👇🅰g27 https://t.me/+gYDRnUG5OX03MWJk…
-</div>
-
-## tasiyanc — post 11437
-
-<div align="center"><img src="files/post_11437_tasiyanc_11437.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-سود 19 میلیونی ما از میکس شب گذشته😍💵
-
-🔥توم میخوای هر شب سود کنی؟
-همین حالا بیا توی کانال انتن بت
-
-💵اگ هر شب با 500هزارتومن بیای کانال ما حداقل با 5 میلیون برمیگردی 😍
-
-🔥عضو کانال شو و ببین چطور همه دارن سود میکنن👌
-
-ادرس عضویت کانال👇🅰g27
-https://t.me/+gYDRnUG5OX03MWJk
-https://t.me/+gYDRnUG5OX03MWJk
 </div>
 

@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 12
 
-📅 آخرین بروزرسانی: 1405/09/16 03:22
+📅 آخرین بروزرسانی: 1405/09/16 08:36
 
 ---
+
+## tasiyanc — post 11477
+
+<div align="center"><video src="files/post_11477_tasiyanc_11477.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11477_tasiyanc_11477.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 پشماتون بریزه؛ دیگه حتی برای بازی کردن GTA هم لازم نیست دست داشته باشی!
+
+یکی از شرکت‌کننده‌های آزمایش نورالینک ایلان ماسک، با کمک تراشه مغزی تونسته بدون لمس کنترلر توی GTA VI قایق برونه، هواپیما هدایت کنه و حتی وارد مبارزه بشه!
+این تراشه سیگنال‌های مغز رو به فرمان‌های بازی تبدیل می‌کنه؛ یعنی فقط با فکر کردن به حرکت، شخصیت بازی هم همون کار رو انجام می‌ده. تکنولوژی‌ای که می‌تونه برای افراد دارای معلولیت، دنیای گیم رو متحول کنه.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11476
 
@@ -301,11 +316,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11457
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-. 🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐 📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇 https://t.me/+QfLVEylr-2c2YzQ0 https://t.me/+QfLVEylr-2c2YzQ0 🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰28
 </div>
 

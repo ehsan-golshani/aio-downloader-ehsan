@@ -1,8 +1,17 @@
 # آرشیو کانال ProxyMTProto - صفحه 83
 
-📅 آخرین بروزرسانی: 1405/09/16 03:20
+📅 آخرین بروزرسانی: 1405/09/16 08:34
 
 ---
+
+## ProxyMTProto — post 52145
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: a21.mtjlpoto.fit
+Port: 443
+Secret: ee22ff46ecf593ff44c7fc90b6a356e56b6c69746536342e73697465
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 52144
 
@@ -172,15 +181,6 @@ Secret: EERighJJvXrFGRMCIMJdCQ
 Server: signal.mtp.mom
 Port: 443
 Secret: eeb18bb8c019bf022611a46377e3f0262a6c69746536342e73697465
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 52125
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: ir-ir.naganuma.info
-Port: 8443
-Secret: EERighJJvXrFGRMCIMjdCQ
 @ProxyMTProto
 </div>
 
