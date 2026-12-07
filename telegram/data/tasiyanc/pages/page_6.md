@@ -1,8 +1,145 @@
 # آرشیو کانال tasiyanc - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/09/16 08:36
+📅 آخرین بروزرسانی: 1405/09/16 20:20
 
 ---
+
+## tasiyanc — post 11612
+
+<div align="center"><img src="files/post_11612_tasiyanc_11612.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
+
+💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
+
+✅ شرط رایگان دریافت کن
+
+💯 کد طرح تشویقی: 888
+
+💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
+
+🕔 همین حالا ثبت‌نام کن
+R9🅰
+🛒 ورود به سایت 👇
+✅ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+
+⚡️ کانال رسمی ما در تلگرام 👇
+✅ https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11611
+
+<div align="center"><img src="files/post_11611_tasiyanc_11611.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵شات های جدید بانو دوالیپا بعد اینکه تصمیم گرفته اسکینی نباشه 🤌🏻
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11610
+
+<div align="center"><video src="files/post_11610_tasiyanc_11610.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11610_tasiyanc_11610.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵خلوت مادر و پسری و یک چرت بعد از شکار لذیذ « نــور » ماده پـلنـگ ایرانی و توله اش در یک روز آفتابی
+جنگلهای هیرکانی مازندران
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11608
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂 📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن! 🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد…
+</div>
+
+## tasiyanc — post 11607
+
+<div align="center"><img src="files/post_11607_tasiyanc_11607.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂
+
+📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن!
+
+🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد تومانی در سطح ۲۵!
+
+☀️ ۸ سطح اصلی، ۲۵ زیرسطح و کلی جایزه برای بازیکنان وفادار!
+
+⚒️💡 امتیاز جمع کن، ارتقا بگیر و به قله گنجینه بری بت برس!
+
+✅ گنجینه بری بت؛ وفاداری تو، پاداش‌های بزرگ‌تر!
+📈 بالاترین حد مبلغ شرط📈
+
+📱 ورود به سایت 👇
+🆗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+
+🌐 کانال رسمی ما در تلگرام 👇🅰8
+🆗 https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11606
+
+<div align="center"><img src="files/post_11606_tasiyanc_11606.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 دیگه سفر به ترکیه و ارمنستان هم راه‌حل شرکت در آزمون تافل و GRE نیست!
+
+مؤسسه ETS با اعمال محدودیت‌های جدید اعلام کرده افرادی که ساکن ایران 🇮🇷 هستند، نمی‌تونن صرفاً با سفر موقت به کشورهای دیگه مثل ترکیه 🇹🇷 یا ارمنستان 🇦🇲 در آزمون‌های TOEFL و GRE شرکت کنن.
+
+بر اساس این قوانین، متقاضیان باید بتونن اقامت واقعی خودشون در خارج از ایران رو اثبات کنن.
+این محدودیت شامل آزمون‌های حضوری و حتی نسخه آنلاین و خانگی تافل (TOEFL Home Edition) هم می‌شه.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11605
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵به ســـیـرک خوش اومدید عمق فاجعه زندگی در این مملکت در ۷ روزه گذشته رو ببینید :
+
+حقوق ۲۰ میلیونی شنبه پیش ۷۴ دلار می‌شد
+امروز با دلار ۳۰۵ هزار تومانی شده ۶۵ دلار.
+طلای ۱۸ عیار هم از ۸۶ صدم گرم رسیده به ۷۵ صدم گرم.
+یعنی تو یه هفته بدون اینکه یه تومن از حسابت کم بشه،
+حقوقت به دلار ۱۱ درصد و به طلا ۱۳ درصد آب رفت!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11604
+
+<div align="center"><video src="files/post_11604_tasiyanc_11604.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11604_tasiyanc_11604.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیو وایرال شده از نـخست وزیـر ایتالیـا🇮🇹 که در جلسه رسمی گوزید هم گردن گرفت وهم باعث خنده و خوشحالی حضار شد ولی اینا ریدن توی کشور گردن نمی‌گیرن !
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11603
+
+<div align="center"><img src="files/post_11603_tasiyanc_11603.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تسنیم :
+با توجه به برگزاری اجلاس سازمان همکاری‌های اقتصادی (اکو) تو تهران؛
+
+همه‌ی دستگاه‌های اجرایی، ادارات، بانک‌ها و نهادهای عمومی شهر تهران روز چهارشنبه 11 آذر تعطیل و مدارس و دانشگاه‌ها به صورت مجازی برگزار میشن.
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11602
 
@@ -152,134 +289,5 @@ G8🅰
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔥🏆 یک گل جلو بیفت، برنده شو! ☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی! 🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده…
-</div>
-
-## tasiyanc — post 11591
-
-<div align="center"><img src="files/post_11591_tasiyanc_11591.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥🏆 یک گل جلو بیفت، برنده شو!
-
-☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی!
-
-🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده می‌شه! 🔝
-
-👍🔥 از لیگ برتر انگلیس تا لالیگا، سری آ و لیگ قهرمانان اروپا؛ هیجان برد زودهنگام رو تجربه کن!
-
-🎁 بری بت؛ یک گل تا برد فاصله داری!
-
-🌐 ورود به سایت 👇
-⭐️ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-
-🌐 کانال رسمی ما در تلگرام 👇🅰7
-⭐️ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11590
-
-<div align="center"><img src="files/post_11590_tasiyanc_11590.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-قیمت هر دلار 🇺🇸 302000 تومان
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11589
-
-<div align="center"><video src="files/post_11589_tasiyanc_11589.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11589_tasiyanc_11589.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵اینجا زندانِ جزیره «فوکوک» در ویتنامه؛ جایی که اسرای جنگی فقط با یه قاشق و قوطی حلبی تونستن زیرِ زمین تونل بزنن و از این جهنم فرار کنن.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11588
-
-<div align="center"><video src="files/post_11588_tasiyanc_11588.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11588_tasiyanc_11588.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵یکی از عجیب‌ترین و ترسناکترین چیزی که انسان جدیدا ساخته این دستگاهه به راحتی فلز ، آلومینیوم رو ذوب می‌کنه فک کن چه بلایی سر گوشت انسان میاره!!
-
-عجیب‌تر اینجاست که خیل راحت توی مارکتی مثل علی‌بابا هم فروخته می‌شه ...
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11587
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G7🅰 🛒 ورود به سایت 👇 ✅ https://hkowkdix.shop/fa/affiliates/?bta…
-</div>
-
-## tasiyanc — post 11586
-
-<div align="center"><img src="files/post_11586_tasiyanc_11586.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-G7🅰
-🛒 ورود به سایت 👇
-✅ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11585
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 صحنه‌ای هولناک و پشم‌ریزون از یک سرقت مسلحانه مرگبار در پرو از بزرگترین تاجر جواهرات این کشور🇵🇪!
-
-گروهی از سارقان مسلح با حمله به دو خودروی حامل یک تاجر جواهرات و تیم محافظانش، دست به جنایتی خونین زدند.
-در جریان این حمله، تمامی سرنشینان دو خودرو و محافظان به قتل رسیدند.
-مهاجمان پس از این کشتار، با دو چمدان حاوی شمش‌های طلا و جواهرات گران‌بها از محل گریختند.
-پلیس تاکنون موفق به دستگیری هیچ‌یک از عاملان این سرقت نشده است.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11584
-
-<div align="center"><video src="files/post_11584_tasiyanc_11584.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11584_tasiyanc_11584.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵یه خیر عجب‌شیری (استان آذربایجان شرقی) رو چندماه قبل جو گرفت و ۱۴۰میلیارد سرمایه‌اش رو وقف آموزش و پرورش کرده اما الان پشیمونه و میگه ببخشید پولمو پس بدید
-
-درس امروز : قبل از انجام کاری به عقل خود رجوع کنید نه شومبولتان
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11583
-
-<div align="center"><img src="files/post_11583_tasiyanc_11583.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-شات های جدید عشقتون سیدنی سویینی 🔥
-
-
-💋 @Tasiyanc
 </div>
 
