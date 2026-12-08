@@ -1,8 +1,172 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/09/17 09:12
+📅 آخرین بروزرسانی: 1405/09/17 21:07
 
 ---
+
+## tasiyanc — post 11607
+
+<div align="center"><img src="files/post_11607_tasiyanc_11607.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂
+
+📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن!
+
+🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد تومانی در سطح ۲۵!
+
+☀️ ۸ سطح اصلی، ۲۵ زیرسطح و کلی جایزه برای بازیکنان وفادار!
+
+⚒️💡 امتیاز جمع کن، ارتقا بگیر و به قله گنجینه بری بت برس!
+
+✅ گنجینه بری بت؛ وفاداری تو، پاداش‌های بزرگ‌تر!
+📈 بالاترین حد مبلغ شرط📈
+
+📱 ورود به سایت 👇
+🆗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+
+🌐 کانال رسمی ما در تلگرام 👇🅰8
+🆗 https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11606
+
+<div align="center"><img src="files/post_11606_tasiyanc_11606.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 دیگه سفر به ترکیه و ارمنستان هم راه‌حل شرکت در آزمون تافل و GRE نیست!
+
+مؤسسه ETS با اعمال محدودیت‌های جدید اعلام کرده افرادی که ساکن ایران 🇮🇷 هستند، نمی‌تونن صرفاً با سفر موقت به کشورهای دیگه مثل ترکیه 🇹🇷 یا ارمنستان 🇦🇲 در آزمون‌های TOEFL و GRE شرکت کنن.
+
+بر اساس این قوانین، متقاضیان باید بتونن اقامت واقعی خودشون در خارج از ایران رو اثبات کنن.
+این محدودیت شامل آزمون‌های حضوری و حتی نسخه آنلاین و خانگی تافل (TOEFL Home Edition) هم می‌شه.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11605
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵به ســـیـرک خوش اومدید عمق فاجعه زندگی در این مملکت در ۷ روزه گذشته رو ببینید :
+
+حقوق ۲۰ میلیونی شنبه پیش ۷۴ دلار می‌شد
+امروز با دلار ۳۰۵ هزار تومانی شده ۶۵ دلار.
+طلای ۱۸ عیار هم از ۸۶ صدم گرم رسیده به ۷۵ صدم گرم.
+یعنی تو یه هفته بدون اینکه یه تومن از حسابت کم بشه،
+حقوقت به دلار ۱۱ درصد و به طلا ۱۳ درصد آب رفت!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11604
+
+<div align="center"><video src="files/post_11604_tasiyanc_11604.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11604_tasiyanc_11604.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیو وایرال شده از نـخست وزیـر ایتالیـا🇮🇹 که در جلسه رسمی گوزید هم گردن گرفت وهم باعث خنده و خوشحالی حضار شد ولی اینا ریدن توی کشور گردن نمی‌گیرن !
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11603
+
+<div align="center"><img src="files/post_11603_tasiyanc_11603.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تسنیم :
+با توجه به برگزاری اجلاس سازمان همکاری‌های اقتصادی (اکو) تو تهران؛
+
+همه‌ی دستگاه‌های اجرایی، ادارات، بانک‌ها و نهادهای عمومی شهر تهران روز چهارشنبه 11 آذر تعطیل و مدارس و دانشگاه‌ها به صورت مجازی برگزار میشن.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11602
+
+<div align="center"><img src="files/post_11602_tasiyanc_11602.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵این مرد ترکیه‌ای🇹🇷 که ۲۰ سال سیگار می‌کشید، تصمیم میگیره سیگار رو ترک کنه و پولتو جمع کنه تا ماشین بخره
+
+بلاخره بعد ۸ سال تونست پولشو جمع کنه ماشین مورد علاقشو بخره ، که چند روز بعدش با همون ماشین تصادف شدیدی می‌کنه و میمیره
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11601
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G8🅰 🛒 ورود به سایت 👇 ✅ https://hkowkdix.shop/fa/affiliates/?bta…
+</div>
+
+## tasiyanc — post 11600
+
+<div align="center"><img src="files/post_11600_tasiyanc_11600.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
+
+💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
+
+✅ شرط رایگان دریافت کن
+
+💯 کد طرح تشویقی: 888
+
+💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
+
+🕔 همین حالا ثبت‌نام کن
+G8🅰
+🛒 ورود به سایت 👇
+✅ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+
+⚡️ کانال رسمی ما در تلگرام 👇
+✅ https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11599
+
+<div align="center"><video src="files/post_11599_tasiyanc_11599.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11599_tasiyanc_11599.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵رقص خاص و زیبای این عروس و داماد در ۲۴ ساعت اخیر در اینستاگرام حسابی دیده شده و میلیون‌ها بازدید گرفته است.
+
+
++شادباش به این زوج عزیز 💕
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11598
+
+<div align="center"><img src="files/post_11598_tasiyanc_11598.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵امروز November 29، روزِ ابراز عشق به کسیه که رابطه لانگ و از راه دور باهاش داریم.
+
+امروز روزِ بهانه‌ای قشنگ برای گفتنِ «دوستت دارم» به کسیه که شاید کیلومترها ازت فاصله داشته باشه، اما هنوز نزدیک‌ترین آدم به قلبته.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11597
+
+<div align="center"><video src="files/post_11597_tasiyanc_11597.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11597_tasiyanc_11597.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیو وایرال شده از یه کافه دار که روی در مغازه اش زده «با رقص وارد شوید قهوه رایگان میگیرید» و چنین شاهکاری رو خلق کرده:
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11596
 
@@ -131,160 +295,5 @@
 عجیب‌تر اینجاست که خیل راحت توی مارکتی مثل علی‌بابا هم فروخته می‌شه ...
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11587
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G7🅰 🛒 ورود به سایت 👇 ✅ https://hkowkdix.shop/fa/affiliates/?bta…
-</div>
-
-## tasiyanc — post 11586
-
-<div align="center"><img src="files/post_11586_tasiyanc_11586.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-G7🅰
-🛒 ورود به سایت 👇
-✅ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11585
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 صحنه‌ای هولناک و پشم‌ریزون از یک سرقت مسلحانه مرگبار در پرو از بزرگترین تاجر جواهرات این کشور🇵🇪!
-
-گروهی از سارقان مسلح با حمله به دو خودروی حامل یک تاجر جواهرات و تیم محافظانش، دست به جنایتی خونین زدند.
-در جریان این حمله، تمامی سرنشینان دو خودرو و محافظان به قتل رسیدند.
-مهاجمان پس از این کشتار، با دو چمدان حاوی شمش‌های طلا و جواهرات گران‌بها از محل گریختند.
-پلیس تاکنون موفق به دستگیری هیچ‌یک از عاملان این سرقت نشده است.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11584
-
-<div align="center"><video src="files/post_11584_tasiyanc_11584.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11584_tasiyanc_11584.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵یه خیر عجب‌شیری (استان آذربایجان شرقی) رو چندماه قبل جو گرفت و ۱۴۰میلیارد سرمایه‌اش رو وقف آموزش و پرورش کرده اما الان پشیمونه و میگه ببخشید پولمو پس بدید
-
-درس امروز : قبل از انجام کاری به عقل خود رجوع کنید نه شومبولتان
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11583
-
-<div align="center"><img src="files/post_11583_tasiyanc_11583.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-شات های جدید عشقتون سیدنی سویینی 🔥
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11582
-
-<div align="center"><video src="files/post_11582_tasiyanc_11582.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11582_tasiyanc_11582.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵درسی از زندگی که رادیو GTA بهمون یادآوری کرد؛ قدر لحظه‌هاتون رو بدونید!
-
-
-رادیو GTA یه حقیقت تلخ رو یادآوری کرد:
-«کسایی که دیروز از دنیا رفتن، برای صبح امروز برنامه داشتن؛ و کسایی که صبح امروز رفتن، برای امشب برنامه داشتن!»
-زندگی هیچ‌وقت قول فردا رو به ما نداده... پس بیشتر ببخش، با تمام قلبت عشق بورز، کمتر کینه به دل بگیر و هیچ لحظه‌ای رو دست‌کم نگیر.
-امروز شاید وقت داشته باشیم، فردا شاید انرژی نداشته باشیم و پس‌فردا شاید اصلاً فرصتی باقی نمونده باشه...
-🔺زندگی رو به فردا موکول نکن؛ همین امروز زندگی کن!
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11581
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ هامبورگ - بایرن مونیخ 🌎 ساعت ۱۸:۰۰ ⚽️ منچستر یونایند - برنتفورد 🌎 ساعت ۱۸:۳۰ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!…
-</div>
-
-## tasiyanc — post 11580
-
-<div align="center"><img src="files/post_11580_tasiyanc_11580.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-⚽️ هامبورگ - بایرن مونیخ
-🌎 ساعت ۱۸:۰۰
-⚽️ منچستر یونایند - برنتفورد
-🌎 ساعت ۱۸:۳۰
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r7
-🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-</div>
-
-## tasiyanc — post 11579
-
-<div align="center"><img src="files/post_11579_tasiyanc_11579.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵حادثه تلخ گازگرفتگی ویلا در اورمیه روستای تزخراب ، جاده‌ی سرو؛ جان‌باختن دو پسر و دو دختر
-
-🔺چهار نفر شب گذشته به ویلایی در جاده سرو مراجعه کرده بودند و بر اثر مسمومیت با گاز مونوکسیدکربن جان باخته‌اند.
-🔺پیکر بی‌جان این چهار جوان عصر امروز کشف شد و علت دقیق حادثه همچنان در دست بررسی است.
-مراقب قاتل خاموش باشید! اکثر ویلا ها و خانه باغ ها فاقد سیستم گرمایشی هستن، مونوکسیدکربن گازی بی‌رنگ و بی‌بو هست. حتماً وسایل گرمایشی و دودکش‌ها رو بررسی کنید و از تهویه مناسب محیط اطمینان داشته باشید. این خطر را جدی بگیرید؛ یک غفلت می‌تواند جبران‌ناپذیر باشد.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11578
-
-<div align="center"><img src="files/post_11578_tasiyanc_11578.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵هشدار پاول دورف به دارندگان آیفون؛ هرچه زودتر iOS رو به‌روز کنید!
-
-🔺پاول دورف، مدیرعامل تلگرام، هشدار داده کاربران آیفون با نسخه های قدیمی iOS در معرض حملات سایبری گسترده قرار دارن. به گفته دورف، حتی باز کردن یک وب سایت مخرب هم ممکنه برای نفوذ به گوشی و دسترسی به اطلاعاتش کافی باشه.
-
-🔺تلگرام هم اعلام کرده برای کاربران دارای نسخه های قدیمی iOS پیام هشدار ارسال میکنه و ازشون میخواد هرچه زودتر سیستم عامل گوشی رو به آخرین نسخه موجود به روزرسانی کنن.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11576
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏴󠁧󠁢󠁥󠁮󠁧󠁿برد شوت های چلسی🔄 🔝 ضریب:3.20 👀‼️سایت های شرط بندی به دنبال صاحب کانال ARON_TIP میگردن https://t.me/+6L9plEThEMk5YTJk آمار روزانه 90 درصد برد🔥✅ با آنالیز حرفه‌ای و تخصصی که روی ، فرم ها انجام میدیم میتونید به سود مد نظرتون برسید🅰6 🆔 @ARON_TIP      …
 </div>
 
