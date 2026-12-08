@@ -1,8 +1,93 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/09/16 20:20
+📅 آخرین بروزرسانی: 1405/09/17 09:12
 
 ---
+
+## tasiyanc — post 11638
+
+<div align="center"><img src="files/post_11638_tasiyanc_11638.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet
+
+🔥 مسابقات امروز 👍
+⚽️ لیورپول - ساندرلند
+🌎 ساعت ۲۳:۰۰
+⚽️ برنتفورد - آرسنال
+🌎 ساعت ۲۳:۴۵
+💸 ضرایب ویژه و رقابتی
+⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
+
+🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
+
+✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
+🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
+
+کانال سایت:
+✅ https://t.me/BerryBetOfficial
+آدرس سایت:🅰r11
+🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
+</div>
+
+## tasiyanc — post 11636
+
+<div align="center"><video src="files/post_11636_tasiyanc_11636.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11636_tasiyanc_11636.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تصاویر شگفت انگیز از آسمان شب در سیاره مریخ 🪐
+
+«ناسا»
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11635
+
+<div align="center"><img src="files/post_11635_tasiyanc_11635.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵رنگ سال 2027 توسط کمپانی پنتون اعلام شد
+
+آبی فیروزه‌ای 💎
+
+
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11634
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂 📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن! 🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد…
+</div>
+
+## tasiyanc — post 11633
+
+<div align="center"><img src="files/post_11633_tasiyanc_11633.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂
+
+📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن!
+
+🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد تومانی در سطح ۲۵!
+
+☀️ ۸ سطح اصلی، ۲۵ زیرسطح و کلی جایزه برای بازیکنان وفادار!
+
+⚒️💡 امتیاز جمع کن، ارتقا بگیر و به قله گنجینه بری بت برس!
+
+✅ گنجینه بری بت؛ وفاداری تو، پاداش‌های بزرگ‌تر!
+📈 بالاترین حد مبلغ شرط📈
+
+📱 ورود به سایت 👇
+🆗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+
+🌐 کانال رسمی ما در تلگرام 👇🅰10
+🆗 https://t.me/BerryBetOfficial
+</div>
 
 ## tasiyanc — post 11632
 
@@ -224,69 +309,5 @@ G10🅰
 سارقان با یک خودروی شاسی‌بلند به داخل یک دکه خیابانی کوبیدند، پس از تخریب کامل محل، دستگاه خودپرداز را بیرون کشیده و به سرقت بردند!
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11617
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ لچه - اتالانتا 🌎 ساعت ۲۱:۰۰ ⚽️ کالیاری - آث میلان 🌎 ساعت ۲۳:۱۵ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ بیشتر…
-</div>
-
-## tasiyanc — post 11616
-
-<div align="center"><img src="files/post_11616_tasiyanc_11616.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-⚽️ لچه - اتالانتا
-🌎 ساعت ۲۱:۰۰
-⚽️ کالیاری - آث میلان
-🌎 ساعت ۲۳:۱۵
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰g9
-🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-</div>
-
-## tasiyanc — post 11615
-
-<div align="center"><img src="files/post_11615_tasiyanc_11615.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-امروز ۹ آذرماه، روز جشن آذرگان روشنایی و گرمای زندگی 👑 هست
-یادآور یکی از آیین‌های کهن سرزمین ایران؛ جشنی به نام آذرگان، به پاسداشت آتش، نماد روشنایی، پاکی، گرما و زندگی.
-از روزگاران دور، نیاکان ما با افروختن آتش و گردهم‌آمدن در کنار آن، روشنایی را گرامی می‌داشتند و به استقبال روزهای سرد زمستان می‌رفتند.
-آیین‌هایی که شاید قرن‌ها از برگزاری‌شان گذشته باشد، اما هنوز شعله یادشان در حافظه تاریخی و فرهنگی ایران روشن است.
- آذرگان، جشن پاسداشت روشنایی و ریشه‌های کهن ایران، خجسته باد ❤️
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11614
-
-<div align="center"><video src="files/post_11614_tasiyanc_11614.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11614_tasiyanc_11614.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-جدیدا نسـخه پرمیـوم باشگاه‌ها آنلاک شده و رسما داره مختلط میشه
-فیلم وایرال شده یکی از باشگاه‌های اصفهان
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11613
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن R9🅰 🛒 ورود به سایت 👇 ✅ https://hkowkdix.shop/fa/affiliates/?bta…
 </div>
 

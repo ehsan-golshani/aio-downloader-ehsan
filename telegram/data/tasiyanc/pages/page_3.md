@@ -1,8 +1,82 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/09/16 20:20
+📅 آخرین بروزرسانی: 1405/09/17 09:12
 
 ---
+
+## tasiyanc — post 11683
+
+<div align="center"><img src="files/post_11683_tasiyanc_11683.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 حمله مرگبار سه سگ خانگی تربیت شده به صاحبشان در آمریکا؛ زن ۴۲ ساله مصری جان باخت
+
+مریم فهمی، زن ۴۲ ساله مصری، در خانه خود در آمریکا هدف حمله سه سگ خانگی‌اش قرار گرفت و در جریان این حادثه با اورژانس تماس گرفت و درخواست کمک کرد؛ اما با وجود حضور نیروهای پلیس در محل، جان خود را از دست داد.
+نکته قابل‌توجه اینکه پلیس اعلام کرده هیچ نشانه‌ای از بدرفتاری با سگ‌ها پیدا نکرده و علت حمله همچنان نامشخص است.
+همسر مریم هنگام وقوع حادثه در خانه حضور نداشت و پسر خردسال او پس از بازگشت از مدرسه با حضور پلیس در خانه مواجه شد.
+مدافع حقوق حیوانات کجایید 😂
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11682
+
+<div align="center"><img src="files/post_11682_tasiyanc_11682.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+#آشنایی‌با‌_سیاستمداران
+
+بانو «سعیده میرضیایِوا» ۴۲ ساله ؛ دختر رییس جمهور ازبکستان 🇺🇿 هستن و خودشونم سمت معاون ریاست جمهوری این کشورُ به عهده دارن
+
+
+عکس رو کامل باز کنید
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11681
+
+<div align="center"><video src="files/post_11681_tasiyanc_11681.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11681_tasiyanc_11681.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیو‌ جدید از لحظه‌ ای که پدافند ایران جنگنده F-16 آمریکا رو تو تنگه هرمز رهگیری می‌کنه، منتشر شد:
+
+کله زرد املاکی توییت بزن حالا 🤣
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11680
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن 13🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/?…
+</div>
+
+## tasiyanc — post 11679
+
+<div align="center"><img src="files/post_11679_tasiyanc_11679.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
+
+💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
+
+✅ شرط رایگان دریافت کن
+
+💯 کد طرح تشویقی: 888
+
+💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
+
+🕔 همین حالا ثبت‌نام کن
+13🅰
+🛒 ورود به سایت 👇
+✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
+
+⚡️ کانال رسمی ما در تلگرام 👇
+✅ https://t.me/BerryBetOfficial
+</div>
 
 ## tasiyanc — post 11677
 
@@ -215,68 +289,5 @@
 
 🌐 کانال رسمی ما در تلگرام 👇🅰12
 🆗 https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11660
-
-<div align="center"><video src="files/post_11660_tasiyanc_11660.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11660_tasiyanc_11660.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-این دختر چند وقت پیش مادرش رو از دست داده... اما یه اتفاق احساسی براش میوفته؛ یه پروانه🦋 میاد پیشش و لحظه‌ای خاص رو رقم می‌زنه...
-
-ادامه‌ش رو خودتون ببینید...
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11659
-
-<div align="center"><video src="files/post_11659_tasiyanc_11659.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11659_tasiyanc_11659.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-وضعیت اینستاگرام :
-فقط برام جای سوال شد ، اون تتوی وسط می‌می دختره براتون آشنا نیست؟؟ قطعا تو فیلمای وطنی دیدیمش 😐
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11658
-
-<div align="center"><img src="files/post_11658_tasiyanc_11658.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 آزار جنسی کودکان در محیط خانواده را جدی بگیرید!
-
-به گفته یک پرستار، شب گذشته دختری که بر اثر تجاوز دایی خود باردار شده بود، تحت عمل جراحی قرار گرفته است؛ خبری تلخ و تکان‌دهنده که بار دیگر اهمیت مراقبت از کودکان را یادآوری می‌کند.
-متأسفانه گاهی خطر از سوی کسانی است که به‌دلیل نسبت فامیلی به آن‌ها اعتماد داریم.
-فرزندانتان را با هیچ‌کس، حتی نزدیک‌ترین اعضای فامیل، بدون نظارت تنها نگذارید. به کودکان خود درباره حریم خصوصی بدن آموزش دهید و به آن‌ها اطمینان بدهید که می‌توانند هر اتفاقی را بدون ترس و خجالت با شما در میان بگذارند.
-نسبت خانوادگی، تضمین‌کننده امنیت نیست؛ مراقبت از کودکان مسئولیت ماست.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11657
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🟡🚨  اینجا فوتبال از اون چیزی که فکر می‌کنی جذاب‌تره! 
-
-🚨✅سوژه‌های فوتبالی، حواشی داغ و محتواهایی که نمی‌ذارن از فوتبال عقب بمونی !!
-⚽️ اخبار دسته اول بقیه از این کانال بر میدارن.
-یه سر بزن، خودت می‌فهمی 🔽
-
-📣@SikimFootClub
-📣@SikimFootClub
-📣@SikimFootClub
-</div>
-
-## tasiyanc — post 11656
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G12🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/…
 </div>
 

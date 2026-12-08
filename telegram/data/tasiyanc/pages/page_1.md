@@ -1,8 +1,68 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/16 20:20
+📅 آخرین بروزرسانی: 1405/09/17 09:12
 
 ---
+
+## tasiyanc — post 11726
+
+<div align="center"><video src="files/post_11726_tasiyanc_11726.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11726_tasiyanc_11726.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+مردم شریف ایران این دو تا احمق بلاگر رو به Bmw رسوندن :)
+
+مجددا میگم دم مردم فهیم😂 ایران گرم که با بازدید بالای استوری ها به پولدار شدن این کودن ها کمک میکنن و خودشونم تو حسرت یه ۲۰۷ یا پرشیا هستن .
+
+ایران هیچوقت درست نمیشه
+﻿
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11725
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰16 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11724
+
+<div align="center"><img src="files/post_11724_tasiyanc_11724.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷
+
+🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
+5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰16
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11723
+
+<div align="center"><img src="files/post_11723_tasiyanc_11723.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+پشماتون بریزه / یه دختر چینی🇨🇳 با درد وحشتناک شکم به اورژانس مراجعه کرد و به دکترا گفت چند روزه نتونسته مدفوع کنه و احساس می‌کنه شکمش داره می‌ترکه!
+
+دکترا اول فکر کردن با یه یبوست شدید طرفن، اما وقتی ازش عکس رادیولوژی گرفتن، از چیزی که دیدن شاخ درآوردن ، دختره یه شیشه نوشابه کوکاکولا رو تو خودش فرو کرده بوده و تحت عمل جراحی قرار گرفت
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11721
+
+<div align="center"><video src="files/post_11721_tasiyanc_11721.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11721_tasiyanc_11721.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیو های عجیب نیلی افشار اکس پویان مختاری که جدیدا تو اون*لی فنز مشغول بکار جنـ*دگی شده
+
+مشاهده رسانه ها
+</div>
 
 ## tasiyanc — post 11720
 
@@ -104,8 +164,6 @@
 </div>
 
 ## tasiyanc — post 11714
-
-<div align="center"><a href="files/post_11714_derbybet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 derbybet.apk</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 📲 اپلیکشن رسمی سایت دربی بت
@@ -251,83 +309,5 @@ IRANOFF
 1️⃣کانال فارسی 1Xbet👇
 📱
 https://t.me/IRANOFF_1XBET
-</div>
-
-## tasiyanc — post 11705
-
-<div align="center"><img src="files/post_11705_tasiyanc_11705.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-1️⃣وقتشه سایت‌های متفرقه رو بذاری کنار و بیای سمت اصلِ جنس!1️⃣
-
-2️⃣1️⃣سایت 1XBET نیازی به تعریف نداره2️⃣1️⃣
-
-1️⃣2️⃣3️⃣4️⃣1️⃣2️⃣3️⃣4️⃣1️⃣2️⃣3️⃣4️⃣
-
-1️⃣ قدیمی‌ترین و معتبرترین سایت شرط‌بندی بین‌المللی، همون برندی که هر هفته تبلیغاتش رو دور زمین بزرگ‌ترین استادیوم‌ها و بازی‌های رسمی دنیا می‌بینی. 1️⃣
-اگه دنبال امنیت سرمایه، ضرایب واقعی و بازی تو یه پلتفرم تراز اول جهانی هستی، انتخابت فقط یکیه!
-😍 پکیج بونوس ویژه برای ۴ واریز اول😍
-🔔 واریز اول: ۱۰۰٪ بونوس هدیه (۲ برابر شارژ می‌شوید) 🎁
-🔔 واریز دوم: ۱۰۰٪ بونوس هدیه (۲ برابر شارژ می‌شوید) 🎁
-🔔 واریز سوم: ۷۵٪ بونوس هدیه 🎁
-🔔 واریز چهارم: ۵۰٪ بونوس هدیه 🎁
- کد هدیه ثبت‌نام (برای فعال‌سازی بونوس‌ها):
-1️⃣2️⃣1️⃣2️⃣
-IRANOFF
-1️⃣2️⃣1️⃣2️⃣
-📎 لینک مستقیم ثبت‌نام و ورود به سایت:
-📎
-Https://1XBET.COM
-(🟢 برای ورود از آیپی کشورهای آسیایی مثل ترکیه استفاده کنید)🅰g15
-✅ کانال رسمی و تاییدشده در تلگرام:
-👉 T.ME/IRANOFF_1XBET
-👉 T.ME/IRANOFF_1XBET
-</div>
-
-## tasiyanc — post 11704
-
-<div align="center"><video src="files/post_11704_tasiyanc_11704.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11704_tasiyanc_11704.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵سردار حسینی:
-
-از امروز ۱۵ اذر ماه همه بانوان کشور میتونند به صورت قانونی گواهینامه موتور سیکلت رو دریافت کنند.
-
-تبریک به دختران سرزمینم / مراقب باشین فقط ❤️
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11703
-
-<div align="center"><video src="files/post_11703_tasiyanc_11703.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11703_tasiyanc_11703.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-قبیله‌ای در گینه نو🇵🇬 که سر دشمنانش را به‌عنوان غنیمت جنگی نگه می‌دارد !
-
-در دل پاپوآ گینه نو، در حوالی رودخانه سپیک، قومی زندگی می‌کند که یتمول (Iatmul) نام دارد؛ قومی که به‌دلیل آیین‌های خاص و پیوند نمادینش با کروکودیل‌ها، به «مردان کروکودیل» معروف است!
-در سنت‌های جنگی این منطقه، جنگجویان به روستاهای قبایل رقیب حمله می‌کنند، دشمنان خود را می‌کشند و سر آن‌ها را به‌عنوان غنیمت به روستا می‌آورند. جمجمه‌ها نگهداری می‌شوند و گاهی با گل و رنگ، چهره‌ای شبیه فرد متوفی روی آن‌ها ساخته می‌شود تا در خانه‌های آیینی به نمایش درآیند.
-اما ماجرا به همین‌جا ختم نمی‌شود! گزارش‌های تاریخی از منطقه سپیک، به‌ویژه در اوایل قرن بیستم، از وجود آدم‌خواری در برخی جوامع این منطقه و خوردن گوشت دشمنان نیز حکایت دارند.
-یکی دیگر از آیین‌های شگفت‌انگیز قوم یتمول، مراسم بلوغ پسران است؛ مراسمی که طی آن با ایجاد برش‌ها و زخم‌های متعدد روی پوست بدن، نقش‌هایی شبیه پوست کروکودیل ایجاد می‌کنند.
-💋 @Tasiyanc | Tribal Culture ✍
-</div>
-
-## tasiyanc — post 11702
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️☑️ ✔️@Tipster_Mafiaa
-</div>
-
-## tasiyanc — post 11701
-
-<div align="center"><img src="files/post_11701_tasiyanc_11701.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️☑️
-✔️@Tipster_Mafiaa
 </div>
 
