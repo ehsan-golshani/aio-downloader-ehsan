@@ -1,8 +1,131 @@
 # آرشیو کانال tasiyanc - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/09/18 06:38
+📅 آخرین بروزرسانی: 1405/09/18 19:17
 
 ---
+
+## tasiyanc — post 11640
+
+<div align="center"><img src="files/post_11640_tasiyanc_11640.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵این بستنی می‌تونه آخرین چیزی باشه که می‌خوری !
+
+اسمش «نفس شیطان» (Devil’s Breath)ـه؛ یکی از تندترین بستنی‌های دنیاست که در اسکاتلند ساخته شده!
+این بستنی اون‌قدر تنده که حتی موقع سرو کردنش باید دستکش مخصوص بپوشن! جالب‌تر اینکه برای خوردنش باید یک برگه رضایت‌نامه امضا کنی و مسئولیت عواقبش رو بپذیری!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11639
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ لیورپول - ساندرلند 🌎 ساعت ۲۳:۰۰ ⚽️ برنتفورد - آرسنال 🌎 ساعت ۲۳:۴۵ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
+</div>
+
+## tasiyanc — post 11638
+
+<div align="center"><img src="files/post_11638_tasiyanc_11638.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet
+
+🔥 مسابقات امروز 👍
+⚽️ لیورپول - ساندرلند
+🌎 ساعت ۲۳:۰۰
+⚽️ برنتفورد - آرسنال
+🌎 ساعت ۲۳:۴۵
+💸 ضرایب ویژه و رقابتی
+⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
+
+🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
+
+✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
+🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
+
+کانال سایت:
+✅ https://t.me/BerryBetOfficial
+آدرس سایت:🅰r11
+🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
+</div>
+
+## tasiyanc — post 11636
+
+<div align="center"><video src="files/post_11636_tasiyanc_11636.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11636_tasiyanc_11636.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تصاویر شگفت انگیز از آسمان شب در سیاره مریخ 🪐
+
+«ناسا»
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11635
+
+<div align="center"><img src="files/post_11635_tasiyanc_11635.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵رنگ سال 2027 توسط کمپانی پنتون اعلام شد
+
+آبی فیروزه‌ای 💎
+
+
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11634
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂 📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن! 🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد…
+</div>
+
+## tasiyanc — post 11633
+
+<div align="center"><img src="files/post_11633_tasiyanc_11633.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂
+
+📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن!
+
+🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد تومانی در سطح ۲۵!
+
+☀️ ۸ سطح اصلی، ۲۵ زیرسطح و کلی جایزه برای بازیکنان وفادار!
+
+⚒️💡 امتیاز جمع کن، ارتقا بگیر و به قله گنجینه بری بت برس!
+
+✅ گنجینه بری بت؛ وفاداری تو، پاداش‌های بزرگ‌تر!
+📈 بالاترین حد مبلغ شرط📈
+
+📱 ورود به سایت 👇
+🆗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+
+🌐 کانال رسمی ما در تلگرام 👇🅰10
+🆗 https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11632
+
+<div align="center"><img src="files/post_11632_tasiyanc_11632.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵پشماتون بریزه / ماجرای مهریه خانم کرمانی یک میلیون شاخه گل رز !
+
+خرداد ماه سال 99، مهریه یه خانم کرمانی یک میلیون شاخه گل رز بود که پس از طلاق به این شکل در قالب 8 تا کامیون به کرمان فرستاده شد. اول ماجرا دادگاه و وکلای این خانوم تلاش کردن پول گل هارو که معادل 4 میلیارد بود رو به شکل ریالی (هرشاخه 4 هزار تومان) از این مرد بگیرن.
+اما قبول نکرد و گفت هر شاخه گل رز 500 تومان بیشتر نیست و قرار هم نیست پولی بده و همون گل هارو تهیه میکنه. آخرشم کل ایران رو گشت تا ارزان ترین گل رز بازار رو با قیمت هر شاخه 500 تومان پیدا کنه و نهایتا با 500 میلیون تومان پرونده طلاقش رو ببنده. آخرشم چقدر گل زیبا خراب شد!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11631
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G10🅰 🛒 ورود به سایت 👇 ✅ https://hkowkdix.shop/fa/affiliates/?bt…
+</div>
 
 ## tasiyanc — post 11630
 
@@ -176,132 +299,6 @@ G10🅰
 🔴 امروز ۹ آذر ماه
 
 روز خـدای روی زمین، یعنی مـادره.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11619
-
-<div align="center"><video src="files/post_11619_tasiyanc_11619.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11619_tasiyanc_11619.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🟠امروز ۹ آذر؛ سالروز بازگشت جزایر سه‌گانه به حاکمیت ایران در دوران محمدرضا شاه پهلوی
-
-در ۹ آذر ۱۳۵۰، پس از حدود ۷۰ سال حضور و کنترل بریتانیا، نیروهای ارتش شاهنشاهی ایران وارد جزایر تنب بزرگ و تنب کوچک شدند و حاکمیت ایران بر آن‌ها اعمال شد. هم‌زمان، در جزیره ابوموسی نیز توافق ایران و شارجه به اجرا درآمد.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11618
-
-<div align="center"><video src="files/post_11618_tasiyanc_11618.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11618_tasiyanc_11618.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 سرقت هالیوودی دستگاه خودپرداز در شیکاگو!
-
-سارقان با یک خودروی شاسی‌بلند به داخل یک دکه خیابانی کوبیدند، پس از تخریب کامل محل، دستگاه خودپرداز را بیرون کشیده و به سرقت بردند!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11617
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ لچه - اتالانتا 🌎 ساعت ۲۱:۰۰ ⚽️ کالیاری - آث میلان 🌎 ساعت ۲۳:۱۵ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ بیشتر…
-</div>
-
-## tasiyanc — post 11616
-
-<div align="center"><img src="files/post_11616_tasiyanc_11616.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-⚽️ لچه - اتالانتا
-🌎 ساعت ۲۱:۰۰
-⚽️ کالیاری - آث میلان
-🌎 ساعت ۲۳:۱۵
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰g9
-🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-</div>
-
-## tasiyanc — post 11615
-
-<div align="center"><img src="files/post_11615_tasiyanc_11615.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-امروز ۹ آذرماه، روز جشن آذرگان روشنایی و گرمای زندگی 👑 هست
-یادآور یکی از آیین‌های کهن سرزمین ایران؛ جشنی به نام آذرگان، به پاسداشت آتش، نماد روشنایی، پاکی، گرما و زندگی.
-از روزگاران دور، نیاکان ما با افروختن آتش و گردهم‌آمدن در کنار آن، روشنایی را گرامی می‌داشتند و به استقبال روزهای سرد زمستان می‌رفتند.
-آیین‌هایی که شاید قرن‌ها از برگزاری‌شان گذشته باشد، اما هنوز شعله یادشان در حافظه تاریخی و فرهنگی ایران روشن است.
- آذرگان، جشن پاسداشت روشنایی و ریشه‌های کهن ایران، خجسته باد ❤️
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11614
-
-<div align="center"><video src="files/post_11614_tasiyanc_11614.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11614_tasiyanc_11614.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-جدیدا نسـخه پرمیـوم باشگاه‌ها آنلاک شده و رسما داره مختلط میشه
-فیلم وایرال شده یکی از باشگاه‌های اصفهان
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11613
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن R9🅰 🛒 ورود به سایت 👇 ✅ https://hkowkdix.shop/fa/affiliates/?bta…
-</div>
-
-## tasiyanc — post 11612
-
-<div align="center"><img src="files/post_11612_tasiyanc_11612.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-R9🅰
-🛒 ورود به سایت 👇
-✅ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11611
-
-<div align="center"><img src="files/post_11611_tasiyanc_11611.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵شات های جدید بانو دوالیپا بعد اینکه تصمیم گرفته اسکینی نباشه 🤌🏻
-
 
 💋 @Tasiyanc
 </div>

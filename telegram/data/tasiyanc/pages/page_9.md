@@ -1,8 +1,129 @@
 # آرشیو کانال tasiyanc - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/09/18 06:38
+📅 آخرین بروزرسانی: 1405/09/18 19:17
 
 ---
+
+## tasiyanc — post 11578
+
+<div align="center"><img src="files/post_11578_tasiyanc_11578.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵هشدار پاول دورف به دارندگان آیفون؛ هرچه زودتر iOS رو به‌روز کنید!
+
+🔺پاول دورف، مدیرعامل تلگرام، هشدار داده کاربران آیفون با نسخه های قدیمی iOS در معرض حملات سایبری گسترده قرار دارن. به گفته دورف، حتی باز کردن یک وب سایت مخرب هم ممکنه برای نفوذ به گوشی و دسترسی به اطلاعاتش کافی باشه.
+
+🔺تلگرام هم اعلام کرده برای کاربران دارای نسخه های قدیمی iOS پیام هشدار ارسال میکنه و ازشون میخواد هرچه زودتر سیستم عامل گوشی رو به آخرین نسخه موجود به روزرسانی کنن.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11576
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏴󠁧󠁢󠁥󠁮󠁧󠁿برد شوت های چلسی🔄 🔝 ضریب:3.20 👀‼️سایت های شرط بندی به دنبال صاحب کانال ARON_TIP میگردن https://t.me/+6L9plEThEMk5YTJk آمار روزانه 90 درصد برد🔥✅ با آنالیز حرفه‌ای و تخصصی که روی ، فرم ها انجام میدیم میتونید به سود مد نظرتون برسید🅰6 🆔 @ARON_TIP      …
+</div>
+
+## tasiyanc — post 11575
+
+<div align="center"><img src="files/post_11575_tasiyanc_11575.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏴󠁧󠁢󠁥󠁮󠁧󠁿برد شوت های چلسی🔄
+
+🔝 ضریب:3.20
+
+👀‼️سایت های شرط بندی به دنبال صاحب کانال ARON_TIP میگردن
+
+
+https://t.me/+6L9plEThEMk5YTJk
+آمار روزانه 90 درصد برد🔥✅
+با آنالیز حرفه‌ای و تخصصی که روی ، فرم ها انجام میدیم میتونید به سود مد نظرتون برسید🅰6
+🆔 @ARON_TIP       @ARON_TIP
+🆔 @ARON_TIP       @ARON_TIP
+</div>
+
+## tasiyanc — post 11572
+
+<div align="center"><video src="files/post_11572_tasiyanc_11572.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11572_tasiyanc_11572.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵اسم این پروژه عادی سازی نیست شهر بشدت طبقاتی شده !!
++ «ویدیو های وایرال شده از تهران»
+
+فقط کافیه به همین مناطق سر بزنید تا متوجه بشید یک ایران دیگه ای هم در کاره
+از همت به بالا تهران یه شهر دیگه است، حتی یه کشور دیگه است
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11571
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵اگر روزی خواستید موفق بشید از این ٣ نفر الگو بگیرید.
+یکی کنار گوششون مُرد تخمشون نیست در حال چیدن پلن تریسام هستن :
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11570
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇g6🅰 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11569
+
+<div align="center"><img src="files/post_11569_tasiyanc_11569.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷
+
+🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
+5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇g6🅰
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11568
+
+<div align="center"><video src="files/post_11568_tasiyanc_11568.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11568_tasiyanc_11568.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵امکانات و خدمات عجیب یه اسنپ برای مسافراش ، که شبیه هتل سیار شده ، شرط می‌بندم پسر جماعت به همین اسنپ سلام کنه جوابشو نمی‌ده و مخصوص دختراس .
++ ک*صکش هول راس میگی پسر سوار کن
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11567
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵مجموعه 15 کانفیگ وایرگارد «مخصوص گیم و دانلود » اختصاصی پرسرعت برای اندروید و آیفون برنامه WG TUNNEL & Windscribe
+
+تست شده با تمام اپراتورها و وای‌فای 🛜🛜🛜🛜
+با وارد کردن فایل zip داخل برنامه 15 کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید .
+حجم و کاربر نامحدود 🟢
+
+تست شده با تمام اپراتورها
+
+دانلود 🍏 Android 🏳️ iOS
+
+آموزش اتصال با WgTunnel
+
+آموزش اتصال با فیلترشکن Windscribe
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11566
 
@@ -132,140 +253,5 @@ https://t.me/+vzPDG_6Rg9E5YmNk
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
-</div>
-
-## tasiyanc — post 11555
-
-<div align="center"><img src="files/post_11555_tasiyanc_11555.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💎سایت بین المللی ژتون بت💎
-
-🆗معتبرترین سایت روسی فعال در ایران🆗
-
-⭐️شارژ از طریق کارت بانکی،ارز،ووچر
-⭐️تسویه حساب سریع و امن بدون احرازهویت
-
-➡️هدایا سایت جهانی ژتون بت:
-واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍
-5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی
-5️⃣1️⃣🔣  شارژ اضافی برای شارژ ارزی
-0️⃣0️⃣1️⃣ اسپین رایگان هفتگی
-0️⃣2️⃣🔣 برگشت باخت روزانه برای بازی های کازینویی
-0️⃣2️⃣🔣برگشت باخت هفتگی برای شرط بندی ورزشی
-
-🤩دنیای هدایا بینظیر در ژتون بت🙂
-
-🖥️ادرس ورود به سایت:
-https://jhet0n.online/fa/?btag=2786270
-🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
-💖کانال اطلاع رسانی:👇🅰g5
-🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 11554
-
-<div align="center"><video src="files/post_11554_tasiyanc_11554.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11554_tasiyanc_11554.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵«ویدیو وایرال شده» از بدل نتانیاهو آقای « علیاهو» که رفته مراسم تشییع زنده‌یاد نیکخواه ، مردم بازیگرا و ... ول کردن ریختن سرش باهاش عکس میگیرن :
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11553
-
-<div align="center"><video src="files/post_11553_tasiyanc_11553.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11553_tasiyanc_11553.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵پشـماتون بـریزه ، یه نـفر از خـانواده این دخـترخانم کلاهـبرداری میکنه، اینا بعد چند سال رفتن تو دادگـاه، بالاخره حکم جـلبش رو میگیرن و با پـلیس میرن سراغ کلاهبرداره که بگیرنش؛
-پلـیس از این دخترخانـم خوشش میاد و همون‌جا ازش خواستگاری می‌کنه که بابای دختره جواب منفی میده، پلیسه هم متهمو ول‌میکنه فرار کنه
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11552
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅میکس VIP امشب به صورت رایگان‼️                باضریب⬅️1.98📊 گذاشتماینجا حتما استفاده کنید💎 💵خودم 500دلار زدم که میشه 990دلار🔥                                  ⬇️👇⬇️             🚫فرم VIP رایگان شرطبندی↙️ ◀️رفقا اینجا(آرون تیپ) عضو گیری محدوده 👇🅰r5 @ARON_TIP…
-</div>
-
-## tasiyanc — post 11551
-
-<div align="center"><img src="files/post_11551_tasiyanc_11551.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅میکس VIP امشب به صورت رایگان‼️
-        
-     
-باضریب⬅️1.98📊 گذاشتماینجا حتما استفاده کنید💎
-
-💵خودم 500دلار زدم که میشه 990دلار🔥
-                                 ⬇️👇⬇️
-            🚫فرم VIP رایگان شرطبندی↙️
-
-◀️رفقا اینجا(آرون تیپ) عضو گیری محدوده 👇🅰r5
-
-@ARON_TIP @ARON_TIP  @ARON_TIP
-            💎💯   100درصد وینه💯💎
-</div>
-
-## tasiyanc — post 11550
-
-<div align="center"><video src="files/post_11550_tasiyanc_11550.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11550_tasiyanc_11550.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵زن جـوان که هـوس خـیانـت زده به سرش، برای اولین بار با دوست‌پسرش توی یه خونه قرار گذاشته بود، به محض ورود با شـوهر خودش روبه‌رو میشه
-
-اما چیزی که خیلی آزارم داد، واکنش این جیندا خانم بود؛ به‌جای اینکه بابت خیانت و پنهان‌کاری خودش توضیح بده، طلبکارانه به مرد اعتراض میکنه که چرا با جعل هویت فریبش داده!
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11549
-
-<div align="center"><video src="files/post_11549_tasiyanc_11549.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11549_tasiyanc_11549.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵پشـم‌ریزون‌ترین اتفاق تاریخ ف‍ـوتبال؛ داور سوری✌️ بازی مست کرده بود! 😂
-
-داور دیدار گل‌گهر و الجزیره، بین دو نیمه تعویض شد و داور چهارم جاش رو گرفت!
-گفته می‌شه ناظر بازی بین دو نیمه متوجه وضعیت غیرعادی داور شده؛ جالب‌تر اینکه مهدی رحمتی، سرمربی گل‌گهر هم اواخر نیمه اول رو به نیمکت تیمش گفته بود: «داور مسته!»
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11548
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-. ⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐 اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦 📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇 https://t.me/+Qej4hrwIZsU0NmQ0 https://t.me/+Qej4hrwIZsU0NmQ0 🎯نمونه سود…
-</div>
-
-## tasiyanc — post 11547
-
-<div align="center"><img src="files/post_11547_tasiyanc_11547.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-.
-⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐
-
-اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦
-
-📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇
-
-https://t.me/+Qej4hrwIZsU0NmQ0
-https://t.me/+Qej4hrwIZsU0NmQ0
-
-🎯نمونه سود 5 ملیونی ما از میکس فوتبال اروپا💵🅰4
 </div>
 
