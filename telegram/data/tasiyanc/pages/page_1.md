@@ -1,8 +1,51 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/17 21:07
+📅 آخرین بروزرسانی: 1405/09/18 06:38
 
 ---
+
+## tasiyanc — post 11741
+
+<div align="center"><img src="files/post_11741_tasiyanc_11741.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔥 می‌دونستید تیپیسترهای برتر تیپ رادار در هفته گذشته چند فرم وین ثبت کردند؟
+
+🥇 Rezake
+📝 تعداد فرم‌های ثبت‌شده: ۱۰
+☑️ تعداد فرم‌های وین: ۸
+📊 درصد موفقیت: ۸۰٪
+
+🥈 Alitipster
+📝 تعداد فرم‌های ثبت‌شده: ۱۵
+☑️ تعداد فرم‌های وین: ۱۲
+📊 درصد موفقیت: ۸۰٪
+
+🥉 Tipster1one
+📝 تعداد فرم‌های ثبت‌شده: ۲۹
+☑️ تعداد فرم‌های وین: ۲۰
+📊 درصد موفقیت: ۶۹٪
+
+🚀 مجموعاً ۴۰ فرم وین از ۵۴ فرم ثبت‌شده توسط سه تیپیستر برتر هفته!
+🆔 @TipradarAi
+
+🎯 همین حالا وارد تیپ رادار شوید، و آخرین تیپ های امروز رو ببینید 👇
+
+😀 https://tipradar.ai/fa/football/tips
+</div>
+
+## tasiyanc — post 11740
+
+<div align="center"><img src="files/post_11740_tasiyanc_11740.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 رادان؛ فرمانده نیروی انتظامی:
+
+برخورد با بدحجابی و کافه ها و رستوران هایی که هنجارشکنی میکنن رو شروع کردیم. البته فعلا اول راهیم و به زودی برخوردها شدید میشه.
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11738
 
@@ -34,8 +77,6 @@
 </div>
 
 ## tasiyanc — post 11736
-
-<div align="center"><a href="files/post_11736_ritzobet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 ritzobet.apk</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
@@ -135,8 +176,6 @@
 </div>
 
 ## tasiyanc — post 11729
-
-<div align="center"><a href="files/post_11729_ritzobet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 ritzobet.apk</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
@@ -287,32 +326,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 📹 دانلود مستقیم اپلیکیشن بت‌فوروارد
 🅰g16
 💻 @BetForward
-</div>
-
-## tasiyanc — post 11718
-
-<div align="center"><img src="files/post_11718_tasiyanc_11718.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 آقامیری رئیس مرکز ملی فضای مجازی:
-
-قراره بزودی «اینترنت اسلامی» راه اندازی کنیم، طوری که فضای مجازی رنگ و بوی اسلام بگیره!
-مثلا تصویر حاج قاسم توی خیلی از پلتفرمای خارجی سانسور میشه که اصلا درست نیست.
-یا جوونا روزانه بین ۵-۸ ساعت توی فضای مجازی میچرخن که غیر قابل قبوله. بزودی با طرح «اینترنت اسلامی» ، یه سری محدودیت اعمال میکنیم!
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 11717
-
-<div align="center"><video src="files/post_11717_tasiyanc_11717.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11717_tasiyanc_11717.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-یه دختر توی قزاقستان🇰🇿 داشت توی خیابون راه می‌رفت که اتفاقی به یه پسر برخورد کرد و همین برخورد ساده تبدیل به دعوا شد! اما چیزی که ماجرا رو جالب‌تر کرد، واکنش رفیق بدلکارش بود که این شاهکار رو خلق کرد :
-
-
-
-💋 @Tasiyanc
 </div>
 

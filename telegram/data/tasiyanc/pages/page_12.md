@@ -1,8 +1,30 @@
 # آرشیو کانال tasiyanc - صفحه 12
 
-📅 آخرین بروزرسانی: 1405/09/17 21:07
+📅 آخرین بروزرسانی: 1405/09/18 06:38
 
 ---
+
+## tasiyanc — post 11505
+
+<div align="center"><video src="files/post_11505_tasiyanc_11505.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11505_tasiyanc_11505.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵وقتی واقعیت، از هر فیلمنامه‌ای اشک‌آورتر می‌شود…
+
+در جریان جنگ کره، سربازِ ترک 🇹🇷 به نام سلیمان دیلبیرلیگی دختربچه ۵ ساله‌ای را پیدا می‌کند که همه‌چیزش را از دست داده است. او نام دختر را «آیلا» می‌گذارد و ۱۵ ماه از او مثل فرزند خودش مراقبت می‌کند
+اما بازگشت به ترکیه و سپردن آیلا به پرورشگاه، جدایی ۶۰ ساله‌ای را رقم می‌زند؛
+در نهایت آیلا و سلیمان در سال ۲۰۱۰ پس از ۶۰ سال با کمک خبرنگار های حرفه ای به همدیگه رسیدند و « آیلا » تا لحظه مرگ سلیمان پیشش موند
+این اتفاق واقعی، الهام‌بخش فیلم سینمایی «آیلا: دختر جنگ» شد؛ فیلمی درباره عشق، فقدان و خانواده‌ای که با مهربانی شکل می‌گیرد.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11504
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+. ⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐 اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦 📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇 🅰1 https://t.me/+gagcxCKK4QQzNGI8 https://t.me/+gagcxCKK4QQzNGI8 🎯نمونه سود…
+</div>
 
 ## tasiyanc — post 11503
 
@@ -240,32 +262,6 @@ https://t.me/+4iOoNe8EvMNkY2Vk
 
 اگه از امشب تا ۷ روز آینده برای بچه‌دار شدن اقدام کنید، احتمالاً بچه‌تون سال آینده دقیقاً ۰۶/۰۶/۰۶ به دنیا میاد!
 
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11484
-
-<div align="center"><video src="files/post_11484_tasiyanc_11484.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11484_tasiyanc_11484.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵شادی خیری، دانشجوی کارشناسی ترم آخر مهندسی شیمی دانشگاه شریف، با سقوط از طبقه دوم خوابگاه دانشگاه به زندگی خود پایان داد
-
-طبق روایت‌های منتشرشده، این دانشجو با فشارهای روحی و روانی شدیدی مواجه بوده و به همین دلیل خودکشی کرده
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11483
-
-<div align="center"><video src="files/post_11483_tasiyanc_11483.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11483_tasiyanc_11483.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 مدیرعامل دیوار: بابت انتشار آگهی‌های کفش و ماساژ به یک سال حبس محکوم شدم!
-
-آرمندهی می‌گوید بسیاری از این آگهی‌ها مربوط به خدمات جنسی بوده، اما امکان تشخیص نیت واقعی آگهی‌دهندگان را نداشته و با این حال، به اتهام فراهم‌کردن مکان فساد به یک سال حبس محکوم شده است.
 💋 @Tasiyanc
 </div>
 

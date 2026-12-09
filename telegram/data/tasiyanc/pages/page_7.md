@@ -1,8 +1,28 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/09/17 21:07
+📅 آخرین بروزرسانی: 1405/09/18 06:38
 
 ---
+
+## tasiyanc — post 11610
+
+<div align="center"><video src="files/post_11610_tasiyanc_11610.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11610_tasiyanc_11610.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵خلوت مادر و پسری و یک چرت بعد از شکار لذیذ « نــور » ماده پـلنـگ ایرانی و توله اش در یک روز آفتابی
+جنگلهای هیرکانی مازندران
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11608
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂 📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن! 🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد…
+</div>
 
 ## tasiyanc — post 11607
 
@@ -266,33 +286,6 @@ G8🅰
 قیمت هر دلار 🇺🇸 302000 تومان
 
 
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11589
-
-<div align="center"><video src="files/post_11589_tasiyanc_11589.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11589_tasiyanc_11589.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵اینجا زندانِ جزیره «فوکوک» در ویتنامه؛ جایی که اسرای جنگی فقط با یه قاشق و قوطی حلبی تونستن زیرِ زمین تونل بزنن و از این جهنم فرار کنن.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11588
-
-<div align="center"><video src="files/post_11588_tasiyanc_11588.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11588_tasiyanc_11588.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵یکی از عجیب‌ترین و ترسناکترین چیزی که انسان جدیدا ساخته این دستگاهه به راحتی فلز ، آلومینیوم رو ذوب می‌کنه فک کن چه بلایی سر گوشت انسان میاره!!
-
-عجیب‌تر اینجاست که خیل راحت توی مارکتی مثل علی‌بابا هم فروخته می‌شه ...
 
 💋 @Tasiyanc
 </div>

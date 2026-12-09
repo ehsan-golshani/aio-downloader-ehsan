@@ -1,8 +1,26 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/09/17 21:07
+📅 آخرین بروزرسانی: 1405/09/18 06:38
 
 ---
+
+## tasiyanc — post 11675
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨هم اکنون اختلال جهانی در سرورهای تلگرام
+
+اگه مشکل Updating دارید صبر کنید درست میشه .
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11674
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 فعالیت آموزشی تمامی مدارس دوره ابتدایی استان تهران در روزهای شنبه و یکشنبه، ۱۴ و ۱۵ آذرماه، به‌صورت غیرحضوری میباشد
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11673
 
@@ -269,36 +287,6 @@ G12🅰
 از دیدگاه من حمایت مهم 58000 هزار دلار رو از دست داده و می‌تونه الان تا 49000 دلار بیاد پایین
 
 قیمت هر اتریوم🤑 هم 1500 دلار رسیده
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11653
-
-<div align="center"><img src="files/post_11653_tasiyanc_11653.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵پشماتون بریزه قتل هولناک هتل‌دار معروف تهران به دست همسر و دوس‌پسر همسرش!!!
-
-طبق اعلام پلیس، این زن و دوست‌پسرش برای تصاحب اموال، دو مرد قاتل افغان رو اجیر کردن.
-زن با ریختن داروی خواب‌آور داخل غذای شوهرش، زمینه قتل رو فراهم کرد.
-بعد از بیهوش شدن همسرش اورا خفه کردند و کشتند
-+جسد رو به ویلایی در شمال بردن و داخل بشکه اسید قرار دادن تا آثار قتل رو از بین ببرن! و جسد مرد کاملا از بین رفت !
-اما نقشه‌شون لو رفت و چهار متهم بازداشت شدن!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11652
-
-<div align="center"><video src="files/post_11652_tasiyanc_11652.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11652_tasiyanc_11652.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵محتوای پیج کلینیک‌های زیبایی روز به روز داره جالب‌تر و عجیب‌تر میشه کم مونده طرف کامل لخت شه فیلمشو آپلود کنن !
-
-+بیشتر دنبال کننده های این پیج‌ها پسر ها هستن 😂
 
 💋 @Tasiyanc
 </div>

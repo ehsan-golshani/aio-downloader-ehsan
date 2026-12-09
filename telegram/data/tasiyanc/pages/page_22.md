@@ -1,8 +1,36 @@
 # آرشیو کانال tasiyanc - صفحه 22
 
-📅 آخرین بروزرسانی: 1405/09/17 21:07
+📅 آخرین بروزرسانی: 1405/09/18 06:38
 
 ---
+
+## tasiyanc — post 11289
+
+<div align="center"><video src="files/post_11289_tasiyanc_11289.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11289_tasiyanc_11289.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 ویدیویی وایرال شده؛ کاسبی امروز یه مرد ضایعاتی با جمع‌آوری کارتن، قوطی نوشابه و زباله‌های قابل بازیافت!
+
+++ نکته تلخ ماجرا اینجاست که به‌جای کارتن، انگار کلی پول مملکت رو انداختن توی سطل زباله!
+
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11288
+
+<div align="center"><video src="files/post_11288_tasiyanc_11288.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11288_tasiyanc_11288.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵یکی به ما بگه چخبره تو این مملکت هر کسشری داره عادی سازی میشه!! از رابطه‌های بی‌قیدوشرط تا بارداری‌های عمدی؛ پدیده مادران مجرد!
+
+دکتر امیری می‌گه تعداد زنانی که با دوست‌پسرشون وارد رابطه می‌شن، به‌صورت خودخواسته باردار می‌شن و تصمیم می‌گیرن بچه رو بدون ازدواج و حضور پدر بزرگ کنن، به‌شدت افزایش پیدا کرده.
+یعنی بچه از همون اول قراره بدون پدر بزرگ بشه! موضوعی که بحث‌های زیادی درباره روابط، مسئولیت‌پذیری و آینده فرزندان به راه انداخته.
+💋@Tasiyanc
+</div>
 
 ## tasiyanc — post 11287
 
@@ -277,33 +305,6 @@
 + فیلم با چند کیفیت مختلف در ربات قرار گرفت؛ کیفیت دلخواهتون رو انتخاب کنید و لذت ببرید.
 
 [ دانلود فیلم بدون سانسور با دوبله ]
-
-
-💋@Tasiyanc
-</div>
-
-## tasiyanc — post 11217
-
-<div align="center"><img src="files/post_11217_tasiyanc_11217.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵عادی‌ترین توییت ترامپ؛ ظاهراً می‌خواد کاخ سفید رو هم تبدیل به رینگ UFC کنه!
-
-به دانا وایت، رئیس UFC، پیشنهاد داده سخنگوی کاخ سفید بشه و گفته می‌خواد چهره‌هایی مثل حبیب نورماگمدوف، اسلام ماخاچف، آماندا نونس و کایلا هریسون رو هم دور خودش جمع کنه!
-جالب‌تر اینکه گفته وظیفه این تیم، دفاع از آمریکا در برابر «دیوانه‌های چپ» خواهد بود! 😐
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11216
-
-<div align="center"><img src="files/post_11216_tasiyanc_11216.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 سال ۱۹۹۱، دکتر «فرناندو آیوتی»، پزشک ایتالیایی، برای اثبات اینکه ویروس HIV از طریق بوسیدن منتقل نمی‌شه، جلوی دوربین خبرنگاران زنی مبتلا به HIV رو بوسید؛ تصویری که بعدها در سراسر جهان مشهور شد.
-
-این پزشک در سال ۲۰۱۹ و در ۸۳ سالگی درگذشت؛ البته برخلاف ادعاهای منتشرشده، مرگش ارتباطی با بیماری ایدز نداشت.
 
 
 💋@Tasiyanc

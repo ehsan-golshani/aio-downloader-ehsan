@@ -1,8 +1,35 @@
 # آرشیو کانال tasiyanc - صفحه 8
 
-📅 آخرین بروزرسانی: 1405/09/17 21:07
+📅 آخرین بروزرسانی: 1405/09/18 06:38
 
 ---
+
+## tasiyanc — post 11589
+
+<div align="center"><video src="files/post_11589_tasiyanc_11589.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11589_tasiyanc_11589.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵اینجا زندانِ جزیره «فوکوک» در ویتنامه؛ جایی که اسرای جنگی فقط با یه قاشق و قوطی حلبی تونستن زیرِ زمین تونل بزنن و از این جهنم فرار کنن.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11588
+
+<div align="center"><video src="files/post_11588_tasiyanc_11588.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11588_tasiyanc_11588.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵یکی از عجیب‌ترین و ترسناکترین چیزی که انسان جدیدا ساخته این دستگاهه به راحتی فلز ، آلومینیوم رو ذوب می‌کنه فک کن چه بلایی سر گوشت انسان میاره!!
+
+عجیب‌تر اینجاست که خیل راحت توی مارکتی مثل علی‌بابا هم فروخته می‌شه ...
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11587
 
@@ -257,26 +284,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11566
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨با دو میلیون تومن 84 میلیون بردم 🚨 ⭐فقط رو فرمایی که می‌ذاره بکار صدرصد میگیره همه ی بازیاش لامصب ✔️💲 بیا تو قاب جا نمونی 📱🙂🅰r6 https://t.me/+RrGdOLHKcxVhNWM0
-</div>
-
-## tasiyanc — post 11565
-
-<div align="center"><img src="files/post_11565_tasiyanc_11565.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨با دو میلیون تومن 84 میلیون بردم 🚨
-
-⭐فقط رو فرمایی که می‌ذاره بکار صدرصد
-
-میگیره همه ی بازیاش لامصب ✔️💲
-
-بیا تو قاب جا نمونی 📱🙂🅰r6
-https://t.me/+RrGdOLHKcxVhNWM0
 </div>
 
