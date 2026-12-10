@@ -1,8 +1,202 @@
 # آرشیو کانال tasiyanc - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/09/19 09:40
+📅 آخرین بروزرسانی: 1405/09/20 02:08
 
 ---
+
+## tasiyanc — post 11660
+
+<div align="center"><video src="files/post_11660_tasiyanc_11660.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11660_tasiyanc_11660.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+این دختر چند وقت پیش مادرش رو از دست داده... اما یه اتفاق احساسی براش میوفته؛ یه پروانه🦋 میاد پیشش و لحظه‌ای خاص رو رقم می‌زنه...
+
+ادامه‌ش رو خودتون ببینید...
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11659
+
+<div align="center"><video src="files/post_11659_tasiyanc_11659.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11659_tasiyanc_11659.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+وضعیت اینستاگرام :
+فقط برام جای سوال شد ، اون تتوی وسط می‌می دختره براتون آشنا نیست؟؟ قطعا تو فیلمای وطنی دیدیمش 😐
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11658
+
+<div align="center"><img src="files/post_11658_tasiyanc_11658.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 آزار جنسی کودکان در محیط خانواده را جدی بگیرید!
+
+به گفته یک پرستار، شب گذشته دختری که بر اثر تجاوز دایی خود باردار شده بود، تحت عمل جراحی قرار گرفته است؛ خبری تلخ و تکان‌دهنده که بار دیگر اهمیت مراقبت از کودکان را یادآوری می‌کند.
+متأسفانه گاهی خطر از سوی کسانی است که به‌دلیل نسبت فامیلی به آن‌ها اعتماد داریم.
+فرزندانتان را با هیچ‌کس، حتی نزدیک‌ترین اعضای فامیل، بدون نظارت تنها نگذارید. به کودکان خود درباره حریم خصوصی بدن آموزش دهید و به آن‌ها اطمینان بدهید که می‌توانند هر اتفاقی را بدون ترس و خجالت با شما در میان بگذارند.
+نسبت خانوادگی، تضمین‌کننده امنیت نیست؛ مراقبت از کودکان مسئولیت ماست.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11657
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🟡🚨  اینجا فوتبال از اون چیزی که فکر می‌کنی جذاب‌تره! 
+
+🚨✅سوژه‌های فوتبالی، حواشی داغ و محتواهایی که نمی‌ذارن از فوتبال عقب بمونی !!
+⚽️ اخبار دسته اول بقیه از این کانال بر میدارن.
+یه سر بزن، خودت می‌فهمی 🔽
+
+📣@SikimFootClub
+📣@SikimFootClub
+📣@SikimFootClub
+</div>
+
+## tasiyanc — post 11656
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G12🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/…
+</div>
+
+## tasiyanc — post 11655
+
+<div align="center"><img src="files/post_11655_tasiyanc_11655.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
+
+💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
+
+✅ شرط رایگان دریافت کن
+
+💯 کد طرح تشویقی: 888
+
+💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
+
+🕔 همین حالا ثبت‌نام کن
+G12🅰
+🛒 ورود به سایت 👇
+✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
+
+⚡️ کانال رسمی ما در تلگرام 👇
+✅ https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11654
+
+<div align="center"><img src="files/post_11654_tasiyanc_11654.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵اوه اوه ، ریزش شدید بازار ارز های دیجیتال
+
+قیمت هر بیت کوین🤑 به 52000 هزار دلار رسیده
+از دیدگاه من حمایت مهم 58000 هزار دلار رو از دست داده و می‌تونه الان تا 49000 دلار بیاد پایین
+
+قیمت هر اتریوم🤑 هم 1500 دلار رسیده
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11653
+
+<div align="center"><img src="files/post_11653_tasiyanc_11653.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵پشماتون بریزه قتل هولناک هتل‌دار معروف تهران به دست همسر و دوس‌پسر همسرش!!!
+
+طبق اعلام پلیس، این زن و دوست‌پسرش برای تصاحب اموال، دو مرد قاتل افغان رو اجیر کردن.
+زن با ریختن داروی خواب‌آور داخل غذای شوهرش، زمینه قتل رو فراهم کرد.
+بعد از بیهوش شدن همسرش اورا خفه کردند و کشتند
++جسد رو به ویلایی در شمال بردن و داخل بشکه اسید قرار دادن تا آثار قتل رو از بین ببرن! و جسد مرد کاملا از بین رفت !
+اما نقشه‌شون لو رفت و چهار متهم بازداشت شدن!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11652
+
+<div align="center"><video src="files/post_11652_tasiyanc_11652.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11652_tasiyanc_11652.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵محتوای پیج کلینیک‌های زیبایی روز به روز داره جالب‌تر و عجیب‌تر میشه کم مونده طرف کامل لخت شه فیلمشو آپلود کنن !
+
++بیشتر دنبال کننده های این پیج‌ها پسر ها هستن 😂
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11651
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ ذوب آهن - استقلال 🌎 ساعت ۱۶:۱۵ ⚽️ تاتنهام - فولام 🌎 ساعت ۲۳:۳۰ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
+</div>
+
+## tasiyanc — post 11650
+
+<div align="center"><img src="files/post_11650_tasiyanc_11650.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet
+
+🔥 مسابقات امروز 👍
+⚽️ ذوب آهن - استقلال
+🌎 ساعت ۱۶:۱۵
+⚽️ تاتنهام - فولام
+🌎 ساعت ۲۳:۳۰
+
+💸 ضرایب ویژه و رقابتی
+⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
+
+🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
+
+✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
+🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
+
+کانال سایت:
+✅ https://t.me/BerryBetOfficial
+آدرس سایت:🅰r12
+🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
+</div>
+
+## tasiyanc — post 11649
+
+<div align="center"><img src="files/post_11649_tasiyanc_11649.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+اضافه شدن اکسپلور به تلگرام 📱
+
+🔵تلگرام با آپدیت خفنی که داد رسما از اکسپلور رونمایی کرد
+
+« این قابلیت فعلا برای کابران پرمیوم هست بزودی برای تمام کاربران اجرایی خواهد شد »
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11646
+
+<div align="center"><img src="files/post_11646_tasiyanc_11646.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴دنیا جهان‌بخت جدیدا داره علیه یه دختری به اسم سوزان که نامزد مهراد جم هستش پست می‌زاره ( کون لق هر سه تاشون ) طرف کسی نیستیم
+
+جا داره از فیلم کمیاب بانو دنیا رونمایی کنیم !!!
+
+« مشاهده فیلم ساک زدنش برا تتلو »
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11645
 
@@ -97,208 +291,5 @@ G11🅰
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ لیورپول - ساندرلند 🌎 ساعت ۲۳:۰۰ ⚽️ برنتفورد - آرسنال 🌎 ساعت ۲۳:۴۵ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
-</div>
-
-## tasiyanc — post 11638
-
-<div align="center"><img src="files/post_11638_tasiyanc_11638.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-⚽️ لیورپول - ساندرلند
-🌎 ساعت ۲۳:۰۰
-⚽️ برنتفورد - آرسنال
-🌎 ساعت ۲۳:۴۵
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r11
-🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-</div>
-
-## tasiyanc — post 11636
-
-<div align="center"><video src="files/post_11636_tasiyanc_11636.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11636_tasiyanc_11636.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تصاویر شگفت انگیز از آسمان شب در سیاره مریخ 🪐
-
-«ناسا»
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11635
-
-<div align="center"><img src="files/post_11635_tasiyanc_11635.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵رنگ سال 2027 توسط کمپانی پنتون اعلام شد
-
-آبی فیروزه‌ای 💎
-
-
-💋@Tasiyanc
-</div>
-
-## tasiyanc — post 11634
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂 📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن! 🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد…
-</div>
-
-## tasiyanc — post 11633
-
-<div align="center"><img src="files/post_11633_tasiyanc_11633.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂
-
-📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن!
-
-🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد تومانی در سطح ۲۵!
-
-☀️ ۸ سطح اصلی، ۲۵ زیرسطح و کلی جایزه برای بازیکنان وفادار!
-
-⚒️💡 امتیاز جمع کن، ارتقا بگیر و به قله گنجینه بری بت برس!
-
-✅ گنجینه بری بت؛ وفاداری تو، پاداش‌های بزرگ‌تر!
-📈 بالاترین حد مبلغ شرط📈
-
-📱 ورود به سایت 👇
-🆗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-
-🌐 کانال رسمی ما در تلگرام 👇🅰10
-🆗 https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11632
-
-<div align="center"><img src="files/post_11632_tasiyanc_11632.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵پشماتون بریزه / ماجرای مهریه خانم کرمانی یک میلیون شاخه گل رز !
-
-خرداد ماه سال 99، مهریه یه خانم کرمانی یک میلیون شاخه گل رز بود که پس از طلاق به این شکل در قالب 8 تا کامیون به کرمان فرستاده شد. اول ماجرا دادگاه و وکلای این خانوم تلاش کردن پول گل هارو که معادل 4 میلیارد بود رو به شکل ریالی (هرشاخه 4 هزار تومان) از این مرد بگیرن.
-اما قبول نکرد و گفت هر شاخه گل رز 500 تومان بیشتر نیست و قرار هم نیست پولی بده و همون گل هارو تهیه میکنه. آخرشم کل ایران رو گشت تا ارزان ترین گل رز بازار رو با قیمت هر شاخه 500 تومان پیدا کنه و نهایتا با 500 میلیون تومان پرونده طلاقش رو ببنده. آخرشم چقدر گل زیبا خراب شد!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11631
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G10🅰 🛒 ورود به سایت 👇 ✅ https://hkowkdix.shop/fa/affiliates/?bt…
-</div>
-
-## tasiyanc — post 11630
-
-<div align="center"><img src="files/post_11630_tasiyanc_11630.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-G10🅰
-🛒 ورود به سایت 👇
-✅ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11629
-
-<div align="center"><video src="files/post_11629_tasiyanc_11629.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11629_tasiyanc_11629.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴زنی برای اینکه بفهمه طرف مقابلش هوش مصنوعیه یا انسان، از چت‌بات خواست حرف A رو صد بار تکرار کنه. چت بات هوش‌مصنوعی رسما مثل پژو ۴۰۵ واشر سوزند و صداهای عجیب غریب تولید کرد
-
-یادمون باشه گاهی برای تشخیص انسان از ماشین، لازم نیست سؤال پیچیده‌ای بپرسیم؛ کافیه یک کار ساده رو صد بار تکرار کنیم.
-﻿
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11628
-
-<div align="center"><video src="files/post_11628_tasiyanc_11628.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11628_tasiyanc_11628.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴صدر اخبار دنیا هم درحال حاضر این مرد اهل کره‌ جنوبیه🇰🇷 که تو یه فروشگاه میره مقعد یه دختر رو بدون اینکه متوجه بشه بو میکشه؛
-
-اما ویدیوش تو کل دنیا وایرال میشه
-و فورا از این کشور اروپایی که توش زندگی میکرده دیپورتش میکنن....
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11627
-
-<div align="center"><video src="files/post_11627_tasiyanc_11627.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11627_tasiyanc_11627.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵سطح دغـدغه‌ی بلاگرا : واسه تولد هفت سالگی سـگ فوت شده‌اش جشـن گرفته
-
-هنوزم این کسخلارو فالو میکنن ینی؟
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11626
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ بایرن مونیخ - هرتابرلین 🌎 ساعت ۲۳:۱۵ ⚽️ اینتر میلان - جنوا 🌎 ساعت ۲۳:۳۰ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪…
-</div>
-
-## tasiyanc — post 11625
-
-<div align="center"><img src="files/post_11625_tasiyanc_11625.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-⚽️ بایرن مونیخ - هرتابرلین
-🌎 ساعت ۲۳:۱۵
-⚽️ اینتر میلان - جنوا
-🌎 ساعت ۲۳:۳۰
-
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r10
-🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
 </div>
 

@@ -1,8 +1,194 @@
 # آرشیو کانال tasiyanc - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/09/19 09:40
+📅 آخرین بروزرسانی: 1405/09/20 02:08
 
 ---
+
+## tasiyanc — post 11596
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ آرسنال - منچسترسیتی 🌎 ساعت ۲۰:۰۰ ⚽️ بارسلونا - دپورتیوولاکرونیا 🌎 ساعت ۱۸:۴۵ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!…
+</div>
+
+## tasiyanc — post 11595
+
+<div align="center"><img src="files/post_11595_tasiyanc_11595.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet
+
+🔥 مسابقات امروز 👍
+⚽️ آرسنال - منچسترسیتی
+🌎 ساعت ۲۰:۰۰
+⚽️ بارسلونا - دپورتیوولاکرونیا
+🌎 ساعت ۱۸:۴۵
+💸 ضرایب ویژه و رقابتی
+⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
+
+🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
+
+✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
+🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
+
+کانال سایت:
+✅ https://t.me/BerryBetOfficial
+آدرس سایت:🅰r8
+🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+</div>
+
+## tasiyanc — post 11594
+
+<div align="center"><img src="files/post_11594_tasiyanc_11594.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+​⚠️ اخطار: روایت این جنایت به شدت آزاردهنده است.
+
+🔵​بـاران صادقـی، دخـتر ۱۰ سـاله اهل کرج، به دست پـدر حرو*مزاده‌اش به طرز وحـشتناک به قـ*تل رسید.
+
+بر اساس گزارش‌ها، این مرد پس از وارد کردن ضربات متعدد چــ*اقو به بدن و صورت کودک، او را با آب جوش سوزانـ*ده است.
+دلیل:
+فقط این‌که در جریان دادگاه طلاق والدینش، حاضر نشد علیه مادرش شهادت دروغ بدهد.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11593
+
+<div align="center"><video src="files/post_11593_tasiyanc_11593.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11593_tasiyanc_11593.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵یه دختر خانوم توی ویدیو از تجربه‌ش میگه که با موافقت خیلی از خانما روبه‌رو شده:
+
+«دخترا قبل و بعد رابطه خیلی دوست دارن باهاشون محترمانه و عاشقانه رفتار بشه، ولی حین رابطه قضیه کاملاً فرق می‌کنه!»
+آقایون، لطفاً این تفاوت رو جدی بگیرید .
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11592
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔥🏆 یک گل جلو بیفت، برنده شو! ☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی! 🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده…
+</div>
+
+## tasiyanc — post 11591
+
+<div align="center"><img src="files/post_11591_tasiyanc_11591.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔥🏆 یک گل جلو بیفت، برنده شو!
+
+☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی!
+
+🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده می‌شه! 🔝
+
+👍🔥 از لیگ برتر انگلیس تا لالیگا، سری آ و لیگ قهرمانان اروپا؛ هیجان برد زودهنگام رو تجربه کن!
+
+🎁 بری بت؛ یک گل تا برد فاصله داری!
+
+🌐 ورود به سایت 👇
+⭐️ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+
+🌐 کانال رسمی ما در تلگرام 👇🅰7
+⭐️ https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11590
+
+<div align="center"><img src="files/post_11590_tasiyanc_11590.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+قیمت هر دلار 🇺🇸 302000 تومان
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11589
+
+<div align="center"><video src="files/post_11589_tasiyanc_11589.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11589_tasiyanc_11589.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵اینجا زندانِ جزیره «فوکوک» در ویتنامه؛ جایی که اسرای جنگی فقط با یه قاشق و قوطی حلبی تونستن زیرِ زمین تونل بزنن و از این جهنم فرار کنن.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11588
+
+<div align="center"><video src="files/post_11588_tasiyanc_11588.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11588_tasiyanc_11588.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵یکی از عجیب‌ترین و ترسناکترین چیزی که انسان جدیدا ساخته این دستگاهه به راحتی فلز ، آلومینیوم رو ذوب می‌کنه فک کن چه بلایی سر گوشت انسان میاره!!
+
+عجیب‌تر اینجاست که خیل راحت توی مارکتی مثل علی‌بابا هم فروخته می‌شه ...
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11587
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G7🅰 🛒 ورود به سایت 👇 ✅ https://hkowkdix.shop/fa/affiliates/?bta…
+</div>
+
+## tasiyanc — post 11586
+
+<div align="center"><img src="files/post_11586_tasiyanc_11586.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
+
+💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
+
+✅ شرط رایگان دریافت کن
+
+💯 کد طرح تشویقی: 888
+
+💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
+
+🕔 همین حالا ثبت‌نام کن
+G7🅰
+🛒 ورود به سایت 👇
+✅ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+
+⚡️ کانال رسمی ما در تلگرام 👇
+✅ https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11585
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 صحنه‌ای هولناک و پشم‌ریزون از یک سرقت مسلحانه مرگبار در پرو از بزرگترین تاجر جواهرات این کشور🇵🇪!
+
+گروهی از سارقان مسلح با حمله به دو خودروی حامل یک تاجر جواهرات و تیم محافظانش، دست به جنایتی خونین زدند.
+در جریان این حمله، تمامی سرنشینان دو خودرو و محافظان به قتل رسیدند.
+مهاجمان پس از این کشتار، با دو چمدان حاوی شمش‌های طلا و جواهرات گران‌بها از محل گریختند.
+پلیس تاکنون موفق به دستگیری هیچ‌یک از عاملان این سرقت نشده است.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11584
+
+<div align="center"><video src="files/post_11584_tasiyanc_11584.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11584_tasiyanc_11584.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵یه خیر عجب‌شیری (استان آذربایجان شرقی) رو چندماه قبل جو گرفت و ۱۴۰میلیارد سرمایه‌اش رو وقف آموزش و پرورش کرده اما الان پشیمونه و میگه ببخشید پولمو پس بدید
+
+درس امروز : قبل از انجام کاری به عقل خود رجوع کنید نه شومبولتان
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11583
 
@@ -100,174 +286,5 @@
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🏴󠁧󠁢󠁥󠁮󠁧󠁿برد شوت های چلسی🔄 🔝 ضریب:3.20 👀‼️سایت های شرط بندی به دنبال صاحب کانال ARON_TIP میگردن https://t.me/+6L9plEThEMk5YTJk آمار روزانه 90 درصد برد🔥✅ با آنالیز حرفه‌ای و تخصصی که روی ، فرم ها انجام میدیم میتونید به سود مد نظرتون برسید🅰6 🆔 @ARON_TIP      …
-</div>
-
-## tasiyanc — post 11575
-
-<div align="center"><img src="files/post_11575_tasiyanc_11575.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏴󠁧󠁢󠁥󠁮󠁧󠁿برد شوت های چلسی🔄
-
-🔝 ضریب:3.20
-
-👀‼️سایت های شرط بندی به دنبال صاحب کانال ARON_TIP میگردن
-
-
-https://t.me/+6L9plEThEMk5YTJk
-آمار روزانه 90 درصد برد🔥✅
-با آنالیز حرفه‌ای و تخصصی که روی ، فرم ها انجام میدیم میتونید به سود مد نظرتون برسید🅰6
-🆔 @ARON_TIP       @ARON_TIP
-🆔 @ARON_TIP       @ARON_TIP
-</div>
-
-## tasiyanc — post 11572
-
-<div align="center"><video src="files/post_11572_tasiyanc_11572.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11572_tasiyanc_11572.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵اسم این پروژه عادی سازی نیست شهر بشدت طبقاتی شده !!
-+ «ویدیو های وایرال شده از تهران»
-
-فقط کافیه به همین مناطق سر بزنید تا متوجه بشید یک ایران دیگه ای هم در کاره
-از همت به بالا تهران یه شهر دیگه است، حتی یه کشور دیگه است
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11571
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵اگر روزی خواستید موفق بشید از این ٣ نفر الگو بگیرید.
-یکی کنار گوششون مُرد تخمشون نیست در حال چیدن پلن تریسام هستن :
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11570
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇g6🅰 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11569
-
-<div align="center"><img src="files/post_11569_tasiyanc_11569.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷
-
-🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
-5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇g6🅰
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11568
-
-<div align="center"><video src="files/post_11568_tasiyanc_11568.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11568_tasiyanc_11568.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵امکانات و خدمات عجیب یه اسنپ برای مسافراش ، که شبیه هتل سیار شده ، شرط می‌بندم پسر جماعت به همین اسنپ سلام کنه جوابشو نمی‌ده و مخصوص دختراس .
-+ ک*صکش هول راس میگی پسر سوار کن
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11567
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵مجموعه 15 کانفیگ وایرگارد «مخصوص گیم و دانلود » اختصاصی پرسرعت برای اندروید و آیفون برنامه WG TUNNEL & Windscribe
-
-تست شده با تمام اپراتورها و وای‌فای 🛜🛜🛜🛜
-با وارد کردن فایل zip داخل برنامه 15 کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید .
-حجم و کاربر نامحدود 🟢
-
-تست شده با تمام اپراتورها
-
-دانلود 🍏 Android 🏳️ iOS
-
-آموزش اتصال با WgTunnel
-
-آموزش اتصال با فیلترشکن Windscribe
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11566
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨با دو میلیون تومن 84 میلیون بردم 🚨 ⭐فقط رو فرمایی که می‌ذاره بکار صدرصد میگیره همه ی بازیاش لامصب ✔️💲 بیا تو قاب جا نمونی 📱🙂🅰r6 https://t.me/+RrGdOLHKcxVhNWM0
-</div>
-
-## tasiyanc — post 11565
-
-<div align="center"><img src="files/post_11565_tasiyanc_11565.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨با دو میلیون تومن 84 میلیون بردم 🚨
-
-⭐فقط رو فرمایی که می‌ذاره بکار صدرصد
-
-میگیره همه ی بازیاش لامصب ✔️💲
-
-بیا تو قاب جا نمونی 📱🙂🅰r6
-https://t.me/+RrGdOLHKcxVhNWM0
-</div>
-
-## tasiyanc — post 11564
-
-<div align="center"><img src="files/post_11564_tasiyanc_11564.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دوستان گلم این جزیره‌ها تخفیف بلک فرایدی خورده تا آخر امروز وقت دارید بخرید
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11563
-
-<div align="center"><video src="files/post_11563_tasiyanc_11563.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11563_tasiyanc_11563.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵دوسـت دخـترتون وقتی میخواد جاهای حــساس بدنش (مـ‌*مه و بالای کصـ‌*ش) تتو بزنه اینجوری شما رو می‌پیچونه :
-
-+ مجبور بودم پستش کنم تا سرتون نیاد 🤣
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11562
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-. 🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐 📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇 https://t.me/+vzPDG_6Rg9E5YmNk https://t.me/+vzPDG_6Rg9E5YmNk 🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰5
-</div>
-
-## tasiyanc — post 11561
-
-<div align="center"><img src="files/post_11561_tasiyanc_11561.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-.
-
-🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐
-
-📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇
-
-https://t.me/+vzPDG_6Rg9E5YmNk
-https://t.me/+vzPDG_6Rg9E5YmNk
-
-🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰5
 </div>
 

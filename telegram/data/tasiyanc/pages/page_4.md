@@ -1,8 +1,205 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/09/19 09:40
+📅 آخرین بروزرسانی: 1405/09/20 02:08
 
 ---
+
+## tasiyanc — post 11705
+
+<div align="center"><img src="files/post_11705_tasiyanc_11705.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+1️⃣وقتشه سایت‌های متفرقه رو بذاری کنار و بیای سمت اصلِ جنس!1️⃣
+
+2️⃣1️⃣سایت 1XBET نیازی به تعریف نداره2️⃣1️⃣
+
+1️⃣2️⃣3️⃣4️⃣1️⃣2️⃣3️⃣4️⃣1️⃣2️⃣3️⃣4️⃣
+
+1️⃣ قدیمی‌ترین و معتبرترین سایت شرط‌بندی بین‌المللی، همون برندی که هر هفته تبلیغاتش رو دور زمین بزرگ‌ترین استادیوم‌ها و بازی‌های رسمی دنیا می‌بینی. 1️⃣
+اگه دنبال امنیت سرمایه، ضرایب واقعی و بازی تو یه پلتفرم تراز اول جهانی هستی، انتخابت فقط یکیه!
+😍 پکیج بونوس ویژه برای ۴ واریز اول😍
+🔔 واریز اول: ۱۰۰٪ بونوس هدیه (۲ برابر شارژ می‌شوید) 🎁
+🔔 واریز دوم: ۱۰۰٪ بونوس هدیه (۲ برابر شارژ می‌شوید) 🎁
+🔔 واریز سوم: ۷۵٪ بونوس هدیه 🎁
+🔔 واریز چهارم: ۵۰٪ بونوس هدیه 🎁
+ کد هدیه ثبت‌نام (برای فعال‌سازی بونوس‌ها):
+1️⃣2️⃣1️⃣2️⃣
+IRANOFF
+1️⃣2️⃣1️⃣2️⃣
+📎 لینک مستقیم ثبت‌نام و ورود به سایت:
+📎
+Https://1XBET.COM
+(🟢 برای ورود از آیپی کشورهای آسیایی مثل ترکیه استفاده کنید)🅰g15
+✅ کانال رسمی و تاییدشده در تلگرام:
+👉 T.ME/IRANOFF_1XBET
+👉 T.ME/IRANOFF_1XBET
+</div>
+
+## tasiyanc — post 11704
+
+<div align="center"><video src="files/post_11704_tasiyanc_11704.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11704_tasiyanc_11704.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵سردار حسینی:
+
+از امروز ۱۵ اذر ماه همه بانوان کشور میتونند به صورت قانونی گواهینامه موتور سیکلت رو دریافت کنند.
+
+تبریک به دختران سرزمینم / مراقب باشین فقط ❤️
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11703
+
+<div align="center"><video src="files/post_11703_tasiyanc_11703.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11703_tasiyanc_11703.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+قبیله‌ای در گینه نو🇵🇬 که سر دشمنانش را به‌عنوان غنیمت جنگی نگه می‌دارد !
+
+در دل پاپوآ گینه نو، در حوالی رودخانه سپیک، قومی زندگی می‌کند که یتمول (Iatmul) نام دارد؛ قومی که به‌دلیل آیین‌های خاص و پیوند نمادینش با کروکودیل‌ها، به «مردان کروکودیل» معروف است!
+در سنت‌های جنگی این منطقه، جنگجویان به روستاهای قبایل رقیب حمله می‌کنند، دشمنان خود را می‌کشند و سر آن‌ها را به‌عنوان غنیمت به روستا می‌آورند. جمجمه‌ها نگهداری می‌شوند و گاهی با گل و رنگ، چهره‌ای شبیه فرد متوفی روی آن‌ها ساخته می‌شود تا در خانه‌های آیینی به نمایش درآیند.
+اما ماجرا به همین‌جا ختم نمی‌شود! گزارش‌های تاریخی از منطقه سپیک، به‌ویژه در اوایل قرن بیستم، از وجود آدم‌خواری در برخی جوامع این منطقه و خوردن گوشت دشمنان نیز حکایت دارند.
+یکی دیگر از آیین‌های شگفت‌انگیز قوم یتمول، مراسم بلوغ پسران است؛ مراسمی که طی آن با ایجاد برش‌ها و زخم‌های متعدد روی پوست بدن، نقش‌هایی شبیه پوست کروکودیل ایجاد می‌کنند.
+💋 @Tasiyanc | Tribal Culture ✍
+</div>
+
+## tasiyanc — post 11702
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️☑️ ✔️@Tipster_Mafiaa
+</div>
+
+## tasiyanc — post 11701
+
+<div align="center"><img src="files/post_11701_tasiyanc_11701.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️☑️
+✔️@Tipster_Mafiaa
+</div>
+
+## tasiyanc — post 11700
+
+<div align="center"><video src="files/post_11700_tasiyanc_11700.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11700_tasiyanc_11700.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+وسط درس و توضیحات معلم، یکی از دانش‌آموزها تصمیم می‌گیره یه حرکت کاملاً غیرمنتظره بزنه که این شاهکار خلق بشه 😂
+
+
+پشمای معلم ریخت :)
+
+
+💋 @Tasiyanc | Funny ✍
+</div>
+
+## tasiyanc — post 11699
+
+<div align="center"><video src="files/post_11699_tasiyanc_11699.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11699_tasiyanc_11699.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵خونواده‌ یه دندون‌ پزشک، وسط درمان یکی از مراجعه‌ کننده‌هاش تصمیم گرفتن با جشن تولد سورپرایزش کنن؛ که واکنش مراجعه‌ کننده‌اش، این صحنه‌ شاهکار رو خلق کرد!
+
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11698
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن 14🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/?…
+</div>
+
+## tasiyanc — post 11697
+
+<div align="center"><img src="files/post_11697_tasiyanc_11697.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
+
+💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
+
+✅ شرط رایگان دریافت کن
+
+💯 کد طرح تشویقی: 888
+
+💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
+
+🕔 همین حالا ثبت‌نام کن
+14🅰
+🛒 ورود به سایت 👇
+✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
+
+⚡️ کانال رسمی ما در تلگرام 👇
+✅ https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11694
+
+<div align="center"><video src="files/post_11694_tasiyanc_11694.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11694_tasiyanc_11694.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 الکل؛ دشمن خاموش قلب و اندام‌های حیاتی بدن!
+
+دکتر رضانیا، متخصص قلب و عروق، با هشدار درباره عوارض مصرف «مشروبات الکلی» تأکید می‌کند که الکل نه‌تنها فایده‌ای برای سلامت بدن ندارد، بلکه می‌تواند به‌مرور زمان آسیب‌های جدی و جبران‌ناپذیری به اندام‌های حیاتی وارد کند.
+
+آسیب به قلب
+تخریب کبد و پانکراس
+افزایش خطر ابتلا به بیماری‌های جدی
+او همچنین از تجربه تلخ بیماری می‌گوید که پس از نخستین تجربه مصرف الکل، دچار پانکراتیت (التهاب لوزالمعده) شد و جان خود را از دست داد.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11693
+
+<div align="center"><video src="files/post_11693_tasiyanc_11693.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11693_tasiyanc_11693.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 ویدیویی شگفت‌انگیز از شجاعت یک آتش‌نشان قهرمان اهل قزاقستان 🇰🇿 در میان شعله های آتش !
+
+آتش نشان۲۸ ساله به نام داورن تونگاتوف که با وجود شعله‌ور شدن لباسش، دل به آتش زد و برای نجات جان ۱۱ نفر، از جمله ۴ کودک، تا آخرین لحظه در ساختمان ماند.
+این آتش‌نشان ۲۸ ساله در جریان این عملیات دچار سوختگی شد، اما جان تمام انسان‌های گرفتار در آتش را نجات داد .
+
+فداکاری او با اهدای نشان افتخار از سوی رئیس‌جمهور قزاقستان مورد تقدیر قرار گرفت.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11692
+
+<div align="center"><img src="files/post_11692_tasiyanc_11692.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+#آشنایی‌با_سیاستمداران
+
+« شاهدخت لئونور » هستن وارث تاج‌وتخت اسپانیا 🇪🇸
+
+پرنسس لئونور، دختر ارشد «پادشاه فیلیپه ششم و ملکه لتیزیا» متولد ۳۱ اکتبر ۲۰۰۵ و وارث تاج‌وتخت اسپانیاست.
+او که از کودکی زیر ذره‌بین رسانه‌ها و علاقه‌مندان خاندان‌های سلطنتی قرار داشته، مسیر متفاوتی از آموزش را تجربه کرده است؛ از تحصیل در مدرسه شبانه‌روزی در ولز گرفته تا گذراندن دوره‌های نظامی در نیروی زمینی، دریایی و هوایی اسپانیا.
+شاهدخت لئونور حتی آموزش چتربازی نظامی را نیز پشت سر گذاشته و حالا قرار است تحصیلات دانشگاهی خود را در رشته علوم سیاسی ادامه دهد.
+او در صورت رسیدن به سلطنت، نخستین ملکه حاکم اسپانیا پس از ایزابل دوم خواهد بود.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11691
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔥🏆 یک گل جلو بیفت، برنده شو! ☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی! 🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده…
+</div>
 
 ## tasiyanc — post 11690
 
@@ -110,183 +307,5 @@
 ✅ https://t.me/BerryBetOfficial
 آدرس سایت:🅰r14
 🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-</div>
-
-## tasiyanc — post 11683
-
-<div align="center"><img src="files/post_11683_tasiyanc_11683.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 حمله مرگبار سه سگ خانگی تربیت شده به صاحبشان در آمریکا؛ زن ۴۲ ساله مصری جان باخت
-
-مریم فهمی، زن ۴۲ ساله مصری، در خانه خود در آمریکا هدف حمله سه سگ خانگی‌اش قرار گرفت و در جریان این حادثه با اورژانس تماس گرفت و درخواست کمک کرد؛ اما با وجود حضور نیروهای پلیس در محل، جان خود را از دست داد.
-نکته قابل‌توجه اینکه پلیس اعلام کرده هیچ نشانه‌ای از بدرفتاری با سگ‌ها پیدا نکرده و علت حمله همچنان نامشخص است.
-همسر مریم هنگام وقوع حادثه در خانه حضور نداشت و پسر خردسال او پس از بازگشت از مدرسه با حضور پلیس در خانه مواجه شد.
-مدافع حقوق حیوانات کجایید 😂
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11682
-
-<div align="center"><img src="files/post_11682_tasiyanc_11682.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-#آشنایی‌با‌_سیاستمداران
-
-بانو «سعیده میرضیایِوا» ۴۲ ساله ؛ دختر رییس جمهور ازبکستان 🇺🇿 هستن و خودشونم سمت معاون ریاست جمهوری این کشورُ به عهده دارن
-
-
-عکس رو کامل باز کنید
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11681
-
-<div align="center"><video src="files/post_11681_tasiyanc_11681.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11681_tasiyanc_11681.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو‌ جدید از لحظه‌ ای که پدافند ایران جنگنده F-16 آمریکا رو تو تنگه هرمز رهگیری می‌کنه، منتشر شد:
-
-کله زرد املاکی توییت بزن حالا 🤣
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11680
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن 13🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/?…
-</div>
-
-## tasiyanc — post 11679
-
-<div align="center"><img src="files/post_11679_tasiyanc_11679.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-13🅰
-🛒 ورود به سایت 👇
-✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11677
-
-<div align="center"><img src="files/post_11677_tasiyanc_11677.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-هشدار سرمای شدید در راه ایران❄️!
-
-هواشناسی : توده هوای بسیار سرد سیبری در مسیر ورود به فلات ایران قرار گرفته و احتمال شکل‌گیری یک موج سرمای قطبی در کشور وجود دارد.
-بر اساس پیش‌بینی‌ها، از اواسط هفته آینده بسیاری از مناطق ایران می‌توانند شاهد افت محسوس دما، بارش برف و یخبندان باشند.
- از اواسط هفته آینده، زمستان تماشایی‌تر از همیشه خواهد شد!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11676
-
-<div align="center"><video src="files/post_11676_tasiyanc_11676.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11676_tasiyanc_11676.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-عجیب اما واقعی !!!
-
-🔵 تو‌ برخی کشتی های کروز برای اینکه به هم علامت بدن که برای رابطه سویینگ (عوض کردن پارتنر) آمادگی دارن، پشت در استیکر آناناس برعکس‌ میچسبونن و طرف اوکی باشه می‌ره اتاق طرف باهم سک‌*س میکنن
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11675
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨هم اکنون اختلال جهانی در سرورهای تلگرام
-
-اگه مشکل Updating دارید صبر کنید درست میشه .
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11674
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 فعالیت آموزشی تمامی مدارس دوره ابتدایی استان تهران در روزهای شنبه و یکشنبه، ۱۴ و ۱۵ آذرماه، به‌صورت غیرحضوری میباشد
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11673
-
-<div align="center"><video src="files/post_11673_tasiyanc_11673.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11673_tasiyanc_11673.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیویی بامزه و وایرال از نوزادی که درست در لحظه تولد، هم اشک می‌ریزه و هم لبخند می‌زنه!
-
-+ وقتی با تصور تولد در ایران چشماتو باز می‌کنی، ولی یهو پرچم نروژ🇳🇴 رو روی دیوار می‌بینی!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11672
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥🏆 یک گل جلو بیفت، برنده شو! ☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی! 🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده…
-</div>
-
-## tasiyanc — post 11671
-
-<div align="center"><img src="files/post_11671_tasiyanc_11671.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥🏆 یک گل جلو بیفت، برنده شو!
-
-☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی!
-
-🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده می‌شه! 🔝
-
-👍🔥 از لیگ برتر انگلیس تا لالیگا، سری آ و لیگ قهرمانان اروپا؛ هیجان برد زودهنگام رو تجربه کن!
-
-🎁 بری بت؛ یک گل تا برد فاصله داری!
-
-🌐 ورود به سایت 👇
-⭐️ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-
-🌐 کانال رسمی ما در تلگرام 👇🅰g13
-⭐️ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11670
-
-<div align="center"><img src="files/post_11670_tasiyanc_11670.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-بانو ال فانینگ بازیگر ۲۸ ساله آمریکایی🔝 و کراش ۹۹٪ پسرا، ازدواج کرد!
-
-گاس، رئیس هیئت‌مدیره مجله معروف رولینگ استون و فرزند یکی از بنیان‌گذاران این مجله‌ست.
-اما نکته‌ای جالب اینکه، قد نامزدش از خودش کمتره!
-• قد ال فانینگ : حدود 175
-•قد گاس ونر : حدود 168
-با احترام ریدم تو سلیقت بانو 🤌🏻
-
-💋 @Tasiyanc
 </div>
 
