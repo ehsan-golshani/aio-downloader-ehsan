@@ -1,8 +1,85 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/09/18 19:17
+📅 آخرین بروزرسانی: 1405/09/19 09:40
 
 ---
+
+## tasiyanc — post 11624
+
+<div align="center"><video src="files/post_11624_tasiyanc_11624.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11624_tasiyanc_11624.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴تو‌ ممسنی مانور زلزله برگزار کردن و این شاهکار خلق شده 😂
+
+همه‌اش سواله؛
+چرا به کلانتری زنگ زد…
+چرا گروهبانه در ماشین رو واسه سرباز وا کرد…
+چرا هلال احمر بی تفاوت از کنار مصدوم‌ها رد می‌شه…
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11623
+
+<div align="center"><img src="files/post_11623_tasiyanc_11623.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴حشری‌ترین پادشاه‌های تاریخ کیا بودن؟
+
+۱- «فتحعلی شاه قاجار» که بیشتر از ۱۰۰۰ تا زن و کنیز و حداقل ۲۶۰ تا بچه داشته.
+۲- «چنگیز خان مغول» که به هرشهری می‌رسید به زن ها رحم نمی‌کرد و بین ۱۰۰۰ تا ۲۰۰۰ تا بچه داشت، طبق تحقیقات ژنتیکی ۱۶ میلیون مرد یعنی از هر ۲۰۰ نفر ۱ نفر مستقیما از نسلش هستن.
+۳- «سلطان مولای اسماعیل» پادشاه مراکش رکورد دار رسمی کتاب گینس برای بیشترین بچه تاریخ هست و یه حرمسرا ۵۰۰ نفره و ۱۱۷۰ تا بچه داشته، دانشمندا شبیه سازی کردن و فهمیدن ایشون تو ۳۴ سال هر روز دوبار رابطه برقرار می‌کرده.
+۴- «آگوستوس قوی» پادشاه لهستان که بین ۳۶۵ تا ۳۸۲ تا بچه داشته.
+.۵- «رامسس دوم» فرعون مصر ده ها زن و بیشتر از ۱۶۰ تا بچه آورد، اون ۶۶ سال حکومت کرد و نهایتا بچه سیزدهمش جانشینش شد.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11622
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂 📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن! 🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد…
+</div>
+
+## tasiyanc — post 11621
+
+<div align="center"><img src="files/post_11621_tasiyanc_11621.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂
+
+📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن!
+
+🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد تومانی در سطح ۲۵!
+
+☀️ ۸ سطح اصلی، ۲۵ زیرسطح و کلی جایزه برای بازیکنان وفادار!
+
+⚒️💡 امتیاز جمع کن، ارتقا بگیر و به قله گنجینه بری بت برس!
+
+✅ گنجینه بری بت؛ وفاداری تو، پاداش‌های بزرگ‌تر!
+📈 بالاترین حد مبلغ شرط📈
+
+📱 ورود به سایت 👇
+🆗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+
+🌐 کانال رسمی ما در تلگرام 👇🅰9
+🆗 https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11620
+
+<div align="center"><video src="files/post_11620_tasiyanc_11620.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11620_tasiyanc_11620.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 امروز ۹ آذر ماه
+
+روز خـدای روی زمین، یعنی مـادره.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11619
 
@@ -214,79 +291,6 @@ R9🅰
 🔵ویدیو وایرال شده از نـخست وزیـر ایتالیـا🇮🇹 که در جلسه رسمی گوزید هم گردن گرفت وهم باعث خنده و خوشحالی حضار شد ولی اینا ریدن توی کشور گردن نمی‌گیرن !
 
 
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11603
-
-<div align="center"><img src="files/post_11603_tasiyanc_11603.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تسنیم :
-با توجه به برگزاری اجلاس سازمان همکاری‌های اقتصادی (اکو) تو تهران؛
-
-همه‌ی دستگاه‌های اجرایی، ادارات، بانک‌ها و نهادهای عمومی شهر تهران روز چهارشنبه 11 آذر تعطیل و مدارس و دانشگاه‌ها به صورت مجازی برگزار میشن.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11602
-
-<div align="center"><img src="files/post_11602_tasiyanc_11602.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵این مرد ترکیه‌ای🇹🇷 که ۲۰ سال سیگار می‌کشید، تصمیم میگیره سیگار رو ترک کنه و پولتو جمع کنه تا ماشین بخره
-
-بلاخره بعد ۸ سال تونست پولشو جمع کنه ماشین مورد علاقشو بخره ، که چند روز بعدش با همون ماشین تصادف شدیدی می‌کنه و میمیره
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11601
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G8🅰 🛒 ورود به سایت 👇 ✅ https://hkowkdix.shop/fa/affiliates/?bta…
-</div>
-
-## tasiyanc — post 11600
-
-<div align="center"><img src="files/post_11600_tasiyanc_11600.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-G8🅰
-🛒 ورود به سایت 👇
-✅ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11599
-
-<div align="center"><video src="files/post_11599_tasiyanc_11599.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11599_tasiyanc_11599.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵رقص خاص و زیبای این عروس و داماد در ۲۴ ساعت اخیر در اینستاگرام حسابی دیده شده و میلیون‌ها بازدید گرفته است.
-
-
-+شادباش به این زوج عزیز 💕
 
 💋 @Tasiyanc
 </div>
