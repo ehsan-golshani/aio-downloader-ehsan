@@ -1,8 +1,90 @@
 # آرشیو کانال tasiyanc - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/09/20 02:08
+📅 آخرین بروزرسانی: 1405/09/20 15:26
 
 ---
+
+## tasiyanc — post 11602
+
+<div align="center"><img src="files/post_11602_tasiyanc_11602.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵این مرد ترکیه‌ای🇹🇷 که ۲۰ سال سیگار می‌کشید، تصمیم میگیره سیگار رو ترک کنه و پولتو جمع کنه تا ماشین بخره
+
+بلاخره بعد ۸ سال تونست پولشو جمع کنه ماشین مورد علاقشو بخره ، که چند روز بعدش با همون ماشین تصادف شدیدی می‌کنه و میمیره
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11601
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G8🅰 🛒 ورود به سایت 👇 ✅ https://hkowkdix.shop/fa/affiliates/?bta…
+</div>
+
+## tasiyanc — post 11600
+
+<div align="center"><img src="files/post_11600_tasiyanc_11600.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
+
+💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
+
+✅ شرط رایگان دریافت کن
+
+💯 کد طرح تشویقی: 888
+
+💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
+
+🕔 همین حالا ثبت‌نام کن
+G8🅰
+🛒 ورود به سایت 👇
+✅ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+
+⚡️ کانال رسمی ما در تلگرام 👇
+✅ https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11599
+
+<div align="center"><video src="files/post_11599_tasiyanc_11599.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11599_tasiyanc_11599.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵رقص خاص و زیبای این عروس و داماد در ۲۴ ساعت اخیر در اینستاگرام حسابی دیده شده و میلیون‌ها بازدید گرفته است.
+
+
++شادباش به این زوج عزیز 💕
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11598
+
+<div align="center"><img src="files/post_11598_tasiyanc_11598.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵امروز November 29، روزِ ابراز عشق به کسیه که رابطه لانگ و از راه دور باهاش داریم.
+
+امروز روزِ بهانه‌ای قشنگ برای گفتنِ «دوستت دارم» به کسیه که شاید کیلومترها ازت فاصله داشته باشه، اما هنوز نزدیک‌ترین آدم به قلبته.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11597
+
+<div align="center"><video src="files/post_11597_tasiyanc_11597.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11597_tasiyanc_11597.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیو وایرال شده از یه کافه دار که روی در مغازه اش زده «با رقص وارد شوید قهوه رایگان میگیرید» و چنین شاهکاری رو خلق کرده:
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11596
 
@@ -199,92 +281,5 @@ G7🅰
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11582
-
-<div align="center"><video src="files/post_11582_tasiyanc_11582.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11582_tasiyanc_11582.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵درسی از زندگی که رادیو GTA بهمون یادآوری کرد؛ قدر لحظه‌هاتون رو بدونید!
-
-
-رادیو GTA یه حقیقت تلخ رو یادآوری کرد:
-«کسایی که دیروز از دنیا رفتن، برای صبح امروز برنامه داشتن؛ و کسایی که صبح امروز رفتن، برای امشب برنامه داشتن!»
-زندگی هیچ‌وقت قول فردا رو به ما نداده... پس بیشتر ببخش، با تمام قلبت عشق بورز، کمتر کینه به دل بگیر و هیچ لحظه‌ای رو دست‌کم نگیر.
-امروز شاید وقت داشته باشیم، فردا شاید انرژی نداشته باشیم و پس‌فردا شاید اصلاً فرصتی باقی نمونده باشه...
-🔺زندگی رو به فردا موکول نکن؛ همین امروز زندگی کن!
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11581
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ هامبورگ - بایرن مونیخ 🌎 ساعت ۱۸:۰۰ ⚽️ منچستر یونایند - برنتفورد 🌎 ساعت ۱۸:۳۰ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!…
-</div>
-
-## tasiyanc — post 11580
-
-<div align="center"><img src="files/post_11580_tasiyanc_11580.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-⚽️ هامبورگ - بایرن مونیخ
-🌎 ساعت ۱۸:۰۰
-⚽️ منچستر یونایند - برنتفورد
-🌎 ساعت ۱۸:۳۰
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r7
-🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-</div>
-
-## tasiyanc — post 11579
-
-<div align="center"><img src="files/post_11579_tasiyanc_11579.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵حادثه تلخ گازگرفتگی ویلا در اورمیه روستای تزخراب ، جاده‌ی سرو؛ جان‌باختن دو پسر و دو دختر
-
-🔺چهار نفر شب گذشته به ویلایی در جاده سرو مراجعه کرده بودند و بر اثر مسمومیت با گاز مونوکسیدکربن جان باخته‌اند.
-🔺پیکر بی‌جان این چهار جوان عصر امروز کشف شد و علت دقیق حادثه همچنان در دست بررسی است.
-مراقب قاتل خاموش باشید! اکثر ویلا ها و خانه باغ ها فاقد سیستم گرمایشی هستن، مونوکسیدکربن گازی بی‌رنگ و بی‌بو هست. حتماً وسایل گرمایشی و دودکش‌ها رو بررسی کنید و از تهویه مناسب محیط اطمینان داشته باشید. این خطر را جدی بگیرید؛ یک غفلت می‌تواند جبران‌ناپذیر باشد.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11578
-
-<div align="center"><img src="files/post_11578_tasiyanc_11578.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵هشدار پاول دورف به دارندگان آیفون؛ هرچه زودتر iOS رو به‌روز کنید!
-
-🔺پاول دورف، مدیرعامل تلگرام، هشدار داده کاربران آیفون با نسخه های قدیمی iOS در معرض حملات سایبری گسترده قرار دارن. به گفته دورف، حتی باز کردن یک وب سایت مخرب هم ممکنه برای نفوذ به گوشی و دسترسی به اطلاعاتش کافی باشه.
-
-🔺تلگرام هم اعلام کرده برای کاربران دارای نسخه های قدیمی iOS پیام هشدار ارسال میکنه و ازشون میخواد هرچه زودتر سیستم عامل گوشی رو به آخرین نسخه موجود به روزرسانی کنن.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11576
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏴󠁧󠁢󠁥󠁮󠁧󠁿برد شوت های چلسی🔄 🔝 ضریب:3.20 👀‼️سایت های شرط بندی به دنبال صاحب کانال ARON_TIP میگردن https://t.me/+6L9plEThEMk5YTJk آمار روزانه 90 درصد برد🔥✅ با آنالیز حرفه‌ای و تخصصی که روی ، فرم ها انجام میدیم میتونید به سود مد نظرتون برسید🅰6 🆔 @ARON_TIP      …
 </div>
 

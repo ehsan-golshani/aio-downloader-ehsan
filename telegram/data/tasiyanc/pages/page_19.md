@@ -1,8 +1,98 @@
 # آرشیو کانال tasiyanc - صفحه 19
 
-📅 آخرین بروزرسانی: 1405/09/20 02:08
+📅 آخرین بروزرسانی: 1405/09/20 15:26
 
 ---
+
+## tasiyanc — post 11393
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+چشمم زدید؟!🧿🤬
+
+منکه با لایو جبران کردم ، ولی تنگ نظر نباشید 😕
+
+https://t.me/+hyp2m5whNPg2Y2I8
+https://t.me/+hyp2m5whNPg2Y2I8
+
+بعد از پنج شب برد متوالی ، دیشب 5 میلیون باختم 😕
+</div>
+
+## tasiyanc — post 11392
+
+<div align="center"><img src="files/post_11392_tasiyanc_11392.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+.
+دیشب باختیم ، اونم سر تیمی که فقد بازیکناش ادعا بودن!!
+
+تقصیر پرتغال بود یا اشتباه خودم؟👇😞
+
+https://t.me/+hyp2m5whNPg2Y2I8
+https://t.me/+hyp2m5whNPg2Y2I8
+
+این همه گفتید سیاوش فقد میبری ، بلاخره باختم 🤦❌🅰g24
+</div>
+
+## tasiyanc — post 11391
+
+<div align="center"><video src="files/post_11391_tasiyanc_11391.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11391_tasiyanc_11391.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵امروز پرواز باشکوه پرنده «همای سعادت» در طالقان !
+
+امروز تصاویری از پرواز این پرنده زیبا در ارتفاعات طالقان ثبت شده که مورد توجه قرار گرفته.
+در باورهای ایران باستان، همای سعادت نماد خوش‌یمنی، بخت بلند و آمدن روزهای روشن بوده؛ پرنده‌ای افسانه‌ای که دیدنش را به فال نیک می‌گرفتند.
+این پرنده کلا سه بار دیده شده در ایران که :
+قبل جنگ ۱۲ روزه
+قبل اعتراضات دی ماه
+قبل از جنگ ۴۰ روز
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11390
+
+<div align="center"><video src="files/post_11390_tasiyanc_11390.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11390_tasiyanc_11390.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 اگه با دخترای ۱۸ تا ۲۵ سال در رابطه‌ای یا قصد آشنایی باهاشون رو داری، یه‌سری نکته مهم هست که بهتره حتماً قبلش بدونی ؛
+ویدیو رو کامل ببینید !
+
+
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11389
+
+<div align="center"><video src="files/post_11389_tasiyanc_11389.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11389_tasiyanc_11389.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵گاهی واقعاً لازمه از شلوغی و دغدغه‌های زندگی فاصله بگیری، با رفیقات بزنی به دل طبیعت مثل این اکیب، بخندی و خوش بگذرونی.
+
+از لحاظ روحی دوست داشتم منم بین اینا باشم 😒 کامنتارو نگاه😂
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11388
+
+<div align="center"><video src="files/post_11388_tasiyanc_11388.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11388_tasiyanc_11388.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 این بلاگر که هر روز از روزمرگی‌های زندگیش استوری می‌ذاشت، حالا بعد از خیانت شوهرش با چشمای گریان اومده و خطاب به دخترا میگه:
+«توروخدا وارد زندگی مرد متأهل نشید...»
+
+⚡ @Tasiyanc
+</div>
 
 ## tasiyanc — post 11387
 
@@ -193,97 +283,5 @@ https://t.me/+OwxQ7mRMaxpjOTQ8
 https://t.me/+OwxQ7mRMaxpjOTQ8
 
 ⚡️ قبل از پیش‌بینی بعدیت، یه سر به داش سیاوش بزن 🐍🅰g23
-</div>
-
-## tasiyanc — post 11373
-
-<div align="center"><img src="files/post_11373_tasiyanc_11373.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-بابک ماسک:
-فروش تتر ۲۴۹ هزار تومنی رو شروع کردم و به مدت ۱ ماه ادامه داره تا ۱ میلیارد دلار بفروشم. هرکسیم میگه اینا تترهای تحریمیه و مال پولشوییه؛ حسوده و میترسه کاسبی خودش خراب نشه.
-این درحالیه که امروز قیمت دلار نه تنها کاهش پیدا نکرده بلکه افزایش پیدا کرده و به ۲۷۴ هزار تومن رسیده.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11372
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 اتفاقات عجیب در ۲۴ ساعت اخیر ایالات متحده آمریکا که به وقوع پیوسته و مشخص نیست پشت داستان چیه 🇺🇸
-
-از دسترس خارج شدن سرویس ایمیل مایکروسافت!
-ورود پهپاد به دو پایگاه نظامی آمریکا در بریتانیا.
-لغو تمام پروازها در سراسر آمریکا.
-اختلال در رادارهای هواشناسی در سراسر آمریکا.
-برخورد تانکر با کشتی کروز و زخمی شدن ۳۲ نفر در رودخانه می‌سی‌سی‌پی آمریکا
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11371
-
-<div align="center"><video src="files/post_11371_tasiyanc_11371.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11371_tasiyanc_11371.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 ویدیو وایرال شده در توییتر یک کاربر ناشناس این فیلم رو از نمای بالا در تهران منتشر کرده و گفته :
-
-تا کمتر از یک هفته دیگه قراره جنگ آغاز شه و مخصوصا تهران بمباران شدیداً بشه!
-متاسفانه هفته دیگه تهران این شکلی نیست و تمام زیرساخت‌ها نابود میشن.
-این آخرین فیلم از برج میلاد خواهد بود و در جنگ بعدی نابود میشه.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11370
-
-<div align="center"><video src="files/post_11370_tasiyanc_11370.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11370_tasiyanc_11370.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 شغل عجیب و رویایی در کره جنوبی؛ دوست‌پسر اجاره‌ای!
-
-ظاهراً تو کره جنوبی سرویسی وجود داره که اگه دلت یه دوست‌پسر خواست، می‌تونی از بین چند نفر انتخاب کنی و برای مدتی اجاره‌شون کنی!
-واکنش این دختر خارجی به شنیدن این موضوع دیدنیه؛ انگار هنوز باورش نشده همچین چیزی واقعاً وجود داره!
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11369
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکشن رسمی سایت دربی بت
-
-🌐 DerbyBet.com
-
-💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
-
-🆔 @DerbyBet
-</div>
-
-## tasiyanc — post 11368
-
-<div align="center"><img src="files/post_11368_tasiyanc_11368.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
-✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
-
-✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
-
-⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
-⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
-⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
-⬅️ برداشت‌های آنی و بدون معطلی
-⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r23
-✅ https://DerbyBet.com
-📩 @Derbybet
 </div>
 

@@ -1,8 +1,106 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/09/20 02:08
+📅 آخرین بروزرسانی: 1405/09/20 15:26
 
 ---
+
+## tasiyanc — post 11732
+
+<div align="center"><img src="files/post_11732_tasiyanc_11732.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨فوری، مهاجرانی سخنگوی دولت:
+
+با توجه به شیوع آنفولانزا و مدیریت مصرف انرژی، فردا [چهارشنبه] تمام مدارس، دانشگاه‌ و ادارات سراسر کشور تعطیله.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11731
+
+<div align="center"><video src="files/post_11731_tasiyanc_11731.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11731_tasiyanc_11731.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+اسپایدرمن🤩 اینو ببینه برگاش میریزه
+
+یه هموطن تو طبقه ۱۹، با پای برهنه و کفی اومده این ور پنجره، داره شیشه‌ی خونشو پاک میکنه😐
+
+یه بزار بمیرم راحت شم خاصی تو کاراشه
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11730
+
+<div align="center"><video src="files/post_11730_tasiyanc_11730.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11730_tasiyanc_11730.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 اقدام بوکسور سابق برای نجات مهماندار در جریان گروگان‌گیری در فرودگاه آلماتی
+
+موسی عبدالرحیم، بوکسور سابق ۵۲ ساله، در جریان حادثه گروگان‌گیری در فرودگاه آلماتی قزاقستان🇰🇿 ، داوطلب شد تا جای مهمانداری را که از سوی فرد مهاجم با چاقو تهدید می‌شد، به‌عنوان گروگان بگیرد.
+
+او سپس با دستان خالی برای خلع سلاح مهاجم اقدام کرد و تیغه چاقو را از دست او خارج کرد و پلیس هم وارد عمل شد فرد مهاجم بازداشت شد
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11729
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
+#شرطبندی r17🅰
+📰 آموزش شارژ حساب با کریپتو
+📰 آموزش شارژ حساب ریالی در ریتزوبت
+</div>
+
+## tasiyanc — post 11728
+
+<div align="center"><img src="files/post_11728_tasiyanc_11728.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡️ ریتزوبت  ⚙️ آنلاین، آسان، مطمئن
+
+‌‌‌‌‌ 🔥منچسترسیتی_بارسلونا🔥
+⚽️🔥کسب‌درآمد با پیشبینی فوتبال 🔥⚽️
+
+🔹در سایت معتبر ریتزوبت🔹
+
+💎امنیت مالی شما 0️⃣0️⃣1️⃣🔤تضمینی
+💎ضرایب رقابتی با سایت های جهانی
+💎داشتن گواهی نامه های معتبر اروپایی ریتزوبت
+💎 0️⃣0️⃣1️⃣🔤 بونوس اولین واریز
+💎 هدیه پروموکد هفتگی
+💎انواع روش‌های شارژ با درگاه امن🗝
+💳  درگاه کارت فعال برای کاربران ایرانی
+
+👾اپلیکیشن موبایل برای اندروید👾
+
+💎ثبتنام کن، سرمایتو چندبرابر کن👇
+🌐 https://RitzoBet.com
+
+🌐پشتیبان فارسی سایت ریتزوبت 👇
+🟢@RitzoBetsupports
+</div>
+
+## tasiyanc — post 11727
+
+<div align="center"><video src="files/post_11727_tasiyanc_11727.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11727_tasiyanc_11727.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨شاید جالب باشه بدونید که فقط خانم‌ها ساعت بیولوژیکی ندارن؛ آقایون هم با افزایش سن، قدرت باروری و کیفیت اسپرمشون به‌تدریج کاهش پیدا می‌کنه.
+
+هرچقدر سن پدر بالاتر بره، احتمال بروز تغییرات ژنتیکی در اسپرم بیشتر می‌شه و در نتیجه، خطر بعضی بیماری‌ها و اختلالات در فرزند هم می‌تونه افزایش پیدا کنه.
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11726
 
@@ -207,107 +305,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11711
-
-<div align="center"><video src="files/post_11711_tasiyanc_11711.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11711_tasiyanc_11711.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵دختر بچه‌ای که استیکرش تو کل تلگرام معروف شده بود، حالا بزرگ شده و مامانش این ویدیو رو ازش پست کرده؛
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11710
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
-</div>
-
-## tasiyanc — post 11709
-
-<div align="center"><img src="files/post_11709_tasiyanc_11709.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💎سایت بین المللی ژتون بت💎
-
-🆗معتبرترین سایت روسی فعال در ایران🆗
-
-⭐️شارژ از طریق کارت بانکی،ارز،ووچر
-⭐️تسویه حساب سریع و امن بدون احرازهویت
-
-➡️هدایا سایت جهانی ژتون بت:
-واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍
-5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی
-5️⃣1️⃣🔣  شارژ اضافی برای شارژ ارزی
-0️⃣0️⃣1️⃣ اسپین رایگان هفتگی
-0️⃣2️⃣🔣 برگشت باخت روزانه برای بازی های کازینویی
-0️⃣2️⃣🔣برگشت باخت هفتگی برای شرط بندی ورزشی
-
-🤩دنیای هدایا بینظیر در ژتون بت🙂
-
-🖥️ادرس ورود به سایت:
-https://jhet0n.online/fa/?btag=2786270
-🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
-💖کانال اطلاع رسانی:👇🅰15
-🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 11708
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 لیست تعطیلی استان‌های کشور به دلیل شیوع ویروس کرونا / آنفولانزا:
-
-•قم(دوشنبه؛ فقط مقطع ابتدایی)
-•گلستان(دوشنبه؛ فقط مقطع ابتدایی)
-•کرمان(دوشنبه؛ فقط مقطع ابتدایی)
-•خوزستان(مدارس و دانشگاه ها فقط مقطع کارشناسی تا پایان هفته)
-•هرمزگان(مدارس تا پایان‌هفته)
-•کردستان(مدارس و دانشگاه‌ها تا پایان هفته)
-•لرستان(مدارس و دانشگاه ها تا پایان هفته)
-•اذربایجان شرقی(مدارس و دانشگاه ها تا پایان هفته)
-•البرز(مدارس و دانشگاه ها تا پایان هفته)
-•فارس(دوشنبه؛ فقط مقطع ابتدایی)
-•مازندران(دوشنبه؛ مدارس)
-•بوشهر(دوشنبه؛ مدارس)
-•سیستان و بلوچستان(دوشنبه؛ مدارس)
-•زنجان(مدارس و دانشگاه ها تا پایان هفته)
-•اردبیل(مدارس تا پایان هفته)
-
-﻿لیست آپدیت میشود
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11707
-
-<div align="center"><video src="files/post_11707_tasiyanc_11707.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11707_tasiyanc_11707.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 تصاویری شگفت‌انگیز و تماشایی از گله اسب‌های وحشی در ارتفاعات سرسبز آلاشت سوادکوه 🐎
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11706
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️✅️✅️✅️
-1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣
-🔔سایت رسمی وانیکس بت🔔
-8️⃣ کد هدیه بونوس 100% برای اولین واریز 💰💰💰👇
-1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)🪙
-IRANOFF
-1️⃣کانال فارسی 1Xbet👇
-📱
-https://t.me/IRANOFF_1XBET
 </div>
 

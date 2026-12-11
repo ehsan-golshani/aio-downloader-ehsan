@@ -1,8 +1,94 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/09/20 02:08
+📅 آخرین بروزرسانی: 1405/09/20 15:26
 
 ---
+
+## tasiyanc — post 11689
+
+<div align="center"><video src="files/post_11689_tasiyanc_11689.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11689_tasiyanc_11689.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵«بنجامین دی» پسر ۲۰ ساله اهل بریتانیا که به‌شدت به سریال جنایی «دکستر» علاقه داشت، با فریب زنی (سک‌/س ورکر) به نام ماریا ساچیانو ۲۴ ساله اهل رومانی که بریتانیا کار میکرد، او را به محل اقامت خود در Airbnb کشاند و به طرز فجیخ قتل رساند.
+
+او طبق اعترافاتش، ماه‌ها برای اجرای این جنایت برنامه‌ریزی کرده و حتی بخشی از محل اقامتش را از قبل برای عملی کردن نقشه خود آماده کرده بود.
+در نهایت بنجامین‌دی به ۲۵ سال حبس محکوم شد
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11688
+
+<div align="center"><video src="files/post_11688_tasiyanc_11688.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11688_tasiyanc_11688.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 این خانم بلاگر داشت فالوراشو نصیحت میکرد که یهو شوهرش با یه حرکت شاهکار، رید تو کل محتوای خانوم !
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11687
+
+<div align="center"><img src="files/post_11687_tasiyanc_11687.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+«ویکتور چیپولا»، همسر «دنی دیلز»، پو*رن‌استار معروف، مدتی از شغل همسرش ناراضی بوده و بارها از او خواسته بوده این حرفه رو کنار بذاره؛ اما وقتی دنی به خواسته‌اش توجهی نکرده، ویکتور خودکشی کرد و به زندگیش پایان داد!
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11686
+
+<div align="center"><video src="files/post_11686_tasiyanc_11686.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11686_tasiyanc_11686.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵راننده تاکسی کرجی وسط یه روز کاری معمولی تصمیم گرفت استعدادهای پنهانش رو به مسافر نشون بده؛ و این شاهکار رو خلق کرد روی درخت :)))))
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11685
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ چلسی - لیورپول 🌎 ساعت ۱۶:۰۰ ⚽️ برنتفورد - منچسترسیتی 🌎 ساعت ۲۳:۳۰ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
+</div>
+
+## tasiyanc — post 11684
+
+<div align="center"><img src="files/post_11684_tasiyanc_11684.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet
+
+🔥 مسابقات امروز 👍
+⚽️ چلسی - لیورپول
+🌎 ساعت ۱۶:۰۰
+⚽️ برنتفورد - منچسترسیتی
+🌎 ساعت ۲۳:۳۰
+
+💸 ضرایب ویژه و رقابتی
+⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
+
+🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
+
+✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
+🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
+
+کانال سایت:
+✅ https://t.me/BerryBetOfficial
+آدرس سایت:🅰r14
+🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
+</div>
 
 ## tasiyanc — post 11683
 
@@ -196,98 +282,5 @@
 این تصاویر نگاهی متفاوت به نزدیک‌ترین همسایه زمین دارند و زیبایی‌های پنهان سطح ماه را آشکار می‌کنند.
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11668
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ پرسپولیس - سپاهان 🌎 ساعت ۱۶:۱۵ ⚽️ تولوز - پاری سن ژرمن 🌎 ساعت ۲۳:۱۵ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
-</div>
-
-## tasiyanc — post 11667
-
-<div align="center"><img src="files/post_11667_tasiyanc_11667.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-⚽️ پرسپولیس - سپاهان
-🌎 ساعت ۱۶:۱۵
-⚽️ تولوز - پاری سن ژرمن
-🌎 ساعت ۲۳:۱۵
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r13
-🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-</div>
-
-## tasiyanc — post 11666
-
-<div align="center"><video src="files/post_11666_tasiyanc_11666.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11666_tasiyanc_11666.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵مقایسه یک ماه حقوق ثابت در ترکیه🇹🇷 و ایران🇮🇷
-
-این دو بلاگر با یه مقایسه واقعی، هزینه‌های زندگی در ایران و ترکیه رو کنار هم گذاشتن؛ از خورد و خوراک و خرید خونه گرفته تا رفاه و قدرت خرید، اون هم با معیار یک ماه حقوق ثابت در هر کشور!
-تقدیم به اون دسته از دوستانی که مدام می‌گن اقتصاد ترکیه از ایران بدتره
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11664
-
-<div align="center"><video src="files/post_11664_tasiyanc_11664.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11664_tasiyanc_11664.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-امروز، ۱۳ آذرماه، زادروز جاویدنام دیانا بهادر، ملقب به «بیبی رایدر» است؛ دختری شجاع که نام و یادش برای همیشه در قلب‌مون زنده خواهد ماند.
-
-تولدت در آسمان‌ها مبارک، دختر قهرمان. 🖤
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11663
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂 📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن! 🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد…
-</div>
-
-## tasiyanc — post 11662
-
-<div align="center"><img src="files/post_11662_tasiyanc_11662.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂
-
-📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن!
-
-🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد تومانی در سطح ۲۵!
-
-☀️ ۸ سطح اصلی، ۲۵ زیرسطح و کلی جایزه برای بازیکنان وفادار!
-
-⚒️💡 امتیاز جمع کن، ارتقا بگیر و به قله گنجینه بری بت برس!
-
-✅ گنجینه بری بت؛ وفاداری تو، پاداش‌های بزرگ‌تر!
-📈 بالاترین حد مبلغ شرط📈
-
-📱 ورود به سایت 👇
-🆗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-
-🌐 کانال رسمی ما در تلگرام 👇🅰12
-🆗 https://t.me/BerryBetOfficial
 </div>
 

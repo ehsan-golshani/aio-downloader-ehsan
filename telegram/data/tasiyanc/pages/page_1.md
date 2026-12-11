@@ -1,12 +1,116 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/20 02:08
+📅 آخرین بروزرسانی: 1405/09/20 15:26
 
 ---
 
-## tasiyanc — post 11773
+## tasiyanc — post 11779
 
-<div align="center"><a href="files/post_11773_ritzobet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 ritzobet.apk</a></div>
+<div align="center"><a href="files/post_11779_@Tasiyanc 🇮🇹.ovpn" target="_blank" class="file-link" style="color:#2ea4d9;">📎 @Tasiyanc 🇮🇹.ovpn</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11778
+
+<div align="center"><video src="files/post_11778_tasiyanc_11778.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11778_tasiyanc_11778.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+پارت سوم مهدکودک بزرگسالان
+
+🔹توی تهران جدیدا ترند شده و دهه شصت و هفتادیا میشینن کنار هم درس میخونن و نقاشی میکشن :
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11777
+
+<div align="center"><a href="files/post_11777_ritzobet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 ritzobet.apk</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
+#شرطبندی
+📰 آموزش شارژ حساب با کریپتو
+📰 آموزش شارژ حساب ریالی در ریتزوبت
+</div>
+
+## tasiyanc — post 11776
+
+<div align="center"><img src="files/post_11776_tasiyanc_11776.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡️ ریتزوبت  ⚙️ آنلاین، آسان، مطمئن
+
+‌‌‌‌‌ 🔥هامبورگ _ شالکه🔥
+⚽️🔥کسب‌درآمد با پیشبینی فوتبال 🔥⚽️
+
+🔹در سایت معتبر ریتزوبت🔹
+
+💎امنیت مالی شما 0️⃣0️⃣1️⃣🔤تضمینی
+💎ضرایب رقابتی با سایت های جهانی
+💎داشتن گواهی نامه های معتبر اروپایی ریتزوبت
+💎 0️⃣0️⃣1️⃣🔤 بونوس اولین واریز
+💎 هدیه پروموکد هفتگی
+💎انواع روش‌های شارژ با درگاه امن🗝
+💳  درگاه کارت فعال برای کاربران ایرانی
+
+👾اپلیکیشن موبایل برای اندروید👾
+
+💎ثبتنام کن، سرمایتو چندبرابر کن👇
+🌐 https://RitzoBet.com
+R20🅰
+🌐پشتیبان فارسی سایت ریتزوبت 👇
+🟢@RitzoBetsupports
+</div>
+
+## tasiyanc — post 11775
+
+<div align="center"><video src="files/post_11775_tasiyanc_11775.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11775_tasiyanc_11775.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴اگه ننوشته بود این ترند با مادرم، محال بود فکرکنم مامانشه. از دخترش حتی خوشگل تره
+
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11774
+
+<div align="center"><video src="files/post_11774_tasiyanc_11774.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11774_tasiyanc_11774.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔹یه موضوع پر بحثی جدیدا توی اینستاگرام راه افتاده، یه دختره با انتشار این ویدیو گفت: «فکر میکردم با یه پسر 10/10 آشنا شدم تا اینکه بعد از دیت این پیام رو بهم داد...
+
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11773
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
@@ -102,8 +206,6 @@
 
 ## tasiyanc — post 11766
 
-<div align="center"><a href="files/post_11766_ritzobet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 ritzobet.apk</a></div>
-
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
 
@@ -175,8 +277,6 @@
 
 ## tasiyanc — post 11762
 
-<div align="center"><a href="files/post_11762_ritzobet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 ritzobet.apk</a></div>
-
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
 
@@ -217,8 +317,6 @@ R19🅰
 
 ## tasiyanc — post 11760
 
-<div align="center"><a href="files/post_11760_🇨🇭 @Tasiyanc .ovpn" target="_blank" class="file-link" style="color:#2ea4d9;">📎 🇨🇭 @Tasiyanc .ovpn</a></div>
-
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 کانفیگ جدید اختصاصی OpenVPN 🌟
 
@@ -245,97 +343,5 @@ R19🅰
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11758
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
-</div>
-
-## tasiyanc — post 11757
-
-<div align="center"><img src="files/post_11757_tasiyanc_11757.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏀🏐🎾پیشبینی ورزشی و کازینو❤️♠️🎲
-💯😉👈فقط سایت معتبر و مطمئن ریتزوبت
-
-⭐️ 🟥🟥🟥🟥 بونوس اولین واریز
-👑 🟥🟥🟥🟥 ورزشی یکشنبه‌ ها
-
-💰درگاه کارت به کارت امن ریالی برای کاربران ایرانی
-🔄ضرایب رقابتی با سایت های جهانی
-👑داشتن گواهی نامه های معتبر اروپایی ریتزوبت
-🙂اپشن‌های جذاب و کامل بازی و فوتبال
-⭐پشتیبانی ۲۴ ساعته🏪
-⭐️انواع روش‌های شارژ
-
-👾اپلیکیشن موبایل برای اندروید👾
-
-🔐قدیمی با سالها سابقه درخشان و عالی👍
-
-💎ثبتنام کن، سرمایتو چندبرابر کن👇
-🌐 https://RitzoBet.com
-18🅰
-🌐پشتیبان فارسی سایت ریتزوبت 👇
-✅ @RitzoBetsupports
-</div>
-
-## tasiyanc — post 11752
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 فوری / آیزونکوت توافق‌نامه تشکیل دولت اسراییل رو امضا کرد و فردا سوگندنامه نخست‌وزیری را اجرا خواهد کرد
-
-نتانیاهو رسما کنار رفت
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11751
-
-<div align="center"><img src="files/post_11751_tasiyanc_11751.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-شاهزاده رضا پهلوی:
-میخوایم یه سالگرد باشکوه برای جاویدنام های ۱۸ و ۱۹ دی بگیریم. دارم براش برنامه ریزی میکنم.
-
-
-💋@Tasiyanc
-</div>
-
-## tasiyanc — post 11750
-
-<div align="center"><img src="files/post_11750_tasiyanc_11750.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-یکی از عجیب ترین پرونده های ایران:
-‌
-۱۳ سال پیش یعنی در سال ۱۳۹۲ یه پسر بچه به اسم «محمد امین وکیلی» در شهر «نقاب» خراسان رضوی، جلوی خونشون ربوده میشه.
-۲۴ ساعت بعد رباینده با خانواده تماس میگیره و اطلاع میده که در ازای ۵۰ میلیون تومن، بچه رو برمیگردونه
-در نهایت متهم به اسم «براتعلی» توی اسفراین توسط پلیس دستگیر میشه اما همون لحظه از ترس سکته میکنه و میمیره؛ بدون اینکه بگه محمد امین کجاست
-‌
-پسر بچه‌ای که تا به الان هم اثری ازش پیدا نشده و حتی خانواده‌اش از زنده یا مرده بودنش اطلاع ندارن.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11749
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
 </div>
 
