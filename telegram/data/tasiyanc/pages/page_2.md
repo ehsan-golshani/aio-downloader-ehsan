@@ -1,8 +1,138 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/09/20 15:26
+📅 آخرین بروزرسانی: 1405/09/21 08:16
 
 ---
+
+## tasiyanc — post 11765
+
+<div align="center"><img src="files/post_11765_tasiyanc_11765.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️⭕️. ⭕️⭕️. ⭕️⭕️
+
+میدونستی یک بار شارژ کنی
+،دوبار شارژ میشی⁉️😎
+
+🪐اولین پلتفرم جهانی و اسپانسر لیگ هلند
+🪐واریز آنی با کریپتو
+🪐 تسویه‌حساب سریع و مطمئن
+🪐 دسترسی آسان و بدون دردسر
+🪐 محیط حرفه‌ای برای شرط‌بندی و کازینو
+
+⚡️ بونوس 0️⃣0️⃣1️⃣🔤بونوس اولین واریز
+⚡️ بونوس 0️⃣0️⃣1️⃣🔤 ورزشی یکشنبه‌ ها
+⚡️ آپشن های متنوع با ضریب بالا
+
+🚀 همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
+
+👾 اپلیکیشن موبایل برای اندروید 👾
+
+🌐 https://RitzoBet.com
+🅰g19
+🛩پشتیبان فارسی سایت ریتزوبت 👇
+📱 @RitzoBetsupports
+</div>
+
+## tasiyanc — post 11764
+
+<div align="center"><video src="files/post_11764_tasiyanc_11764.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11764_tasiyanc_11764.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تو عراق🇮🇶 این مرد به جای اینکه تو‌ بخاری نفتی «نفت» بریزه اومد بنزین ریخت و خونه رو بگا داد :
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11763
+
+<div align="center"><video src="files/post_11763_tasiyanc_11763.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11763_tasiyanc_11763.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻«ویدیوی وایرال شده» از یه برنامه یوتیوب؛ دخترای دهه نودی و هشتادی مقابل پدر و مادرشون اعتراف می‌کنن که آیا وارد رابطه شدن یا نه...
+
+صدای شکستن قلب باباشون تا اینجا اومد
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11762
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
+#شرطبندی
+📰 آموزش شارژ حساب با کریپتو
+📰 آموزش شارژ حساب ریالی در ریتزوبت
+</div>
+
+## tasiyanc — post 11761
+
+<div align="center"><img src="files/post_11761_tasiyanc_11761.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡️ ریتزوبت  ⚙️ آنلاین، آسان، مطمئن
+
+‌‌‌‌‌ 🔥آث میلان _ یاندرلند🔥
+⚽️🔥کسب‌درآمد با پیشبینی فوتبال 🔥⚽️
+
+🔹در سایت معتبر ریتزوبت🔹
+
+💎امنیت مالی شما 0️⃣0️⃣1️⃣🔤تضمینی
+💎ضرایب رقابتی با سایت های جهانی
+💎داشتن گواهی نامه های معتبر اروپایی ریتزوبت
+💎 0️⃣0️⃣1️⃣🔤 بونوس اولین واریز
+💎 هدیه پروموکد هفتگی
+💎انواع روش‌های شارژ با درگاه امن🗝
+💳  درگاه کارت فعال برای کاربران ایرانی
+
+👾اپلیکیشن موبایل برای اندروید👾
+
+💎ثبتنام کن، سرمایتو چندبرابر کن👇
+🌐 https://RitzoBet.com
+R19🅰
+🌐پشتیبان فارسی سایت ریتزوبت 👇
+🟢@RitzoBetsupports
+</div>
+
+## tasiyanc — post 11760
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی OpenVPN 🌟
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11759
+
+<div align="center"><video src="files/post_11759_tasiyanc_11759.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11759_tasiyanc_11759.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🟢ویدئوی وایرال شده از مقایسه تفاوت‌های میان کلاس‌های پروازی «اکونومی»، «بیزینس» و «فرست کلاس»
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11758
 
@@ -224,131 +354,5 @@ G18🅰
 ما هزاران سال در دل طبیعت، با تحرک، ارتباط با حیوانات و تعامل مستقیم با دنیای اطرافمون زندگی کردیم. سبک زندگی مدرن خیلی سریع تغییر کرده، اما نیازهای عمیق بدن و ذهن ما لزوماً باهاش تغییر نکرده.
 
 💋 ﻿@Tasiyanc
-</div>
-
-## tasiyanc — post 11741
-
-<div align="center"><img src="files/post_11741_tasiyanc_11741.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥 می‌دونستید تیپیسترهای برتر تیپ رادار در هفته گذشته چند فرم وین ثبت کردند؟
-
-🥇 Rezake
-📝 تعداد فرم‌های ثبت‌شده: ۱۰
-☑️ تعداد فرم‌های وین: ۸
-📊 درصد موفقیت: ۸۰٪
-
-🥈 Alitipster
-📝 تعداد فرم‌های ثبت‌شده: ۱۵
-☑️ تعداد فرم‌های وین: ۱۲
-📊 درصد موفقیت: ۸۰٪
-
-🥉 Tipster1one
-📝 تعداد فرم‌های ثبت‌شده: ۲۹
-☑️ تعداد فرم‌های وین: ۲۰
-📊 درصد موفقیت: ۶۹٪
-
-🚀 مجموعاً ۴۰ فرم وین از ۵۴ فرم ثبت‌شده توسط سه تیپیستر برتر هفته!
-🆔 @TipradarAi
-
-🎯 همین حالا وارد تیپ رادار شوید، و آخرین تیپ های امروز رو ببینید 👇
-
-😀 https://tipradar.ai/fa/football/tips
-</div>
-
-## tasiyanc — post 11740
-
-<div align="center"><img src="files/post_11740_tasiyanc_11740.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 رادان؛ فرمانده نیروی انتظامی:
-
-برخورد با بدحجابی و کافه ها و رستوران هایی که هنجارشکنی میکنن رو شروع کردیم. البته فعلا اول راهیم و به زودی برخوردها شدید میشه.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11738
-
-<div align="center"><img src="files/post_11738_tasiyanc_11738.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-این بانوی عزیزی که می‌بینید، میستی رابرتز، شهردار سابق شهری در ایالت لوئیزیانای آمریکاست!
-
-ماجرا از یه مهمونی شروع شد؛ جایی که این عزیز با دوست ۱۶ ساله پسرش سکـ٬س کرد و پسر نوجوان ازش شکایت کرد.
-
-دادگاه محکومش کرد؛ در حالی که با حداکثر ۱۷ سال زندان روبه‌رو بود، حکم نهایی فقط ۹۰ روز حبس و ۵ هزار دلار جریمه شد!
-خوشبختانه این قورمه‌سبزی جاافتاده آمریکایی بعد از ۹۰ روز آب‌خنک خوردن، از زندان آزاد شد!
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11737
-
-<div align="center"><img src="files/post_11737_tasiyanc_11737.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 سویه جهش‌یافته کرونا🦠 به ۲۴ کشور جهان رسید!
-
-نوع جدید ویروس کرونا با نام انگلیسی Perijove و شناسه علمی PJ.2.1، پس از شناسایی در دست‌کم ۲۴ کشور جهان، زیر ذره‌بین نهادهای بهداشتی قرار گرفته است و در بیشتر کشور ها بخاطر این ویروس مدارس و دانشگاه ها تعطیل شده است .
-
-میزان کشندگی چقدر است؟
-تا این لحظه شواهدی مبنی بر افزایش مرگ‌ومیر یا شدت بیماری ناشی از این سویه وجود ندارد. سازمان جهانی بهداشت (WHO) خطر بهداشت عمومی آن را در سطح جهانی متوسط ارزیابی کرده است؛ هرچند اطلاعات بالینی هنوز محدود است و دانشمندان و پزشکان در حال بررسی و تحقیق روی ویروس هستند .
-این سویه دارای حدود ۲۴ تغییر در پروتئین اسپایک است و دانشمندان همچنان در حال بررسی ویژگی‌های آن هستند.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11736
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی g17🅰
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
-</div>
-
-## tasiyanc — post 11735
-
-<div align="center"><img src="files/post_11735_tasiyanc_11735.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️⭕️. ⭕️⭕️. ⭕️⭕️
-
-میدونستی یک بار شارژ کنی
-،دوبار شارژ میشی⁉️😎
-
-🪐اولین پلتفرم جهانی و اسپانسر لیگ هلند
-🪐واریز آنی با کریپتو
-🪐 تسویه‌حساب سریع و مطمئن
-🪐 دسترسی آسان و بدون دردسر
-🪐 محیط حرفه‌ای برای شرط‌بندی و کازینو
-
-⚡️ بونوس 0️⃣0️⃣1️⃣🔤بونوس اولین واریز
-⚡️ بونوس 0️⃣0️⃣1️⃣🔤 ورزشی یکشنبه‌ ها
-⚡️ آپشن های متنوع با ضریب بالا
-
-🚀 همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
-
-👾 اپلیکیشن موبایل برای اندروید 👾
-
-🌐 https://RitzoBet.com
-🅰g17
-🛩پشتیبان فارسی سایت ریتزوبت 👇
-📱 @RitzoBetsupports
-</div>
-
-## tasiyanc — post 11733
-
-<div align="center"><video src="files/post_11733_tasiyanc_11733.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11733_tasiyanc_11733.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ویدیوی وایرال شده از پیرمرد ایرانی که موقع خواستگاری از دوس دخترش به جای زانو زدن جلوی دختره پاهاشو ۱۸۰ باز میکنه.
-
-جنس شلوارش میزون بود واقن👍
-💋 @Tasiyanc
 </div>
 
