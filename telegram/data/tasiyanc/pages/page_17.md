@@ -1,8 +1,209 @@
 # آرشیو کانال tasiyanc - صفحه 17
 
-📅 آخرین بروزرسانی: 1405/09/22 12:24
+📅 آخرین بروزرسانی: 1405/09/23 03:53
 
 ---
+
+## tasiyanc — post 11476
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
+
+## tasiyanc — post 11475
+
+<div align="center"><img src="files/post_11475_tasiyanc_11475.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
+✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
+
+✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
+
+⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
+⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
+⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
+⬅️ برداشت‌های آنی و بدون معطلی
+⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰29
+✅ https://DerbyBet.com
+📩 @Derbybet
+</div>
+
+## tasiyanc — post 11474
+
+<div align="center"><img src="files/post_11474_tasiyanc_11474.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 پایان دوران بازیگری در صنعت پ*ورن برای یکی دیگر از معروف‌ترین چهره‌ی ژاپنی!
+
+بانو ری لیل بلک (Rae Lil Black)، بازیگر فیلم‌های پ*ورن که ۷ سال در این صنعت فعالیت داشت، از مسلمان‌شدن خودش خبر داده و نام «نورای استقلال» رو انتخاب کرده!
+اون می‌گه آشنایی با قرآن و شرکت در یک سمینار سه‌ساعته باعث شد تصمیم بگیره مسیر زندگیش رو تغییر بده.
+نکته جالب اینکه این تصمیم براش بدون هزینه نبوده؛ صدها هزار نفر از فالوئرهاش رو از دست داده، اما می‌گه حاضر نیست به خاطر حفظ مخاطب‌هاش از تصمیمش برگرده.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11473
+
+<div align="center"><video src="files/post_11473_tasiyanc_11473.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11473_tasiyanc_11473.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚠️ هشدار اسپویل GTA 6
+
+
+اسپید «یوتوبر معرف» بعد از 56 ساعت بازی کردن، بالاخره GTA 6 رو به پایان رسوند؛
+
+لوسیا و جیسون توسط پلیس کشته می‌شن و اسپید هم بعد از دیدن پایان تلخ داستان، اشکش درمیاد!
+
+
+🔵 اگه قصد داری GTA 6 رو بازی کنی، مراقب باش؛ با باز کردن این ویدیو و کپشن ممکنه بخش مهمی از داستان و پایان بازی برات لو بره.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11472
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+. 🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐 📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇 https://t.me/+4iOoNe8EvMNkY2Vk https://t.me/+4iOoNe8EvMNkY2Vk 🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰29
+</div>
+
+## tasiyanc — post 11471
+
+<div align="center"><img src="files/post_11471_tasiyanc_11471.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+.
+
+🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐
+
+📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇
+
+https://t.me/+4iOoNe8EvMNkY2Vk
+https://t.me/+4iOoNe8EvMNkY2Vk
+
+🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰29
+</div>
+
+## tasiyanc — post 11470
+
+<div align="center"><img src="files/post_11470_tasiyanc_11470.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+هم اکنون حرکت هم‌زمان ۳ نفتکش ایران به سمت محاصره دریایی آمریکا !!
+صداسیما : درصورت حمله به کشتی های نفتی ایران تمامی تاسیسات کشورهای عربی رو ایران مورد اصابت قرار خواهد داد
+❌میدل ایست خبر خودشو اصلاح کرد و گفت این نفتکش ها همگی ایستادن و درحال حرکت نیستن!
+گزارشات راجب حرکت دو نفتکش ایرانی صحيح نیست، دو شناور مذکور با نام آیناز و شناور با کد ١٢۴۲۵ به ترتیب یدک‌کش و قایق تفریحی هستن.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11469
+
+<div align="center"><img src="files/post_11469_tasiyanc_11469.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵شات های جدید بانو سیدنی سویینی با برند لباس زیرش 🔥
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11468
+
+<div align="center"><video src="files/post_11468_tasiyanc_11468.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11468_tasiyanc_11468.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیو وایرال شده از خیابون فرشته تهران که ماشین‌های کاستوم‌شده به سبک «GTA» رو کنار هم جمع کردن و یه دورهمی با حال‌وهوای گیم و ماشین راه انداختن؛ انگار لس‌سانتوس اومده وسط تهران.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11467
+
+<div align="center"><img src="files/post_11467_tasiyanc_11467.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵پشماتون بریزه ایده تأسیس «اسرائیل 🇮🇱» رو ناصرالدین‌شاه 👑 داده!
+
+ناصرالدین‌شاه توی سفرش به فرانسه درسال 1873 روز 12 ژوئیه میلادی با چند نفر از خانواده روتشلید که خیلی ثروتمند بودن دیدار می‌کنه.
+روتشیلد شروع می‌کنه از یهودی‌های داخل ایران حمایت کردن.
+ناصرالدین‌شاه به تمسخر می‌گه:
+«خب که هزار کرور پول داری، پنجاه کرور بده و یه کشور بخر و هر چی یهودی توی دنیا هست جمع کن و یه کشور تشکیل بده.»
+اعضای روتشلید این حرفای ناصرالدین‌شاه رو جدی می‌گیره و چند سال بعد نخستین کنگره‌ی صهیونیستی ( اسم کنگره همین می‌باشد) تشکیل میشه که بعد ها منجر به تشکیل اسرائیل در سرزمین های فلسطین شد .
+منبع :
+The Diary of H.M. the Shah of Persia
+نویسنده: ناصرالدین‌شاه قاجار
+مترجم: جیمز ویلیام ردهاوس
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11466
+
+<div align="center"><video src="files/post_11466_tasiyanc_11466.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11466_tasiyanc_11466.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیو وایرال شده از یه خانم روسی🇷🇺 که شوهرش ایرانیه ، از خصوصیات مردای ایرانی میگه؛ از تفاوت فرهنگ و رفتار مردای ایرانی گرفته تا چیزایی که بعد از ازدواج با یه ایرانی تجربه کرده
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11465
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+سود 19 میلیونی ما از میکس شب گذشته😍💵 🔥توم میخوای هر شب سود کنی؟ همین حالا بیا توی کانال انتن بت 💵اگ هر شب با 500هزارتومن بیای کانال ما حداقل با 5 میلیون برمیگردی 😍 🔥عضو کانال شو و ببین چطور همه دارن سود میکنن👌 ادرس عضویت کانال👇🅰g28 https://t.me/+gYDRnUG5OX03MWJk…
+</div>
+
+## tasiyanc — post 11464
+
+<div align="center"><img src="files/post_11464_tasiyanc_11464.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+سود 19 میلیونی ما از میکس شب گذشته😍💵
+
+🔥توم میخوای هر شب سود کنی؟
+همین حالا بیا توی کانال انتن بت
+
+💵اگ هر شب با 500هزارتومن بیای کانال ما حداقل با 5 میلیون برمیگردی 😍
+
+🔥عضو کانال شو و ببین چطور همه دارن سود میکنن👌
+
+ادرس عضویت کانال👇🅰g28
+https://t.me/+gYDRnUG5OX03MWJk
+https://t.me/+gYDRnUG5OX03MWJk
+</div>
+
+## tasiyanc — post 11463
+
+<div align="center"><video src="files/post_11463_tasiyanc_11463.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11463_tasiyanc_11463.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 این ویدیو گیم‌پلی GTA VI نیست، متروی تهرانه که وایرال شده!
+
+امروز توی مترو تهران دو نفر با هم درگیر می‌شن که یهو یکی‌شون چاقو درمیاره و ماجرا از یه دعوای معمولی به یه صحنه عجیب و پرتنش تبدیل می‌شه.
+تهران هر روز یه DLC جدید می‌ده بیرون
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11462
 
@@ -106,259 +307,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 . 🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐 📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇 https://t.me/+QfLVEylr-2c2YzQ0 https://t.me/+QfLVEylr-2c2YzQ0 🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰28
-</div>
-
-## tasiyanc — post 11456
-
-<div align="center"><img src="files/post_11456_tasiyanc_11456.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-.
-
-🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐
-
-📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇
-
-https://t.me/+QfLVEylr-2c2YzQ0
-https://t.me/+QfLVEylr-2c2YzQ0
-
-🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰28
-</div>
-
-## tasiyanc — post 11455
-
-<div align="center"><img src="files/post_11455_tasiyanc_11455.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 فارس: ایران دیگه قصد وقت‌کشی نداره!
-
-به گفته خبرگزاری فارس، نفتکش‌ها در حال آماده‌سازی برای خروج از بنادر و حرکت به سمت چین هستن؛ و به کشور های حاشیه خلیج‌فارس هشدار داده شده هرگونه حمله به نفتکش‌ها می‌تونه آغازگر یک جنگ تمام‌عیار باشه.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11454
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨غیررسمی تایید نشده/ پدر سوگند صیادی توسط چند نفر هدف گلوله قرار گرفت و کشته شد. + خبر رسمی نشده. جزییات خبر در صورت رسمی شدن به اشتراک میزارم 🚨تکذیب شد 
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11453
-
-<div align="center"><img src="files/post_11453_tasiyanc_11453.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨غیررسمی تایید نشده/ پدر سوگند صیادی توسط چند نفر هدف گلوله قرار گرفت و کشته شد.
-
-+ خبر رسمی نشده. جزییات خبر در صورت رسمی شدن به اشتراک میزارم
-
-🚨تکذیب شد
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11452
-
-<div align="center"><video src="files/post_11452_tasiyanc_11452.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11452_tasiyanc_11452.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵رپ خوندن این دختر ایرانی فضای مجازی رو ترکونده! این ویدئو توی ۲۴ ساعت نزدیک یک میلیون لایک گرفته و حسابی وایرال شده!
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11451
-
-<div align="center"><video src="files/post_11451_tasiyanc_11451.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11451_tasiyanc_11451.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ما هم خیلی دلمون می‌خواد بریم دبی، ولی متأسفانه اونجا کسی ما رو نمی‌کنه.
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11450
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖سایت بین المللی ژتون بت💖 🎖️معتبرترین سایت روسی فعال در ایران🎖️ ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15%  شارژ اضافی برای شارژ ارزی ➕100…
-</div>
-
-## tasiyanc — post 11449
-
-<div align="center"><img src="files/post_11449_tasiyanc_11449.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖سایت بین المللی ژتون بت💖
-
-🎖️معتبرترین سایت روسی فعال در ایران🎖️
-
-⛔شارژ از طریق کارت بانکی،ارز،ووچر
-⛔تسویه حساب سریع و امن بدون احرازهویت
-
-💎هدایا سایت جهانی ژتون بت:
-➕واریز اول 100% بونوس😍
-➕15% فری بت هدیه برای شارژ بانکی
-➕15%  شارژ اضافی برای شارژ ارزی
-➕100 اسپین رایگان هفتگی
-➕20% برگشت باخت روزانه برای بازی های کازینویی
-➕20% برگشت باخت هفتگی برای شرط بندی ورزشی
-
-🤩دنیای هدایا بی نظیر در ژتون بت
-
-🖥️ادرس ورود به سایت:🅰g28
-https://jhet0n.online/fa/?btag=2786270
-🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
-💖کانال اطلاع رسانی:👇
-🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 11448
-
-<div align="center"><img src="files/post_11448_tasiyanc_11448.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵حادثه ی تلخی دیگر ، قتل هولناک دختر ۲۳ ساله در گیلان !
-
-صدف حق‌بین ۲۳ ساله شب گذشته در جشن تولدش هدف حمله دوست‌پسر سابقش قرار گرفت. گفته می‌شود پسر مسلح وارد مراسم شده، مهمانان را در اتاق حبس کرده و صدف را به زور به طبقه بالا برده است.
-این روایت حاکی از آن است که صدف پس از ضرب‌وشتم شدید و شکستن دست‌وپا و فک و بینی، با شلیک گلوله به قتل رسیده؛ گفته می‌شود دلیل این جنایت، فقط بخاطر مخالفت او با ازدواج بوده است.
-﻿
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11447
-
-<div align="center"><video src="files/post_11447_tasiyanc_11447.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11447_tasiyanc_11447.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 آپدیت جدید فیلترشکن سایفون؛ ارزش امتحان کردن داره!
-
-نسخه جدید سایفون منتشر شده و طبق تست‌هایی که انجام دادم، روی تمام اپراتورها و سرور کشورهای مختلف از جمله 
-🇩🇪 ، 
-🇸🇪 ، 
-🇺🇸 ، 
-🇮🇹 ، 
-🇳🇱 به‌ خوبی وصل می‌شه حتمااااا پیشنهاد میشه دانلود کنید .
-
-مشکل اتصال جمینای ، هوش مصنوعی هم رفع میشه با وصل شدن به کشور های اروپا و امریکا حتما تست کنید نسخه جدید رو و VPN های مخرب و ایرانی رو از گوشیتون حذف کنید
-
-▶️Android Play Store 
-🕹
-
-
-▶️iOS App Store 📱
-
-
-▶️Official Site Psiphon Team 
-📱
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11446
-
-<div align="center"><video src="files/post_11446_tasiyanc_11446.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11446_tasiyanc_11446.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 این مرد روسی تو فضای مجازی با یه دختر اروپایی آشنا می‌شه، با کلی ذوق و امید هتل رزرو می‌کنه و برای دیدنش راهی یه کشور دیگه می‌شه؛ اما بعد از چند دقیقه ماچ و بوس، تازه می‌فهمه طرف مقابلش دختر نیست و مرده!
-
-حالا پاسپورتشو با خودش مقایسه میکنه پشماش ریخته
-😂
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11445
-
-<div align="center"><video src="files/post_11445_tasiyanc_11445.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11445_tasiyanc_11445.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥جمعه ۲۹ آبان ۱۴۰۵ | بوندس‌لیگا آلمان🇩🇪
-
-در فوتبال آلمان، فشار همیشه از جایگاه جدول نمی‌آید؛ گاهی از انتظاراتی می‌آید که هر هفته روی دوش مدعیان قرار دارد.
-
-بایرن مونیخ این هفته مقابل کلن قرار می‌گیرد؛ دیداری که روی کاغذ شاید اختلاف دو تیم را نشان دهد، اما بوندس‌لیگا بارها ثابت کرده که هیچ مسابقه‌ای قبل از سوت آغاز برنده ندارد.
-
-برای بایرن، هر بازی قدمی در مسیر حفظ برتری است و برای کلن، هر مسابقه فرصتی برای تغییر روایت فصل. همین تضاد اهداف است که فوتبال را غیرقابل پیش‌بینی و جذاب نگه می‌دارد.
-
-🔤
-🔤
-🔤
-🔤
-🔤
-🔤
-
-🥾 بونوس‌های فعال:
-
-0️⃣
-0️⃣
-3️⃣
-🔣 3️⃣ اولین واریز
-
-0️⃣
-0️⃣
-2️⃣
-🔣 
-2️⃣ دومین واریز
-
-0️⃣
-0️⃣
-1️⃣
-🔣 
-1️⃣ سومین واریز
-
-
-📲دانلود مستقیم اپلیکیشن اندروید
-
-
-🌐 آدرس ثابت وبسایت
-
-📱 عضویت کانال تلگرام آمیتیس‌بت
-
-
-🚨 برای ورود به سایت، حتما از فیلترشکن با سرورهای آلمان، کانادا و سرورهای آسیایی استفاده نمایید.🅰r28
-</div>
-
-## tasiyanc — post 11444
-
-<div align="center"><img src="files/post_11444_tasiyanc_11444.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 165 هزار امضا ( در ساعت اشتراک گذاری پست در کانال ) برای اعدام پدر سوگند صیادی؛ کارزار مطالبه اجرای حکم به راه افتاد!
-
-بعد از قتل سوگند صیادی توسط پدرش، کارزاری برای مطالبه اجرای حکم اعدام او شکل گرفته که طبق اعلام سایت کارزار ، تا الان 165 هزار نفر امضاش کردن.
-
-اگه موافق این مطالبه‌اید، لینک کارزار رو توی گروه‌ها و کانال‌هاتون پخش کنید تا صدای این مطالبه بیشتر شنیده بشه و پرونده به فراموشی سپرده نشه.
-
-🔗 https://www.karzar.net/360146
-
-
-کمپین : #سوگند_تنها_نیست
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11443
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-. ⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐 اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦 📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇 🅰27 https://t.me/+gagcxCKK4QQzNGI8 https://t.me/+gagcxCKK4QQzNGI8 🎯نمونه سود…
 </div>
 
