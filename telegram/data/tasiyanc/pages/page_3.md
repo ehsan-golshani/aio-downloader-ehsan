@@ -1,8 +1,98 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/09/23 03:53
+📅 آخرین بروزرسانی: 1405/09/23 18:10
 
 ---
+
+## tasiyanc — post 11784
+
+<div align="center"><img src="files/post_11784_tasiyanc_11784.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+طی سال‌های گذشته کدوم کشور ها از سوی ایالات متحده آمریکا 🇺🇸 محاصره اقتصادی شدن و چه بلایی سر اون کشور و مردمشون اومده ؟!
+
+عمق فاجعه و خیلی خلاصه تو یه بنر زدیم و خیلی چیزا هم نوشته نشده !!!
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11783
+
+<div align="center"><video src="files/post_11783_tasiyanc_11783.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11783_tasiyanc_11783.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 این برج در خیابان فرشته تهران متری ۱۰ هزار دلار قیمت دارد
+یعنی یک واحد ۴۰۰ متری، ۴ میلیون دلار
+
+با ۴ میلیون دلار تو آمریکا میشه جزیره خرید.
+
+‌
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11782
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+اپلیکیشن اختصاصی آمیتیس‌بت📱
+سریع، آسان و آنی👑
+https://AmitisBet.com/
+</div>
+
+## tasiyanc — post 11781
+
+<div align="center"><img src="files/post_11781_tasiyanc_11781.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔥شنبه 21 آذر | لیگ برتر ایران 🇮🇷
+
+امروز در چارچوب مسابقات لیگ برتر ایران، دو دیدار مهم برگزار خواهد شد که در بازی نخست ساعت 16:15 تیم Esteghlal F.C. در خانه میزبان Azar Shams Football Club است. همچنین از ساعت 16:30 تیم Fajr Sepasi Shiraz F.C. در شهر شیراز به مصاف Tractor S.C. می رود تا هواداران فوتبال شاهد برگزاری این رقابت ها باشند.
+✏️✏️✏️✏️✏️✏️
+🥾 بونوس‌های فعال:
+0️⃣0️⃣3️⃣🔣 3️⃣ اولین واریز
+0️⃣0️⃣2️⃣🔣 2️⃣ دومین واریز
+0️⃣0️⃣1️⃣🔣 1️⃣ سومین واریز
+
+📲دانلود مستقیم اپلیکیشن اندروید
+
+🌐 آدرس ثابت وبسایت
+
+📱 عضویت کانال تلگرام آمیتیس بت
+
+🚨 برای ورود به سایت، حتما از فیلترشکن با سرورهای آلمان، کانادا و سرورهای آسیایی استفاده نمایید.🅰g20
+</div>
+
+## tasiyanc — post 11780
+
+<div align="center"><video src="files/post_11780_tasiyanc_11780.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11780_tasiyanc_11780.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴یه نفر موقع رانندگی جاشو با زنش عوض کرده و مثل زنش رفتار می‌کنه، در نهایت همچین شاهکاری خلق کرده:
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11779
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11778
 
@@ -237,102 +327,5 @@ R20🅰
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11763
-
-<div align="center"><video src="files/post_11763_tasiyanc_11763.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11763_tasiyanc_11763.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻«ویدیوی وایرال شده» از یه برنامه یوتیوب؛ دخترای دهه نودی و هشتادی مقابل پدر و مادرشون اعتراف می‌کنن که آیا وارد رابطه شدن یا نه...
-
-صدای شکستن قلب باباشون تا اینجا اومد
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11762
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
-</div>
-
-## tasiyanc — post 11761
-
-<div align="center"><img src="files/post_11761_tasiyanc_11761.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡️ ریتزوبت  ⚙️ آنلاین، آسان، مطمئن
-
-‌‌‌‌‌ 🔥آث میلان _ یاندرلند🔥
-⚽️🔥کسب‌درآمد با پیشبینی فوتبال 🔥⚽️
-
-🔹در سایت معتبر ریتزوبت🔹
-
-💎امنیت مالی شما 0️⃣0️⃣1️⃣🔤تضمینی
-💎ضرایب رقابتی با سایت های جهانی
-💎داشتن گواهی نامه های معتبر اروپایی ریتزوبت
-💎 0️⃣0️⃣1️⃣🔤 بونوس اولین واریز
-💎 هدیه پروموکد هفتگی
-💎انواع روش‌های شارژ با درگاه امن🗝
-💳  درگاه کارت فعال برای کاربران ایرانی
-
-👾اپلیکیشن موبایل برای اندروید👾
-
-💎ثبتنام کن، سرمایتو چندبرابر کن👇
-🌐 https://RitzoBet.com
-R19🅰
-🌐پشتیبان فارسی سایت ریتزوبت 👇
-🟢@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11760
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی OpenVPN 🌟
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11759
-
-<div align="center"><video src="files/post_11759_tasiyanc_11759.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11759_tasiyanc_11759.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🟢ویدئوی وایرال شده از مقایسه تفاوت‌های میان کلاس‌های پروازی «اکونومی»، «بیزینس» و «فرست کلاس»
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11758
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
 </div>
 
