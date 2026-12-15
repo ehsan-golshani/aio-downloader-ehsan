@@ -1,64 +1,28 @@
 # آرشیو کانال ProxyMTProto - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/09/23 18:08
+📅 آخرین بروزرسانی: 1405/09/24 15:30
 
 ---
 
-## ProxyMTProto — post 53942
+## ProxyMTProto — post 53962
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: aaa.pikov.online
+Server: rain.sorrelbay.xyz
 Port: 443
-Secret: eef5e5f9cdd1221f3e3664ab39ee24a8186161612e70696b6f762e6f6e6c696e65
+Secret: eeabbf933a938f8daa01aa18c13178fef97261696e2e736f7272656c6261792e78797a
 @ProxyMTProto
 </div>
 
-## ProxyMTProto — post 53941
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: 194.120.230.120
-Port: 443
-Secret: 3XnnAQIAAQAH8AMDhuJMOt0
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53940
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: ivorydelta.baysolar.click
-Port: 443
-Secret: eeb9478930caeb94cf2d4cc1841cc587bf69766f727964656c74612e626179736f6c61722e636c69636b
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53939
+## ProxyMTProto — post 53961
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 Server: Unknown
-Port: 443
-Secret: ddf0eeb0bd9adc4fd4a93994ee3b2a216b
+Port: 4515
+Secret: eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d
 @ProxyMTProto
 </div>
 
-## ProxyMTProto — post 53938
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 443
-Secret: eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53927
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: 178.104.89.21
-Port: 443
-Secret: eed88db99ee3721f0fcb40a4ff63b5cd28646967696b616c612e636f6d
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53926
+## ProxyMTProto — post 53960
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 Server: proxtstar.live
@@ -67,16 +31,16 @@ Secret: eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 @ProxyMTProto
 </div>
 
-## ProxyMTProto — post 53925
+## ProxyMTProto — post 53959
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: 85.133.219.24
-Port: 8443
-Secret: EERighJJvXrFGRMCIMJdCQ
+Server: ir.planet35.com
+Port: 443
+Secret: dd9abba50e5313be58e5e1c7a2858b0376
 @ProxyMTProto
 </div>
 
-## ProxyMTProto — post 53924
+## ProxyMTProto — post 53958
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 Server: ultraproxy.shop
@@ -85,7 +49,7 @@ Secret: eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 @ProxyMTProto
 </div>
 
-## ProxyMTProto — post 53923
+## ProxyMTProto — post 53957
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 Server: — YOUR PROXY HERE —
@@ -98,34 +62,16 @@ Secret: your spot ↓
 📤 Free — got a working proxy? Submit it and it posts when a free slot opens.
 </div>
 
-## ProxyMTProto — post 53922
+## ProxyMTProto — post 53956
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: matrixxx.wtf
+Server: web.surfvpn.app
 Port: 443
-Secret: ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
+Secret: dd05b342dcb709535a19824bfd67995ed3
 @ProxyMTProto
 </div>
 
-## ProxyMTProto — post 53921
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: 85.133.219.24
-Port: 8443
-Secret: EERighJJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53920
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 443
-Secret: b5d512deda6557a38b03e22b921bf062
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53919
+## ProxyMTProto — post 53955
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 Server: ir.planet35.com
@@ -134,25 +80,7 @@ Secret: dd9abba50e5313be58e5e1c7a2858b0376
 @ProxyMTProto
 </div>
 
-## ProxyMTProto — post 53918
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: web.surfvpn.app
-Port: 443
-Secret: dd05b342dcb709535a19824bfd67995ed3
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53917
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 8443
-Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53916
+## ProxyMTProto — post 53954
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 Server: Unknown
@@ -161,30 +89,102 @@ Secret: EERighJJvXrFGRMCIMJdCQ
 @ProxyMTProto
 </div>
 
-## ProxyMTProto — post 53915
+## ProxyMTProto — post 53953
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: 5.222.48.88
+Server: Unknown
+Port: 4455
+Secret: dd104462821249bd7ac519130220c25d09
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53952
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: lastochka.love
+Port: 443
+Secret: eecb0a02b1b5ce0e27138307ccf416856e686f66662e7275
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53951
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
 Port: 7443
 Secret: eeNEgYdJvXrFGRMCIMJdCQ
 @ProxyMTProto
 </div>
 
-## ProxyMTProto — post 53914
+## ProxyMTProto — post 53950
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: web.surfvpn.app
-Port: 443
-Secret: dd05b342dcb709535a19824bfd67995ed3
+Server: Unknown
+Port: 8443
+Secret: ee888877776666555544443333222211117474322e6d79726b612e6469676974616c
 @ProxyMTProto
 </div>
 
-## ProxyMTProto — post 53913
+## ProxyMTProto — post 53949
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 Server: Unknown
 Port: 8443
 Secret: eeNEgYdJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53948
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 8443
+Secret: EERighJJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53947
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: 95.217.193.223
+Port: 443
+Secret: 3XnnAQIAAQAH8AMDhuJMOt0
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53946
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: orchidpixel.paperteapot.com
+Port: 8443
+Secret: eed22d2bd417f77da839bd92a4a00f0cab6f7263686964706978656c2e7061706572746561706f742e636f6d
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53945
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 8443
+Secret: dd104462821249bd7ac519130220c25d09
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53944
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 443
+Secret: eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53943
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 443
+Secret: eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
 @ProxyMTProto
 </div>
 

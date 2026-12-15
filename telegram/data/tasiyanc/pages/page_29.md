@@ -1,8 +1,229 @@
 # آرشیو کانال tasiyanc - صفحه 29
 
-📅 آخرین بروزرسانی: 1405/09/23 18:10
+📅 آخرین بروزرسانی: 1405/09/24 15:32
 
 ---
+
+## tasiyanc — post 11183
+
+<div align="center"><video src="files/post_11183_tasiyanc_11183.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11183_tasiyanc_11183.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵بازگشت زودهنگام شوهر، نقشه خیانت همسرش را برملا کرد!
+
+پشماتون بریزه / یه زنی در حالی که فکر میکرد همسرش سفر کاری رفته، بلیط پرواز تهران به اهواز تهیه کرده تا به دیدن دوست‌پسرش بره و دوباره برگرده؛ اما درست پیش از پرواز، شوهرش وسط روز سفر کاریش کنسل میشه میاد خونه و ماجرای خیانت زن خرابش فاش می‌شه!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11182
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکیشن اندروید سایت ریتزوبت 🔥
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 🤑
+#شرطبندی
+♦️ آموزش شارژ حساب با کریپتو
+♦️ آموزش شارژ حساب ریالی در ریتزوبت
+</div>
+
+## tasiyanc — post 11181
+
+<div align="center"><video src="files/post_11181_tasiyanc_11181.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11181_tasiyanc_11181.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👏یک بار شارژ کن ، دوبار شارژشو‌ این طرح اختصاصی ریتزوبت برای کاربرای فارسی زبان خودش رو از دست نده
+
+🔵اولین پلتفرم جهانی و اسپانسر لیگ هلند محیط امن و حرفه ای برای عاشقان شرط بندی فوتبال
+
+
+⚡️ واریز آنی با کریپتو
+
+⚡️ تسویه‌حساب سریع و مطمئن
+
+⚡️ دسترسی آسان و بدون دردسر
+
+⚡️ محیط حرفه‌ای برای شرط‌بندی و کازینو
+
+🚀 همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
+
+📲اپلیکیشن موبایل برای اندروید
+
+🌐 https://RitzoBet.com
+
+پشتیبان فارسی سایت ریتزوبت 👇🅰r15
+⚡️@RitzoBetsupports
+</div>
+
+## tasiyanc — post 11180
+
+<div align="center"><video src="files/post_11180_tasiyanc_11180.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11180_tasiyanc_11180.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵«ویدیو وایرال شده» یه مرد ایرلندی وصیت کرده بود صدای ضبط‌شده‌شو تو تشییع جنازه‌ش پخش کنن…
+
+نتیجه‌ش شد یه شاهکار که خود مرده هم از اون دنیا داشت می‌خندید 😂
+ببینید مراسم رو چطور به یه استندآپ کمدی تبدیل کرد
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11179
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکیشن اندروید سایت ریتزوبت 🔥
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 🤑
+#شرطبندی
+♦️ آموزش شارژ حساب با کریپتو
+♦️ آموزش شارژ حساب ریالی در ریتزوبت
+</div>
+
+## tasiyanc — post 11178
+
+<div align="center"><img src="files/post_11178_tasiyanc_11178.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑واقعا چرا ریتزوبت انقدر در بین ایرانی ها محبوب شد ⁉️
+
+➕ریتزوبت اولین سایت پیش‌بینی فوتبال ، که تمام ارزهای دیجیتال رو برای شارژ حساب پوشش میده
+
+💳درگاه کارت به کارت امن ریالی برای کاربران ایرانی
+
+⚡️ اینجا با خیال راحت شرطبندی کن و درآمد دلاری کسب کن
+
+🚀همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
+
+📲اپلیکیشن موبایل برای اندروید
+
+🌐 https://RitzoBet.com
+
+پشتیبان فارسی سایت ریتزوبت 👇🅰14
+⚡️@RitzoBetsupports
+</div>
+
+## tasiyanc — post 11177
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 تحولات مهم سیاسی اسرائیل 🇮🇱 ؛ کنار رفتن نتانیاهو از قدرت! رسانه‌های اسرائیلی : گادی آیزنکوت با حمایت ۶۷ کرسی، در برابر ۴۶ کرسی حامیان نتانیاهو، مأمور تشکیل کابینه جدید اسرائیل خواهد شد 💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11176
+
+<div align="center"><img src="files/post_11176_tasiyanc_11176.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+همه چیز در حال سقوط است از بورس آمریکا و طلا تا بازار کریپتو !
+- ریزش 1.4 تریلیون دلاری در کمتر از 30 دقیقه
+
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 11175
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 تحولات مهم سیاسی اسرائیل 🇮🇱 ؛ کنار رفتن نتانیاهو از قدرت!
+
+رسانه‌های اسرائیلی : گادی آیزنکوت با حمایت ۶۷ کرسی، در برابر ۴۶ کرسی حامیان نتانیاهو، مأمور تشکیل کابینه جدید اسرائیل خواهد شد
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11174
+
+<div align="center"><video src="files/post_11174_tasiyanc_11174.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11174_tasiyanc_11174.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵این همون چیزیه که باید به‌جای مهریه‌های نجومی ترند بشه!
+یک عروس خوش‌قلب برای مهریه‌اش نه سکه‌های میلیاردی خواسته، نه ماشین و خونه؛ فقط ۸۸ شاخه گل رز و هزینه تحصیل ۸ کودک بی‌سرپرست تا رسیدن به دانشگاه!
+کاش به‌جای مسابقه در سنگین‌تر کردن مهریه، مسابقه در مهربون‌تر بودن ترند بشه.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11173
+
+<div align="center"><video src="files/post_11173_tasiyanc_11173.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11173_tasiyanc_11173.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیویی که از مهریه متفاوت و به‌اصطلاح «سبک» یک زوج در فضای مجازی وایرال شده، حسابی مورد توجه قرار گرفته:
+۶۹ سکه تمام بهار آزادی
+۴ عدد نیم‌سکه
+۱۲ عدد ربع‌سکه
+۳۶ گرم طلای ۲۴ عیار
+یک سرویس طلای ۱۸ عیار با فیروزه نیشابور
+کاشت ۱۸ اصله درخت سرو
+کاشت ۱۹ اصله درخت بلوط ایرانی
+هزینه سفر به جام جهانی
+۱۳۳۹ شاخه گل مریم طبیعی
+اما قسمت جالب ماجرا کجاست؟
+نحوه پرداخت مهریه: عندالمطالبه! یعنی طبق توافق، هر زمان عروس خانم مطالبه کند، داماد موظف به پرداخت آن خواهد بود.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11172
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکیشن اندروید سایت ریتزوبت 🔥
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 🤑
+#شرطبندی
+♦️ آموزش شارژ حساب با کریپتو
+♦️ آموزش شارژ حساب ریالی در ریتزوبت
+</div>
+
+## tasiyanc — post 11171
+
+<div align="center"><video src="files/post_11171_tasiyanc_11171.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11171_tasiyanc_11171.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑واقعا چرا ریتزوبت انقدر در بین ایرانی ها محبوب شد ⁉️
+
+➕ریتزوبت اولین سایت پیش‌بینی فوتبال ، که تمام ارزهای دیجیتال رو برای شارژ حساب پوشش میده
+
+💳درگاه کارت به کارت امن ریالی برای کاربران ایرانی
+
+⚡️ اینجا با خیال راحت شرطبندی کن و درآمد دلاری کسب کن
+
+🚀همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
+
+📲اپلیکیشن موبایل برای اندروید
+
+🌐 https://RitzoBet.com
+
+پشتیبان فارسی سایت ریتزوبت 👇🅰g14
+⚡️@RitzoBetsupports
+</div>
+
+## tasiyanc — post 11169
+
+<div align="center"><video src="files/post_11169_tasiyanc_11169.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11169_tasiyanc_11169.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵یک فصل بزرگ از تاریخ فوتبال به پایان رسید...
+
+کریستیانو رونالدو با یک ویدئوی پنج‌دقیقه‌ای، پایانی احساسی بر دوران حضورش در تیم ملی🇵🇹 گذاشت.
+
+با خداحافظی کریستیانو رونالدو از تیم ملی پرتغال، یکی دیگه از فصل‌های طلایی فوتبال به پایان رسید 💔
+پی‌نوشت: ویدیو زیرنویس داره
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11168
 
@@ -98,215 +319,5 @@
 
 پشتیبان فارسی سایت ریتزوبت 👇🅰13
 ⚡️@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11161
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-نتا قطع بود کی پیشتون بود؟ تاسیان!!! کی کانفیگ فروشی نداشت؟ تاسیان!!! کی هواتونو همیشه خواهد داشت ؟ تاسیان ! فردا نت قطع شد کی پیشته ؟ تاسیان!! منتظر حمایتتون هستیم! چون کم نزاشتیم آیدی کانالو بفرستید به دوستاتون. بنظرم جای این حرفا نبود موقع قطعی‌ها…
-</div>
-
-## tasiyanc — post 11160
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-نتا قطع بود کی پیشتون بود؟ تاسیان!!!
-
-کی کانفیگ فروشی نداشت؟ تاسیان!!!
-
-کی هواتونو همیشه خواهد داشت ؟ تاسیان !
-
-فردا نت قطع شد کی پیشته ؟ تاسیان!!
-
-منتظر حمایتتون هستیم! چون کم نزاشتیم
-
-آیدی کانالو بفرستید به دوستاتون.
-بنظرم جای این حرفا نبود موقع قطعی‌ها خودمون ثابت کردیم !!!!
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11159
-
-<div align="center"><img src="files/post_11159_tasiyanc_11159.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ایده جالب ایلان ماسک برای اپلیکیشن پرداخت بدهی‌ها توسط ثروتمندان
-
-
-ایلان ماسک پیشنهاد ساخت اپلیکیشنی را مطرح کرده است که در آن افراد از سراسر جهان بتوانند قبض‌ها و بدهی‌های خود را ثبت کنند و افراد ثروتمندِ علاقه‌مند به کار خیر، امکان پرداخت آن بدهی‌ها را داشته باشند. این ایده در صورت اجرایی‌شدن می‌تواند مدلی مستقیم‌تر و شفاف‌تر برای کمک مالی ایجاد کند؛ هرچند موفقیت آن به سازوکار اعتماد، احراز هویت، حفظ حریم خصوصی و جلوگیری از سوءاستفاده وابسته خواهد بود.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11158
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکیشن اندروید سایت ریتزوبت 🔥
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 🤑
-#شرطبندی
-♦️ آموزش شارژ حساب با کریپتو
-♦️ آموزش شارژ حساب ریالی در ریتزوبت
-</div>
-
-## tasiyanc — post 11157
-
-<div align="center"><img src="files/post_11157_tasiyanc_11157.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-👏یک بار شارژ کن ، دوبار شارژشو‌ این طرح اختصاصی ریتزوبت برای کاربرای فارسی زبان خودش رو از دست نده
-
-🔵اولین پلتفرم جهانی و اسپانسر لیگ هلند محیط امن و حرفه ای برای عاشقان شرط بندی فوتبال
-
-⚡️ واریز آنی با کریپتو
-⚡️ تسویه‌حساب سریع و مطمئن
-⚡️ دسترسی آسان و بدون دردسر
-⚡️ محیط حرفه‌ای برای شرط‌بندی و کازینو
-
-🚀 همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
-
-📲اپلیکیشن موبایل برای اندروید
-
-🌐 https://RitzoBet.com
-
-پشتیبان فارسی سایت ریتزوبت 👇🅰g13
-⚡️@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11156
-
-<div align="center"><video src="files/post_11156_tasiyanc_11156.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11156_tasiyanc_11156.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵بانو ایوانا ماریانا هستن ، آرایشگر مکزیکی، با مهارت و حرفه‌ای بودنش حسابی معروف شده؛
-
-تا جایی که پسرها از سراسر دنیا فقط برای کوتاه کردن موهاشون پیشش بلیط هواپیما می‌گیرن!
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11155
-
-<div align="center"><img src="files/post_11155_tasiyanc_11155.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 سوراج چاوان که تو هند بهش لقب جاستین بیبر هند رو دادن به عنوان خوشتیپ ترین و جذاب ترین مرد هند تو سال 2026 انتخاب شد:
-
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11154
-
-<div align="center"><img src="files/post_11154_tasiyanc_11154.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵از پرچم جدید آمریکا بعد از تغییر رژیم در این کشور رونمایی شد :
-
-مسلمانانی که در انتخابات میان دوره‌ای آمریکا، پیروز شدن:
-
-۱- عبدال السید
-۲- رشیده طلیب
-۳- ایلهان عمر
-۴- آدام حماوی
-۵- داریالیزا آویلا شوالیه
-۶- عایشه وهاب
-۷- آبر کاواس
-۸- نبیله سید
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 11153
-
-<div align="center"><img src="files/post_11153_tasiyanc_11153.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵بلوای سیاسی در واشنگتن؛ دموکرات‌ها کنگره را قبضه کردند
-
-دموکرات‌ها در انتخابات آمریکا 🇺🇸 هم مجلس نمایندگان و هم سنا را گرفتند و کنترل کل کنگره را به دست آوردند؛ حتی در ایالت‌های جمهوری‌خواه مثل تگزاس و کانزاس هم پیروز شدند.
-
-مهم » این بزرگ‌ترین ضربه به ترامپ است؛ تصویب قوانین و بودجه و تأیید کابینه و قضات برایش سخت‌تر می‌شود. مهم‌تر برای ایران: تأمین بودجه برای ادامه تنش/جنگ با ایران خیلی دشوارتر می‌شود، هرچند لزوماً به معنای پایان تنش نیست.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11151
-
-<div align="center"><video src="files/post_11151_tasiyanc_11151.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11151_tasiyanc_11151.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵پشماتون بریزه همه چی برعکس شده، این پسر فکر می‌کرد رابطه‌شون با دختره جدیه. درباره پلن رابطه حرف زده بودن. اما، یه شب دختر باهاش سکس داشته یا همون «وان نایت» و بعد ترکش کرده.
-پسر الان درگیر افسردگی شده 😂
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11150
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📱 اپلیکیشن MelBet 🥇
-
-🎁 کد هدیه 100 دلاری: Sport100
-
-🔒 برای تعیین رمز ورود حداقل از 8 کاراکتر و حروف بزرگ و کوچک انگلیسی و اعداد انگلیسی استفاده کنید، مانند Hamid120
-
-🇮🇷 برای تغییر زبان برنامه، زبان موبایل خود را تغییر دهید.🅰r13
-✅ ورود به اپلیکیشن بدون فیلترشکن
-</div>
-
-## tasiyanc — post 11149
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔺 بانس‌های فوق خفن مل‌بت 🔺
-
-🫴 100 درصد پاداش اولین واریز
-😀 100 درصد بانس یکشنبه ها
-🎁 100 درصد بانس چهارشنبه ها
-🔹 هر روز 1 چرخش گردونه 1 یورویی
-😀 3 درصد باز پرداخت نقدی
-😀 بانس شرط رایگان 30 دلاری
-🎩 10 درصد باز پرداخت نقدی کازینو
-🎆 بانس هدیه روز تولد
-💵 و چندین بانس دیگر از جمله بانس خوش‌آمد گویی، بانس شرطبندی طولانی مدت، بانس 1750 یورویی کازینو و...
-
-💰 هنگام ثبت‌نام با وارد کردن کد هدیه Sport100 بانس 100 دلاری رایگان دریافت کنید!
-
-🆕 معرفی سایت و اپلیکیشن مل‌بت
-✅ ورود به سایت مل‌بت (فیلترشکن خاموش)
-</div>
-
-## tasiyanc — post 11148
-
-<div align="center"><video src="files/post_11148_tasiyanc_11148.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11148_tasiyanc_11148.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 کنگره به دموکرات‌ها رسید , شکست جمهوری‌خواهان (حزب ترامپ) در انتخابات میان‌دوره‌ای
-
-•بر اساس پیش‌بینی رسانه‌های آمریکایی، دموکرات‌ها در انتخابات میان‌دوره‌ای ۲۰۲۶ هم مجلس نمایندگان و هم سنا را فتح کرده‌اند. این یک شکست سنگین برای ترامپ در دو سال پایانی دوره‌اش محسوب می‌شود و قدرت قانون‌گذاری و نظارت بر کاخ سفید را به طرف مخالف منتقل می‌کند.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11147
-
-<div align="center"><video src="files/post_11147_tasiyanc_11147.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11147_tasiyanc_11147.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵علی دایی، اسطوره فوتبال ایران، در جریان مراسم خاکسپاری حمید علیدوستی، پیشکسوت فوتبال، هنگام پخش سرود جمهوری اسلامی از جای خود برنخاست.
-پی‌نوشت : برخی چهره های شناخته شده و محبوب مثل عادل فردوسی‌پور و جعفر پناهی هم بلند نشدن
-
-💋 @Tasiyanc
 </div>
 
