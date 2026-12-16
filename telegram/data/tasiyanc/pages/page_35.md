@@ -1,8 +1,55 @@
 # آرشیو کانال tasiyanc - صفحه 35
 
-📅 آخرین بروزرسانی: 1405/09/25 20:02
+📅 آخرین بروزرسانی: 1405/09/26 02:56
 
 ---
+
+## tasiyanc — post 11077
+
+<div align="center"><video src="files/post_11077_tasiyanc_11077.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11077_tasiyanc_11077.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 وفاداری‌ای که حتی مرگ هم نتونست از بین ببره، سگ مومیایی ۳۳۰۰ ساله پادشاه مصر پیدا شد!
+
+بیش از ۳۳۰۰ سال پیش، در آرامگاه سلطنتی فرعون آمنهوتپ دوم، مومیایی یک سگ کشف شد؛ سگی که ظاهراً جایگاهی ویژه در زندگی پادشاه داشته و حتی پس از مرگ هم در کنار او آرام گرفته است.
+انگار بعضی پیوندها، حتی با گذشت هزاران سال هم فراموش نمی‌شن...
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11076
+
+<div align="center"><img src="files/post_11076_tasiyanc_11076.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 مخدری که بدن انسان رو از درون نابود می‌کنه؛ اسمش کروکودیله! 🐊
+
+«کروکودیل» یکی از مخدرهای بسیار خطرناکه که مصرفش می‌تونه باعث تخریب شدید بافت‌های بدن، عفونت و حتی از بین رفتن بخش‌هایی از پوست و گوشت بشه!
+آسیب‌های این ماده به‌قدری وحشتناکه که در موارد شدید، ظاهر بدن مصرف‌کننده تغییر می‌کنه و زخم‌های عمیقی روی پوستش به وجود میاد.
+این مخدر به‌خاطر عوارض مخربش به اسم کروکودیل معروف شده؛ هشداری جدی درباره اینکه بعضی مواد چطور می‌تونن زندگی انسان رو به نابودی بکشن.
+⚠️ کروکودیل؛ فقط یک اسم ترسناک نیست، یک خطر جدی برای جان انسانه.
+﻿
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11075
+
+<div align="center"><video src="files/post_11075_tasiyanc_11075.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11075_tasiyanc_11075.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+. 
+💸 بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐 📊 آمار سیاوش جلو چشمته؛ ببین، بررسی کن، بعد تصمیم بگیر.
+⭐
+👇 https://t.me/+RwajvZ55XSo5OWM0 https://t.me/+RwajvZ55XSo5OWM0 🎯 سود 3 ملیونی ما از میکس لیگ عربستان 
+⚽️
+💵🅰g8
+</div>
 
 ## tasiyanc — post 11074
 
@@ -219,44 +266,5 @@ https://t.me/+RwajvZ55XSo5OWM0
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11057
-
-<div align="center"><img src="files/post_11057_tasiyanc_11057.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 یکی از عجیب‌ترین پدیده‌های طبیعی ایران ؛ جزیره‌ای که جابه‌جا می‌شه!
-
-یکی از عجیب‌ترین جاذبه‌های طبیعی ایران، چمن متحرک چملی توی شهر تکاب استان آذربایجان غربیه؛ یه برکه که وسطش جزیره‌ای از چمن و گیاهان شناوره و با وزش باد جابه‌جا می‌شه!
-
-این عکس‌ها از یه زاویه، توی دو فصل متفاوت گرفته شدن؛ یکی بهار و یکی پاییز. ببین طبیعت ایران چه چیزایی تو دل خودش پنهون کرده!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11056
-
-<div align="center"><video src="files/post_11056_tasiyanc_11056.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11056_tasiyanc_11056.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو وایرال شده از یه استخر پارتی تو شمال تهران:
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11055
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📱 اپلیکیشن اندروید بدون فیلتر لنز بت 🚀
-
-🛡 ثبت نام آسان و سریع✔️
-
-📱 اپلیکیشن را روی موبایل اندروید خود
-نصب کنید و بدون نیاز به 🔤🔤🔤 وارد سایت شوید💬
 </div>
 
