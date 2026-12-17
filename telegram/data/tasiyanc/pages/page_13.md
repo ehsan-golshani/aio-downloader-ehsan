@@ -1,8 +1,49 @@
 # آرشیو کانال tasiyanc - صفحه 13
 
-📅 آخرین بروزرسانی: 1405/09/26 20:37
+📅 آخرین بروزرسانی: 1405/09/27 00:54
 
 ---
+
+## tasiyanc — post 11620
+
+<div align="center"><video src="files/post_11620_tasiyanc_11620.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11620_tasiyanc_11620.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 امروز ۹ آذر ماه
+
+روز خـدای روی زمین، یعنی مـادره.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11619
+
+<div align="center"><video src="files/post_11619_tasiyanc_11619.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11619_tasiyanc_11619.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🟠امروز ۹ آذر؛ سالروز بازگشت جزایر سه‌گانه به حاکمیت ایران در دوران محمدرضا شاه پهلوی
+
+در ۹ آذر ۱۳۵۰، پس از حدود ۷۰ سال حضور و کنترل بریتانیا، نیروهای ارتش شاهنشاهی ایران وارد جزایر تنب بزرگ و تنب کوچک شدند و حاکمیت ایران بر آن‌ها اعمال شد. هم‌زمان، در جزیره ابوموسی نیز توافق ایران و شارجه به اجرا درآمد.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11618
+
+<div align="center"><video src="files/post_11618_tasiyanc_11618.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11618_tasiyanc_11618.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 سرقت هالیوودی دستگاه خودپرداز در شیکاگو!
+
+سارقان با یک خودروی شاسی‌بلند به داخل یک دکه خیابانی کوبیدند، پس از تخریب کامل محل، دستگاه خودپرداز را بیرون کشیده و به سرقت بردند!
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11617
 
@@ -247,43 +288,5 @@ G8🅰
 
 ⚡️ کانال رسمی ما در تلگرام 👇
 ✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11599
-
-<div align="center"><video src="files/post_11599_tasiyanc_11599.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11599_tasiyanc_11599.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵رقص خاص و زیبای این عروس و داماد در ۲۴ ساعت اخیر در اینستاگرام حسابی دیده شده و میلیون‌ها بازدید گرفته است.
-
-
-+شادباش به این زوج عزیز 💕
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11598
-
-<div align="center"><img src="files/post_11598_tasiyanc_11598.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵امروز November 29، روزِ ابراز عشق به کسیه که رابطه لانگ و از راه دور باهاش داریم.
-
-امروز روزِ بهانه‌ای قشنگ برای گفتنِ «دوستت دارم» به کسیه که شاید کیلومترها ازت فاصله داشته باشه، اما هنوز نزدیک‌ترین آدم به قلبته.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11597
-
-<div align="center"><video src="files/post_11597_tasiyanc_11597.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11597_tasiyanc_11597.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو وایرال شده از یه کافه دار که روی در مغازه اش زده «با رقص وارد شوید قهوه رایگان میگیرید» و چنین شاهکاری رو خلق کرده:
-
-💋 @Tasiyanc
 </div>
 

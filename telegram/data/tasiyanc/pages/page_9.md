@@ -1,8 +1,62 @@
 # آرشیو کانال tasiyanc - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/09/26 20:37
+📅 آخرین بروزرسانی: 1405/09/27 00:54
 
 ---
+
+## tasiyanc — post 11708
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 لیست تعطیلی استان‌های کشور به دلیل شیوع ویروس کرونا / آنفولانزا:
+
+•قم(دوشنبه؛ فقط مقطع ابتدایی)
+•گلستان(دوشنبه؛ فقط مقطع ابتدایی)
+•کرمان(دوشنبه؛ فقط مقطع ابتدایی)
+•خوزستان(مدارس و دانشگاه ها فقط مقطع کارشناسی تا پایان هفته)
+•هرمزگان(مدارس تا پایان‌هفته)
+•کردستان(مدارس و دانشگاه‌ها تا پایان هفته)
+•لرستان(مدارس و دانشگاه ها تا پایان هفته)
+•اذربایجان شرقی(مدارس و دانشگاه ها تا پایان هفته)
+•البرز(مدارس و دانشگاه ها تا پایان هفته)
+•فارس(دوشنبه؛ فقط مقطع ابتدایی)
+•مازندران(دوشنبه؛ مدارس)
+•بوشهر(دوشنبه؛ مدارس)
+•سیستان و بلوچستان(دوشنبه؛ مدارس)
+•زنجان(مدارس و دانشگاه ها تا پایان هفته)
+•اردبیل(مدارس تا پایان هفته)
+
+﻿لیست آپدیت میشود
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11707
+
+<div align="center"><video src="files/post_11707_tasiyanc_11707.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11707_tasiyanc_11707.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 تصاویری شگفت‌انگیز و تماشایی از گله اسب‌های وحشی در ارتفاعات سرسبز آلاشت سوادکوه 🐎
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11706
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️✅️✅️✅️
+1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣
+🔔سایت رسمی وانیکس بت🔔
+8️⃣ کد هدیه بونوس 100% برای اولین واریز 💰💰💰👇
+1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)🪙
+IRANOFF
+1️⃣کانال فارسی 1Xbet👇
+📱
+https://t.me/IRANOFF_1XBET
+</div>
 
 ## tasiyanc — post 11705
 
@@ -260,52 +314,5 @@ Https://1XBET.COM
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11686
-
-<div align="center"><video src="files/post_11686_tasiyanc_11686.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11686_tasiyanc_11686.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵راننده تاکسی کرجی وسط یه روز کاری معمولی تصمیم گرفت استعدادهای پنهانش رو به مسافر نشون بده؛ و این شاهکار رو خلق کرد روی درخت :)))))
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11685
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ چلسی - لیورپول 🌎 ساعت ۱۶:۰۰ ⚽️ برنتفورد - منچسترسیتی 🌎 ساعت ۲۳:۳۰ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
-</div>
-
-## tasiyanc — post 11684
-
-<div align="center"><img src="files/post_11684_tasiyanc_11684.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-⚽️ چلسی - لیورپول
-🌎 ساعت ۱۶:۰۰
-⚽️ برنتفورد - منچسترسیتی
-🌎 ساعت ۲۳:۳۰
-
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r14
-🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
 </div>
 

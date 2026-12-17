@@ -1,8 +1,52 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/26 20:37
+📅 آخرین بروزرسانی: 1405/09/27 00:54
 
 ---
+
+## tasiyanc — post 11878
+
+<div align="center"><video src="files/post_11878_tasiyanc_11878.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11878_tasiyanc_11878.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴توی مسابقه « زنِ روز» ، یه شرکت کننده به اسم «فرنوش» داشت در مورد تاریخ صحبت میکرد که خیلی عادی این شکلی «قرون وُسطی» رو تلفظ کرد:
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11877
+
+<div align="center"><video src="files/post_11877_tasiyanc_11877.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11877_tasiyanc_11877.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴افشاگری یکی از نیروی های امنیتی:
+
+تو جنگ «۴۰ روزه» یه ساختمون مسکونی تو فلکه چهارم تهرانپارس رو مورد هدف قرار دادن که در واقع اونجا ۶۶ عضو یگان سایبری «سپـاه پاسداران🇮🇷» فعالیت میکردن که یکجا توسط ارتش اسرائیل🇮🇱 کشته شدن.
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11876
+
+<div align="center"><video src="files/post_11876_tasiyanc_11876.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11876_tasiyanc_11876.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴پشمااااااااتون قطعا میریزه ویدیویی وایرال شده از سیگار کشیدن چند تا بچه دهه نودی که پسربچه داره به دختره شات میده 😐
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11875
 
@@ -30,8 +74,6 @@
 </div>
 
 ## tasiyanc — post 11873
-
-<div align="center"><a href="files/post_11873_1xbet_ir.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 1xbet_ir.apk</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️✅️✅️✅️
@@ -272,55 +314,5 @@ https://jhet0n.online/fa/?btag=2786270
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11857
-
-<div align="center"><video src="files/post_11857_tasiyanc_11857.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11857_tasiyanc_11857.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵چند نکته مهم درباره اجلاس G20 آمریکا🔝 در میامی که ۲۰ کشور مختلف میزبان دونالد ترامپ بودن
-
-ترامپ اجلاس G20 رو برده تو هتل و زمین گلف خودش تو فلوریدا
-رهبرهای دنیا از فرودگاه «دونالد جی. ترامپ» میان پایین، تو بزرگراه «ترامپ» راه می‌رن
-با مجسمه طلایی مشت‌برافراشته «ترامپ» روبه‌رو می‌شن
-برگر «ترامپ» ۳۲ دلاری می‌خورن
-تو تخت و ملحفه «ترامپ» می‌خوابن
-با شامپو و حمام‌پوش ترامپ به حالی به خودشون میدن…
-یعنی همه چیز با برند اختصاصی خودش انجام شده ، هم پول درآورده، هم بهشون نشون داده کت تن کیه.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11856
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️ توی شرط‌بندی باختی؟ تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅ بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه. 📌 شرایط اولیه دریافت بیمه:…
-</div>
-
-## tasiyanc — post 11855
-
-<div align="center"><img src="files/post_11855_tasiyanc_11855.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️ توی شرط‌بندی باختی؟
-
-تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅
-
-بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه.
-
-📌 شرایط اولیه دریافت بیمه:
-
-🎯 حداقل 0️⃣0️⃣1️⃣ دلار واریز
-🎯 حداقل 5️⃣2️⃣ دلار باخت
-
-اگر شرایط بالا رو داری، همین حالا وارد وب‌سایت شو، ثبت‌نام کن و برای بررسی درخواستت تیکت بزن. 👇
-
-🛡 بیمه‌ی باخت؛ سبک جدید کش‌بک در دنیای شرط‌بندی🅰25g
-
-📲 @BimeLoss
-🌐 https://Bimeloss.com
 </div>
 
