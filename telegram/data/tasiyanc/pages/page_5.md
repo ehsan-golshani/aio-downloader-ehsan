@@ -1,8 +1,87 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/09/26 14:10
+📅 آخرین بروزرسانی: 1405/09/26 20:37
 
 ---
+
+## tasiyanc — post 11794
+
+<div align="center"><img src="files/post_11794_tasiyanc_11794.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻دختر ۱۳ سالیه ای که باباشو با گنج ساسانی لو داد!
+
+ماجرای عجیب توی شیراز؛ دختر ۱۳ ساله جای گنج مخفی‌شده‌ی باباش رو به مأمورا لو میده!
+این گنج شامل ۳۷۱ سکه، ۶۶ شیء تزئینی و آثار ارزشمند مربوط به دوره ساسانی بوده
+مأمورا خونه رو می‌گردن و چیزی پیدا نمی‌کنن، اما دختره جای دقیق گنج رو لو میده: «زیر سرامیک آشپزخونه‌ست!»
+خلاصه هم گنج کشف و ضبط می‌شه، هم بابای طرف به جرم قاچاق آثارباستانی دستگیر می‌شه که جرم خیلی سنگینه
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11793
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r21 ✈️@Tabanii_Mafia
+</div>
+
+## tasiyanc — post 11792
+
+<div align="center"><img src="files/post_11792_tasiyanc_11792.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r21
+✈️@Tabanii_Mafia
+</div>
+
+## tasiyanc — post 11791
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+@Tasiyanc 🇮🇹.ovpn
+</div>
+
+## tasiyanc — post 11790
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+در صورت ارور چند بار بزنید « سرور شلوغه »
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11789
+
+<div align="center"><video src="files/post_11789_tasiyanc_11789.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11789_tasiyanc_11789.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻 «پانچ» بچه میمون دوست داشتنی و محبوب در فضای مجازی در شانزده ماهگی جان باخت
+پانچ، بچه‌میمون ژاپنی که پس از طرد شدن از سوی مادرش با در آغوش گرفتن عروسک یک اورانگوتان به شهرت جهانی رسید، در باغ‌وحشی در نزدیکی توکیو جان باخت. مسئولان باغ‌وحش در حال بررسی علت دقیق مرگ او هستند.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11788
+
+<div align="center"><video src="files/post_11788_tasiyanc_11788.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11788_tasiyanc_11788.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻یه پسر ۲۳ ساله که از عشقش جدا شده، تو بیمارستان روان بستریش کردن و جوری میخونه، انگار خوده شادمهر اومده کنسرت زنده گذاشته.
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11787
 
@@ -213,110 +292,5 @@ R20🅰
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11773
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
-</div>
-
-## tasiyanc — post 11772
-
-<div align="center"><img src="files/post_11772_tasiyanc_11772.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏀🏐🎾پیشبینی ورزشی و کازینو❤️♠️🎲
-💯😉👈فقط سایت معتبر و مطمئن ریتزوبت
-
-⭐️ 🟥🟥🟥🟥 بونوس اولین واریز
-👑 🟥🟥🟥🟥 ورزشی یکشنبه‌ ها
-
-💰درگاه کارت به کارت امن ریالی برای کاربران ایرانی
-🔄ضرایب رقابتی با سایت های جهانی
-👑داشتن گواهی نامه های معتبر اروپایی ریتزوبت
-🙂اپشن‌های جذاب و کامل بازی و فوتبال
-⭐پشتیبانی ۲۴ ساعته🏪
-⭐️انواع روش‌های شارژ
-
-👾اپلیکیشن موبایل برای اندروید👾
-
-🔐قدیمی با سالها سابقه درخشان و عالی👍
-
-💎ثبتنام کن، سرمایتو چندبرابر کن👇
-🌐 https://RitzoBet.com
-19🅰
-🌐پشتیبان فارسی سایت ریتزوبت 👇
-✅ @RitzoBetsupports
-</div>
-
-## tasiyanc — post 11771
-
-<div align="center"><img src="files/post_11771_tasiyanc_11771.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨فوری و رسمی / نتانیاهو پس از ۱۸ سال از مقام نخست وزیری اسرائیل🇮🇱 کنار رفت !
-
-پانزدهمین نخست وزیر اسرائیل گدی آیزنکوت اعلام شد
-</div>
-
-## tasiyanc — post 11769
-
-<div align="center"><video src="files/post_11769_tasiyanc_11769.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11769_tasiyanc_11769.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-شاهکار نمایندگان طالبان🇦🇫 در فرودگاه تهران :
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11768
-
-<div align="center"><video src="files/post_11768_tasiyanc_11768.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11768_tasiyanc_11768.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴یه خانم با ماشین 8 تا مرد رو زیر گرفته بردنشون اورژانس؛ به خانم میگن چی شده زیرشون گرفتی ؟
-
-میگه کنترل ماشین از دستم در رفت یه طرف جاده یه خانم بود، یه طرف هم 8 تا اقا، منم رفتم سمت اقایون و زیرشون گرفتم، چون اون ور جاده خانم بود نمیشد. شوهرمم باهام بده گفتم پس مردا رو زیر بگیرم !!!
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11767
-
-<div align="center"><video src="files/post_11767_tasiyanc_11767.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11767_tasiyanc_11767.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دختره اکسش بهش پیام داده، اونم این ویدیو مسيج شاهکارو رو براش فرستاده 😂
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11766
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
 </div>
 
