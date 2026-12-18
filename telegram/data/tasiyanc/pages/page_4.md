@@ -1,8 +1,61 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/09/27 16:14
+📅 آخرین بروزرسانی: 1405/09/27 21:44
 
 ---
+
+## tasiyanc — post 11828
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🟥🟥🟥 بازگشت نقدی در شرط‌بندی ورزشی فارس بت! ⚽️💰 ⚡️ دیروز در پیش‌بینی‌های ورزشی موفق نبودی؟ نگران نباش! بخشی از پولت رو پس بگیر و دوباره شانس خودت رو امتحان کن! 🎁 🟥🟥🟥 شرط رایگان 💰 حداقل مبلغ: 🟥 میلیون تومان 🚀 با فارس بت، هر شرط ناموفق می‌تونه شروع یه فرصت…
+</div>
+
+## tasiyanc — post 11827
+
+<div align="center"><img src="files/post_11827_tasiyanc_11827.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🟥🟥🟥 بازگشت نقدی در شرط‌بندی ورزشی فارس بت! ⚽️💰
+
+⚡️ دیروز در پیش‌بینی‌های ورزشی موفق نبودی؟ نگران نباش! بخشی از پولت رو پس بگیر و دوباره شانس خودت رو امتحان کن!
+
+🎁 🟥🟥🟥 شرط رایگان
+💰 حداقل مبلغ: 🟥 میلیون تومان
+
+🚀 با فارس بت، هر شرط ناموفق می‌تونه شروع یه فرصت تازه باشه!
+
+🌐ورود به سایت:👇 🅰g23
+🆗 https://www.farsbet.com/fa/
+
+🌐 کانال رسمی ما در تلگرام: 👇
+🆗 https://t.me/FarsBetIr
+</div>
+
+## tasiyanc — post 11826
+
+<div align="center"><video src="files/post_11826_tasiyanc_11826.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11826_tasiyanc_11826.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ویدیو پر بازدید در ۲۴ ساعت اخیر از « زوج ایرانی » خوش‌ذوقی که هر دو گواهینامه پایه یک دارند و پشت فرمان تریلی میشینن و عشق میکنن :
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11825
+
+<div align="center"><img src="files/post_11825_tasiyanc_11825.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴هه‌نگاو:
+سرباز وظیفه «آرمان بهرامی» ۲۷ ساله؛ توسط فرمانده‌اش در پادگان روانسر کرمانشاه به قتل رسیده.
+آرمان که فارغ‌التحصیل پرستاری بوده و فقط یه ماه به پایان خدمتش مونده بوده؛ بعد از اینکه فرمانده بهش توهین میکنه با فرمانده درگیری فیزیکی پیدا میکنه و نهایتا توی این درگیری دو گلوله به پشتش شلیک میشه که فوت میکنه.
+گویا آرمان سابقه دستگیری توی اعتراضاته سال ۱۴۰۱ هم داشته.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11824
 
@@ -232,53 +285,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 دوتا از رفیقام رو فرستادم برن سر وقتش که موفق نشدن.
 نهایتا یه کیف آوردن که داخلش 31 بسته و نیم دلار + 2 کیلو شمش طلا بود.
 از روی نداری این نقشه رو کشیدم...
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11808
-
-<div align="center"><video src="files/post_11808_tasiyanc_11808.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11808_tasiyanc_11808.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تو مسابقه «زیباترین دختر ایتالیا»، شرکت‌کننده‌هارو مجبور کردن بیکینی بپوشن و جلوی یه مشت پیرمرد که سیخ کردن نشستن پشت میز داوری، بدنشون رو به نمایش بذارن تا آقایون درباره خوشگلی و اندامشون تصمیم بگیرن!
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11807
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکسمون عالی برد شد ❤️✅🅰r22 ✈️@Tabanii_Mafia
-</div>
-
-## tasiyanc — post 11806
-
-<div align="center"><img src="files/post_11806_tasiyanc_11806.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکسمون عالی برد شد ❤️✅🅰r22
-✈️@Tabanii_Mafia
-</div>
-
-## tasiyanc — post 11805
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-در صورت ارور چند بار بزنید « سرور شلوغه »
-
 
 💋 @Tasiyanc
 </div>

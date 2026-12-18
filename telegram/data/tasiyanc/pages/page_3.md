@@ -1,8 +1,53 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/09/27 16:14
+📅 آخرین بروزرسانی: 1405/09/27 21:44
 
 ---
+
+## tasiyanc — post 11848
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇24🅰 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11847
+
+<div align="center"><img src="files/post_11847_tasiyanc_11847.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷
+
+🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
+5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇24🅰
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11846
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻«ویدیو وایرال شده» مرد لندنی در تظاهرات حامیان فلسطین🇵🇸 وقتی از کنارشون عبور می‌کرد این دکلمه عجیب را خواند:
+
+نام او نتانیاهوست، کلاه جادویی دارد
+وقتی یک بمب برسرش بریزید؛
+او با هزاران بمب پاسخ می‌دهد؛
+از چپ می زند، از راست می زند
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11845
+
+<div align="center"><video src="files/post_11845_tasiyanc_11845.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11845_tasiyanc_11845.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻«ویدیو وایرال شده» از رژه موتوری باشکوه دختران و سیلی محکم به گوش کوچک‌زاده (نماینده مجلس) که به دختران موتور سوار توهین کرده بود
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11844
 
@@ -241,59 +286,6 @@ https://jhet0n.online/fa/?btag=2786270
 
 + داورها از دخترها خواستند آرایش خود را پاک کنند تا زیبایی طبیعی چهره‌شان را بدون هیچ‌گونه آرایشی به نمایش بگذارند!
 
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11828
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🟥🟥🟥 بازگشت نقدی در شرط‌بندی ورزشی فارس بت! ⚽️💰 ⚡️ دیروز در پیش‌بینی‌های ورزشی موفق نبودی؟ نگران نباش! بخشی از پولت رو پس بگیر و دوباره شانس خودت رو امتحان کن! 🎁 🟥🟥🟥 شرط رایگان 💰 حداقل مبلغ: 🟥 میلیون تومان 🚀 با فارس بت، هر شرط ناموفق می‌تونه شروع یه فرصت…
-</div>
-
-## tasiyanc — post 11827
-
-<div align="center"><img src="files/post_11827_tasiyanc_11827.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🟥🟥🟥 بازگشت نقدی در شرط‌بندی ورزشی فارس بت! ⚽️💰
-
-⚡️ دیروز در پیش‌بینی‌های ورزشی موفق نبودی؟ نگران نباش! بخشی از پولت رو پس بگیر و دوباره شانس خودت رو امتحان کن!
-
-🎁 🟥🟥🟥 شرط رایگان
-💰 حداقل مبلغ: 🟥 میلیون تومان
-
-🚀 با فارس بت، هر شرط ناموفق می‌تونه شروع یه فرصت تازه باشه!
-
-🌐ورود به سایت:👇 🅰g23
-🆗 https://www.farsbet.com/fa/
-
-🌐 کانال رسمی ما در تلگرام: 👇
-🆗 https://t.me/FarsBetIr
-</div>
-
-## tasiyanc — post 11826
-
-<div align="center"><video src="files/post_11826_tasiyanc_11826.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11826_tasiyanc_11826.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ویدیو پر بازدید در ۲۴ ساعت اخیر از « زوج ایرانی » خوش‌ذوقی که هر دو گواهینامه پایه یک دارند و پشت فرمان تریلی میشینن و عشق میکنن :
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11825
-
-<div align="center"><img src="files/post_11825_tasiyanc_11825.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴هه‌نگاو:
-سرباز وظیفه «آرمان بهرامی» ۲۷ ساله؛ توسط فرمانده‌اش در پادگان روانسر کرمانشاه به قتل رسیده.
-آرمان که فارغ‌التحصیل پرستاری بوده و فقط یه ماه به پایان خدمتش مونده بوده؛ بعد از اینکه فرمانده بهش توهین میکنه با فرمانده درگیری فیزیکی پیدا میکنه و نهایتا توی این درگیری دو گلوله به پشتش شلیک میشه که فوت میکنه.
-گویا آرمان سابقه دستگیری توی اعتراضاته سال ۱۴۰۱ هم داشته.
 
 💋 @Tasiyanc
 </div>

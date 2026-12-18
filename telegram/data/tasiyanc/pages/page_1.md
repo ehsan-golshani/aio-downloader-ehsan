@@ -1,8 +1,74 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/27 16:14
+📅 آخرین بروزرسانی: 1405/09/27 21:44
 
 ---
+
+## tasiyanc — post 11889
+
+<div align="center"><a href="files/post_11889_𝐃𝐄 🇩🇪 @𝐓𝐚𝐬𝐢𝐲𝐚𝐧𝐜.npvs.dat" target="_blank" class="file-link" style="color:#2ea4d9;">📎 𝐃𝐄 🇩🇪 @𝐓𝐚𝐬𝐢𝐲𝐚𝐧𝐜.npvs</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵مجموعه 34 سرور اختصاصی آلمان 🇩🇪 پرسرعت برای اندروید و آیفون برنامه NPV Tunnel 🌟
+
+تست شده با تمام اپراتورها و وای‌فای 🛜🛜🛜🛜
+با وارد کردن این فایل داخل نپستر ۳۴ کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید
+آموزش اتصال
+
+برنامه اندروید🕹
+
+دانلود برنامه آیفون 📱
+
+
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 11888
+
+<div align="center"><video src="files/post_11888_tasiyanc_11888.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11888_tasiyanc_11888.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 خود هلال‌احمر تو برف گیر کرده و داشت به ماشین‌ها اخطار می‌داد مراقب باشن که تو همون لحظه یه نیسان آبی خیلی ریلکس یه جور گازشو گرفت انگار هوا آفتابیه ۳۰ متر جلوتر چپ کرد :)
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11887
+
+<div align="center"><a href="files/post_11887_1xbet_ir.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 1xbet_ir.apk</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️✅️✅️✅️
+1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣
+🔔سایت رسمی وانیکس بت🔔
+8️⃣ کد هدیه بونوس 200% برای اولین واریز 💰💰💰👇
+1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)🪙
+IRANOFF
+1️⃣کانال فارسی 1Xbet👇
+📱
+https://t.me/IRANOFF_1XBET
+</div>
+
+## tasiyanc — post 11886
+
+<div align="center"><img src="files/post_11886_tasiyanc_11886.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 1️⃣
+
+🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!)
+1️⃣ کد هدیه (لمس برای کپی):
+IRANOFF
+
+🅰g27
+🤩 دانلود اپلیکیشن بدون فیلتر + لینک ثبت‌نام 👇
+🚀
+T.ME/IRANOFF_1XBET
+🚀
+</div>
 
 ## tasiyanc — post 11885
 
@@ -248,79 +314,5 @@ T.ME/IRANOFF_1XBET
 ✅ arzinex.net
 📞 @Arzinexsup
 🚀 @Arrzinex
-</div>
-
-## tasiyanc — post 11869
-
-<div align="center"><video src="files/post_11869_tasiyanc_11869.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11869_tasiyanc_11869.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴به تازگی یه چالش راه افتاده که دخترا، ساعت ۳ صبح شوهرشون رو بیدار میکنن و میگن گشنمه!
-
-و اما واکنش شوهراشون خیلی جالبه:
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11868
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی پرسرعت OpenVPN 
-📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-در صورت ارور چند بار بزنید
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11867
-
-<div align="center"><video src="files/post_11867_tasiyanc_11867.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11867_tasiyanc_11867.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⏺طبق برآوردها؛ ایران
-🇮🇷 با ۲.۴ میلیون نفر همجـنسگرا
-🌈 در رتبه ۱۳ کشورهای دارای بیشترین همجـنسگرا قرار گرفته.
-
-1. 🇮🇳 هند — 38.6 میلیون نفر.
-2. 🇨🇳 چین — 37.4 میلیون نفر.
-3. 🇺🇸 آمریکا — 9.2 میلیون نفر.
-4. 🇮🇩 اندونزی — 7.5 میلیون نفر.
-5. 🇵🇰 پاکستان — 6.7 میلیون نفر.
-6. 🇳🇬 نیجریه — 6.3 میلیون نفر.
-7. 🇧🇷 برزیل — 5.6 میلیون نفر.
-8. 🇲🇽 مکزیک — 3.5 میلیون نفر.
-9. 🇯🇵 ژاپن — 3.2 میلیون نفر.
-10. 🇪🇬 مصر — 3.1 میلیون نفر.
-11. 🇨🇩 کنگو — 3.0 میلیون نفر.
-12. 🇻🇳 ویتنام — 2.7 میلیون نفر.
-13. 🇮🇷 ایران — 2.4 میلیون نفر.
-14. 🇩🇪 آلمان — 2.2 میلیون نفر.
-15. 🇹🇭 تایلند — 1.9 میلیون نفر.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11866
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️
-☑️🅰r26 
-✔️@Tipster_Mafiaa
 </div>
 
