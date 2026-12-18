@@ -1,8 +1,44 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/09/27 09:40
+📅 آخرین بروزرسانی: 1405/09/27 16:14
 
 ---
+
+## tasiyanc — post 11844
+
+<div align="center"><video src="files/post_11844_tasiyanc_11844.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11844_tasiyanc_11844.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻 این کصخل روانی رو که میبینید اسمش آناهیتاس کلیه‌شو دراورده رفته کمرشو باریک کرده
+
+این هیولا تا امروز 400 عمل زیبایی داشته و با افتخار میگه می‌خوام دنده‌هامو هم می‌خوام دربیارم ، یه جا درشون بیارم مشکل ساز میشه ؛ تا عمل کنم
+
+جذابیت کون مرغ 🐓 برا پسرا از این مدل دخترا زیادتره
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11843
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💵خرید و فروش آسان ترون ، تتر و گرام ✔️بدون نیاز به احراز هویت و با خیال راحت درآمدتو نقد کن ✅ arzinex.net 🤖 @arrzinexbot 📞 @Arzinexsup 🚀 @Arrzinex
+</div>
+
+## tasiyanc — post 11842
+
+<div align="center"><img src="files/post_11842_tasiyanc_11842.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💵خرید و فروش آسان ترون ، تتر و گرام
+✔️بدون نیاز به احراز هویت و با خیال راحت درآمدتو نقد کن
+
+✅ arzinex.net
+🤖 @arrzinexbot
+📞 @Arzinexsup
+🚀 @Arrzinex
+</div>
 
 ## tasiyanc — post 11841
 
@@ -260,55 +296,5 @@ https://jhet0n.online/fa/?btag=2786270
 گویا آرمان سابقه دستگیری توی اعتراضاته سال ۱۴۰۱ هم داشته.
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11824
-
-<div align="center"><img src="files/post_11824_tasiyanc_11824.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 صداوسیمای حکومت طی یه حرکت سمی که ازش بعیید نیست یه خانم که مثلا ساکن آلمان🇩🇪 رو آورده و میخواد زندگی کیری ایرانیارو عادی جلوه بده و بگه همه بدبختن ما خوبیم چند تیکه از صحبت های این خانوم جیندا رو ببینید چه کسشری گفته: اینجا توی آلمان اینترنت افتضاحه و…
-</div>
-
-## tasiyanc — post 11823
-
-<div align="center"><video src="files/post_11823_tasiyanc_11823.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11823_tasiyanc_11823.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 صداوسیمای حکومت طی یه حرکت سمی که ازش بعیید نیست یه خانم که مثلا ساکن آلمان🇩🇪 رو آورده و میخواد زندگی کیری ایرانیارو عادی جلوه بده و بگه همه بدبختن ما خوبیم چند تیکه از صحبت های این خانوم جیندا رو ببینید چه کسشری گفته:
-
-اینجا توی آلمان اینترنت افتضاحه و اصلا سرعت نداره، ماهم فیلترینگ داریم!
-ما توی سرما زندگی میکنم، اصلا شوفاژها گرم نیست
-آب آشامیدنی گیر نمیاد، ما کلر میخوریم!
-+ ولی مردم ایران همه اینارو دارن و قدرش رو نمیدونن، هر روز که
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11822
-
-<div align="center"><img src="files/post_11822_tasiyanc_11822.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️‍🔥 با هر شارژ، بیشتر دریافت کن! 💰
-
-⚡️ در فارس بت با هر بار شارژ حساب، اعتبار اضافه دریافت کن و موجودی خودت رو افزایش بده!
-
-💳 شارژ بانکی: 🟥🟥 اعتبار اضافه
-₿ شارژ ارز دیجیتال: 🟥🟥🟥 اعتبار اضافه
-🎟 شارژ با ووچر: 🟥🟥 اعتبار اضافه
-
-💎 حداقل شارژ: 🟥 میلیون تومان
-💎 حداکثر شارژ: 🟥🟥🟥 میلیون تومان
-
-🚀 همین حالا شارژ کن و با اعتبار بیشتر وارد بازی شو!
-
-📱 ورود به سایت 👇
-✅ https://www.farsbet.com/fa/
-
-⭐️ کانال رسمی ما در تلگرام 👇
-🌐 https://t.me/FarsBetIr
 </div>
 

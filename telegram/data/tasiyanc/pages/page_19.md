@@ -1,8 +1,33 @@
 # آرشیو کانال tasiyanc - صفحه 19
 
-📅 آخرین بروزرسانی: 1405/09/27 09:40
+📅 آخرین بروزرسانی: 1405/09/27 16:14
 
 ---
+
+## tasiyanc — post 11502
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ترامپ ک*ص ننت
+</div>
+
+## tasiyanc — post 11501
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+قطعی بشه مام میشیم عزیز دل خیلیا مثل جنگ ۴۰ روزه!
+</div>
+
+## tasiyanc — post 11500
+
+<div align="center"><video src="files/post_11500_tasiyanc_11500.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11500_tasiyanc_11500.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیو وایرال شده از حرکات دیدنی و خارج از تصور منصور بهرامی،تنیسور ایرانی🇮🇷 که با سبک بازی متفاوتش تماشاگرها رو غافلگیر می‌کنه؛ حرکاتی که بیشتر از یه مسابقه تنیس، شبیه اجرای زنده و نمایش هنریه!
+
+فقط یه ایرانی می‌تونه اینقدر کسخل و باحال باشه😂😂
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11499
 
@@ -235,40 +260,6 @@ https://t.me/+4iOoNe8EvMNkY2Vk
 
 نمایندگان مجلس طرح دوفوریتی‌ای را مطرح کرده‌اند که بر اساس آن، حداقل مجازات قتل فرزند توسط پدر از ۳ تا ۱۰ سال حبس به ۲۵ سال زندان افزایش پیدا می‌کند و محکومان مشمول هیچ‌گونه بخششی نخواهند شد.
 حالا باید دید این طرح به تصویب می‌رسد یا نه...
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11481
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰g30 https://t.me/+yuNWNQ9zSYFhMWJk https://t.me/+yuNWNQ9zSYFhMWJk
-</div>
-
-## tasiyanc — post 11480
-
-<div align="center"><img src="files/post_11480_tasiyanc_11480.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷
-
-🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
-5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰g30
-https://t.me/+yuNWNQ9zSYFhMWJk
-https://t.me/+yuNWNQ9zSYFhMWJk
-</div>
-
-## tasiyanc — post 11479
-
-<div align="center"><video src="files/post_11479_tasiyanc_11479.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11479_tasiyanc_11479.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 چهره‌ای از دل تاریخ؛ ویدیویی شگفت‌انگیز از احیای چهره «بانو رای»، پرستار سلطنتی فرعون در مصر باستان!
-
-بانو رای حدود ۳۵۰۰ سال پیش زندگی می‌کرد و وظیفه نگهداری و مراقبت از کودکان خاندان سلطنتی مصر رو برعهده داشت.
-مومیایی او در مقبره DB320 در دیرالبحری کشف شد؛ نکته جالب اینکه موهای این زن پس از گذشت هزاران سال همچنان در وضعیت نسبتاً خوبی باقی مونده!
-بازسازی چهره او به کمک بقایای مومیایی، تصویری شگفت‌انگیز از زنی ارائه می‌ده که بیش از سه هزار سال پیش زندگی می‌کرده.
 💋 @Tasiyanc
 </div>
 

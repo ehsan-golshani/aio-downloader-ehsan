@@ -1,8 +1,55 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/09/27 09:40
+📅 آخرین بروزرسانی: 1405/09/27 16:14
 
 ---
+
+## tasiyanc — post 11865
+
+<div align="center"><img src="files/post_11865_tasiyanc_11865.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️
+☑️🅰r26
+
+✔️@Tipster_Mafiaa
+</div>
+
+## tasiyanc — post 11864
+
+<div align="center"><video src="files/post_11864_tasiyanc_11864.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11864_tasiyanc_11864.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴جادوگر غنایی
+🇬🇭 معروف به پیشگو :
+
+هفته ی دیگه جنگ «ایران و آمریکا» مجددا آغاز میشه.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11862
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 
+📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11861
 
@@ -234,41 +281,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11844
-
-<div align="center"><video src="files/post_11844_tasiyanc_11844.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11844_tasiyanc_11844.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻 این کصخل روانی رو که میبینید اسمش آناهیتاس کلیه‌شو دراورده رفته کمرشو باریک کرده
-
-این هیولا تا امروز 400 عمل زیبایی داشته و با افتخار میگه می‌خوام دنده‌هامو هم می‌خوام دربیارم ، یه جا درشون بیارم مشکل ساز میشه ؛ تا عمل کنم
-
-جذابیت کون مرغ 🐓 برا پسرا از این مدل دخترا زیادتره
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11843
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💵خرید و فروش آسان ترون ، تتر و گرام ✔️بدون نیاز به احراز هویت و با خیال راحت درآمدتو نقد کن ✅ arzinex.net 🤖 @arrzinexbot 📞 @Arzinexsup 🚀 @Arrzinex
-</div>
-
-## tasiyanc — post 11842
-
-<div align="center"><img src="files/post_11842_tasiyanc_11842.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💵خرید و فروش آسان ترون ، تتر و گرام
-✔️بدون نیاز به احراز هویت و با خیال راحت درآمدتو نقد کن
-
-✅ arzinex.net
-🤖 @arrzinexbot
-📞 @Arzinexsup
-🚀 @Arrzinex
 </div>
 

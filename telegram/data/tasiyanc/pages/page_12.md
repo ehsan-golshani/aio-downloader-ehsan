@@ -1,8 +1,64 @@
 # آرشیو کانال tasiyanc - صفحه 12
 
-📅 آخرین بروزرسانی: 1405/09/27 09:40
+📅 آخرین بروزرسانی: 1405/09/27 16:14
 
 ---
+
+## tasiyanc — post 11650
+
+<div align="center"><img src="files/post_11650_tasiyanc_11650.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet
+
+🔥 مسابقات امروز 👍
+⚽️ ذوب آهن - استقلال
+🌎 ساعت ۱۶:۱۵
+⚽️ تاتنهام - فولام
+🌎 ساعت ۲۳:۳۰
+
+💸 ضرایب ویژه و رقابتی
+⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
+
+🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
+
+✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
+🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
+
+کانال سایت:
+✅ https://t.me/BerryBetOfficial
+آدرس سایت:🅰r12
+🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
+</div>
+
+## tasiyanc — post 11649
+
+<div align="center"><img src="files/post_11649_tasiyanc_11649.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+اضافه شدن اکسپلور به تلگرام 📱
+
+🔵تلگرام با آپدیت خفنی که داد رسما از اکسپلور رونمایی کرد
+
+« این قابلیت فعلا برای کابران پرمیوم هست بزودی برای تمام کاربران اجرایی خواهد شد »
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11646
+
+<div align="center"><img src="files/post_11646_tasiyanc_11646.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴دنیا جهان‌بخت جدیدا داره علیه یه دختری به اسم سوزان که نامزد مهراد جم هستش پست می‌زاره ( کون لق هر سه تاشون ) طرف کسی نیستیم
+
+جا داره از فیلم کمیاب بانو دنیا رونمایی کنیم !!!
+
+« مشاهده فیلم ساک زدنش برا تتلو »
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11645
 
@@ -253,52 +309,5 @@ G10🅰
 اما ویدیوش تو کل دنیا وایرال میشه
 و فورا از این کشور اروپایی که توش زندگی میکرده دیپورتش میکنن....
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11627
-
-<div align="center"><video src="files/post_11627_tasiyanc_11627.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11627_tasiyanc_11627.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵سطح دغـدغه‌ی بلاگرا : واسه تولد هفت سالگی سـگ فوت شده‌اش جشـن گرفته
-
-هنوزم این کسخلارو فالو میکنن ینی؟
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11626
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ بایرن مونیخ - هرتابرلین 🌎 ساعت ۲۳:۱۵ ⚽️ اینتر میلان - جنوا 🌎 ساعت ۲۳:۳۰ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪…
-</div>
-
-## tasiyanc — post 11625
-
-<div align="center"><img src="files/post_11625_tasiyanc_11625.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-⚽️ بایرن مونیخ - هرتابرلین
-🌎 ساعت ۲۳:۱۵
-⚽️ اینتر میلان - جنوا
-🌎 ساعت ۲۳:۳۰
-
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r10
-🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
 </div>
 
