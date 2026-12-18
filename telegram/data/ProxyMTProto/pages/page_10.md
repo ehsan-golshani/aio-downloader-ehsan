@@ -1,8 +1,44 @@
 # آرشیو کانال ProxyMTProto - صفحه 10
 
-📅 آخرین بروزرسانی: 1405/09/27 00:52
+📅 آخرین بروزرسانی: 1405/09/27 09:38
 
 ---
+
+## ProxyMTProto — post 53990
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 4455
+Secret: dd104462821249bd7ac519130220c25d09
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53989
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: matrixxx.wtf
+Port: 443
+Secret: ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53988
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 7443
+Secret: eeNEgYdJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53987
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: galaxycosmos.kelpmoor.xyz
+Port: 8443
+Secret: ee639c86e8980a547e7797252e8649fb55617669746f2e7275
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 53986
 
@@ -145,42 +181,6 @@ Secret: eeNEgYdJvXrFGRMCIMJdCQ
 Server: opal.baysolar.click
 Port: 443
 Secret: ee35b77f4185bde986b7b7eb06888207b66f70616c2e626179736f6c61722e636c69636b
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53969
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 8443
-Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53968
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: matrixxx.vip
-Port: 443
-Secret: eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53967
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 443
-Secret: ddf0eeb0bd9adc4fd4a93994ee3b2a216b
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53966
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: quilllunar.paperteapot.com
-Port: 443
-Secret: eec1ab0b1065a44903830154f02147de257175696c6c6c756e61722e7061706572746561706f742e636f6d
 @ProxyMTProto
 </div>
 

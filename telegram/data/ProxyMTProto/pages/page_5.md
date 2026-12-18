@@ -1,8 +1,44 @@
 # آرشیو کانال ProxyMTProto - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/09/27 00:52
+📅 آخرین بروزرسانی: 1405/09/27 09:38
 
 ---
+
+## ProxyMTProto — post 54115
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 8443
+Secret: EERighJJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54114
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: max.fastprx.top
+Port: 443
+Secret: eecfa453767a4b15622b61914eced57051706574726f766963682e7275
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54113
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 8443
+Secret: eeNEgYdJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54112
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 443
+Secret: eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54111
 
@@ -145,46 +181,6 @@ Secret: EERighJJvXrFGRMCIMJdCQ
 Server: ultraproxy.shop
 Port: 443
 Secret: eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54093
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: — YOUR PROXY HERE —
-Port: 443
-Secret: your spot ↓
-@ProxyMTProto
-
-👆 Get your proxy into the feed — two ways:
-⭐ Priority (paid) — a dedicated post at the exact time you pick. 🎁 First slot 50% off.
-📤 Free — got a working proxy? Submit it and it posts when a free slot opens.
-</div>
-
-## ProxyMTProto — post 54092
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: www.prxtg.top
-Port: 443
-Secret: ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54091
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: nocloudnew.co.uk.
-Port: 8443
-Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54090
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: max.fastprx.top
-Port: 443
-Secret: eecfa453767a4b15622b61914eced57051706574726f766963682e7275
 @ProxyMTProto
 </div>
 

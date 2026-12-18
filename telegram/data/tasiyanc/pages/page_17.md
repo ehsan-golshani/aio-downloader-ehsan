@@ -1,8 +1,37 @@
 # آرشیو کانال tasiyanc - صفحه 17
 
-📅 آخرین بروزرسانی: 1405/09/27 04:25
+📅 آخرین بروزرسانی: 1405/09/27 09:40
 
 ---
+
+## tasiyanc — post 11540
+
+<div align="center"><video src="files/post_11540_tasiyanc_11540.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11540_tasiyanc_11540.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵چندتا از دخترای مملکت‌مون که دانشجو بودن از بس که تعداد نفراتشون بالا بوده، یه فکر بکر به سرشون میزنه؛
+
+و با وانت اسنپ به سمت دانشگاه راهی میشن:
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11539
+
+<div align="center"><video src="files/post_11539_tasiyanc_11539.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11539_tasiyanc_11539.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵روایـت تلـخ خانم دکتر از دخـتر دانشـجو که قـربانی اعـتمادش شد
+دو سه ماه پیش یه بیمار داشتم که دختر دانشجو بود و بدون ازدواج حامله شده بود قضیه رو که جویا شدم گفت:
+یکی از پسرای پولدار دانشگاهمون بهم گفت یه مهمونی هست تو خونمون و دعوتم کرد، لحظه اخر همه کنسل کردن،
+ولی من با پسره و دو تا از دوستاش رفتم خونشون و درینک خوردیم و بعدش بیهوش شدم تا اینکه تو یکی از بیابونای اطراف شهر به‌هوش اومدم و بعدش متوجه شدم هر سه نفرشون بهم تجاوز کردن و الانم حاملم.
+بخاطر ترس از پدر و مادرمم جرئت شکایت کرده و پزشک قانونی رفتن نداشتم.
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11538
 
@@ -293,25 +322,5 @@ https://jhet0n.online/fa/?btag=2786270
 +برخی از دوستای هلیا میگن که از دوس‌پسرش حامله بوده، که ما نمی‌تونیم این موضوع رو تایید یا تکذیب کنیم
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11519
-
-<div align="center"><video src="files/post_11519_tasiyanc_11519.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11519_tasiyanc_11519.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو وایرال شده از جا انداختن مهره‌های یه شیر!
-
-الکس، شیر بازیگوشی که چند جای گردن و کمرش مهره‌ها از جا دررفته بود، توسط یه دکتر متخصص ارتوپدی حیوانات معالجه میشه و مهره‌هاش رو جا میندازه
-الکس هم بعد از درمان، از درد خلاص میشه و انگار حسابی حالش جا میاد.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11518
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-. 🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐 📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇 https://t.me/+4iOoNe8EvMNkY2Vk https://t.me/+4iOoNe8EvMNkY2Vk 🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰2
 </div>
 

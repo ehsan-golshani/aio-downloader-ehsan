@@ -1,8 +1,48 @@
 # آرشیو کانال ProxyMTProto - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/09/27 00:52
+📅 آخرین بروزرسانی: 1405/09/27 09:38
 
 ---
+
+## ProxyMTProto — post 54093
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: — YOUR PROXY HERE —
+Port: 443
+Secret: your spot ↓
+@ProxyMTProto
+
+👆 Get your proxy into the feed — two ways:
+⭐ Priority (paid) — a dedicated post at the exact time you pick. 🎁 First slot 50% off.
+📤 Free — got a working proxy? Submit it and it posts when a free slot opens.
+</div>
+
+## ProxyMTProto — post 54092
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: www.prxtg.top
+Port: 443
+Secret: ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54091
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: nocloudnew.co.uk.
+Port: 8443
+Secret: eeNEgYdJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54090
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: max.fastprx.top
+Port: 443
+Secret: eecfa453767a4b15622b61914eced57051706574726f766963682e7275
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54089
 
@@ -145,42 +185,6 @@ Secret: ddf0eeb0bd9adc4fd4a93994ee3b2a216b
 Server: solarthunder.valencaroast.com
 Port: 8443
 Secret: ee16c9da495be8fdc1a3b862cca8acd887736f6c61727468756e6465722e76616c656e6361726f6173742e636f6d
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54067
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: 65.109.147.39
-Port: 443
-Secret: 3XnnAQIAAQAH8AMDhuJMOt0
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54066
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Pine.velvetwindow.cc
-Port: 8443
-Secret: ee0877c2baccb77b19fb8dac58c285320f70696e652e76656c76657477696e646f772e6363
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54065
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: ving.mozitop.co.uk
-Port: 8443
-Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54064
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: sun.brenktech.com
-Port: 8443
-Secret: eea0ab0c4fecabe69d1f332d42db7ebcdf73756e2e6272656e6b746563682e636f6d
 @ProxyMTProto
 </div>
 

@@ -1,8 +1,35 @@
 # آرشیو کانال tasiyanc - صفحه 19
 
-📅 آخرین بروزرسانی: 1405/09/27 04:25
+📅 آخرین بروزرسانی: 1405/09/27 09:40
 
 ---
+
+## tasiyanc — post 11499
+
+<div align="center"><video src="files/post_11499_tasiyanc_11499.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11499_tasiyanc_11499.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یه دلقکی رفته 15 ساعت پشت هم با لوسیا تو GTA 6 بدنسازی کار کرده , لوسیارو تبدیل کرده به رونی کولمن با جیسون داره دمبل میزنه 🤣
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11498
+
+<div align="center"><img src="files/post_11498_tasiyanc_11498.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵۱۰ سال انتظار برای انتقام قتل خواهر؛ بهرام ۱۲ نفر از اعضای خانواده‌اش را کشت!
+
+بهرام، معلم جوان ۲۲ ساله اهل فاریاب کرمان، پس از قتل خواهرش توسط پدر، برادرهای بزرگ‌تر و چند نفر از بستگان، به‌دلیل صحبت کردن او با یک پسر، ۱۰ سال با این ماجرا زندگی کرد تا سرانجام دست به انتقام زد.
+او در اقدامی خونین، پدر، برادرهایش و دیگر افراد دخیل در قتل خواهرش را با کلا*شنیکف هدف قرار داد
+در مجموع ۱۲ نفر کشته شدن. بهرام هم در جریان دستگیری و درگیری با پلیس کشته شد.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11497
 
@@ -242,34 +269,6 @@ https://t.me/+yuNWNQ9zSYFhMWJk
 بانو رای حدود ۳۵۰۰ سال پیش زندگی می‌کرد و وظیفه نگهداری و مراقبت از کودکان خاندان سلطنتی مصر رو برعهده داشت.
 مومیایی او در مقبره DB320 در دیرالبحری کشف شد؛ نکته جالب اینکه موهای این زن پس از گذشت هزاران سال همچنان در وضعیت نسبتاً خوبی باقی مونده!
 بازسازی چهره او به کمک بقایای مومیایی، تصویری شگفت‌انگیز از زنی ارائه می‌ده که بیش از سه هزار سال پیش زندگی می‌کرده.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11478
-
-<div align="center"><video src="files/post_11478_tasiyanc_11478.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11478_tasiyanc_11478.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 ترامپ برای بار اِنُم دستگیر شد؛ این‌بار در مشهد!
-
-نیروهای جان‌فدا طی یک عملیات ضربتی، دونالد جی. ترامپ رو وسط خیابون‌های مشهد، بازداشت کردن و براش دادگاه تشکیل دادن:
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11477
-
-<div align="center"><video src="files/post_11477_tasiyanc_11477.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11477_tasiyanc_11477.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 پشماتون بریزه؛ دیگه حتی برای بازی کردن GTA هم لازم نیست دست داشته باشی!
-
-یکی از شرکت‌کننده‌های آزمایش نورالینک ایلان ماسک، با کمک تراشه مغزی تونسته بدون لمس کنترلر توی GTA VI قایق برونه، هواپیما هدایت کنه و حتی وارد مبارزه بشه!
-این تراشه سیگنال‌های مغز رو به فرمان‌های بازی تبدیل می‌کنه؛ یعنی فقط با فکر کردن به حرکت، شخصیت بازی هم همون کار رو انجام می‌ده. تکنولوژی‌ای که می‌تونه برای افراد دارای معلولیت، دنیای گیم رو متحول کنه.
-
 💋 @Tasiyanc
 </div>
 

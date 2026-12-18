@@ -1,8 +1,33 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/09/27 04:25
+📅 آخرین بروزرسانی: 1405/09/27 09:40
 
 ---
+
+## tasiyanc — post 11759
+
+<div align="center"><video src="files/post_11759_tasiyanc_11759.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11759_tasiyanc_11759.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🟢ویدئوی وایرال شده از مقایسه تفاوت‌های میان کلاس‌های پروازی «اکونومی»، «بیزینس» و «فرست کلاس»
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11758
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
+#شرطبندی
+📰 آموزش شارژ حساب با کریپتو
+📰 آموزش شارژ حساب ریالی در ریتزوبت
+</div>
 
 ## tasiyanc — post 11757
 
@@ -326,30 +351,5 @@ G18🅰
 🅰g17
 🛩پشتیبان فارسی سایت ریتزوبت 👇
 📱 @RitzoBetsupports
-</div>
-
-## tasiyanc — post 11733
-
-<div align="center"><video src="files/post_11733_tasiyanc_11733.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11733_tasiyanc_11733.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ویدیوی وایرال شده از پیرمرد ایرانی که موقع خواستگاری از دوس دخترش به جای زانو زدن جلوی دختره پاهاشو ۱۸۰ باز میکنه.
-
-جنس شلوارش میزون بود واقن👍
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11732
-
-<div align="center"><img src="files/post_11732_tasiyanc_11732.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨فوری، مهاجرانی سخنگوی دولت:
-
-با توجه به شیوع آنفولانزا و مدیریت مصرف انرژی، فردا [چهارشنبه] تمام مدارس، دانشگاه‌ و ادارات سراسر کشور تعطیله.
-
-💋 @Tasiyanc
 </div>
 

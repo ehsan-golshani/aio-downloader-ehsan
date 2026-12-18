@@ -1,8 +1,33 @@
 # آرشیو کانال tasiyanc - صفحه 8
 
-📅 آخرین بروزرسانی: 1405/09/27 04:25
+📅 آخرین بروزرسانی: 1405/09/27 09:40
 
 ---
+
+## tasiyanc — post 11733
+
+<div align="center"><video src="files/post_11733_tasiyanc_11733.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11733_tasiyanc_11733.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ویدیوی وایرال شده از پیرمرد ایرانی که موقع خواستگاری از دوس دخترش به جای زانو زدن جلوی دختره پاهاشو ۱۸۰ باز میکنه.
+
+جنس شلوارش میزون بود واقن👍
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11732
+
+<div align="center"><img src="files/post_11732_tasiyanc_11732.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨فوری، مهاجرانی سخنگوی دولت:
+
+با توجه به شیوع آنفولانزا و مدیریت مصرف انرژی، فردا [چهارشنبه] تمام مدارس، دانشگاه‌ و ادارات سراسر کشور تعطیله.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11731
 
@@ -280,31 +305,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 ✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r16
 ✅ https://DerbyBet.com
 📩 @Derbybet
-</div>
-
-## tasiyanc — post 11712
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵بیایید از آدمای باغیرت و پر از انگیزه، بلاگر بسازیم و حمایت کنیم !
-
-+دختر هنرمند فومنی با وجود ۹۰ درصد معلولیت، با اراده‌ای ستودنی و دستان هنرمندش ثابت کرده که هیچ محدودیتی نمی‌تونه جلوی، استعداد و تلاش آدم رو بگیره.
-گاهی باید بیشتر از چهره‌های مزخرف و آدمای که دوزاری‌ان، به آدم‌هایی بها بدیم که با تمام سختی‌ها برای رؤیاهاشون می‌جنگن.
-ولی خب اینجا ایرانه ،امثال امیرمحمد ( سنی ناردن گوردیم) بی استعداد دلقک بلاگر میشن و آدمای با استعداد یا مسخره میشن یا توجهی بهشون میشه
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11711
-
-<div align="center"><video src="files/post_11711_tasiyanc_11711.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11711_tasiyanc_11711.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵دختر بچه‌ای که استیکرش تو کل تلگرام معروف شده بود، حالا بزرگ شده و مامانش این ویدیو رو ازش پست کرده؛
-
-
-💋 @Tasiyanc
 </div>
 

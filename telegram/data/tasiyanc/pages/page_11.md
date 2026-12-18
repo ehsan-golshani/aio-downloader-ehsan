@@ -1,8 +1,30 @@
 # آرشیو کانال tasiyanc - صفحه 11
 
-📅 آخرین بروزرسانی: 1405/09/27 04:25
+📅 آخرین بروزرسانی: 1405/09/27 09:40
 
 ---
+
+## tasiyanc — post 11669
+
+<div align="center"><video src="files/post_11669_tasiyanc_11669.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11669_tasiyanc_11669.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💫ناسا از دقیق‌ترین تصاویر ثبت‌شده از ماه🌚 رونمایی کرد
+
+تصاویری خیره‌کننده که رنگ‌های
+طبیعی و واقعی سطح ماه را با جزئیاتی بی‌نظیر به نمایش می‌گذارند.
+این تصاویر نگاهی متفاوت به نزدیک‌ترین همسایه زمین دارند و زیبایی‌های پنهان سطح ماه را آشکار می‌کنند.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11668
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ پرسپولیس - سپاهان 🌎 ساعت ۱۶:۱۵ ⚽️ تولوز - پاری سن ژرمن 🌎 ساعت ۲۳:۱۵ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
+</div>
 
 ## tasiyanc — post 11667
 
@@ -280,34 +302,6 @@ G12🅰
 جا داره از فیلم کمیاب بانو دنیا رونمایی کنیم !!!
 
 « مشاهده فیلم ساک زدنش برا تتلو »
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11645
-
-<div align="center"><video src="files/post_11645_tasiyanc_11645.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11645_tasiyanc_11645.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 ساسی دوست دختر دریکو آورده واسه موزیک ویدیوش ایرانی برقصه که اینم بلد نیست کسخل میزنه😂😂
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11644
-
-<div align="center"><video src="files/post_11644_tasiyanc_11644.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11644_tasiyanc_11644.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴آرش اعلایی خبرنگار کاخ سفید:
-
-من از افراد نزدیک به ترامپ شنیدم که در تاریخ ۹ اسفند اسرائیل ده دقیقه زودتر از موعد مقرر بیت رهبری رو زده و باعث شده که جاسوس های آمریکا که تو بیت رهبری بودن کشته بشن. از‌ اونجا دیگه ترامپ به نتانیاهو بدبین شده.
 
 
 💋 @Tasiyanc
