@@ -1,8 +1,49 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/09/27 00:54
+📅 آخرین بروزرسانی: 1405/09/27 04:25
 
 ---
+
+## tasiyanc — post 11757
+
+<div align="center"><img src="files/post_11757_tasiyanc_11757.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏀🏐🎾پیشبینی ورزشی و کازینو❤️♠️🎲
+💯😉👈فقط سایت معتبر و مطمئن ریتزوبت
+
+⭐️ 🟥🟥🟥🟥 بونوس اولین واریز
+👑 🟥🟥🟥🟥 ورزشی یکشنبه‌ ها
+
+💰درگاه کارت به کارت امن ریالی برای کاربران ایرانی
+🔄ضرایب رقابتی با سایت های جهانی
+👑داشتن گواهی نامه های معتبر اروپایی ریتزوبت
+🙂اپشن‌های جذاب و کامل بازی و فوتبال
+⭐پشتیبانی ۲۴ ساعته🏪
+⭐️انواع روش‌های شارژ
+
+👾اپلیکیشن موبایل برای اندروید👾
+
+🔐قدیمی با سالها سابقه درخشان و عالی👍
+
+💎ثبتنام کن، سرمایتو چندبرابر کن👇
+🌐 https://RitzoBet.com
+18🅰
+🌐پشتیبان فارسی سایت ریتزوبت 👇
+✅ @RitzoBetsupports
+</div>
+
+## tasiyanc — post 11752
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 فوری / آیزونکوت توافق‌نامه تشکیل دولت اسراییل رو امضا کرد و فردا سوگندنامه نخست‌وزیری را اجرا خواهد کرد
+
+نتانیاهو رسما کنار رفت
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11751
 
@@ -308,39 +349,6 @@ G18🅰
 🚨فوری، مهاجرانی سخنگوی دولت:
 
 با توجه به شیوع آنفولانزا و مدیریت مصرف انرژی، فردا [چهارشنبه] تمام مدارس، دانشگاه‌ و ادارات سراسر کشور تعطیله.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11731
-
-<div align="center"><video src="files/post_11731_tasiyanc_11731.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11731_tasiyanc_11731.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-اسپایدرمن🤩 اینو ببینه برگاش میریزه
-
-یه هموطن تو طبقه ۱۹، با پای برهنه و کفی اومده این ور پنجره، داره شیشه‌ی خونشو پاک میکنه😐
-
-یه بزار بمیرم راحت شم خاصی تو کاراشه
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11730
-
-<div align="center"><video src="files/post_11730_tasiyanc_11730.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11730_tasiyanc_11730.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 اقدام بوکسور سابق برای نجات مهماندار در جریان گروگان‌گیری در فرودگاه آلماتی
-
-موسی عبدالرحیم، بوکسور سابق ۵۲ ساله، در جریان حادثه گروگان‌گیری در فرودگاه آلماتی قزاقستان🇰🇿 ، داوطلب شد تا جای مهمانداری را که از سوی فرد مهاجم با چاقو تهدید می‌شد، به‌عنوان گروگان بگیرد.
-
-او سپس با دستان خالی برای خلع سلاح مهاجم اقدام کرد و تیغه چاقو را از دست او خارج کرد و پلیس هم وارد عمل شد فرد مهاجم بازداشت شد
-
 
 💋 @Tasiyanc
 </div>

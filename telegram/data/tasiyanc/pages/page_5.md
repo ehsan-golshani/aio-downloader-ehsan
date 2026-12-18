@@ -1,8 +1,34 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/09/27 00:54
+📅 آخرین بروزرسانی: 1405/09/27 04:25
 
 ---
+
+## tasiyanc — post 11799
+
+<div align="center"><img src="files/post_11799_tasiyanc_11799.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻 صنعت پـ‌*ورن در سوگ یکی دیگر از ستاره‌هاش!
+
+«شانتال دنیل» در ۳۱ سالگی بطور ناگهانی درگذشت
+
+درگذشت ناگهانی بانو بازتاب گسترده‌ای در فضای مجازی داشته و باعث ناراحتی طرفداران ایشون شده.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11798
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکیشن اندروید سایت ریتزوبت 🔥
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 🤑
+#شرطبندی
+♦️ آموزش شارژ حساب با کریپتو
+♦️ آموزش شارژ حساب ریالی در ریتزوبت
+</div>
 
 ## tasiyanc — post 11797
 
@@ -259,32 +285,5 @@ https://AmitisBet.com/
 برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11778
-
-<div align="center"><video src="files/post_11778_tasiyanc_11778.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11778_tasiyanc_11778.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-پارت سوم مهدکودک بزرگسالان
-
-🔹توی تهران جدیدا ترند شده و دهه شصت و هفتادیا میشینن کنار هم درس میخونن و نقاشی میکشن :
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11777
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
 </div>
 

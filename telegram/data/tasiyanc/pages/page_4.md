@@ -1,8 +1,27 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/09/27 00:54
+📅 آخرین بروزرسانی: 1405/09/27 04:25
 
 ---
+
+## tasiyanc — post 11819
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰22 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11818
+
+<div align="center"><img src="files/post_11818_tasiyanc_11818.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷
+
+🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
+5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰22
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
 
 ## tasiyanc — post 11817
 
@@ -242,31 +261,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 ۵۰ ساله شد رسما!
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11799
-
-<div align="center"><img src="files/post_11799_tasiyanc_11799.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻 صنعت پـ‌*ورن در سوگ یکی دیگر از ستاره‌هاش!
-
-«شانتال دنیل» در ۳۱ سالگی بطور ناگهانی درگذشت
-
-درگذشت ناگهانی بانو بازتاب گسترده‌ای در فضای مجازی داشته و باعث ناراحتی طرفداران ایشون شده.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11798
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکیشن اندروید سایت ریتزوبت 🔥
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 🤑
-#شرطبندی
-♦️ آموزش شارژ حساب با کریپتو
-♦️ آموزش شارژ حساب ریالی در ریتزوبت
 </div>
 
