@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 8
 
-📅 آخرین بروزرسانی: 1405/09/27 21:44
+📅 آخرین بروزرسانی: 1405/09/28 01:34
 
 ---
+
+## tasiyanc — post 11743
+
+<div align="center"><img src="files/post_11743_tasiyanc_11743.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دختران ایران🇮🇷، تاریخ‌ساز شدند!
+
+برای نخستین بار، دختران پرافتخار ایرانی موفق شدند مدال طلای مسابقات جهانی نجات‌غریق را کسب کنند 🥇
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11742
 
@@ -301,21 +315,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 🔴ویدیو های عجیب نیلی افشار اکس پویان مختاری که جدیدا تو اون*لی فنز مشغول بکار جنـ*دگی شده
 
 مشاهده رسانه ها
-</div>
-
-## tasiyanc — post 11720
-
-<div align="center"><video src="files/post_11720_tasiyanc_11720.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11720_tasiyanc_11720.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-قسمتی از وضعیت اسفبار جامعه...
-
-مرد بعد از ۲۰ سال فهمیده عقیم بوده و از همون اول امکان بچه‌دار شدن نداشته؛ اما زنی که باهاش زندگی می‌کرده، با یکی از آشنایان رابطه داشته و سه بچه رو به اسم اون مرد جا زده!
-۲۰ سال طرف پدری کرده، زحمت کشیده و عشق ورزیده، در حالی که این زن جنده، تمام این سال‌ها با دروغ و خیانت زندگی‌ش رو به بازی گرفته!
-
-
-💋 ﻿@Tasiyanc
 </div>
 

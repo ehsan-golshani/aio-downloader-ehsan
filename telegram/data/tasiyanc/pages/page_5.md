@@ -1,8 +1,26 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/09/27 21:44
+📅 آخرین بروزرسانی: 1405/09/28 01:34
 
 ---
+
+## tasiyanc — post 11809
+
+<div align="center"><video src="files/post_11809_tasiyanc_11809.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11809_tasiyanc_11809.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻میلاد خواه بلاگر معروف اینستاگرام که الان نزدیک به 8 میلیون فالوور داره، به جرم « معاونت تو سرقت مسلحانه » دستگیر شد!
+
+اظهارات میلاد خواه :
+فهمیدم یکی از کسایی که تو تبریز تبلیغ برند پوشاکش رو کردم، کلی ارز دیجیتال داره.
+دوتا از رفیقام رو فرستادم برن سر وقتش که موفق نشدن.
+نهایتا یه کیف آوردن که داخلش 31 بسته و نیم دلار + 2 کیلو شمش طلا بود.
+از روی نداری این نقشه رو کشیدم...
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11808
 
@@ -239,19 +257,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 ⛓آموزش اتصال تصویری
 برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
 در صورت ارور چند بار بزنید « سرور شلوغه »
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11789
-
-<div align="center"><video src="files/post_11789_tasiyanc_11789.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11789_tasiyanc_11789.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻 «پانچ» بچه میمون دوست داشتنی و محبوب در فضای مجازی در شانزده ماهگی جان باخت
-پانچ، بچه‌میمون ژاپنی که پس از طرد شدن از سوی مادرش با در آغوش گرفتن عروسک یک اورانگوتان به شهرت جهانی رسید، در باغ‌وحشی در نزدیکی توکیو جان باخت. مسئولان باغ‌وحش در حال بررسی علت دقیق مرگ او هستند.
 
 💋 @Tasiyanc
 </div>

@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/09/27 21:44
+📅 آخرین بروزرسانی: 1405/09/28 01:34
 
 ---
+
+## tasiyanc — post 11789
+
+<div align="center"><video src="files/post_11789_tasiyanc_11789.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11789_tasiyanc_11789.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻 «پانچ» بچه میمون دوست داشتنی و محبوب در فضای مجازی در شانزده ماهگی جان باخت
+پانچ، بچه‌میمون ژاپنی که پس از طرد شدن از سوی مادرش با در آغوش گرفتن عروسک یک اورانگوتان به شهرت جهانی رسید، در باغ‌وحشی در نزدیکی توکیو جان باخت. مسئولان باغ‌وحش در حال بررسی علت دقیق مرگ او هستند.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11788
 
@@ -302,20 +315,6 @@ R20🅰
 🔴یه خانم با ماشین 8 تا مرد رو زیر گرفته بردنشون اورژانس؛ به خانم میگن چی شده زیرشون گرفتی ؟
 
 میگه کنترل ماشین از دستم در رفت یه طرف جاده یه خانم بود، یه طرف هم 8 تا اقا، منم رفتم سمت اقایون و زیرشون گرفتم، چون اون ور جاده خانم بود نمیشد. شوهرمم باهام بده گفتم پس مردا رو زیر بگیرم !!!
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11767
-
-<div align="center"><video src="files/post_11767_tasiyanc_11767.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11767_tasiyanc_11767.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دختره اکسش بهش پیام داده، اونم این ویدیو مسيج شاهکارو رو براش فرستاده 😂
 
 
 

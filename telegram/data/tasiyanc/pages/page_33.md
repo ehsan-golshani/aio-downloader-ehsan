@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 33
 
-📅 آخرین بروزرسانی: 1405/09/27 21:44
+📅 آخرین بروزرسانی: 1405/09/28 01:34
 
 ---
+
+## tasiyanc — post 11150
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📱 اپلیکیشن MelBet 🥇
+
+🎁 کد هدیه 100 دلاری: Sport100
+
+🔒 برای تعیین رمز ورود حداقل از 8 کاراکتر و حروف بزرگ و کوچک انگلیسی و اعداد انگلیسی استفاده کنید، مانند Hamid120
+
+🇮🇷 برای تغییر زبان برنامه، زبان موبایل خود را تغییر دهید.🅰r13
+✅ ورود به اپلیکیشن بدون فیلترشکن
+</div>
 
 ## tasiyanc — post 11149
 
@@ -287,16 +300,5 @@ https://t.me/+R2nwb5FUo0RjYTVk
 https://t.me/+R2nwb5FUo0RjYTVk
 
 🎯 میکس مخصوص امشب لیگ نخبگان 💵🅰11
-</div>
-
-## tasiyanc — post 11130
-
-<div align="center"><img src="files/post_11130_tasiyanc_11130.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨فوری توییت فرماندهی تفنگداران ویژه دریایی ارتش ایالات متحده
-«آماده اعزام»
-
-💋 @Tasiyanc
 </div>
 

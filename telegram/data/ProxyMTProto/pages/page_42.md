@@ -1,8 +1,44 @@
 # آرشیو کانال ProxyMTProto - صفحه 42
 
-📅 آخرین بروزرسانی: 1405/09/27 21:42
+📅 آخرین بروزرسانی: 1405/09/28 01:32
 
 ---
+
+## ProxyMTProto — post 53327
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: darya.saheledarya.co.uk.
+Port: 8443
+Secret: eeNEgYdJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53326
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: light.velvetwindow.cc
+Port: 443
+Secret: eed09fb30e9ba945e3eb272875413c8c946c696768742e76656c76657477696e646f772e6363
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53325
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 4515
+Secret: eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53324
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: sun.velvetwindow.cc
+Port: 443
+Secret: eed09fb30e9ba945e3eb272875413c8c9473756e2e76656c76657477696e646f772e6363
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 53323
 
@@ -148,42 +184,6 @@ Secret: EERighJJvXrFGRMCIMjdCQ
 Server: w.prxtg.top
 Port: 443
 Secret: eec15b39b08e586ff58acd45d81178bf1864726976652e676f6f676c652e636f6d
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53307
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: darya.saheledarya.co.uk.
-Port: 8443
-Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53306
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 443
-Secret: eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53305
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: dl.linux-orggv.co.uk
-Port: 8443
-Secret: EERighJJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53304
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 2053
-Secret: eeee1701dff011da0ee1313d584fc565187777772e636c6f7564666c6172652e636f6d
 @ProxyMTProto
 </div>
 

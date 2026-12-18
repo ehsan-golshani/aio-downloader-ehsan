@@ -1,12 +1,25 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/27 21:44
+📅 آخرین بروزرسانی: 1405/09/28 01:34
 
 ---
 
-## tasiyanc — post 11889
+## tasiyanc — post 11890
 
-<div align="center"><a href="files/post_11889_𝐃𝐄 🇩🇪 @𝐓𝐚𝐬𝐢𝐲𝐚𝐧𝐜.npvs.dat" target="_blank" class="file-link" style="color:#2ea4d9;">📎 𝐃𝐄 🇩🇪 @𝐓𝐚𝐬𝐢𝐲𝐚𝐧𝐜.npvs</a></div>
+<div align="center"><video src="files/post_11890_tasiyanc_11890.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11890_tasiyanc_11890.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیو وایرال شده از واکنش حیوانات مختلف وقتی یه نفر وانمود می‌کنه مُرده؛ واکنش‌هاشون خیلی جالب و پشم ریزونه حتما ببینید!
+
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11889
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔵مجموعه 34 سرور اختصاصی آلمان 🇩🇪 پرسرعت برای اندروید و آیفون برنامه NPV Tunnel 🌟
@@ -37,8 +50,6 @@
 </div>
 
 ## tasiyanc — post 11887
-
-<div align="center"><a href="files/post_11887_1xbet_ir.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 1xbet_ir.apk</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️✅️✅️✅️
@@ -293,26 +304,5 @@ T.ME/IRANOFF_1XBET
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ✅ ترون،تتر و گرام نقد کن ، فوری پول بگیر 💸 خرید و فروش آسان ارز با پلتفرم ارزینکس ✅ بدون نیاز به احراز هویت ✅ تسویه ریالی اتوماتیک ✅ واریز و برداشت آنی ⛔ همچنین به‌ازای دعوت دوستانتون به ربات جایزه نقدی بگیرید! 🤖 @arrzinexbot ✅ arzinex.net 📞 @Arzinexsup…
-</div>
-
-## tasiyanc — post 11870
-
-<div align="center"><img src="files/post_11870_tasiyanc_11870.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅ ترون،تتر و گرام نقد کن ، فوری پول بگیر
-
-💸 خرید و فروش آسان ارز با پلتفرم ارزینکس
-
-✅ بدون نیاز به احراز هویت
-✅ تسویه ریالی اتوماتیک
-✅ واریز و برداشت آنی
-
-⛔ همچنین به‌ازای دعوت دوستانتون به ربات جایزه نقدی بگیرید!
-
-🤖 @arrzinexbot
-✅ arzinex.net
-📞 @Arzinexsup
-🚀 @Arrzinex
 </div>
 

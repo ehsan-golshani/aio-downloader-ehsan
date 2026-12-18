@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/09/27 21:44
+📅 آخرین بروزرسانی: 1405/09/28 01:34
 
 ---
+
+## tasiyanc — post 11767
+
+<div align="center"><video src="files/post_11767_tasiyanc_11767.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11767_tasiyanc_11767.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دختره اکسش بهش پیام داده، اونم این ویدیو مسيج شاهکارو رو براش فرستاده 😂
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11766
 
@@ -336,19 +350,5 @@ G18🅰
 🅰r18
 🛩پشتیبان فارسی سایت ریتزوبت 👇
 📱 @RitzoBetsupports
-</div>
-
-## tasiyanc — post 11743
-
-<div align="center"><img src="files/post_11743_tasiyanc_11743.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دختران ایران🇮🇷، تاریخ‌ساز شدند!
-
-برای نخستین بار، دختران پرافتخار ایرانی موفق شدند مدال طلای مسابقات جهانی نجات‌غریق را کسب کنند 🥇
-
-
-
-💋 @Tasiyanc
 </div>
 

@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/09/27 21:44
+📅 آخرین بروزرسانی: 1405/09/28 01:34
 
 ---
+
+## tasiyanc — post 11849
+
+<div align="center"><video src="files/post_11849_tasiyanc_11849.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11849_tasiyanc_11849.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+امروز روز خوبیه برات، مطمئن باش...
+
+صبحتون سرشار از اتفاقهای خوب 💚
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11848
 
@@ -273,19 +288,6 @@ https://jhet0n.online/fa/?btag=2786270
 3- قیافه
 4- فیزیک بدنی
 هر کی گفت پول مهم نیست همینو بفرست بهش
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11829
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻مسابقه‌ای متفاوت برای انتخاب زیباترین دختر جهان بدون آرایش!
-
-در رقابت بین‌المللی Miss Grand International All Stars 2026 در بانکوک تایلند🇹🇭، ۵۳ شرکت‌کننده از کشورهای مختلف در بخشی متفاوت به نام «چالش چهره طبیعی» حضور پیدا کردند.
-
-+ داورها از دخترها خواستند آرایش خود را پاک کنند تا زیبایی طبیعی چهره‌شان را بدون هیچ‌گونه آرایشی به نمایش بگذارند!
-
 
 💋 @Tasiyanc
 </div>
