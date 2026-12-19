@@ -1,8 +1,49 @@
 # آرشیو کانال tasiyanc - صفحه 15
 
-📅 آخرین بروزرسانی: 1405/09/28 04:53
+📅 آخرین بروزرسانی: 1405/09/28 10:11
 
 ---
+
+## tasiyanc — post 11595
+
+<div align="center"><img src="files/post_11595_tasiyanc_11595.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet
+
+🔥 مسابقات امروز 👍
+⚽️ آرسنال - منچسترسیتی
+🌎 ساعت ۲۰:۰۰
+⚽️ بارسلونا - دپورتیوولاکرونیا
+🌎 ساعت ۱۸:۴۵
+💸 ضرایب ویژه و رقابتی
+⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
+
+🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
+
+✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
+🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
+
+کانال سایت:
+✅ https://t.me/BerryBetOfficial
+آدرس سایت:🅰r8
+🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+</div>
+
+## tasiyanc — post 11594
+
+<div align="center"><img src="files/post_11594_tasiyanc_11594.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+​⚠️ اخطار: روایت این جنایت به شدت آزاردهنده است.
+
+🔵​بـاران صادقـی، دخـتر ۱۰ سـاله اهل کرج، به دست پـدر حرو*مزاده‌اش به طرز وحـشتناک به قـ*تل رسید.
+
+بر اساس گزارش‌ها، این مرد پس از وارد کردن ضربات متعدد چــ*اقو به بدن و صورت کودک، او را با آب جوش سوزانـ*ده است.
+دلیل:
+فقط این‌که در جریان دادگاه طلاق والدینش، حاضر نشد علیه مادرش شهادت دروغ بدهد.
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11593
 
@@ -258,32 +299,5 @@ https://t.me/+6L9plEThEMk5YTJk
 با آنالیز حرفه‌ای و تخصصی که روی ، فرم ها انجام میدیم میتونید به سود مد نظرتون برسید🅰6
 🆔 @ARON_TIP       @ARON_TIP
 🆔 @ARON_TIP       @ARON_TIP
-</div>
-
-## tasiyanc — post 11572
-
-<div align="center"><video src="files/post_11572_tasiyanc_11572.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11572_tasiyanc_11572.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵اسم این پروژه عادی سازی نیست شهر بشدت طبقاتی شده !!
-+ «ویدیو های وایرال شده از تهران»
-
-فقط کافیه به همین مناطق سر بزنید تا متوجه بشید یک ایران دیگه ای هم در کاره
-از همت به بالا تهران یه شهر دیگه است، حتی یه کشور دیگه است
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11571
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵اگر روزی خواستید موفق بشید از این ٣ نفر الگو بگیرید.
-یکی کنار گوششون مُرد تخمشون نیست در حال چیدن پلن تریسام هستن :
-
-
-
-💋 @Tasiyanc
 </div>
 

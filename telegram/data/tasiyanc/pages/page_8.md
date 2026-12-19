@@ -1,8 +1,39 @@
 # آرشیو کانال tasiyanc - صفحه 8
 
-📅 آخرین بروزرسانی: 1405/09/28 04:53
+📅 آخرین بروزرسانی: 1405/09/28 10:11
 
 ---
+
+## tasiyanc — post 11747
+
+<div align="center"><video src="files/post_11747_tasiyanc_11747.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11747_tasiyanc_11747.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تنها جایی که ما پسرا با نظر پدر خودآزاری ایران موافقیم :
+
+دیت اول غذا سفارش بدیم؟
+پدر خودازاری ایران: دیت اول غذا سفارش نمیدن، فقط قهوه!
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11746
+
+<div align="center"><video src="files/post_11746_tasiyanc_11746.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11746_tasiyanc_11746.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴تو عراق🇮🇶 یه رستوران به اسم «کص ام‌کلثوم» باز شده و از دیروز تا حالا هموطنان پیجش رو ترکوندن😂
+
+در اصلش کَص هست یعنی ساندویچ
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11745
 
@@ -312,24 +343,5 @@
 ایران هیچوقت درست نمیشه
 ﻿
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11725
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰16 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11724
-
-<div align="center"><img src="files/post_11724_tasiyanc_11724.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷
-
-🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
-5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰16
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
 </div>
 

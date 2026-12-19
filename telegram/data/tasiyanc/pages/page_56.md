@@ -1,8 +1,35 @@
 # آرشیو کانال tasiyanc - صفحه 56
 
-📅 آخرین بروزرسانی: 1405/09/28 04:53
+📅 آخرین بروزرسانی: 1405/09/28 10:11
 
 ---
+
+## tasiyanc — post 10675
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⏳ فرصت محدوده؛ زود جوین شید، می‌خوام بردارمش 👇🔥
+
+https://t.me/+ha2KmA-UHioxNDI0
+https://t.me/+ha2KmA-UHioxNDI0
+</div>
+
+## tasiyanc — post 10674
+
+<div align="center"><img src="files/post_10674_tasiyanc_10674.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+.
+🤦‍♂️ چند بار دیگه ، باید ببازی تا مدل بت زدنتو عوض کنی؟ 😐😐
+
+دقیقاً با توعم!🫥
+
+📊حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین ⭐👇
+
+https://t.me/+ha2KmA-UHioxNDI0
+https://t.me/+ha2KmA-UHioxNDI0
+
+🎯نمونه سود 6 ملیونی ما از میکس رئال + میلان💵🅰g11
+</div>
 
 ## tasiyanc — post 10673
 
@@ -246,40 +273,6 @@ https://t.me/+VGH5xHispzJlMjM8
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔴وضعیت اینستاگرام فارسی روز به روز دارک‌تر میشه :|
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10654
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-7 کانفیگ اوپن‌Vpn پرسرعت 🌟
-
-1 کانفیگ نپستر نامحدود پرسرعت 🌟
-
-
-تست شده با تمام نت‌ها 🛜
-🛜🛜
-🛜
-🛜🛜
-
-مناسب دانلود ⬇️ ترید 🤑 اینستاگرام 📸 جمنای 🤖
-
-
-جهت دریافت کانفیگ ها کلیک کنید 👉
-</div>
-
-## tasiyanc — post 10652
-
-<div align="center"><img src="files/post_10652_tasiyanc_10652.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 قتل وحشتناکی که کل اهواز رو در شوک فرو برد!
-
-چند روز پیش یه دختر ۱۵ ساله به اسم سارینا همراه دوس پسرش و رفیقاش، توی «پارک کوثر» اهواز داشته میچرخیده.
-اونجا یه پسرو به اسم علی می بینه و بهش میگه: کونی، سیگار بده بم
-علی میگه کونی خودتی، ولی من دست رو دختر بلند نمیکنم، گمشو ببینم.
-خلاصه، سارینا میگه جرعتشو نداری و دعوا میشه، اونجا سارینا با چاقو علی رو به قتل میرسونه و بعدشم با لگد میزنه به جنازه‌اش!
 
 ⚡ @Tasiyanc
 </div>

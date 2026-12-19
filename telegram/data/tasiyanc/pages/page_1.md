@@ -1,16 +1,48 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/28 04:53
+📅 آخرین بروزرسانی: 1405/09/28 10:11
 
 ---
+
+## tasiyanc — post 11896
+
+<div align="center"><a href="files/post_11896_@Tasiyanc 🇷🇴.ovpn" target="_blank" class="file-link" style="color:#2ea4d9;">📎 @Tasiyanc 🇷🇴.ovpn</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+لوکیشن Bucharest 🇷🇴
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11895
+
+<div align="center"><video src="files/post_11895_tasiyanc_11895.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11895_tasiyanc_11895.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴الهی غصه‌هاتون کم و خوشحالیتون بی‌نهایت باشه « صبحتون بخیر 🤩 »
+
+📍بلوار ساحلی، جزیره هرمز
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11893
 
 <div align="center"><video src="files/post_11893_tasiyanc_11893.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
 
 <div align="center"><a href="files/post_11893_tasiyanc_11893.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div align="center"><a href="files/post_11893_1xbet_ir.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 1xbet_ir.apk</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️
@@ -322,34 +354,5 @@ T.ME/IRANOFF_1XBET
 طبق اعلام وزارت علوم، برای مدیریت مصرف انرژی، همه کلاس‌های دانشگاهی تا پایان ترم آنلاین برگزار می‌شن و امتحانات هم از ۳ بهمن شروع می‌شن.
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11874
-
-<div align="center"><video src="files/post_11874_tasiyanc_11874.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11874_tasiyanc_11874.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو پربازدید از یه خانم که هربار همسرش از کار به خونه میاد با روشی خلاقانه و تازه به استقبالش میره
-
-فقط واکنش مرد رو ببینید:
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11873
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️✅️✅️✅️
-1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣
-🔔سایت رسمی وانیکس بت🔔
-8️⃣ کد هدیه بونوس 200% برای اولین واریز 💰💰💰👇
-1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)🪙
-IRANOFF
-1️⃣کانال فارسی 1Xbet👇
-📱
-https://t.me/IRANOFF_1XBET
 </div>
 

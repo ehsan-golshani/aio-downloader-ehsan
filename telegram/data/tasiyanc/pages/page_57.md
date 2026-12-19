@@ -1,8 +1,42 @@
 # آرشیو کانال tasiyanc - صفحه 57
 
-📅 آخرین بروزرسانی: 1405/09/28 04:53
+📅 آخرین بروزرسانی: 1405/09/28 10:11
 
 ---
+
+## tasiyanc — post 10654
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+7 کانفیگ اوپن‌Vpn پرسرعت 🌟
+
+1 کانفیگ نپستر نامحدود پرسرعت 🌟
+
+
+تست شده با تمام نت‌ها 🛜
+🛜🛜
+🛜
+🛜🛜
+
+مناسب دانلود ⬇️ ترید 🤑 اینستاگرام 📸 جمنای 🤖
+
+
+جهت دریافت کانفیگ ها کلیک کنید 👉
+</div>
+
+## tasiyanc — post 10652
+
+<div align="center"><img src="files/post_10652_tasiyanc_10652.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 قتل وحشتناکی که کل اهواز رو در شوک فرو برد!
+
+چند روز پیش یه دختر ۱۵ ساله به اسم سارینا همراه دوس پسرش و رفیقاش، توی «پارک کوثر» اهواز داشته میچرخیده.
+اونجا یه پسرو به اسم علی می بینه و بهش میگه: کونی، سیگار بده بم
+علی میگه کونی خودتی، ولی من دست رو دختر بلند نمیکنم، گمشو ببینم.
+خلاصه، سارینا میگه جرعتشو نداری و دعوا میشه، اونجا سارینا با چاقو علی رو به قتل میرسونه و بعدشم با لگد میزنه به جنازه‌اش!
+
+⚡ @Tasiyanc
+</div>
 
 ## tasiyanc — post 10651
 
@@ -272,29 +306,5 @@ https://AmitisBet.com/
 🎁 فرصت را از دست ندهید! همین حالا پیش‌بینی خود را ثبت کنید و از بونوس‌های ویژهٔ Betegram بهره‌مند شوید.
 
 🔵http://betegram.com/affiliates?btag=3_l7
-</div>
-
-## tasiyanc — post 10632
-
-<div align="center"><video src="files/post_10632_tasiyanc_10632.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10632_tasiyanc_10632.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو وایرال شده ، این خانم میخواسته بره مهمونی و گرون ترین لباس یه آنلاین شاپ رو به قیمت ۱۰ میلیون سفارش داده.
-و حالا چیزی که به دستش رسیده:
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10631
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکیشن اندروید سایت ریتزوبت 🔥
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 🤑
-#شرطبندی
-♦️ آموزش شارژ حساب با کریپتو
-♦️ آموزش شارژ حساب ریالی در ریتزوبت
 </div>
 

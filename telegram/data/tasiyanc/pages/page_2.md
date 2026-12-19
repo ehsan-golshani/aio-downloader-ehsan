@@ -1,8 +1,37 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/09/28 04:53
+📅 آخرین بروزرسانی: 1405/09/28 10:11
 
 ---
+
+## tasiyanc — post 11874
+
+<div align="center"><video src="files/post_11874_tasiyanc_11874.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11874_tasiyanc_11874.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیو پربازدید از یه خانم که هربار همسرش از کار به خونه میاد با روشی خلاقانه و تازه به استقبالش میره
+
+فقط واکنش مرد رو ببینید:
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11873
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️✅️✅️✅️
+1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣
+🔔سایت رسمی وانیکس بت🔔
+8️⃣ کد هدیه بونوس 200% برای اولین واریز 💰💰💰👇
+1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)🪙
+IRANOFF
+1️⃣کانال فارسی 1Xbet👇
+📱
+https://t.me/IRANOFF_1XBET
+</div>
 
 ## tasiyanc — post 11872
 
@@ -294,24 +323,5 @@ https://jhet0n.online/fa/?btag=2786270
 با دلقک بازی هیچ دختری عاشق پسری نمیشه خودتو بگا نده رفیق
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11853
-
-<div align="center"><video src="files/post_11853_tasiyanc_11853.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11853_tasiyanc_11853.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 این ویدیوی جذاب از ازدواج یه زوج ایرانی حسابی تو فضای مجازی وایرال شده:
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11852
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکسمون عالی برد شد ❤️✅🅰r25 ✈️@Tabanii_Mafia
 </div>
 

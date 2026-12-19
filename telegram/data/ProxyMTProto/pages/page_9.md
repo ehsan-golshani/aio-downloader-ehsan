@@ -1,8 +1,53 @@
 # آرشیو کانال ProxyMTProto - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/09/28 01:32
+📅 آخرین بروزرسانی: 1405/09/28 10:09
 
 ---
+
+## ProxyMTProto — post 54059
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: matrixxx.vip
+Port: 443
+Secret: eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54058
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 8443
+Secret: EERighJJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54057
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: web.surfvpn.app
+Port: 443
+Secret: dd05b342dcb709535a19824bfd67995ed3
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54056
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 8443
+Secret: 838619267a919dacbdef5e65f34a1043
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54055
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: web.surfvpn.app
+Port: 443
+Secret: dd05b342dcb709535a19824bfd67995ed3
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54054
 
@@ -136,51 +181,6 @@ Secret: eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 Server: spArK.paperteapot.com
 Port: 443
 Secret: ee33533a05e7be2f20824c163f61985faa737061726b2e7061706572746561706f742e636f6d
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54034
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 443
-Secret: EERighJJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54033
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: coRal.velvetwindow.cc
-Port: 8443
-Secret: ee33533a05e7be2f20824c163f61985faa636f72616c2e76656c76657477696e646f772e6363
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54032
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: ir.solidaritysafaris.com
-Port: 443
-Secret: dd289040d74a78ece8a23e8d36a3d63d70
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54031
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: coBalt.sorrelbay.xyz
-Port: 8443
-Secret: ee2a72fc96a918d760d68fa48783cb17fe636f62616c742e736f7272656c6261792e78797a
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54030
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: handmadeisf.ir
-Port: 443
-Secret: 7ddae5ef563e37c0c7e23c0b3300f287
 @ProxyMTProto
 </div>
 

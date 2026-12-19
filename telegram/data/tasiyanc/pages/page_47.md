@@ -1,8 +1,37 @@
 # آرشیو کانال tasiyanc - صفحه 47
 
-📅 آخرین بروزرسانی: 1405/09/28 04:53
+📅 آخرین بروزرسانی: 1405/09/28 10:11
 
 ---
+
+## tasiyanc — post 10865
+
+<div align="center"><img src="files/post_10865_tasiyanc_10865.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 جنایتی تازه که مشهد رو در شوک فرو برد!
+
+یه دختر ۱۶ ساله به اسم یگانه حسین‌زایی توی مشهد، به فجیع‌ترین شکل ممکن توسط شوهرش به قتل رسید!
+تمام انگشتای یگانه و استخوان‌های دستش خرد شده بود! همچنان شوهرش با کابل جوری کتکش زده بود که کل بدنش کبود بود و چهره‌اش قابل تشخیص نبود!
+یگانه رو از ۱۰ سالگی به عقد پسرعمه‌اش درآورده بودن. یگانه از سه سالگی پدرشو از دست داد و مادرشم یگانه رو به مادر و پدربزرگش سپرد و خودش ازدواج کرد!
+پدربزرگِ یگانه وقتی فوت شد، اموالش به یگانه رسید، برای همین پسر عمه‌اش، باهاش ازدواج کرد تا اموالش رو بالا بکشه!
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 10864
+
+<div align="center"><video src="files/post_10864_tasiyanc_10864.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10864_tasiyanc_10864.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+همین حالا ثبت‌ نام کنید و از بونوس های جدید ما لذت ببرید
+💵
+🛍
+👆
+</div>
 
 ## tasiyanc — post 10863
 
@@ -264,26 +293,5 @@ Odd:1.98
 جدیدا یکی از فامیلای من وقتی اینستاگرام میرم ۱۰ تا استوری پشت هم توله سگشو استوری می‌کنه حس می‌کنه همه عاشقشن
 ﻿
 ⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10845
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-. به باخت تو دنیای بزرگ شرط‌بندی پایان بده 🇪🇺👇 https://t.me/+EADakrBU74wyOGVk https://t.me/+EADakrBU74wyOGVk تیم سیاوش رسماً 5 هزار نفری شد ...😲🅰g22
-</div>
-
-## tasiyanc — post 10844
-
-<div align="center"><img src="files/post_10844_tasiyanc_10844.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-.
-
-به باخت تو دنیای بزرگ شرط‌بندی پایان بده 🇪🇺👇
-
-https://t.me/+EADakrBU74wyOGVk
-https://t.me/+EADakrBU74wyOGVk
-
-تیم سیاوش رسماً 5 هزار نفری شد ...😲🅰g22
 </div>
 

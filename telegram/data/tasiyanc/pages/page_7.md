@@ -1,8 +1,47 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/09/28 04:53
+📅 آخرین بروزرسانی: 1405/09/28 10:11
 
 ---
+
+## tasiyanc — post 11772
+
+<div align="center"><img src="files/post_11772_tasiyanc_11772.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏀🏐🎾پیشبینی ورزشی و کازینو❤️♠️🎲
+💯😉👈فقط سایت معتبر و مطمئن ریتزوبت
+
+⭐️ 🟥🟥🟥🟥 بونوس اولین واریز
+👑 🟥🟥🟥🟥 ورزشی یکشنبه‌ ها
+
+💰درگاه کارت به کارت امن ریالی برای کاربران ایرانی
+🔄ضرایب رقابتی با سایت های جهانی
+👑داشتن گواهی نامه های معتبر اروپایی ریتزوبت
+🙂اپشن‌های جذاب و کامل بازی و فوتبال
+⭐پشتیبانی ۲۴ ساعته🏪
+⭐️انواع روش‌های شارژ
+
+👾اپلیکیشن موبایل برای اندروید👾
+
+🔐قدیمی با سالها سابقه درخشان و عالی👍
+
+💎ثبتنام کن، سرمایتو چندبرابر کن👇
+🌐 https://RitzoBet.com
+19🅰
+🌐پشتیبان فارسی سایت ریتزوبت 👇
+✅ @RitzoBetsupports
+</div>
+
+## tasiyanc — post 11771
+
+<div align="center"><img src="files/post_11771_tasiyanc_11771.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨فوری و رسمی / نتانیاهو پس از ۱۸ سال از مقام نخست وزیری اسرائیل🇮🇱 کنار رفت !
+
+پانزدهمین نخست وزیر اسرائیل گدی آیزنکوت اعلام شد
+</div>
 
 ## tasiyanc — post 11769
 
@@ -308,36 +347,5 @@ R19🅰
 G18🅰
 🌐پشتیبان فارسی سایت ریتزوبت 👇
 🟢@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11747
-
-<div align="center"><video src="files/post_11747_tasiyanc_11747.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11747_tasiyanc_11747.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تنها جایی که ما پسرا با نظر پدر خودآزاری ایران موافقیم :
-
-دیت اول غذا سفارش بدیم؟
-پدر خودازاری ایران: دیت اول غذا سفارش نمیدن، فقط قهوه!
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11746
-
-<div align="center"><video src="files/post_11746_tasiyanc_11746.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11746_tasiyanc_11746.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴تو عراق🇮🇶 یه رستوران به اسم «کص ام‌کلثوم» باز شده و از دیروز تا حالا هموطنان پیجش رو ترکوندن😂
-
-در اصلش کَص هست یعنی ساندویچ
-
-💋 @Tasiyanc
 </div>
 

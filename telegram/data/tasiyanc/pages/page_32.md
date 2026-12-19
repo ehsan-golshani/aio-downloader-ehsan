@@ -1,8 +1,25 @@
 # آرشیو کانال tasiyanc - صفحه 32
 
-📅 آخرین بروزرسانی: 1405/09/28 04:53
+📅 آخرین بروزرسانی: 1405/09/28 10:11
 
 ---
+
+## tasiyanc — post 11177
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 تحولات مهم سیاسی اسرائیل 🇮🇱 ؛ کنار رفتن نتانیاهو از قدرت! رسانه‌های اسرائیلی : گادی آیزنکوت با حمایت ۶۷ کرسی، در برابر ۴۶ کرسی حامیان نتانیاهو، مأمور تشکیل کابینه جدید اسرائیل خواهد شد 💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11176
+
+<div align="center"><img src="files/post_11176_tasiyanc_11176.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+همه چیز در حال سقوط است از بورس آمریکا و طلا تا بازار کریپتو !
+- ریزش 1.4 تریلیون دلاری در کمتر از 30 دقیقه
+
+⚡ @Tasiyanc
+</div>
 
 ## tasiyanc — post 11175
 
@@ -285,39 +302,5 @@
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11155
-
-<div align="center"><img src="files/post_11155_tasiyanc_11155.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 سوراج چاوان که تو هند بهش لقب جاستین بیبر هند رو دادن به عنوان خوشتیپ ترین و جذاب ترین مرد هند تو سال 2026 انتخاب شد:
-
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11154
-
-<div align="center"><img src="files/post_11154_tasiyanc_11154.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵از پرچم جدید آمریکا بعد از تغییر رژیم در این کشور رونمایی شد :
-
-مسلمانانی که در انتخابات میان دوره‌ای آمریکا، پیروز شدن:
-
-۱- عبدال السید
-۲- رشیده طلیب
-۳- ایلهان عمر
-۴- آدام حماوی
-۵- داریالیزا آویلا شوالیه
-۶- عایشه وهاب
-۷- آبر کاواس
-۸- نبیله سید
-
-⚡ @Tasiyanc
 </div>
 

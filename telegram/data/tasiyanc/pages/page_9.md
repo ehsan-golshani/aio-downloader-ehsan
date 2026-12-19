@@ -1,8 +1,27 @@
 # آرشیو کانال tasiyanc - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/09/28 04:53
+📅 آخرین بروزرسانی: 1405/09/28 10:11
 
 ---
+
+## tasiyanc — post 11725
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰16 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11724
+
+<div align="center"><img src="files/post_11724_tasiyanc_11724.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷
+
+🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
+5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰16
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
 
 ## tasiyanc — post 11723
 
@@ -305,37 +324,5 @@ Https://1XBET.COM
 ✅ کانال رسمی و تاییدشده در تلگرام:
 👉 T.ME/IRANOFF_1XBET
 👉 T.ME/IRANOFF_1XBET
-</div>
-
-## tasiyanc — post 11704
-
-<div align="center"><video src="files/post_11704_tasiyanc_11704.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11704_tasiyanc_11704.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵سردار حسینی:
-
-از امروز ۱۵ اذر ماه همه بانوان کشور میتونند به صورت قانونی گواهینامه موتور سیکلت رو دریافت کنند.
-
-تبریک به دختران سرزمینم / مراقب باشین فقط ❤️
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11703
-
-<div align="center"><video src="files/post_11703_tasiyanc_11703.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11703_tasiyanc_11703.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-قبیله‌ای در گینه نو🇵🇬 که سر دشمنانش را به‌عنوان غنیمت جنگی نگه می‌دارد !
-
-در دل پاپوآ گینه نو، در حوالی رودخانه سپیک، قومی زندگی می‌کند که یتمول (Iatmul) نام دارد؛ قومی که به‌دلیل آیین‌های خاص و پیوند نمادینش با کروکودیل‌ها، به «مردان کروکودیل» معروف است!
-در سنت‌های جنگی این منطقه، جنگجویان به روستاهای قبایل رقیب حمله می‌کنند، دشمنان خود را می‌کشند و سر آن‌ها را به‌عنوان غنیمت به روستا می‌آورند. جمجمه‌ها نگهداری می‌شوند و گاهی با گل و رنگ، چهره‌ای شبیه فرد متوفی روی آن‌ها ساخته می‌شود تا در خانه‌های آیینی به نمایش درآیند.
-اما ماجرا به همین‌جا ختم نمی‌شود! گزارش‌های تاریخی از منطقه سپیک، به‌ویژه در اوایل قرن بیستم، از وجود آدم‌خواری در برخی جوامع این منطقه و خوردن گوشت دشمنان نیز حکایت دارند.
-یکی دیگر از آیین‌های شگفت‌انگیز قوم یتمول، مراسم بلوغ پسران است؛ مراسمی که طی آن با ایجاد برش‌ها و زخم‌های متعدد روی پوست بدن، نقش‌هایی شبیه پوست کروکودیل ایجاد می‌کنند.
-💋 @Tasiyanc | Tribal Culture ✍
 </div>
 

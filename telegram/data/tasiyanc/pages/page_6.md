@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/09/28 04:53
+📅 آخرین بروزرسانی: 1405/09/28 10:11
 
 ---
+
+## tasiyanc — post 11793
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r21 ✈️@Tabanii_Mafia
+</div>
+
+## tasiyanc — post 11792
+
+<div align="center"><img src="files/post_11792_tasiyanc_11792.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r21
+✈️@Tabanii_Mafia
+</div>
 
 ## tasiyanc — post 11791
 
@@ -273,44 +288,5 @@ R20🅰
 #شرطبندی
 📰 آموزش شارژ حساب با کریپتو
 📰 آموزش شارژ حساب ریالی در ریتزوبت
-</div>
-
-## tasiyanc — post 11772
-
-<div align="center"><img src="files/post_11772_tasiyanc_11772.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏀🏐🎾پیشبینی ورزشی و کازینو❤️♠️🎲
-💯😉👈فقط سایت معتبر و مطمئن ریتزوبت
-
-⭐️ 🟥🟥🟥🟥 بونوس اولین واریز
-👑 🟥🟥🟥🟥 ورزشی یکشنبه‌ ها
-
-💰درگاه کارت به کارت امن ریالی برای کاربران ایرانی
-🔄ضرایب رقابتی با سایت های جهانی
-👑داشتن گواهی نامه های معتبر اروپایی ریتزوبت
-🙂اپشن‌های جذاب و کامل بازی و فوتبال
-⭐پشتیبانی ۲۴ ساعته🏪
-⭐️انواع روش‌های شارژ
-
-👾اپلیکیشن موبایل برای اندروید👾
-
-🔐قدیمی با سالها سابقه درخشان و عالی👍
-
-💎ثبتنام کن، سرمایتو چندبرابر کن👇
-🌐 https://RitzoBet.com
-19🅰
-🌐پشتیبان فارسی سایت ریتزوبت 👇
-✅ @RitzoBetsupports
-</div>
-
-## tasiyanc — post 11771
-
-<div align="center"><img src="files/post_11771_tasiyanc_11771.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨فوری و رسمی / نتانیاهو پس از ۱۸ سال از مقام نخست وزیری اسرائیل🇮🇱 کنار رفت !
-
-پانزدهمین نخست وزیر اسرائیل گدی آیزنکوت اعلام شد
 </div>
 
