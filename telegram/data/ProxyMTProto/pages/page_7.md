@@ -1,8 +1,62 @@
 # آرشیو کانال ProxyMTProto - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/09/28 21:02
+📅 آخرین بروزرسانی: 1405/09/29 00:11
 
 ---
+
+## ProxyMTProto — post 54136
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: dEwmint.sorrelbay.xyz
+Port: 8443
+Secret: ee375ea1c51c7006b9c3276f31e9f792b2706574726f766963682e7275
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54135
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: e3fand.fesgheli.co.uk.
+Port: 8443
+Secret: eeNEgYdJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54134
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: robin.valencaroast.com
+Port: 8443
+Secret: ee375ea1c51c7006b9c3276f31e9f792b2726f62696e2e76616c656e6361726f6173742e636f6d
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54133
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 443
+Secret: ddf0eeb0bd9adc4fd4a93994ee3b2a216b
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54132
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: cherrY.paperteapot.com
+Port: 443
+Secret: eee13a3b48b7128c8f851c975cf595afd56368657272792e7061706572746561706f742e636f6d
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54131
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: dns.speed-benz.co.uk
+Port: 8443
+Secret: eeNEgYdJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54130
 
@@ -131,60 +185,6 @@ Secret: EERighJJvXrFGRMCIMJdCQ
 Server: matrixxx.vip
 Port: 443
 Secret: eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54115
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 8443
-Secret: EERighJJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54114
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: max.fastprx.top
-Port: 443
-Secret: eecfa453767a4b15622b61914eced57051706574726f766963682e7275
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54113
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 8443
-Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54112
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 443
-Secret: eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54111
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: 91.107.160.196
-Port: 443
-Secret: 3XnnAQIAAQAH8AMDhuJMOt0
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54110
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: top.fastprx.top
-Port: 443
-Secret: ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
 @ProxyMTProto
 </div>
 

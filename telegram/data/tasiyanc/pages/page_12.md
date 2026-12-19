@@ -1,8 +1,30 @@
 # آرشیو کانال tasiyanc - صفحه 12
 
-📅 آخرین بروزرسانی: 1405/09/28 21:04
+📅 آخرین بروزرسانی: 1405/09/29 00:12
 
 ---
+
+## tasiyanc — post 11671
+
+<div align="center"><img src="files/post_11671_tasiyanc_11671.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔥🏆 یک گل جلو بیفت، برنده شو!
+
+☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی!
+
+🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده می‌شه! 🔝
+
+👍🔥 از لیگ برتر انگلیس تا لالیگا، سری آ و لیگ قهرمانان اروپا؛ هیجان برد زودهنگام رو تجربه کن!
+
+🎁 بری بت؛ یک گل تا برد فاصله داری!
+
+🌐 ورود به سایت 👇
+⭐️ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
+
+🌐 کانال رسمی ما در تلگرام 👇🅰g13
+⭐️ https://t.me/BerryBetOfficial
+</div>
 
 ## tasiyanc — post 11670
 
@@ -292,19 +314,5 @@ G12🅰
 ✅ https://t.me/BerryBetOfficial
 آدرس سایت:🅰r12
 🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-</div>
-
-## tasiyanc — post 11649
-
-<div align="center"><img src="files/post_11649_tasiyanc_11649.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-اضافه شدن اکسپلور به تلگرام 📱
-
-🔵تلگرام با آپدیت خفنی که داد رسما از اکسپلور رونمایی کرد
-
-« این قابلیت فعلا برای کابران پرمیوم هست بزودی برای تمام کاربران اجرایی خواهد شد »
-
-💋 @Tasiyanc
 </div>
 

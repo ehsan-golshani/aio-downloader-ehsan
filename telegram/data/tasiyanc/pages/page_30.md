@@ -1,8 +1,20 @@
 # آرشیو کانال tasiyanc - صفحه 30
 
-📅 آخرین بروزرسانی: 1405/09/28 21:04
+📅 آخرین بروزرسانی: 1405/09/29 00:12
 
 ---
+
+## tasiyanc — post 11235
+
+<div align="center"><img src="files/post_11235_tasiyanc_11235.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 پاول دوروف، صاحب تلگرام، ۱۴۰ فرزند دارد و می‌خواهد این تعداد را به ۴۰۰ نفر برساند!
+
+دوروف اعلام کرده قصد دارد تا ۵۰ سالگی تعداد فرزندانش را به ۴۰۰ نفر افزایش دهد. همچنین گفته پس از مرگش، ثروت حدود ۱۵ میلیارد دلاری‌اش به فرزندانش خواهد رسید!
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11234
 
@@ -293,19 +305,5 @@
 
 پشتیبان فارسی سایت ریتزوبت 👇🅰r17
 ⚡️@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11213
-
-<div align="center"><video src="files/post_11213_tasiyanc_11213.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11213_tasiyanc_11213.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 برخی از هموطنانمون گویا جدی جدی کصخل شدن!
-
-« ویدیو وایرال شده » توی یکی از مراسم‌های ختم، به‌جای مداح، رپر آوردن تا وسط مراسم رپ اجرا کنه! مرده خودش پشماش ریخت چه برسه ما
-
-💋 @Tasiyanc
 </div>
 

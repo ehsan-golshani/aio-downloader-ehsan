@@ -1,8 +1,20 @@
 # آرشیو کانال tasiyanc - صفحه 25
 
-📅 آخرین بروزرسانی: 1405/09/28 21:04
+📅 آخرین بروزرسانی: 1405/09/29 00:12
 
 ---
+
+## tasiyanc — post 11397
+
+<div align="center"><img src="files/post_11397_tasiyanc_11397.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵مدال افتخار دولت لهستان🇵🇱 به زوج‌هایی که ۵۰ سال عاشق هم موندن!
+
+در لهستان، زوج‌هایی که بیش از ۵۰ سال زندگی مشترک داشته باشن، از طرف دولت با مدالی ویژه مورد تقدیر قرار می‌گیرن.
+این سنت از سال ۱۹۶۰ آغاز شده و تا امروز ادامه داره؛ نوعی قدردانی از زوج‌هایی که بیش از نیم‌قرن در کنار هم موندن و زندگی مشترکشون رو حفظ کردن.
+💋@Tasiyanc
+</div>
 
 ## tasiyanc — post 11396
 
@@ -269,21 +281,6 @@ https://t.me/+gYDRnUG5OX03MWJk
 فایل ZIP را در برنامه WG TUNNEL باز کنید
 
 اتصال امن برای همه 🇮🇷
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11376
-
-<div align="center"><video src="files/post_11376_tasiyanc_11376.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11376_tasiyanc_11376.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵اگه عقلتونو بدید دست دودولتون، آخرش همچین فاجعه‌ای بزرگ به بار میاد!
-
-شاهکاری که جنسن هوانگ « مدیرعامل انویدیا» رقم زده، رسماً در حد یک بگایی تاریخی بوده؛ نه‌تنها زندگی شخصی خودش رو به فنا داده، بلکه ماجرا به ضرر و زیان 200.000.000.000 میلیارد دلاری و ضربه‌ای سنگین به انویدیا هم کشید و این شرکت نزدیک بگایی رفته !
-
 
 💋 @Tasiyanc
 </div>

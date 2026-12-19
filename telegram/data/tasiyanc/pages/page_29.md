@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 29
 
-📅 آخرین بروزرسانی: 1405/09/28 21:04
+📅 آخرین بروزرسانی: 1405/09/29 00:12
 
 ---
+
+## tasiyanc — post 11306
+
+<div align="center"><img src="files/post_11306_tasiyanc_11306.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 مرگ مردی در آمریکا زیر فشار وزن دوست‌دخترش!
+
+در ایالت پنسیلوانیای آمریکا، زنی ۱۳۶ کیلویی به نام ویندی توماس، پس از دعوت با دوست‌پسر ۵۴ کیلویی خود، روی قفسه سینه او نشست و باعث مرگش شد.
+
+نتایج کالبدشکافی نشان داد باتلر بر اثر فشار واردشده به قفسه سینه و آسیب به ناحیه گردن جان خود را از دست داده است.
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11305
 
@@ -289,17 +302,5 @@ Fill this room with what you know about me
 
 پشتیبان فارسی سایت ریتزوبت 👇🅰g18
 ⚡️@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11235
-
-<div align="center"><img src="files/post_11235_tasiyanc_11235.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 پاول دوروف، صاحب تلگرام، ۱۴۰ فرزند دارد و می‌خواهد این تعداد را به ۴۰۰ نفر برساند!
-
-دوروف اعلام کرده قصد دارد تا ۵۰ سالگی تعداد فرزندانش را به ۴۰۰ نفر افزایش دهد. همچنین گفته پس از مرگش، ثروت حدود ۱۵ میلیارد دلاری‌اش به فرزندانش خواهد رسید!
-
-💋 @Tasiyanc
 </div>
 
