@@ -1,8 +1,40 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/09/28 01:34
+📅 آخرین بروزرسانی: 1405/09/28 04:53
 
 ---
+
+## tasiyanc — post 11811
+
+<div align="center"><img src="files/post_11811_tasiyanc_11811.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+↔️ بدون معطلی و زیر 30 ثانیه ارز نقد کن و آنی پول بگیر!
+
+✅بدون نیاز به احراز هویت
+✅واریز و برداشت فوری
+✅تسویه ریالی آنی
+🪙ترون ، 💲تتر ، 🪙گرام و ...
+
+✅ arzinex.net
+🤖 @arrzinexbot
+📞 @Arzinexsup
+🚀 @Arrzinex
+</div>
+
+## tasiyanc — post 11810
+
+<div align="center"><video src="files/post_11810_tasiyanc_11810.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11810_tasiyanc_11810.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻 این دخترخانم داشت تو بندرعباس تولید محتوا میکرد یه پسر بهش تیکه میپرونه، اما رفیق دختره شاهکار خلق کرد :
+
+صدا کم!
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11809
 
@@ -236,28 +268,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 میکسمون عالی برد شد ❤️✅🅰r21
 ✈️@Tabanii_Mafia
-</div>
-
-## tasiyanc — post 11791
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-@Tasiyanc 🇮🇹.ovpn
-</div>
-
-## tasiyanc — post 11790
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی OpenVPN 📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-در صورت ارور چند بار بزنید « سرور شلوغه »
-
-💋 @Tasiyanc
 </div>
 

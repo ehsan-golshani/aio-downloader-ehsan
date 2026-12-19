@@ -1,8 +1,33 @@
 # آرشیو کانال tasiyanc - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/09/28 01:34
+📅 آخرین بروزرسانی: 1405/09/28 04:53
 
 ---
+
+## tasiyanc — post 11723
+
+<div align="center"><img src="files/post_11723_tasiyanc_11723.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+پشماتون بریزه / یه دختر چینی🇨🇳 با درد وحشتناک شکم به اورژانس مراجعه کرد و به دکترا گفت چند روزه نتونسته مدفوع کنه و احساس می‌کنه شکمش داره می‌ترکه!
+
+دکترا اول فکر کردن با یه یبوست شدید طرفن، اما وقتی ازش عکس رادیولوژی گرفتن، از چیزی که دیدن شاخ درآوردن ، دختره یه شیشه نوشابه کوکاکولا رو تو خودش فرو کرده بوده و تحت عمل جراحی قرار گرفت
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11721
+
+<div align="center"><video src="files/post_11721_tasiyanc_11721.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11721_tasiyanc_11721.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیو های عجیب نیلی افشار اکس پویان مختاری که جدیدا تو اون*لی فنز مشغول بکار جنـ*دگی شده
+
+مشاهده رسانه ها
+</div>
 
 ## tasiyanc — post 11720
 
@@ -312,20 +337,5 @@ Https://1XBET.COM
 اما ماجرا به همین‌جا ختم نمی‌شود! گزارش‌های تاریخی از منطقه سپیک، به‌ویژه در اوایل قرن بیستم، از وجود آدم‌خواری در برخی جوامع این منطقه و خوردن گوشت دشمنان نیز حکایت دارند.
 یکی دیگر از آیین‌های شگفت‌انگیز قوم یتمول، مراسم بلوغ پسران است؛ مراسمی که طی آن با ایجاد برش‌ها و زخم‌های متعدد روی پوست بدن، نقش‌هایی شبیه پوست کروکودیل ایجاد می‌کنند.
 💋 @Tasiyanc | Tribal Culture ✍
-</div>
-
-## tasiyanc — post 11702
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️☑️ ✔️@Tipster_Mafiaa
-</div>
-
-## tasiyanc — post 11701
-
-<div align="center"><img src="files/post_11701_tasiyanc_11701.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️☑️
-✔️@Tipster_Mafiaa
 </div>
 

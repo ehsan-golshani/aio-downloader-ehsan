@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 10
 
-📅 آخرین بروزرسانی: 1405/09/28 01:34
+📅 آخرین بروزرسانی: 1405/09/28 04:53
 
 ---
+
+## tasiyanc — post 11702
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️☑️ ✔️@Tipster_Mafiaa
+</div>
+
+## tasiyanc — post 11701
+
+<div align="center"><img src="files/post_11701_tasiyanc_11701.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️☑️
+✔️@Tipster_Mafiaa
+</div>
 
 ## tasiyanc — post 11700
 
@@ -273,35 +288,5 @@
 کله زرد املاکی توییت بزن حالا 🤣
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11680
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن 13🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/?…
-</div>
-
-## tasiyanc — post 11679
-
-<div align="center"><img src="files/post_11679_tasiyanc_11679.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-13🅰
-🛒 ورود به سایت 👇
-✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
 </div>
 

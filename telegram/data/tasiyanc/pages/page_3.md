@@ -1,8 +1,35 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/09/28 01:34
+📅 آخرین بروزرسانی: 1405/09/28 04:53
 
 ---
+
+## tasiyanc — post 11851
+
+<div align="center"><img src="files/post_11851_tasiyanc_11851.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r25
+✈️@Tabanii_Mafia
+</div>
+
+## tasiyanc — post 11850
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب دانلود ⬇️ جمنای 🤖
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11849
 
@@ -262,33 +289,5 @@ https://jhet0n.online/fa/?btag=2786270
 🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
 💖کانال اطلاع رسانی:👇🅰23
 🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 11831
-
-<div align="center"><video src="files/post_11831_tasiyanc_11831.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11831_tasiyanc_11831.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻ملاک های مهم دخترا برای انتخاب پارتنر از سال ۲۰۰۰ تا امروز : 1- پول 2- قد 3- قیافه 4- فیزیک بدنی هر کی گفت پول مهم نیست همینو بفرست بهش 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11830
-
-<div align="center"><video src="files/post_11830_tasiyanc_11830.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11830_tasiyanc_11830.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻ملاک های مهم دخترا برای انتخاب پارتنر از سال ۲۰۰۰ تا امروز :
-
-1- پول
-2- قد
-3- قیافه
-4- فیزیک بدنی
-هر کی گفت پول مهم نیست همینو بفرست بهش
-
-💋 @Tasiyanc
 </div>
 

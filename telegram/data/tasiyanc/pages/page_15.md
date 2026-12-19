@@ -1,8 +1,29 @@
 # آرشیو کانال tasiyanc - صفحه 15
 
-📅 آخرین بروزرسانی: 1405/09/28 01:34
+📅 آخرین بروزرسانی: 1405/09/28 04:53
 
 ---
+
+## tasiyanc — post 11593
+
+<div align="center"><video src="files/post_11593_tasiyanc_11593.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11593_tasiyanc_11593.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵یه دختر خانوم توی ویدیو از تجربه‌ش میگه که با موافقت خیلی از خانما روبه‌رو شده:
+
+«دخترا قبل و بعد رابطه خیلی دوست دارن باهاشون محترمانه و عاشقانه رفتار بشه، ولی حین رابطه قضیه کاملاً فرق می‌کنه!»
+آقایون، لطفاً این تفاوت رو جدی بگیرید .
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11592
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔥🏆 یک گل جلو بیفت، برنده شو! ☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی! 🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده…
+</div>
 
 ## tasiyanc — post 11591
 
@@ -264,24 +285,5 @@ https://t.me/+6L9plEThEMk5YTJk
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11570
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇g6🅰 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11569
-
-<div align="center"><img src="files/post_11569_tasiyanc_11569.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷
-
-🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
-5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇g6🅰
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
 </div>
 

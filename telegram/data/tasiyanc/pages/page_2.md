@@ -1,8 +1,32 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/09/28 01:34
+📅 آخرین بروزرسانی: 1405/09/28 04:53
 
 ---
+
+## tasiyanc — post 11872
+
+<div align="center"><img src="files/post_11872_tasiyanc_11872.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 1️⃣
+
+🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!)
+1️⃣ کد هدیه (لمس برای کپی):
+IRANOFF
+
+🅰g26
+🤩 دانلود اپلیکیشن بدون فیلتر + لینک ثبت‌نام 👇
+🚀
+T.ME/IRANOFF_1XBET
+🚀
+</div>
+
+## tasiyanc — post 11871
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅ ترون،تتر و گرام نقد کن ، فوری پول بگیر 💸 خرید و فروش آسان ارز با پلتفرم ارزینکس ✅ بدون نیاز به احراز هویت ✅ تسویه ریالی اتوماتیک ✅ واریز و برداشت آنی ⛔ همچنین به‌ازای دعوت دوستانتون به ربات جایزه نقدی بگیرید! 🤖 @arrzinexbot ✅ arzinex.net 📞 @Arzinexsup…
+</div>
 
 ## tasiyanc — post 11870
 
@@ -289,32 +313,5 @@ https://jhet0n.online/fa/?btag=2786270
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 میکسمون عالی برد شد ❤️✅🅰r25 ✈️@Tabanii_Mafia
-</div>
-
-## tasiyanc — post 11851
-
-<div align="center"><img src="files/post_11851_tasiyanc_11851.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکسمون عالی برد شد ❤️✅🅰r25
-✈️@Tabanii_Mafia
-</div>
-
-## tasiyanc — post 11850
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-مناسب دانلود ⬇️ جمنای 🤖
-
-
-💋 @Tasiyanc
 </div>
 
