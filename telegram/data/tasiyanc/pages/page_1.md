@@ -1,12 +1,54 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/28 10:11
+📅 آخرین بروزرسانی: 1405/09/28 16:25
 
 ---
 
-## tasiyanc — post 11896
+## tasiyanc — post 11900
 
-<div align="center"><a href="files/post_11896_@Tasiyanc 🇷🇴.ovpn" target="_blank" class="file-link" style="color:#2ea4d9;">📎 @Tasiyanc 🇷🇴.ovpn</a></div>
+<div align="center"><video src="files/post_11900_tasiyanc_11900.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11900_tasiyanc_11900.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ترند جدید و سسشر تیک تاک🎵، دخترا سوار گردن دوست پسرشون میشن و اینجوری آشپزی میکنن.
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11899
+
+<div align="center"><video src="files/post_11899_tasiyanc_11899.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11899_tasiyanc_11899.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴طناز «عشق ابدی» به یک تار مو بنده٬ یکم دیگه ویوش بیاد پایین کامل لخت میشه
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11898
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس سیف ضریب 1.80 وین شد.🅰r28 ✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️ @Bet_Giant
+</div>
+
+## tasiyanc — post 11897
+
+<div align="center"><img src="files/post_11897_tasiyanc_11897.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس سیف ضریب 1.80 وین شد.🅰r28
+✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️
+@Bet_Giant
+</div>
+
+## tasiyanc — post 11896
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
@@ -300,59 +342,5 @@ IRANOFF
 🚀
 T.ME/IRANOFF_1XBET
 🚀
-</div>
-
-## tasiyanc — post 11878
-
-<div align="center"><video src="files/post_11878_tasiyanc_11878.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11878_tasiyanc_11878.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴توی مسابقه « زنِ روز» ، یه شرکت کننده به اسم «فرنوش» داشت در مورد تاریخ صحبت میکرد که خیلی عادی این شکلی «قرون وُسطی» رو تلفظ کرد:
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11877
-
-<div align="center"><video src="files/post_11877_tasiyanc_11877.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11877_tasiyanc_11877.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴افشاگری یکی از نیروی های امنیتی:
-
-تو جنگ «۴۰ روزه» یه ساختمون مسکونی تو فلکه چهارم تهرانپارس رو مورد هدف قرار دادن که در واقع اونجا ۶۶ عضو یگان سایبری «سپـاه پاسداران🇮🇷» فعالیت میکردن که یکجا توسط ارتش اسرائیل🇮🇱 کشته شدن.
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11876
-
-<div align="center"><video src="files/post_11876_tasiyanc_11876.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11876_tasiyanc_11876.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴پشمااااااااتون قطعا میریزه ویدیویی وایرال شده از سیگار کشیدن چند تا بچه دهه نودی که پسربچه داره به دختره شات میده 😐
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11875
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 دانشگاه‌های سراسر کشور تا پایان ترم مجازی شدن!
- ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠
-طبق اعلام وزارت علوم، برای مدیریت مصرف انرژی، همه کلاس‌های دانشگاهی تا پایان ترم آنلاین برگزار می‌شن و امتحانات هم از ۳ بهمن شروع می‌شن.
-
-💋 @Tasiyanc
 </div>
 

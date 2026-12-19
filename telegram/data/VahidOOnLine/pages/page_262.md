@@ -1,8 +1,98 @@
 # آرشیو کانال VahidOOnLine - صفحه 262
 
-📅 آخرین بروزرسانی: 1405/09/28 10:08
+📅 آخرین بروزرسانی: 1405/09/28 16:22
 
 ---
+
+## VahidOOnLine — post 262400
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+مسعود پزشکیان، رئیس‌جمهوری اسلامی ایران، یکشنبه پنجم مهر در واکنش به باز کردن قرآن در مراسم آغاز سال تحصیلی ۱۴۰۵-۱۴۰۶ گفت برخلاف برداشت برخی، نتیجه آن را بد ندانسته است. او گفت: «گفتم خدایا چیکار کنیم، بازم باید صبر کنیم، چاره‌ای نداریم. اینا خیال می‌کردن بد آمده، خیلی خوب آمد.»
+پزشکیان توضیح داد هنگام باز کردن قرآن در مراسم روز ۳۰ شهریور، آیه ۴۶ سوره انفال آمده بود که در آن بر پرهیز از نزاع و صبر تاکید شده است.
+پیش‌تر، به گزارش ایرنا، پزشکیان روز دوشنبه ۳۰ شهریور با حضور در دبستان دخترانه‌ای در منطقه ۱۱ تهران، زنگ آغاز سال تحصیلی ۱۴۰۵-۱۴۰۶ را به صدا درآورد. او در آن مراسم خطاب به دانش‌آموزان گفت از یک «خانواده معمولی» به ریاست‌جمهوری رسیده و از آن‌ها خواست برای ساختن آینده ایران با یکدیگر دوست باشند و دعوا نکنند.
+Indypersian
+
+🤖 @VahidOOnLine
+</div>
+
+## VahidOOnLine — post 262372
+
+<div align="center"><video src="files/post_262372_VahidOOnLine_262372.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_262372_VahidOOnLine_262372.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال می‌گوید: «بیمار اعصاب و روان هستم و چهار ماه است که توان خرید داروهایم را ندارم.»
+IranintlTV
+
+🤖 @VahidOOnLine
+</div>
+
+## VahidOOnLine — post 262371
+
+<div align="center"><video src="files/post_262371_VahidOOnLine_262371.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_262371_VahidOOnLine_262371.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ویدیوهای رسیده به ایران‌اینترنشنال نشان می‌دهد گروهی از بازنشستگان یکشنبه پنجم مهر در شهرهای اهواز، تهران، اصفهان و شوش در اعتراض به مشکلات معیشتی خود تجمع کردند و شعارهایی چون «جنگ‌افروزی کافیه، سفره ما خالیه» سردادند.
+IranintlTV
+
+🤖 @VahidOOnLine
+</div>
+
+## VahidOOnLine — post 262370
+
+<div align="center"><img src="files/post_262370_VahidOOnLine_262370.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+عبدالمهدی اسدی، عضو هیات نمایندگان اتاق بازرگانی ایران و انجمن موبایل ایران، گفت: «با توقف پروازهای عمان، عملا محموله‌های گوشی موبایل نیز وارد کشور نمی‌شود.»
+
+اسدی افزود: «بالای ۹۰ درصد موبایل مورد نیاز کشور از طریق هوایی وارد می‌شود، اما به دلیل آنکه پروازهای عمان به ایران متوقف شده، در واردات کالا دچار مشکل شده‌ایم.»
+IranintlTV
+
+🤖 @VahidOOnLine
+</div>
+
+## VahidOOnLine — post 262369
+
+<div align="center"><img src="files/post_262369_VahidOOnLine_262369.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دونالد ترامپ، رئیس‌جمهوری ایالات متحده، روز یکشنبه پنجم مهر در حاشیه حضو در مسابقات گلف جام رؤسای جمهوری در شیکاگو، از رکوردشکنی انتقال نفت از تنگه هرمز خبر داد و تاکید کرد به محض «تسلیم ایران» و پایان جنگ، قیمت نفت به‌شدت کاهش خواهد یافت.
+ترامپ با اعلام آنکه شنبه شب «مقدار بی‌سابقه‌ای» نفت از تنگه هرمز منتقل شده، افزود این میزان حتی از مقدار نفت منتقل‌شده پیش از آغاز جنگ نیز بیشتر بوده است. او همچنین گفت قیمت نفت اکنون از دوران دولت جو بایدن پایین‌تر است.
+Indypersian
+
+🤖 @VahidOOnLine
+</div>
+
+## VahidOOnLine — post 262368
+
+<div align="center"><img src="files/post_262368_VahidOOnLine_262368.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+سخنگوی نیروهای مسلح حوثی‌های یمن، وابسته به جمهوری اسلامی، گفت جنگنده‌های اف-۱۵ عربستان سعودی از پایگاه خمیس مشیط برخاستند و دو حمله به بازار تعز در مفرق ماویه انجام دادند که او آن را «جنایتی علیه غیرنظامیان» خواند.
+
+به گزارش شبکه المسیره، وابسته به حوثی‌های یمن، سخنگوی نیروهای مسلح این گروه تحت حمایت جمهوری اسلامی افزود این جنگنده‌ها سپس چهار حمله به منطقه خب و الشعف در استان الجوف انجام دادند و ساعت ۱۴ به پایگاه خمیس مشیط بازگشتند.
+
+او هشدار داد «خون‌های ریخته‌شده» در بازار ماویه برای عربستان سعودی «پیامدهای سنگینی» خواهد داشت.
+IranintlTV
+
+🤖 @VahidOOnLine
+</div>
+
+## VahidOOnLine — post 262367
+
+<div align="center"><video src="files/post_262367_VahidOOnLine_262367.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_262367_VahidOOnLine_262367.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ویدیوی منتشرشده نشان می‌دهد مادران دادخواه جاویدنامان پارسا امینی، آرمین تیموری‌زاده، ایلیا ولی‌پور، تانیا عباسی و پوریا باقری، در کنار هم برای فرزندانشان شمع روشن کردند و به پویش «یک شمع، یک نام، یک یاد» پیوستند.
+IranintlTV
+
+🤖 @VahidOOnLine
+</div>
 
 ## VahidOOnLine — post 262366
 
@@ -189,91 +279,6 @@ ManotoTV
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 میلاد غلام‌زاده، معترض ۳۰ ساله اهل خشکبیجار گیلان، ۱۷ دی ۱۴۰۴ در جریان اعتراضات با شلیک گلوله کشته شد. او قرار بود نوروز ازدواج کند، اما خانواده و نزدیکانش به جای جشن عروسی، در مراسم خاکسپاری برایش قند ساییدند و یاد او را گرامی داشتند.
 ManotoTV
-
-🤖 @VahidOOnLine
-</div>
-
-## VahidOOnLine — post 262353
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-پدر جاویدنام پوریا باقری با انتشار ویدیویی در واکنش به صحبت‌های مسعود پزشکیان در سازمان ملل درباره خارجی بودن عوامل کشتار دی ۱۴۰۴ در ایران گفت: «اگر خارجی بود، چرا شما اینترنت را قطع کردید و دوربین مغازه‌ها را بردید؟ چطور تجمع حکومتی را با خیال راحت برگزار کردید؟»
-پوریا باقری، ۲۲ ساله، شامگاه ۱۸ دی ۱۴۰۴ در شهریار کشته شد.
-IranintlTV
-
-🤖 @VahidOOnLine
-</div>
-
-## VahidOOnLine — post 262317
-
-<div align="center"><img src="files/post_262317_VahidOOnLine_262317.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ارتش اسرائیل یک‌شنبه ۵ مهر با انتشار ویدیویی اعلام کرد ساهر نضال لطفی صقر، که در جریان حمله هفتم اکتبر تصویر او هنگام ربودن نوآ ارگامانی و آویناتان اور با موتورسیکلت ثبت شده بود، شنبه در حمله‌ای به منطقه نصیرات غزه کشته شده است.
-
-ارتش اسرائیل افزود صقر عضو یک گروه تروریستی وابسته به سازمان‌های جهادگرای جهانی فعال در غزه بود و در جریان جنگ برای حماس سلاح تامین می‌کرد.
-IranintlTV
-
-🤖 @VahidOOnLine
-</div>
-
-## VahidOOnLine — post 262316
-
-<div align="center"><video src="files/post_262316_VahidOOnLine_262316.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_262316_VahidOOnLine_262316.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-بر اساس ویدیوهای رسیده به ایران‌اینترنشنال، گروهی از ایرانیان ساکن آمریکا شنبه چهارم مهر در شهر سن‌خوزه ایالت کالیفرنیا کاروان خودرویی به راه انداختند و پرچم‌های شیروخورشید را حمل کردند.
-IranintlTV
-
-🤖 @VahidOOnLine
-</div>
-
-## VahidOOnLine — post 262315
-
-<div align="center"><img src="files/post_262315_VahidOOnLine_262315.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-لقمان شریفی، عضو شورای‌عالی سازمان نظام پرستاری، با اشاره به افزایش فاصله میان حقوق پرستاران و نرخ تورم گفت قدرت خرید این گروه طی سال‌های گذشته به‌طور مداوم کاهش یافته است.
-شریفی وضعیت معیشتی پرستاران را یکی از مهم‌ترین چالش‌های این جامعه دانست و گفت حقوق ماهانه یک پرستار حتی هزینه‌های ۱۰ روز نخست ماه را پوشش نمی‌دهد، موضوعی که به گفته او نشان‌دهنده شکاف جدی میان درآمد پرستاران و هزینه‌های زندگی است.
-او در تشریح دیگر مشکلات جامعه پرستاری، به کمبود نیروی انسانی، تبعیض در کاهش ساعت کاری و تعطیلی‌ها، مشکلات معیشتی و افزایش تمایل به مهاجرت اشاره کرد.
-Indypersian
-
-🤖 @VahidOOnLine
-</div>
-
-## VahidOOnLine — post 262314
-
-<div align="center"><video src="files/post_262314_VahidOOnLine_262314.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_262314_VahidOOnLine_262314.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کیانوش عباد، جوان ۲۷ ساله و آرایشگر اهل شاهین‌شهر، از جان‌باختگان اعتراضات دی‌ماه ۱۴۰۴ بود. او ۱۸ دی بر اثر اصابت گلوله به سر جان باخت. کیانوش قرار بود تنها چند هفته بعد با مهتا، نامزدش، ازدواج کند؛ زندگی‌ای که پیش از آغاز فصل تازه‌اش ناتمام ماند.
-ManotoTV
-
-🤖 @VahidOOnLine
-</div>
-
-## VahidOOnLine — post 262304
-
-<div align="center"><video src="files/post_262304_VahidOOnLine_262304.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_262304_VahidOOnLine_262304.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-آموزش و سازماندهی نظامی هواداران جمهوری اسلامی، همزمان با گرایش بخشی از مخالفان به مبارزه مسلحانه، خطر گسترش خشونت داخلی را افزایش می‌دهد. مسیری که می‌تواند شکاف مردم و حکومت را به رویارویی ایرانی در برابر ایرانی تبدیل کند.
-ManotoTV
-
-🤖 @VahidOOnLine
-</div>
-
-## VahidOOnLine — post 262303
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-خواهر جاویدنام امیر گودرزی با پیوستن به پویش «یک شمع، یک نام، یک یاد» برای برادرش شمع روشن کرد و گفت: «ما ادامه داریم.»
-﻿امیر گودرزی، ۳۶ ساله، ۱۸ دی‌ ۱۴۰۴ در منطقه نازی‌آباد تهران کشته شد.
-IranintlTV
 
 🤖 @VahidOOnLine
 </div>

@@ -1,8 +1,103 @@
 # آرشیو کانال VahidOOnLine - صفحه 361
 
-📅 آخرین بروزرسانی: 1405/09/28 10:08
+📅 آخرین بروزرسانی: 1405/09/28 16:22
 
 ---
+
+## VahidOOnLine — post 259078
+
+<div align="center"><img src="files/post_259078_VahidOOnLine_259078.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یک مقام آمریکایی روز سه‌شنبه ۱۷ شهریور به الجزیره تایید کرد که یک زیردریایی بدون سرنشین متعلق به نیروهای آمریکا در خاورمیانه بیش از یک روز پیش دچار «نقص فنی» شده بود. این شناور برای پشتیبانی از عملیات جاری، در حال بررسی آب‌های منطقه بود.
+
+به گفته این مقام، زیردریایی موردنظر از مدل‌های قدیمی بوده و اطلاعات حساس جمع‌آوری نمی‌کرده است. همچنین هیچ تجهیزات محرمانه سونار یا راداری در آن وجود نداشته است.
+
+این اظهارات پس از آن مطرح شد که نیروی دریایی سپاه پاسداران اعلام کرد یک زیردریایی بدون سرنشین آمریکایی را در ورودی تنگه هرمز به کنترل خود درآورده است.
+Indypersian
+
+🤖 @VahidOOnLine
+</div>
+
+## VahidOOnLine — post 259060
+
+<div align="center"><img src="files/post_259060_VahidOOnLine_259060.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+بهزاد اکبری، معاون وزیر ارتباطات و مدیرعامل شرکت ارتباطات زیرساخت، با انتشار پیامی در شبکه اجتماعی ایکس اعلام کرد که اختلال و کندی اینترنت در مناطق شمال و مرکز کشور در روز سه‌شنبه ۱۷ شهریور به دلیل قطعی فیبر نوری در خاک ارمنستان رخ داده است.
+
+اکبری با اعلام این خبر تاکید کرد که تیم‌های فنی شرکت ارتباطات زیرساخت به‌سرعت در حال پیگیری و رفع این مشکل هستند تا وضعیت ارتباطات به شرایط عادی بازگردد.
+
+گزارش‌های شهروندان از مناطق شمالی و مرکزی ایران حاکی از آن بود که از صبح سه‌شنبه سرعت اینترنت افت زیادی داشته و در مناطقی نیز قطعی کامل اتفاق افتاده است.
+Indypersian
+
+🤖 @VahidOOnLine
+</div>
+
+## VahidOOnLine — post 259059
+
+<div align="center"><video src="files/post_259059_VahidOOnLine_259059.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_259059_VahidOOnLine_259059.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یک کاسب جوان با انتشار ویدیویی در رسانه‌های اجتماعی گفت: «دارم مغازه‌ام را جمع می‌کنم. حالا چه کنم؟ آیا بروم دزدی کنم؟ اگر حرفی هم بزنم به من می‌گویند مزدور بیگانه.»
+IranintlTV
+
+🤖 @VahidOOnLine
+</div>
+
+## VahidOOnLine — post 259058
+
+<div align="center"><video src="files/post_259058_VahidOOnLine_259058.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_259058_VahidOOnLine_259058.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یک شهروند با ارسال ویدیویی به ایران‌اینترنشنال، در خصوص گرانی‌ها می‌گوید ﻿شش عدد موز، ۷۰۰ گرم انگور سیاه، تعدادی لیمو و ۱۰ عدد سیب را به قیمت ۹۰۰ هزار تومان خریده است.
+IranintlTV
+
+🤖 @VahidOOnLine
+</div>
+
+## VahidOOnLine — post 259057
+
+<div align="center"><video src="files/post_259057_VahidOOnLine_259057.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_259057_VahidOOnLine_259057.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ویدیوی منتشرشده در رسانه‌های اجتماعی نشان می‌دهد مادر جاویدنام عرفان رضایی، معترض کشته‌شده در اعتراضات دی ۱۴۰۴، بر سنگ آرامگاه پسرش شمعی روشن کرد و گفت: «در زادروز خودم این شمع را روشن کردم چون افتخار می‌کنم که به دنیا آمدم تا مادر قهرمانی چون عرفان باشم.»
+IranintlTV
+
+🤖 @VahidOOnLine
+</div>
+
+## VahidOOnLine — post 259056
+
+<div align="center"><img src="files/post_259056_VahidOOnLine_259056.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دفتر نخست‌وزیری اسرائیل در بیانیه‌ای گزارش‌های منتشرشده درباره هشدار امارات متحده عربی پیش از حمله هفتم اکتبر به نتانیاهو را رد کرد. در این بیانیه آمده است که اگر اطلاعات مرتبطی وجود داشت، از طریق کانال‌های اطلاعاتی میان دو کشور منتقل شده بود.
+
+هاآرتص گزارش داده بود که امارات متحده عربی، پیش از حمله هفتم اکتبر، درباره طرح حماس برای انجام این حمله به بنیامین نتانیاهو هشدار داده بود.
+IranintlTV
+
+🤖 @VahidOOnLine
+</div>
+
+## VahidOOnLine — post 259055
+
+<div align="center"><video src="files/post_259055_VahidOOnLine_259055.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_259055_VahidOOnLine_259055.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یک کارگر ویدیویی برای ایران اینترنشنال فرستاد و حساب کرد که هزینه پنج قلم جنس برای مصرف روزانه، معادل دستمزد ۱۲ ساعت کار کردن اوست.
+IranintlTV
+
+🤖 @VahidOOnLine
+</div>
 
 ## VahidOOnLine — post 259054
 
@@ -181,102 +276,5 @@ IranintlTV
 IranintlTV
 
 🤖 @VahidOOnLine
-</div>
-
-## VahidOOnLine — post 259041
-
-<div align="center"><video src="files/post_259041_VahidOOnLine_259041.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_259041_VahidOOnLine_259041.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-یک معلم با ارسال ویدیویی به ایران اینترنشنال نشان داد که به پویش «یک شمع، یک نام، یک یاد» پیوسته است. او در متنی ضمن ابراز همدردی با خانواده جاویدنامان، خطاب به آنان نوشته است: «دوام بیاورید که انگیزه ادامه مسیر شمایید.»
-IranintlTV
-
-🤖 @VahidOOnLine
-</div>
-
-## VahidOOnLine — post 259024
-
-<div align="center"><img src="files/post_259024_VahidOOnLine_259024.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-وزارت خزانه‌داری ایالات متحده در راستای تشدید فشارهای اقتصادی بر تهران، تحریم‌های جدیدی را علیه یک فرد و بیش از ۳۰ شرکت و نهاد مرتبط با ایران، به‌ویژه در بخش حمل‌ونقل هوایی، اعمال کرد.
-
-بر اساس گزارش دفتر کنترل دارایی‌های خارجی خزانه‌داری آمریکا (OFAC)که روز سه‌شنبه ۱۷ شهریور منتشر شد، در این فهرست تحریمی جدید طیف گسترده‌ای از شرکت‌های هواپیمایی ایرانی از جمله ایران آسمان، ایران ایرتور، کیش ایر، قشم ایر، زاگرس، آتا، وارش، سپهران، چابهار، پویا ایر و سایر خطوط هوایی فعال در ایران قرار گرفته‌اند.
-
-علاوه بر شرکت‌های داخلی، واشنگتن شبکه‌ای از شرکت‌های پشتیبانی، لجستیکی و خدمات هوایی در امارات متحده عربی، بریتانیا، ترکیه، مالزی و قزاقستان را که به با شرکت‌هایی نظیر «ماهان ایر» در ارتباط بوده و به دور زدن تحریم‌ها کمک می‌کردند، هدف قرار داده است. همچنین یک شهروند مصری مقیم امارات به نام «ابراهیم علی محمد مهران» به دلیل ارتباط با شبکه پشتیبانی هوانوردی به این فهرست افزوده شده است.
-Indypersian
-
-🤖 @VahidOOnLine
-</div>
-
-## VahidOOnLine — post 259023
-
-<div align="center"><video src="files/post_259023_VahidOOnLine_259023.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_259023_VahidOOnLine_259023.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ویدیوهای منتشرشده روز سه‌شنبه ۱۷ شهریور، تردد خودروها در خیابان‌های آبگرفته رشت را پس از بارش شدید باران نشان می‌دهد. در بخش‌هایی از شهر، بالا آمدن سطح آب خیابان‌ها را فرا گرفته و خودروها از میان آب عبور می‌کنند.
-
-به گزارش ایرنا، محمد دادرس، مدیرکل هواشناسی گیلان، اعلام کرد از شامگاه دوشنبه تا ساعت ۶:۳۰ صبح سه‌شنبه، بیشترین میزان بارندگی با ۱۴۴ میلی‌متر در املش ثبت شده است. میزان بارش در ایستگاه کشاورزی رشت نیز به ۸۲ میلی‌متر و در فرودگاه این شهر به ۷۹ میلی‌متر رسیده است.
-
-هواشناسی گیلان با صدور هشدار نارنجی از ادامه بارندگی‌های شدید و در برخی مناطق بسیار شدید خبر داده و درباره طغیان رودخانه‌ها، جاری شدن سیلاب، آبگرفتگی معابر، اختلال در تردد و رانش زمین هشدار داده است.
-Indypersian
-
-🤖 @VahidOOnLine
-</div>
-
-## VahidOOnLine — post 259022
-
-<div align="center"><img src="files/post_259022_VahidOOnLine_259022.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-روابط عمومی ارتش جمهوری اسلامی ایران، روز سه‌شنبه ۱۷ شهریور اعلام کرد که یک پهپاد MQ-1 در آسمان بندرعباس شناسایی شده و با شلیک سامانه پدافند هوایی ارتش، سرنگون شده است. این پهپاد تهاجمی از سوی ارتش آمریکا مورد استفاده قرار می‌گیرد.
-Indypersian
-
-🤖 @VahidOOnLine
-</div>
-
-## VahidOOnLine — post 259021
-
-<div align="center"><video src="files/post_259021_VahidOOnLine_259021.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_259021_VahidOOnLine_259021.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-مادر سیاوش محمودی، معترض کشته‌شده در خیزش «زن، زندگی، آزادی»، با انتشار ویدیویی به پویش «یک شمع، یک نام، یک یاد» پیوست و برای پسرش شمعی روشن کرد و گفت: «پسرم فریاد آزادی و آزادگی بود.»
-IranintlTV
-
-🤖 @VahidOOnLine
-</div>
-
-## VahidOOnLine — post 259020
-
-<div align="center"><img src="files/post_259020_VahidOOnLine_259020.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دفتر کنترل دارایی‌های خارجی وزارت خزانه‌داری آمریکا سه‌شنبه ۱۷ شهریور فهرست تحریم‌های مرتبط با ایران را به‌روزرسانی و ۲۸ شرکت هواپیمایی ایرانی و ۷ شرکت مرتبط با بخش هوانوردی و یک تبعه مصری ساکن امارات متحده عربی را به فهرست افراد و نهادهای تحریم‌شده اضافه کرد.
-
-بر اساس اعلام وزارت خزانه‌داری آمریکا، شرکت‌های هواپیمایی آتا، چابهار، ایران‌ایرتور، آسمان، کیش، کارون، قشم، سپهران، تابان، زاگرس، وارش، فلای‌پرشیا و شماری دیگر از شرکت‌های هواپیمایی ایرانی به فهرست تحریم‌ها اضافه شده‌اند.
-
-دفتر کنترل دارایی‌های خارجی همچنین چند شرکت مستقر در امارات متحده عربی، بریتانیا، ترکیه، مالزی و قزاقستان را که با ماهان‌ایر یا شبکه‌های مرتبط با آن ارتباط دارند، تحریم کرد.
-
-وزارت خزانه‌داری آمریکا همچنین مجوز عمومی جی-‌وان ایران را که اجازه صادرات مجدد موقت برخی هواپیماهای غیرنظامی به ایران و انجام معاملات مرتبط را می‌داد، از ۱۷ شهریور تعلیق کرد.
-
-هم‌زمان، این وزارتخانه مجوزهای عمومی جدیدی برای پایان دادن به برخی معاملات مرتبط با هوانوردی غیرنظامی و همچنین برخی معاملات مربوط به اشخاصی که در ۱۷ شهریور تحریم شده‌اند، صادر کرد.
-http
-IranintlTV
-
-🤖 @VahidOOnLine
-</div>
-
-## VahidOOnLine — post 259019
-
-<div align="center"><img src="files/post_259019_VahidOOnLine_259019.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-[پست از کانال منبع حذف شد.]
 </div>
 

@@ -1,8 +1,62 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/09/28 10:11
+📅 آخرین بروزرسانی: 1405/09/28 16:25
 
 ---
+
+## tasiyanc — post 11878
+
+<div align="center"><video src="files/post_11878_tasiyanc_11878.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11878_tasiyanc_11878.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴توی مسابقه « زنِ روز» ، یه شرکت کننده به اسم «فرنوش» داشت در مورد تاریخ صحبت میکرد که خیلی عادی این شکلی «قرون وُسطی» رو تلفظ کرد:
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11877
+
+<div align="center"><video src="files/post_11877_tasiyanc_11877.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11877_tasiyanc_11877.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴افشاگری یکی از نیروی های امنیتی:
+
+تو جنگ «۴۰ روزه» یه ساختمون مسکونی تو فلکه چهارم تهرانپارس رو مورد هدف قرار دادن که در واقع اونجا ۶۶ عضو یگان سایبری «سپـاه پاسداران🇮🇷» فعالیت میکردن که یکجا توسط ارتش اسرائیل🇮🇱 کشته شدن.
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11876
+
+<div align="center"><video src="files/post_11876_tasiyanc_11876.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11876_tasiyanc_11876.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴پشمااااااااتون قطعا میریزه ویدیویی وایرال شده از سیگار کشیدن چند تا بچه دهه نودی که پسربچه داره به دختره شات میده 😐
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11875
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 دانشگاه‌های سراسر کشور تا پایان ترم مجازی شدن!
+ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠
+طبق اعلام وزارت علوم، برای مدیریت مصرف انرژی، همه کلاس‌های دانشگاهی تا پایان ترم آنلاین برگزار می‌شن و امتحانات هم از ۳ بهمن شروع می‌شن.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11874
 
@@ -258,69 +312,6 @@ https://jhet0n.online/fa/?btag=2786270
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔻ویدیویی وایرال شده از لحظه بمباران هولناک میدان فردوسی تهران در جنگ ۴۰ روزه
 
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11857
-
-<div align="center"><video src="files/post_11857_tasiyanc_11857.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11857_tasiyanc_11857.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵چند نکته مهم درباره اجلاس G20 آمریکا🔝 در میامی که ۲۰ کشور مختلف میزبان دونالد ترامپ بودن
-
-ترامپ اجلاس G20 رو برده تو هتل و زمین گلف خودش تو فلوریدا
-رهبرهای دنیا از فرودگاه «دونالد جی. ترامپ» میان پایین، تو بزرگراه «ترامپ» راه می‌رن
-با مجسمه طلایی مشت‌برافراشته «ترامپ» روبه‌رو می‌شن
-برگر «ترامپ» ۳۲ دلاری می‌خورن
-تو تخت و ملحفه «ترامپ» می‌خوابن
-با شامپو و حمام‌پوش ترامپ به حالی به خودشون میدن…
-یعنی همه چیز با برند اختصاصی خودش انجام شده ، هم پول درآورده، هم بهشون نشون داده کت تن کیه.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11856
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️ توی شرط‌بندی باختی؟ تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅ بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه. 📌 شرایط اولیه دریافت بیمه:…
-</div>
-
-## tasiyanc — post 11855
-
-<div align="center"><img src="files/post_11855_tasiyanc_11855.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️ توی شرط‌بندی باختی؟
-
-تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅
-
-بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه.
-
-📌 شرایط اولیه دریافت بیمه:
-
-🎯 حداقل 0️⃣0️⃣1️⃣ دلار واریز
-🎯 حداقل 5️⃣2️⃣ دلار باخت
-
-اگر شرایط بالا رو داری، همین حالا وارد وب‌سایت شو، ثبت‌نام کن و برای بررسی درخواستت تیکت بزن. 👇
-
-🛡 بیمه‌ی باخت؛ سبک جدید کش‌بک در دنیای شرط‌بندی🅰25g
-
-📲 @BimeLoss
-🌐 https://Bimeloss.com
-</div>
-
-## tasiyanc — post 11854
-
-<div align="center"><video src="files/post_11854_tasiyanc_11854.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11854_tasiyanc_11854.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-توی هند🇮🇳 یه پسر توی شهربازی جلوی دخترا جو گیر شد خواست حرکتی بزنه که به این شکل خودشو بگا داد و فوت کرد :
-با دلقک بازی هیچ دختری عاشق پسری نمیشه خودتو بگا نده رفیق
 
 💋 @Tasiyanc
 </div>
