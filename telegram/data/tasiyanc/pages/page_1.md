@@ -1,8 +1,39 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/29 00:12
+📅 آخرین بروزرسانی: 1405/09/29 03:10
 
 ---
+
+## tasiyanc — post 11910
+
+<div align="center"><img src="files/post_11910_tasiyanc_11910.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴امروز ۲۹ آذر، روزِ پسره.
+این برای اولین باره که روز پسر به تقویم کشور اضافه شده
+
+تبریک به پسرای بامعرفت کانالمون  💚
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11909
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰28 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11908
+
+<div align="center"><img src="files/post_11908_tasiyanc_11908.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷
+
+🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
+5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰28
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
 
 ## tasiyanc — post 11906
 
@@ -305,52 +336,6 @@ T.ME/IRANOFF_1XBET
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔴 خود هلال‌احمر تو برف گیر کرده و داشت به ماشین‌ها اخطار می‌داد مراقب باشن که تو همون لحظه یه نیسان آبی خیلی ریلکس یه جور گازشو گرفت انگار هوا آفتابیه ۳۰ متر جلوتر چپ کرد :)
 
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11887
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️✅️✅️✅️
-1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣
-🔔سایت رسمی وانیکس بت🔔
-8️⃣ کد هدیه بونوس 200% برای اولین واریز 💰💰💰👇
-1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)🪙
-IRANOFF
-1️⃣کانال فارسی 1Xbet👇
-📱
-https://t.me/IRANOFF_1XBET
-</div>
-
-## tasiyanc — post 11886
-
-<div align="center"><img src="files/post_11886_tasiyanc_11886.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 1️⃣
-
-🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!)
-1️⃣ کد هدیه (لمس برای کپی):
-IRANOFF
-
-🅰g27
-🤩 دانلود اپلیکیشن بدون فیلتر + لینک ثبت‌نام 👇
-🚀
-T.ME/IRANOFF_1XBET
-🚀
-</div>
-
-## tasiyanc — post 11885
-
-<div align="center"><video src="files/post_11885_tasiyanc_11885.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11885_tasiyanc_11885.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-« ویدیو وایرال شده » چندتا تیک تاکر ایرانی🇮🇷 که دارن مواد می‌زنن و مشروب میخورن توی تیک تاک پست کردن و حسابی سروصدا کرده!
-
-وضعیت خیلی خرابه
 
 💋 @Tasiyanc
 </div>

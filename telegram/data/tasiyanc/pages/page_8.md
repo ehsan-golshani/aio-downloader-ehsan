@@ -1,8 +1,49 @@
 # آرشیو کانال tasiyanc - صفحه 8
 
-📅 آخرین بروزرسانی: 1405/09/29 00:12
+📅 آخرین بروزرسانی: 1405/09/29 03:10
 
 ---
+
+## tasiyanc — post 11764
+
+<div align="center"><video src="files/post_11764_tasiyanc_11764.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11764_tasiyanc_11764.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تو عراق🇮🇶 این مرد به جای اینکه تو‌ بخاری نفتی «نفت» بریزه اومد بنزین ریخت و خونه رو بگا داد :
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11763
+
+<div align="center"><video src="files/post_11763_tasiyanc_11763.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11763_tasiyanc_11763.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻«ویدیوی وایرال شده» از یه برنامه یوتیوب؛ دخترای دهه نودی و هشتادی مقابل پدر و مادرشون اعتراف می‌کنن که آیا وارد رابطه شدن یا نه...
+
+صدای شکستن قلب باباشون تا اینجا اومد
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11762
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
+#شرطبندی
+📰 آموزش شارژ حساب با کریپتو
+📰 آموزش شارژ حساب ریالی در ریتزوبت
+</div>
 
 ## tasiyanc — post 11761
 
@@ -313,47 +354,5 @@ G18🅰
 🎯 همین حالا وارد تیپ رادار شوید، و آخرین تیپ های امروز رو ببینید 👇
 
 😀 https://tipradar.ai/fa/football/tips
-</div>
-
-## tasiyanc — post 11740
-
-<div align="center"><img src="files/post_11740_tasiyanc_11740.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 رادان؛ فرمانده نیروی انتظامی:
-
-برخورد با بدحجابی و کافه ها و رستوران هایی که هنجارشکنی میکنن رو شروع کردیم. البته فعلا اول راهیم و به زودی برخوردها شدید میشه.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11738
-
-<div align="center"><img src="files/post_11738_tasiyanc_11738.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-این بانوی عزیزی که می‌بینید، میستی رابرتز، شهردار سابق شهری در ایالت لوئیزیانای آمریکاست!
-
-ماجرا از یه مهمونی شروع شد؛ جایی که این عزیز با دوست ۱۶ ساله پسرش سکـ٬س کرد و پسر نوجوان ازش شکایت کرد.
-
-دادگاه محکومش کرد؛ در حالی که با حداکثر ۱۷ سال زندان روبه‌رو بود، حکم نهایی فقط ۹۰ روز حبس و ۵ هزار دلار جریمه شد!
-خوشبختانه این قورمه‌سبزی جاافتاده آمریکایی بعد از ۹۰ روز آب‌خنک خوردن، از زندان آزاد شد!
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11737
-
-<div align="center"><img src="files/post_11737_tasiyanc_11737.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 سویه جهش‌یافته کرونا🦠 به ۲۴ کشور جهان رسید!
-
-نوع جدید ویروس کرونا با نام انگلیسی Perijove و شناسه علمی PJ.2.1، پس از شناسایی در دست‌کم ۲۴ کشور جهان، زیر ذره‌بین نهادهای بهداشتی قرار گرفته است و در بیشتر کشور ها بخاطر این ویروس مدارس و دانشگاه ها تعطیل شده است .
-
-میزان کشندگی چقدر است؟
-تا این لحظه شواهدی مبنی بر افزایش مرگ‌ومیر یا شدت بیماری ناشی از این سویه وجود ندارد. سازمان جهانی بهداشت (WHO) خطر بهداشت عمومی آن را در سطح جهانی متوسط ارزیابی کرده است؛ هرچند اطلاعات بالینی هنوز محدود است و دانشمندان و پزشکان در حال بررسی و تحقیق روی ویروس هستند .
-این سویه دارای حدود ۲۴ تغییر در پروتئین اسپایک است و دانشمندان همچنان در حال بررسی ویژگی‌های آن هستند.
-💋 @Tasiyanc
 </div>
 

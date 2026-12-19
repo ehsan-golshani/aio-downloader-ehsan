@@ -1,8 +1,54 @@
 # آرشیو کانال tasiyanc - صفحه 10
 
-📅 آخرین بروزرسانی: 1405/09/29 00:12
+📅 آخرین بروزرسانی: 1405/09/29 03:10
 
 ---
+
+## tasiyanc — post 11717
+
+<div align="center"><video src="files/post_11717_tasiyanc_11717.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11717_tasiyanc_11717.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یه دختر توی قزاقستان🇰🇿 داشت توی خیابون راه می‌رفت که اتفاقی به یه پسر برخورد کرد و همین برخورد ساده تبدیل به دعوا شد! اما چیزی که ماجرا رو جالب‌تر کرد، واکنش رفیق بدلکارش بود که این شاهکار رو خلق کرد :
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11716
+
+<div align="center"><video src="files/post_11716_tasiyanc_11716.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11716_tasiyanc_11716.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+«پرویز فلاحتی‌پور» بازیگر معروف سینما امروز بر اثر عفونت ریه ( کرونا ) در سن ۶۹ سالگی فوت کرد
+
+این سکانس چند ثانیه ای از این بازیگر خوب رو حتما ببینید
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11715
+
+<div align="center"><video src="files/post_11715_tasiyanc_11715.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11715_tasiyanc_11715.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴یه پدر حرومزاده، دختر پنج‌ساله‌اش رو می‌فرسته ته چاه ۸۰ متری!
+
+آخه پدر بی‌شرف، اگه اون پایین نفس بچه بگیره، اگه خفه بشه، اگه اتفاقی براش بیفته، کی قراره جواب این جنون رو بده؟! بچه پنج‌ساله رو با چه عقل و منطقی می‌فرستی ته چاه؟!
+این آدم باید از حق سرپرستی بچه محروم بشه.
+وقتی می‌گم جبر جغرافیایی، منظورم دقیقاً همینه؛ کودکی که باید توی پارک و مدرسه و زمین بازی باشه، سر از عمق ۸۰ متری چاه درمیاره!
+بعد همین دختر توی همین چرخه بزرگ می‌شه؛ فردا شاید زودتر از موعد شوهرش بدن، حق انتخاب رو ازش بگیرن و اسم همه این ظلم‌ها رو هم بذارن فرهنگ و سنت!
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11714
 
@@ -265,64 +311,5 @@ Https://1XBET.COM
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن 14🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/?…
-</div>
-
-## tasiyanc — post 11697
-
-<div align="center"><img src="files/post_11697_tasiyanc_11697.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-14🅰
-🛒 ورود به سایت 👇
-✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11694
-
-<div align="center"><video src="files/post_11694_tasiyanc_11694.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11694_tasiyanc_11694.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 الکل؛ دشمن خاموش قلب و اندام‌های حیاتی بدن!
-
-دکتر رضانیا، متخصص قلب و عروق، با هشدار درباره عوارض مصرف «مشروبات الکلی» تأکید می‌کند که الکل نه‌تنها فایده‌ای برای سلامت بدن ندارد، بلکه می‌تواند به‌مرور زمان آسیب‌های جدی و جبران‌ناپذیری به اندام‌های حیاتی وارد کند.
-
-آسیب به قلب
-تخریب کبد و پانکراس
-افزایش خطر ابتلا به بیماری‌های جدی
-او همچنین از تجربه تلخ بیماری می‌گوید که پس از نخستین تجربه مصرف الکل، دچار پانکراتیت (التهاب لوزالمعده) شد و جان خود را از دست داد.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11693
-
-<div align="center"><video src="files/post_11693_tasiyanc_11693.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11693_tasiyanc_11693.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 ویدیویی شگفت‌انگیز از شجاعت یک آتش‌نشان قهرمان اهل قزاقستان 🇰🇿 در میان شعله های آتش !
-
-آتش نشان۲۸ ساله به نام داورن تونگاتوف که با وجود شعله‌ور شدن لباسش، دل به آتش زد و برای نجات جان ۱۱ نفر، از جمله ۴ کودک، تا آخرین لحظه در ساختمان ماند.
-این آتش‌نشان ۲۸ ساله در جریان این عملیات دچار سوختگی شد، اما جان تمام انسان‌های گرفتار در آتش را نجات داد .
-
-فداکاری او با اهدای نشان افتخار از سوی رئیس‌جمهور قزاقستان مورد تقدیر قرار گرفت.
-
-💋 @Tasiyanc
 </div>
 

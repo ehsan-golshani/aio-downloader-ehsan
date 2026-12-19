@@ -1,8 +1,67 @@
 # آرشیو کانال tasiyanc - صفحه 11
 
-📅 آخرین بروزرسانی: 1405/09/29 00:12
+📅 آخرین بروزرسانی: 1405/09/29 03:10
 
 ---
+
+## tasiyanc — post 11697
+
+<div align="center"><img src="files/post_11697_tasiyanc_11697.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
+
+💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
+
+✅ شرط رایگان دریافت کن
+
+💯 کد طرح تشویقی: 888
+
+💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
+
+🕔 همین حالا ثبت‌نام کن
+14🅰
+🛒 ورود به سایت 👇
+✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
+
+⚡️ کانال رسمی ما در تلگرام 👇
+✅ https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11694
+
+<div align="center"><video src="files/post_11694_tasiyanc_11694.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11694_tasiyanc_11694.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 الکل؛ دشمن خاموش قلب و اندام‌های حیاتی بدن!
+
+دکتر رضانیا، متخصص قلب و عروق، با هشدار درباره عوارض مصرف «مشروبات الکلی» تأکید می‌کند که الکل نه‌تنها فایده‌ای برای سلامت بدن ندارد، بلکه می‌تواند به‌مرور زمان آسیب‌های جدی و جبران‌ناپذیری به اندام‌های حیاتی وارد کند.
+
+آسیب به قلب
+تخریب کبد و پانکراس
+افزایش خطر ابتلا به بیماری‌های جدی
+او همچنین از تجربه تلخ بیماری می‌گوید که پس از نخستین تجربه مصرف الکل، دچار پانکراتیت (التهاب لوزالمعده) شد و جان خود را از دست داد.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11693
+
+<div align="center"><video src="files/post_11693_tasiyanc_11693.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11693_tasiyanc_11693.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 ویدیویی شگفت‌انگیز از شجاعت یک آتش‌نشان قهرمان اهل قزاقستان 🇰🇿 در میان شعله های آتش !
+
+آتش نشان۲۸ ساله به نام داورن تونگاتوف که با وجود شعله‌ور شدن لباسش، دل به آتش زد و برای نجات جان ۱۱ نفر، از جمله ۴ کودک، تا آخرین لحظه در ساختمان ماند.
+این آتش‌نشان ۲۸ ساله در جریان این عملیات دچار سوختگی شد، اما جان تمام انسان‌های گرفتار در آتش را نجات داد .
+
+فداکاری او با اهدای نشان افتخار از سوی رئیس‌جمهور قزاقستان مورد تقدیر قرار گرفت.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11692
 
@@ -245,33 +304,5 @@
 اگه مشکل Updating دارید صبر کنید درست میشه .
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11674
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 فعالیت آموزشی تمامی مدارس دوره ابتدایی استان تهران در روزهای شنبه و یکشنبه، ۱۴ و ۱۵ آذرماه، به‌صورت غیرحضوری میباشد
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11673
-
-<div align="center"><video src="files/post_11673_tasiyanc_11673.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11673_tasiyanc_11673.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیویی بامزه و وایرال از نوزادی که درست در لحظه تولد، هم اشک می‌ریزه و هم لبخند می‌زنه!
-
-+ وقتی با تصور تولد در ایران چشماتو باز می‌کنی، ولی یهو پرچم نروژ🇳🇴 رو روی دیوار می‌بینی!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11672
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥🏆 یک گل جلو بیفت، برنده شو! ☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی! 🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده…
 </div>
 
