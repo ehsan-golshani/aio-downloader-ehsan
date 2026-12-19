@@ -1,8 +1,87 @@
 # آرشیو کانال tasiyanc - صفحه 12
 
-📅 آخرین بروزرسانی: 1405/09/28 16:25
+📅 آخرین بروزرسانی: 1405/09/28 21:04
 
 ---
+
+## tasiyanc — post 11670
+
+<div align="center"><img src="files/post_11670_tasiyanc_11670.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+بانو ال فانینگ بازیگر ۲۸ ساله آمریکایی🔝 و کراش ۹۹٪ پسرا، ازدواج کرد!
+
+گاس، رئیس هیئت‌مدیره مجله معروف رولینگ استون و فرزند یکی از بنیان‌گذاران این مجله‌ست.
+اما نکته‌ای جالب اینکه، قد نامزدش از خودش کمتره!
+• قد ال فانینگ : حدود 175
+•قد گاس ونر : حدود 168
+با احترام ریدم تو سلیقت بانو 🤌🏻
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11669
+
+<div align="center"><video src="files/post_11669_tasiyanc_11669.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11669_tasiyanc_11669.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💫ناسا از دقیق‌ترین تصاویر ثبت‌شده از ماه🌚 رونمایی کرد
+
+تصاویری خیره‌کننده که رنگ‌های
+طبیعی و واقعی سطح ماه را با جزئیاتی بی‌نظیر به نمایش می‌گذارند.
+این تصاویر نگاهی متفاوت به نزدیک‌ترین همسایه زمین دارند و زیبایی‌های پنهان سطح ماه را آشکار می‌کنند.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11668
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ پرسپولیس - سپاهان 🌎 ساعت ۱۶:۱۵ ⚽️ تولوز - پاری سن ژرمن 🌎 ساعت ۲۳:۱۵ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
+</div>
+
+## tasiyanc — post 11667
+
+<div align="center"><img src="files/post_11667_tasiyanc_11667.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet
+
+🔥 مسابقات امروز 👍
+⚽️ پرسپولیس - سپاهان
+🌎 ساعت ۱۶:۱۵
+⚽️ تولوز - پاری سن ژرمن
+🌎 ساعت ۲۳:۱۵
+💸 ضرایب ویژه و رقابتی
+⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
+
+🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
+
+✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
+🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
+
+کانال سایت:
+✅ https://t.me/BerryBetOfficial
+آدرس سایت:🅰r13
+🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
+</div>
+
+## tasiyanc — post 11666
+
+<div align="center"><video src="files/post_11666_tasiyanc_11666.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11666_tasiyanc_11666.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵مقایسه یک ماه حقوق ثابت در ترکیه🇹🇷 و ایران🇮🇷
+
+این دو بلاگر با یه مقایسه واقعی، هزینه‌های زندگی در ایران و ترکیه رو کنار هم گذاشتن؛ از خورد و خوراک و خرید خونه گرفته تا رفاه و قدرت خرید، اون هم با معیار یک ماه حقوق ثابت در هر کشور!
+تقدیم به اون دسته از دوستانی که مدام می‌گن اقتصاد ترکیه از ایران بدتره
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11664
 
@@ -227,78 +306,5 @@ G12🅰
 « این قابلیت فعلا برای کابران پرمیوم هست بزودی برای تمام کاربران اجرایی خواهد شد »
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11646
-
-<div align="center"><img src="files/post_11646_tasiyanc_11646.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴دنیا جهان‌بخت جدیدا داره علیه یه دختری به اسم سوزان که نامزد مهراد جم هستش پست می‌زاره ( کون لق هر سه تاشون ) طرف کسی نیستیم
-
-جا داره از فیلم کمیاب بانو دنیا رونمایی کنیم !!!
-
-« مشاهده فیلم ساک زدنش برا تتلو »
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11645
-
-<div align="center"><video src="files/post_11645_tasiyanc_11645.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11645_tasiyanc_11645.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 ساسی دوست دختر دریکو آورده واسه موزیک ویدیوش ایرانی برقصه که اینم بلد نیست کسخل میزنه😂😂
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11644
-
-<div align="center"><video src="files/post_11644_tasiyanc_11644.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11644_tasiyanc_11644.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴آرش اعلایی خبرنگار کاخ سفید:
-
-من از افراد نزدیک به ترامپ شنیدم که در تاریخ ۹ اسفند اسرائیل ده دقیقه زودتر از موعد مقرر بیت رهبری رو زده و باعث شده که جاسوس های آمریکا که تو بیت رهبری بودن کشته بشن. از‌ اونجا دیگه ترامپ به نتانیاهو بدبین شده.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11643
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G11🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/…
-</div>
-
-## tasiyanc — post 11642
-
-<div align="center"><img src="files/post_11642_tasiyanc_11642.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-G11🅰
-🛒 ورود به سایت 👇
-✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
 </div>
 

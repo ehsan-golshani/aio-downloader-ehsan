@@ -1,8 +1,96 @@
 # آرشیو کانال tasiyanc - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/09/28 16:25
+📅 آخرین بروزرسانی: 1405/09/28 21:04
 
 ---
+
+## tasiyanc — post 11735
+
+<div align="center"><img src="files/post_11735_tasiyanc_11735.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️⭕️. ⭕️⭕️. ⭕️⭕️
+
+میدونستی یک بار شارژ کنی
+،دوبار شارژ میشی⁉️😎
+
+🪐اولین پلتفرم جهانی و اسپانسر لیگ هلند
+🪐واریز آنی با کریپتو
+🪐 تسویه‌حساب سریع و مطمئن
+🪐 دسترسی آسان و بدون دردسر
+🪐 محیط حرفه‌ای برای شرط‌بندی و کازینو
+
+⚡️ بونوس 0️⃣0️⃣1️⃣🔤بونوس اولین واریز
+⚡️ بونوس 0️⃣0️⃣1️⃣🔤 ورزشی یکشنبه‌ ها
+⚡️ آپشن های متنوع با ضریب بالا
+
+🚀 همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
+
+👾 اپلیکیشن موبایل برای اندروید 👾
+
+🌐 https://RitzoBet.com
+🅰g17
+🛩پشتیبان فارسی سایت ریتزوبت 👇
+📱 @RitzoBetsupports
+</div>
+
+## tasiyanc — post 11733
+
+<div align="center"><video src="files/post_11733_tasiyanc_11733.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11733_tasiyanc_11733.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ویدیوی وایرال شده از پیرمرد ایرانی که موقع خواستگاری از دوس دخترش به جای زانو زدن جلوی دختره پاهاشو ۱۸۰ باز میکنه.
+
+جنس شلوارش میزون بود واقن👍
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11732
+
+<div align="center"><img src="files/post_11732_tasiyanc_11732.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨فوری، مهاجرانی سخنگوی دولت:
+
+با توجه به شیوع آنفولانزا و مدیریت مصرف انرژی، فردا [چهارشنبه] تمام مدارس، دانشگاه‌ و ادارات سراسر کشور تعطیله.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11731
+
+<div align="center"><video src="files/post_11731_tasiyanc_11731.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11731_tasiyanc_11731.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+اسپایدرمن🤩 اینو ببینه برگاش میریزه
+
+یه هموطن تو طبقه ۱۹، با پای برهنه و کفی اومده این ور پنجره، داره شیشه‌ی خونشو پاک میکنه😐
+
+یه بزار بمیرم راحت شم خاصی تو کاراشه
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11730
+
+<div align="center"><video src="files/post_11730_tasiyanc_11730.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11730_tasiyanc_11730.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 اقدام بوکسور سابق برای نجات مهماندار در جریان گروگان‌گیری در فرودگاه آلماتی
+
+موسی عبدالرحیم، بوکسور سابق ۵۲ ساله، در جریان حادثه گروگان‌گیری در فرودگاه آلماتی قزاقستان🇰🇿 ، داوطلب شد تا جای مهمانداری را که از سوی فرد مهاجم با چاقو تهدید می‌شد، به‌عنوان گروگان بگیرد.
+
+او سپس با دستان خالی برای خلع سلاح مهاجم اقدام کرد و تیغه چاقو را از دست او خارج کرد و پلیس هم وارد عمل شد فرد مهاجم بازداشت شد
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11729
 
@@ -226,87 +314,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
 
 🆔 @DerbyBet
-</div>
-
-## tasiyanc — post 11713
-
-<div align="center"><img src="files/post_11713_tasiyanc_11713.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
-✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
-
-✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
-
-⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
-⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
-⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
-⬅️ برداشت‌های آنی و بدون معطلی
-⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r16
-✅ https://DerbyBet.com
-📩 @Derbybet
-</div>
-
-## tasiyanc — post 11712
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵بیایید از آدمای باغیرت و پر از انگیزه، بلاگر بسازیم و حمایت کنیم !
-
-+دختر هنرمند فومنی با وجود ۹۰ درصد معلولیت، با اراده‌ای ستودنی و دستان هنرمندش ثابت کرده که هیچ محدودیتی نمی‌تونه جلوی، استعداد و تلاش آدم رو بگیره.
-گاهی باید بیشتر از چهره‌های مزخرف و آدمای که دوزاری‌ان، به آدم‌هایی بها بدیم که با تمام سختی‌ها برای رؤیاهاشون می‌جنگن.
-ولی خب اینجا ایرانه ،امثال امیرمحمد ( سنی ناردن گوردیم) بی استعداد دلقک بلاگر میشن و آدمای با استعداد یا مسخره میشن یا توجهی بهشون میشه
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11711
-
-<div align="center"><video src="files/post_11711_tasiyanc_11711.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11711_tasiyanc_11711.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵دختر بچه‌ای که استیکرش تو کل تلگرام معروف شده بود، حالا بزرگ شده و مامانش این ویدیو رو ازش پست کرده؛
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11710
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
-</div>
-
-## tasiyanc — post 11709
-
-<div align="center"><img src="files/post_11709_tasiyanc_11709.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💎سایت بین المللی ژتون بت💎
-
-🆗معتبرترین سایت روسی فعال در ایران🆗
-
-⭐️شارژ از طریق کارت بانکی،ارز،ووچر
-⭐️تسویه حساب سریع و امن بدون احرازهویت
-
-➡️هدایا سایت جهانی ژتون بت:
-واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍
-5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی
-5️⃣1️⃣🔣  شارژ اضافی برای شارژ ارزی
-0️⃣0️⃣1️⃣ اسپین رایگان هفتگی
-0️⃣2️⃣🔣 برگشت باخت روزانه برای بازی های کازینویی
-0️⃣2️⃣🔣برگشت باخت هفتگی برای شرط بندی ورزشی
-
-🤩دنیای هدایا بینظیر در ژتون بت🙂
-
-🖥️ادرس ورود به سایت:
-https://jhet0n.online/fa/?btag=2786270
-🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
-💖کانال اطلاع رسانی:👇🅰15
-🔔https://t.me/+wZXhBXGTHmsxMTk0
 </div>
 

@@ -1,8 +1,82 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/09/28 16:25
+📅 آخرین بروزرسانی: 1405/09/28 21:04
 
 ---
+
+## tasiyanc — post 11822
+
+<div align="center"><img src="files/post_11822_tasiyanc_11822.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️‍🔥 با هر شارژ، بیشتر دریافت کن! 💰
+
+⚡️ در فارس بت با هر بار شارژ حساب، اعتبار اضافه دریافت کن و موجودی خودت رو افزایش بده!
+
+💳 شارژ بانکی: 🟥🟥 اعتبار اضافه
+₿ شارژ ارز دیجیتال: 🟥🟥🟥 اعتبار اضافه
+🎟 شارژ با ووچر: 🟥🟥 اعتبار اضافه
+
+💎 حداقل شارژ: 🟥 میلیون تومان
+💎 حداکثر شارژ: 🟥🟥🟥 میلیون تومان
+
+🚀 همین حالا شارژ کن و با اعتبار بیشتر وارد بازی شو!
+
+📱 ورود به سایت 👇
+✅ https://www.farsbet.com/fa/
+
+⭐️ کانال رسمی ما در تلگرام 👇
+🌐 https://t.me/FarsBetIr
+</div>
+
+## tasiyanc — post 11821
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11820
+
+<div align="center"><video src="files/post_11820_tasiyanc_11820.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11820_tasiyanc_11820.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 این دخترخانم رفته پیش دکتر زیبایی واسه عمل بزرگ کردن باسن، به دکتر میگه من بچه نازی آبادم یه باسن واسم دربیار تو نازی آباد تک باشه.
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11819
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰22 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11818
+
+<div align="center"><img src="files/post_11818_tasiyanc_11818.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷
+
+🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
+5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰22
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
 
 ## tasiyanc — post 11817
 
@@ -200,73 +274,5 @@
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰21 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11802
-
-<div align="center"><img src="files/post_11802_tasiyanc_11802.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷
-
-🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
-5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰21
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11801
-
-<div align="center"><video src="files/post_11801_tasiyanc_11801.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11801_tasiyanc_11801.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 خدایا این هند🇮🇳 چی بود آفریدی؟
-
-هندیا توی یه جشن مذهبی داشتن یکی از بت‌هاشون رو توی خیابون رد میکردن که چون ابعادش بزرگ بود، نمیتونستن از کابلای برق ردش کنن و طی حرکتی بی‌نظیر رفتن با انبردست کابلای برق رو بریدن
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11800
-
-<div align="center"><video src="files/post_11800_tasiyanc_11800.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11800_tasiyanc_11800.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻«ویدیو وایرال شده» این بانوی ۸۵ ساله برای تولدش رفته میکاب کرده و این شاهکار خلق شد :
-
-۵۰ ساله شد رسما!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11799
-
-<div align="center"><img src="files/post_11799_tasiyanc_11799.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻 صنعت پـ‌*ورن در سوگ یکی دیگر از ستاره‌هاش!
-
-«شانتال دنیل» در ۳۱ سالگی بطور ناگهانی درگذشت
-
-درگذشت ناگهانی بانو بازتاب گسترده‌ای در فضای مجازی داشته و باعث ناراحتی طرفداران ایشون شده.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11798
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکیشن اندروید سایت ریتزوبت 🔥
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 🤑
-#شرطبندی
-♦️ آموزش شارژ حساب با کریپتو
-♦️ آموزش شارژ حساب ریالی در ریتزوبت
 </div>
 
