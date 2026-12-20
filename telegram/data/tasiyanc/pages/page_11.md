@@ -1,8 +1,27 @@
 # آرشیو کانال tasiyanc - صفحه 11
 
-📅 آخرین بروزرسانی: 1405/09/29 23:05
+📅 آخرین بروزرسانی: 1405/09/30 02:17
 
 ---
+
+## tasiyanc — post 11711
+
+<div align="center"><video src="files/post_11711_tasiyanc_11711.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11711_tasiyanc_11711.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵دختر بچه‌ای که استیکرش تو کل تلگرام معروف شده بود، حالا بزرگ شده و مامانش این ویدیو رو ازش پست کرده؛
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11710
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
+</div>
 
 ## tasiyanc — post 11709
 
@@ -304,33 +323,5 @@ Https://1XBET.COM
 
 🌐 کانال رسمی ما در تلگرام 👇🅰g14
 ⭐️ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11689
-
-<div align="center"><video src="files/post_11689_tasiyanc_11689.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11689_tasiyanc_11689.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵«بنجامین دی» پسر ۲۰ ساله اهل بریتانیا که به‌شدت به سریال جنایی «دکستر» علاقه داشت، با فریب زنی (سک‌/س ورکر) به نام ماریا ساچیانو ۲۴ ساله اهل رومانی که بریتانیا کار میکرد، او را به محل اقامت خود در Airbnb کشاند و به طرز فجیخ قتل رساند.
-
-او طبق اعترافاتش، ماه‌ها برای اجرای این جنایت برنامه‌ریزی کرده و حتی بخشی از محل اقامتش را از قبل برای عملی کردن نقشه خود آماده کرده بود.
-در نهایت بنجامین‌دی به ۲۵ سال حبس محکوم شد
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11688
-
-<div align="center"><video src="files/post_11688_tasiyanc_11688.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11688_tasiyanc_11688.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 این خانم بلاگر داشت فالوراشو نصیحت میکرد که یهو شوهرش با یه حرکت شاهکار، رید تو کل محتوای خانوم !
-
-
-💋 @Tasiyanc
 </div>
 

@@ -1,8 +1,26 @@
 # آرشیو کانال ProxyMTProto - صفحه 11
 
-📅 آخرین بروزرسانی: 1405/09/29 23:03
+📅 آخرین بروزرسانی: 1405/09/30 02:15
 
 ---
+
+## ProxyMTProto — post 54079
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 4455
+Secret: dd104462821249bd7ac519130220c25d09
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54078
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: matrixxx.wtf
+Port: 443
+Secret: ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54077
 
@@ -168,23 +186,5 @@ Secret: your spot ↓
 👆 Get your proxy into the feed — two ways:
 ⭐ Priority (paid) — a dedicated post at the exact time you pick. 🎁 First slot 50% off.
 📤 Free — got a working proxy? Submit it and it posts when a free slot opens.
-</div>
-
-## ProxyMTProto — post 54059
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: matrixxx.vip
-Port: 443
-Secret: eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54058
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 8443
-Secret: EERighJJvXrFGRMCIMJdCQ
-@ProxyMTProto
 </div>
 

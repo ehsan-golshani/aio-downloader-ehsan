@@ -1,8 +1,52 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/09/29 23:05
+📅 آخرین بروزرسانی: 1405/09/30 02:17
 
 ---
+
+## tasiyanc — post 11860
+
+<div align="center"><img src="files/post_11860_tasiyanc_11860.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💎سایت بین المللی ژتون بت💎
+
+🆗معتبرترین سایت روسی فعال در ایران🆗
+
+⭐️شارژ از طریق کارت بانکی،ارز،ووچر
+⭐️تسویه حساب سریع و امن بدون احرازهویت
+
+➡️هدایا سایت جهانی ژتون بت:
+واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍
+5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی
+5️⃣1️⃣🔣  شارژ اضافی برای شارژ ارزی
+0️⃣0️⃣1️⃣ اسپین رایگان هفتگی
+0️⃣2️⃣🔣 برگشت باخت روزانه برای بازی های کازینویی
+0️⃣2️⃣🔣برگشت باخت هفتگی برای شرط بندی ورزشی
+
+🤩دنیای هدایا بینظیر در ژتون بت🙂
+
+🖥️ادرس ورود به سایت:
+https://jhet0n.online/fa/?btag=2786270
+🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
+💖کانال اطلاع رسانی:👇🅰25
+🔔https://t.me/+wZXhBXGTHmsxMTk0
+</div>
+
+## tasiyanc — post 11859
+
+<div align="center"><video src="files/post_11859_tasiyanc_11859.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11859_tasiyanc_11859.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴فوری، وزیر علوم:
+
+امتحانات پایان ترم همه دانشگاه‌های کشور بصورت حضوری برگذار میشه.
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11858
 
@@ -226,40 +270,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔥🏆 یک گل جلو بیفت، برنده شو! ☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی! 🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده…
-</div>
-
-## tasiyanc — post 11840
-
-<div align="center"><img src="files/post_11840_tasiyanc_11840.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥🏆 یک گل جلو بیفت، برنده شو!
-
-☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی!
-
-🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده می‌شه! 🔝
-
-👍🔥 از لیگ برتر انگلیس تا لالیگا، سری آ و لیگ قهرمانان اروپا؛ هیجان برد زودهنگام رو تجربه کن!
-
-🎁 بری بت؛ یک گل تا برد فاصله داری!
-
-🌐 ورود به سایت 👇
-⭐️ https://vnjdifkoxksa.shop/fa/affiliates/?btag=914641_l303106
-
-🌐 کانال رسمی ما در تلگرام 👇🅰g24
-⭐️ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11839
-
-<div align="center"><video src="files/post_11839_tasiyanc_11839.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11839_tasiyanc_11839.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻عجیب اما واقعی دو سارق «مرد و زن» وارد حیاط خونه‌ای میشن غافل از دوربین مداربسته و می‌خوان موتور رو سرقت کنن
-
-هموطن عزیز حواستون باشه دیگه وضع انقد خرابه باید تو حیاط خونه هم موتور وماشین خودتون روقفل کنید
-💋 @Tasiyanc
 </div>
 

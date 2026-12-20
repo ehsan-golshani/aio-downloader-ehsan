@@ -1,8 +1,26 @@
 # آرشیو کانال ProxyMTProto - صفحه 75
 
-📅 آخرین بروزرسانی: 1405/09/29 23:03
+📅 آخرین بروزرسانی: 1405/09/30 02:15
 
 ---
+
+## ProxyMTProto — post 52723
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 4455
+Secret: dd104462821249bd7ac519130220c25d09
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 52722
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: boberlox.site
+Port: 443
+Secret: dd9a04242727dfa0a4a7c77e7813929c01
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 52721
 
@@ -163,24 +181,6 @@ Secret: eeb8e5365580b9ad3c2ee355dfcbc245e56d616c6536312e6269726368717561792e7879
 Server: scrooge-in-web.com
 Port: 443
 Secret: dd31a4cac60809162de27818e1c7676391
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 52703
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 8443
-Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 52702
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 443
-Secret: dd920e6f73e0bff548ad5cced411ae044d
 @ProxyMTProto
 </div>
 
