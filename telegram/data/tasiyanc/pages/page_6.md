@@ -1,8 +1,113 @@
 # آرشیو کانال tasiyanc - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/09/29 12:09
+📅 آخرین بروزرسانی: 1405/09/29 18:33
 
 ---
+
+## tasiyanc — post 11815
+
+<div align="center"><video src="files/post_11815_tasiyanc_11815.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11815_tasiyanc_11815.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تلویزیون هند بدون اینکه فکر ایست قلبی مخاطباش باشه این شعبده بازی عجیب و شاهکارو پخش کرد و باعث ریختن پشماشون شد
+
+اصنم نخ بهش وصل نیست 😐😂
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11814
+
+<div align="center"><video src="files/post_11814_tasiyanc_11814.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11814_tasiyanc_11814.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻یه شهروند ایرانی خطاب به ترامپ و نتانیاهو:
+شما میخواستین مارو بکشین ولی ما از گرسنگی میمیریم اینجا از سرما میمیریم
+نیازی نکرده شما مارو بکشین مسئولین ما خودشون قاتلن
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11813
+
+<div align="center"><img src="files/post_11813_tasiyanc_11813.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🎁 بیمه صد درصدی هفته پانزدهم سری آ ایتالیا 💯
+⚽️ با ثبت حداقل ۶ میلیون ریال پیش‌بینی میکس بر روی رقابت‌های هفته پانزدهم سری آ ایتالیا، در صورت ناموفق شدن نتیجه پیش‌بینی، بت‌فوروارد ۱۰۰ درصد مبلغ پیش‌بینی را تا سقف ۱۵۰٫۰۰۰٫۰۰۰ ریال به عنوان اعتبار پیش‌بینی رایگان ورزشی به شما هدیه خواهد داد.
+
+اطلاعات بیش‌تر و قوانین بونوس:
+🔗 bwrd.link/SEA100
+
+👍 ورود به سایت با فیلترشکن
+
+کلیک کنید BetForward.com
+کلیک کنید BetForward.com
+
+🟢 دریافت سرورفیلترشکن رایگان
+🅰g22
+💻 @BetForward
+</div>
+
+## tasiyanc — post 11812
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+↔️ بدون معطلی و زیر 30 ثانیه ارز نقد کن و آنی پول بگیر! ✅بدون نیاز به احراز هویت ✅واریز و برداشت فوری ✅تسویه ریالی آنی 🪙ترون ، 💲تتر ، 🪙گرام و ... ✅ arzinex.net 🤖 @arrzinexbot 📞 @Arzinexsup 🚀 @Arrzinex
+</div>
+
+## tasiyanc — post 11811
+
+<div align="center"><img src="files/post_11811_tasiyanc_11811.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+↔️ بدون معطلی و زیر 30 ثانیه ارز نقد کن و آنی پول بگیر!
+
+✅بدون نیاز به احراز هویت
+✅واریز و برداشت فوری
+✅تسویه ریالی آنی
+🪙ترون ، 💲تتر ، 🪙گرام و ...
+
+✅ arzinex.net
+🤖 @arrzinexbot
+📞 @Arzinexsup
+🚀 @Arrzinex
+</div>
+
+## tasiyanc — post 11810
+
+<div align="center"><video src="files/post_11810_tasiyanc_11810.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11810_tasiyanc_11810.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻 این دخترخانم داشت تو بندرعباس تولید محتوا میکرد یه پسر بهش تیکه میپرونه، اما رفیق دختره شاهکار خلق کرد :
+
+صدا کم!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11809
+
+<div align="center"><video src="files/post_11809_tasiyanc_11809.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11809_tasiyanc_11809.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻میلاد خواه بلاگر معروف اینستاگرام که الان نزدیک به 8 میلیون فالوور داره، به جرم « معاونت تو سرقت مسلحانه » دستگیر شد!
+
+اظهارات میلاد خواه :
+فهمیدم یکی از کسایی که تو تبریز تبلیغ برند پوشاکش رو کردم، کلی ارز دیجیتال داره.
+دوتا از رفیقام رو فرستادم برن سر وقتش که موفق نشدن.
+نهایتا یه کیف آوردن که داخلش 31 بسته و نیم دلار + 2 کیلو شمش طلا بود.
+از روی نداری این نقشه رو کشیدم...
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11808
 
@@ -173,85 +278,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 🔻تو کرج یه مغازه دار با مشتریش دعواش میشه و طرف میزنه شیشه ماشین مشتری رو می شکنه؛ اونم کم نمیاره با ماشین میره تو بساط طرف و طرفو زیر میگیره
 
 اینجا GTA رو بازی نمیکنن؛ زندگیش میکنن.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11795
-
-<div align="center"><img src="files/post_11795_tasiyanc_11795.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻امروز ۲۱ آذر؛ سالروز نجات آذربایجان در دوران محمدرضا شاه پهلوی از دست فرقه های تجزیه طلب
-
-۲۱ آذر ۱۳۲۵، روزی ماندگار در تاریخ معاصر ایران؛ روزی که پس از پایان حکومت یک‌ساله فرقه دموکرات آذربایجان، نیروهای ارتش ایران وارد تبریز شدند و حاکمیت دولت مرکزی بار دیگر برقرار شد.
-این رویداد تاریخی در دوران سلطنت محمدرضا پهلوی رقم خورد؛ فصلی مهم در تاریخ معاصر کشور که با بازگشت حاکمیت دولت مرکزی به آذربایجان همراه شد.
-۲۱ آذر، یادآور پیوند دیرینه آذربایجان با ایران، یکپارچگی ملی و تمامیت ارضی کشور است.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11794
-
-<div align="center"><img src="files/post_11794_tasiyanc_11794.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻دختر ۱۳ سالیه ای که باباشو با گنج ساسانی لو داد!
-
-ماجرای عجیب توی شیراز؛ دختر ۱۳ ساله جای گنج مخفی‌شده‌ی باباش رو به مأمورا لو میده!
-این گنج شامل ۳۷۱ سکه، ۶۶ شیء تزئینی و آثار ارزشمند مربوط به دوره ساسانی بوده
-مأمورا خونه رو می‌گردن و چیزی پیدا نمی‌کنن، اما دختره جای دقیق گنج رو لو میده: «زیر سرامیک آشپزخونه‌ست!»
-خلاصه هم گنج کشف و ضبط می‌شه، هم بابای طرف به جرم قاچاق آثارباستانی دستگیر می‌شه که جرم خیلی سنگینه
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11793
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکسمون عالی برد شد ❤️✅🅰r21 ✈️@Tabanii_Mafia
-</div>
-
-## tasiyanc — post 11792
-
-<div align="center"><img src="files/post_11792_tasiyanc_11792.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکسمون عالی برد شد ❤️✅🅰r21
-✈️@Tabanii_Mafia
-</div>
-
-## tasiyanc — post 11791
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-@Tasiyanc 🇮🇹.ovpn
-</div>
-
-## tasiyanc — post 11790
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی OpenVPN 📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-در صورت ارور چند بار بزنید « سرور شلوغه »
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11789
-
-<div align="center"><video src="files/post_11789_tasiyanc_11789.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11789_tasiyanc_11789.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻 «پانچ» بچه میمون دوست داشتنی و محبوب در فضای مجازی در شانزده ماهگی جان باخت
-پانچ، بچه‌میمون ژاپنی که پس از طرد شدن از سوی مادرش با در آغوش گرفتن عروسک یک اورانگوتان به شهرت جهانی رسید، در باغ‌وحشی در نزدیکی توکیو جان باخت. مسئولان باغ‌وحش در حال بررسی علت دقیق مرگ او هستند.
 
 💋 @Tasiyanc
 </div>

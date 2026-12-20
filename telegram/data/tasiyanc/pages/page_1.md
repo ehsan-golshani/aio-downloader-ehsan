@@ -1,12 +1,97 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/29 12:09
+📅 آخرین بروزرسانی: 1405/09/29 18:33
 
 ---
 
-## tasiyanc — post 11912
+## tasiyanc — post 11921
 
-<div align="center"><a href="files/post_11912_@Tasiyanc 🇩🇰.ovpn" target="_blank" class="file-link" style="color:#2ea4d9;">📎 @Tasiyanc 🇩🇰.ovpn</a></div>
+<div align="center"><video src="files/post_11921_tasiyanc_11921.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11921_tasiyanc_11921.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴بالاخره علم انقد پیشرفت کرد که ایرانی جماعت بتونه با خیالت راحت، کف خیابون کاندوم خودش رو بخره و به خوبی و خوشی استفاده کنه :
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11920
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️ توی شرط‌بندی باختی؟ تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅ بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه. 📌 شرایط اولیه دریافت بیمه:…
+</div>
+
+## tasiyanc — post 11919
+
+<div align="center"><img src="files/post_11919_tasiyanc_11919.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️ توی شرط‌بندی باختی؟
+
+تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅
+
+بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه.
+
+📌 شرایط اولیه دریافت بیمه:
+
+🎯 حداقل 0️⃣0️⃣1️⃣ دلار واریز
+🎯 حداقل 5️⃣2️⃣ دلار باخت
+
+اگر شرایط بالا رو داری، همین حالا وارد وب‌سایت شو، ثبت‌نام کن و برای بررسی درخواستت تیکت بزن. 👇
+#بیمه
+🛡 بیمه‌ی باخت؛ سبک جدید کش‌بک در دنیای شرط‌بندی🅰g29
+
+📲 @BimeLoss
+🌐 https://Bimeloss.com
+</div>
+
+## tasiyanc — post 11918
+
+<div align="center"><video src="files/post_11918_tasiyanc_11918.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11918_tasiyanc_11918.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴تو تهران چندتا پسر دو پیک عرق خوردن مست شدن دعواشون میشه و اینجوری وسط خیابون دارن همدیگه رو میزنن،که آخرش چند نفر با شوکر میریزن سرشون اینا هم میرینن تو شلوارشون و الفرار!
+
+دو پیک کمتر زندگی بهتر
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11915
+
+<div align="center"><video src="files/post_11915_tasiyanc_11915.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11915_tasiyanc_11915.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴دو روز پیش یه دختر و پسر توی مشهد، موقع پخش سرود جمهوری اسلامی در نزدیکی تجمعات، به شهدا و سرود ملی توهین کرده بودن.
+
+در کمتر از ۲۴ساعت، جفتشون بازداشت شدن و دختره اومد جلوی دوربین و گفت:
+من طرفدار جمهوری اسلامیم و امنیت ما بخاطر شهداست.
+پسرم اعلام کرد دیگه هیچ ارتباطی با دختره نداره
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11914
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️☑️🅰r29 ✔️@Tipster_Mafiaa
+</div>
+
+## tasiyanc — post 11913
+
+<div align="center"><img src="files/post_11913_tasiyanc_11913.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️☑️🅰r29
+✔️@Tipster_Mafiaa
+</div>
+
+## tasiyanc — post 11912
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
@@ -206,138 +291,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔴طناز «عشق ابدی» به یک تار مو بنده٬ یکم دیگه ویوش بیاد پایین کامل لخت میشه
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11898
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس سیف ضریب 1.80 وین شد.🅰r28 ✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️ @Bet_Giant
-</div>
-
-## tasiyanc — post 11897
-
-<div align="center"><img src="files/post_11897_tasiyanc_11897.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس سیف ضریب 1.80 وین شد.🅰r28
-✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️
-@Bet_Giant
-</div>
-
-## tasiyanc — post 11896
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-لوکیشن Bucharest 🇷🇴
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11895
-
-<div align="center"><video src="files/post_11895_tasiyanc_11895.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11895_tasiyanc_11895.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴الهی غصه‌هاتون کم و خوشحالیتون بی‌نهایت باشه « صبحتون بخیر 🤩 »
-
-📍بلوار ساحلی، جزیره هرمز
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11893
-
-<div align="center"><video src="files/post_11893_tasiyanc_11893.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11893_tasiyanc_11893.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️
-✅️
-✅️
-✅️
-
-1️⃣
-2️⃣
-1️⃣
-2️⃣
-1️⃣
-2️⃣
-1️⃣
-2️⃣
-1️⃣
-2️⃣
-
-🔔سایت رسمی وانیکس بت
-🔔
-
-8️⃣ کد هدیه بونوس 200% برای اولین واریز 
-💰
-💰
-💰
-👇
-
-1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)
-🪙
-IRANOFF
-
-1️⃣کانال فارسی 1Xbet
-👇
-
-📱
-https://t.me/IRANOFF_1XBET
-</div>
-
-## tasiyanc — post 11892
-
-<div align="center"><video src="files/post_11892_tasiyanc_11892.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11892_tasiyanc_11892.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 
-1️⃣
-
-
-🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!)
-
-1️⃣ کد هدیه (لمس برای کپی):
-IRANOFF
-
-🅰27
-
-🤩 دانلود اپلیکیشن بدون فیلتر + لینک ثبت‌نام 👇
-
-🚀
-T.ME/IRANOFF_1XBET
-
-🚀
-</div>
-
-## tasiyanc — post 11890
-
-<div align="center"><video src="files/post_11890_tasiyanc_11890.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11890_tasiyanc_11890.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو وایرال شده از واکنش حیوانات مختلف وقتی یه نفر وانمود می‌کنه مُرده؛ واکنش‌هاشون خیلی جالب و پشم ریزونه حتما ببینید!
-
 
 
 
