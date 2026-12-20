@@ -1,8 +1,59 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/09/29 18:33
+📅 آخرین بروزرسانی: 1405/09/29 23:05
 
 ---
+
+## tasiyanc — post 11798
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکیشن اندروید سایت ریتزوبت 🔥
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 🤑
+#شرطبندی
+♦️ آموزش شارژ حساب با کریپتو
+♦️ آموزش شارژ حساب ریالی در ریتزوبت
+</div>
+
+## tasiyanc — post 11797
+
+<div align="center"><video src="files/post_11797_tasiyanc_11797.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11797_tasiyanc_11797.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡️ هیجان فوتبال رو با پیش‌بینی در یک پلتفرم حرفه ای جهانی چند برابر کن
+
+1️⃣ضرایب رقابتی با سایت های جهانی
+2️⃣داشتن گواهی نامه های معتبر اروپایی ریتزوبت
+3️⃣ 100% بونوس اولین واریز
+4️⃣ هدیه پروموکد هفتگی
+
+💳 درگاه کارت فعال برای کاربران ایرانی
+
+🚀همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
+
+📲اپلیکیشن موبایل برای اندروید
+
+🌐 https://RitzoBet.com
+
+پشتیبان فارسی سایت ریتزوبت 👇🅰g21
+⚡️@RitzoBetsupports
+</div>
+
+## tasiyanc — post 11796
+
+<div align="center"><video src="files/post_11796_tasiyanc_11796.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11796_tasiyanc_11796.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻تو کرج یه مغازه دار با مشتریش دعواش میشه و طرف میزنه شیشه ماشین مشتری رو می شکنه؛ اونم کم نمیاره با ماشین میره تو بساط طرف و طرفو زیر میگیره
+
+اینجا GTA رو بازی نمیکنن؛ زندگیش میکنن.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11795
 
@@ -231,61 +282,6 @@ https://AmitisBet.com/
 پارت سوم مهدکودک بزرگسالان
 
 🔹توی تهران جدیدا ترند شده و دهه شصت و هفتادیا میشینن کنار هم درس میخونن و نقاشی میکشن :
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11777
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
-</div>
-
-## tasiyanc — post 11776
-
-<div align="center"><img src="files/post_11776_tasiyanc_11776.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡️ ریتزوبت  ⚙️ آنلاین، آسان، مطمئن
-
-‌‌‌‌‌ 🔥هامبورگ _ شالکه🔥
-⚽️🔥کسب‌درآمد با پیشبینی فوتبال 🔥⚽️
-
-🔹در سایت معتبر ریتزوبت🔹
-
-💎امنیت مالی شما 0️⃣0️⃣1️⃣🔤تضمینی
-💎ضرایب رقابتی با سایت های جهانی
-💎داشتن گواهی نامه های معتبر اروپایی ریتزوبت
-💎 0️⃣0️⃣1️⃣🔤 بونوس اولین واریز
-💎 هدیه پروموکد هفتگی
-💎انواع روش‌های شارژ با درگاه امن🗝
-💳  درگاه کارت فعال برای کاربران ایرانی
-
-👾اپلیکیشن موبایل برای اندروید👾
-
-💎ثبتنام کن، سرمایتو چندبرابر کن👇
-🌐 https://RitzoBet.com
-R20🅰
-🌐پشتیبان فارسی سایت ریتزوبت 👇
-🟢@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11775
-
-<div align="center"><video src="files/post_11775_tasiyanc_11775.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11775_tasiyanc_11775.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴اگه ننوشته بود این ترند با مادرم، محال بود فکرکنم مامانشه. از دخترش حتی خوشگل تره
-
 
 
 

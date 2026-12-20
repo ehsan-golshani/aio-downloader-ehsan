@@ -1,8 +1,44 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/29 18:33
+📅 آخرین بروزرسانی: 1405/09/29 23:05
 
 ---
+
+## tasiyanc — post 11924
+
+<div align="center"><img src="files/post_11924_tasiyanc_11924.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+سریال پایتخت ۸، نوروز سال ۱۴۰۷ پخش خواهد شد.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11923
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴رسمی : سه‌شنبه؛ یک دی کل کشور تعطیل شد
+
++سه‌شنبه اول دیماه، تمامی مدارس (بدون آموزش مجازی) ادارات و مراکز دولتی کشور تعطیل شد.
+
+شعب کشیک بانک‌ها، مراکز خدمات‌رسانی و انتظامی به فعالیت خودشون ادامه میدن
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11922
+
+<div align="center"><video src="files/post_11922_tasiyanc_11922.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11922_tasiyanc_11922.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیویی پربازدید از مزاحمت پسران «دهه ۴۰» جلوی مدارس دخترونه 😂
+
+من فکر میکردم فقط دهه شصتیا و هفتادیا از این کارا میکردن .
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11921
 
@@ -233,67 +269,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 ⭕️ توی شرط‌بندی باختی؟ تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 
 💸
 ✅ بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه. 📌 شرایط اولیه دریافت بیمه:…
-</div>
-
-## tasiyanc — post 11901
-
-<div align="center"><video src="files/post_11901_tasiyanc_11901.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11901_tasiyanc_11901.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️ توی شرط‌بندی باختی؟
-
-تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 
-💸
-✅
-
-بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه.
-
-📌 شرایط اولیه دریافت بیمه:
-
-
-🎯 حداقل 
-0️⃣
-0️⃣1️⃣ دلار واریز
-
-🎯 حداقل 
-5️⃣2️⃣ دلار باخت
-
-اگر شرایط بالا رو داری، همین حالا وارد وب‌سایت شو، ثبت‌نام کن و برای بررسی درخواستت تیکت بزن. 
-👇
-#بیمه
-🛡 بیمه‌ی باخت؛ سبک جدید کش‌بک در دنیای شرط‌بندی🅰28g
-
-📲 @BimeLoss
-🌐 https://Bimeloss.com
-</div>
-
-## tasiyanc — post 11900
-
-<div align="center"><video src="files/post_11900_tasiyanc_11900.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11900_tasiyanc_11900.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ترند جدید و سسشر تیک تاک🎵، دخترا سوار گردن دوست پسرشون میشن و اینجوری آشپزی میکنن.
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11899
-
-<div align="center"><video src="files/post_11899_tasiyanc_11899.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11899_tasiyanc_11899.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴طناز «عشق ابدی» به یک تار مو بنده٬ یکم دیگه ویوش بیاد پایین کامل لخت میشه
-
-
-
-💋 @Tasiyanc
 </div>
 

@@ -1,8 +1,38 @@
 # آرشیو کانال tasiyanc - صفحه 40
 
-📅 آخرین بروزرسانی: 1405/09/29 18:33
+📅 آخرین بروزرسانی: 1405/09/29 23:05
 
 ---
+
+## tasiyanc — post 11034
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیو پر بازدید از یه طرفدار رئال رفته جلوی محل تمرین رئال مادرید و فیلم گرفته ببینه کدوم بازیکنا زودتر از بقیه می‌رسن؛ نفر اول هم مورینیوئه!
+
+ماشین‌هاشونم ببینید :)
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11033
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵آخرین آمار نتایج انتخابات اسرائیل:
+۴۹.۷ درصد آرا شمرده شده (حدود 3 میلیون رای) که ائتلاف نتانیاهو 56 کرسی؛ ائتلاف آیزنکوت 49 کرسی و احزاب عرب 15 کرسی رو بدست آوردن.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11032
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📱 اپلیکیشن اندروید بدون فیلتر لنز بت 🚀
+
+🛡 ثبت نام آسان و سریع✔️
+
+📱 اپلیکیشن را روی موبایل اندروید خود
+نصب کنید و بدون نیاز به 🔤🔤🔤 وارد سایت شوید💬
+</div>
 
 ## tasiyanc — post 11031
 
@@ -227,58 +257,5 @@
 
 ✅ معرفی سایت و اپلیکیشن مل‌بت
 💯 ورود به سایت مل‌بت (فیلترشکن خاموش)
-</div>
-
-## tasiyanc — post 11014
-
-<div align="center"><video src="files/post_11014_tasiyanc_11014.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11014_tasiyanc_11014.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-فوری 
-🚨ممنوعیت بنزین آزاد جایگاه‌داران در ۱۲ استان اجرا شد!
-
-با اجرای این طرح، سفرهای بین‌استانی می‌تونه برای راننده‌ها - مسافر ها دردسرساز بشه؛ مثلاً با ۱۱۰ لیتر بنزین شخصی خودت از تهران راهی مشهد بشی، اما برای برگشت با مشکل تأمین سوخت مواجه بشی!
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11013
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📱 اپلیکیشن اندروید بدون فیلتر لنز بت 🚀
-
-🛡 ثبت نام آسان و سریع✔️
-
-📱 اپلیکیشن را روی موبایل اندروید خود
-نصب کنید و بدون نیاز به 🔤🔤🔤 وارد سایت شوید💬
-</div>
-
-## tasiyanc — post 11012
-
-<div align="center"><img src="files/post_11012_tasiyanc_11012.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🎆 تورنومنت کازینو
-
-💥 فرصت ویژه برای علاقه‌مندان به بازی‌های کازینویی 🆒
-
-📈 رقابت کن، امتیاز جمع کن و سهمت را از جوایز میلیادری بگیر 💰
-
-💯 بونوس🔤0️⃣0️⃣1️⃣ کازینو
-
-🔣0️⃣3️⃣ کش بک هفتگی
-
-📇 امتیاز وفاداری همراه با انواع هدایای نقدی روزانه مخصوص کاربران فعال لنزبت
-
-💵پشتیبانی از تمامی ارزهای دیجیتال و کارت به کارت آنلاین برای شارژ و برداشت🅰4
-
-🔤🔤🔤🔤🔤🔤🔤
-
-📱 @lenzbet_official
-
-📱 https://www.lenz7bet.online
 </div>
 
