@@ -1,8 +1,32 @@
 # آرشیو کانال tasiyanc - صفحه 12
 
-📅 آخرین بروزرسانی: 1405/09/29 03:10
+📅 آخرین بروزرسانی: 1405/09/29 12:09
 
 ---
+
+## tasiyanc — post 11676
+
+<div align="center"><video src="files/post_11676_tasiyanc_11676.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11676_tasiyanc_11676.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+عجیب اما واقعی !!!
+
+🔵 تو‌ برخی کشتی های کروز برای اینکه به هم علامت بدن که برای رابطه سویینگ (عوض کردن پارتنر) آمادگی دارن، پشت در استیکر آناناس برعکس‌ میچسبونن و طرف اوکی باشه می‌ره اتاق طرف باهم سک‌*س میکنن
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11675
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨هم اکنون اختلال جهانی در سرورهای تلگرام
+
+اگه مشکل Updating دارید صبر کنید درست میشه .
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11674
 
@@ -264,36 +288,5 @@ G12🅰
 
 ⚡️ کانال رسمی ما در تلگرام 👇
 ✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11654
-
-<div align="center"><img src="files/post_11654_tasiyanc_11654.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵اوه اوه ، ریزش شدید بازار ارز های دیجیتال
-
-قیمت هر بیت کوین🤑 به 52000 هزار دلار رسیده
-از دیدگاه من حمایت مهم 58000 هزار دلار رو از دست داده و می‌تونه الان تا 49000 دلار بیاد پایین
-
-قیمت هر اتریوم🤑 هم 1500 دلار رسیده
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11653
-
-<div align="center"><img src="files/post_11653_tasiyanc_11653.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵پشماتون بریزه قتل هولناک هتل‌دار معروف تهران به دست همسر و دوس‌پسر همسرش!!!
-
-طبق اعلام پلیس، این زن و دوست‌پسرش برای تصاحب اموال، دو مرد قاتل افغان رو اجیر کردن.
-زن با ریختن داروی خواب‌آور داخل غذای شوهرش، زمینه قتل رو فراهم کرد.
-بعد از بیهوش شدن همسرش اورا خفه کردند و کشتند
-+جسد رو به ویلایی در شمال بردن و داخل بشکه اسید قرار دادن تا آثار قتل رو از بین ببرن! و جسد مرد کاملا از بین رفت !
-اما نقشه‌شون لو رفت و چهار متهم بازداشت شدن!
-
-💋 @Tasiyanc
 </div>
 

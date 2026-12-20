@@ -1,8 +1,33 @@
 # آرشیو کانال tasiyanc - صفحه 16
 
-📅 آخرین بروزرسانی: 1405/09/29 03:10
+📅 آخرین بروزرسانی: 1405/09/29 12:09
 
 ---
+
+## tasiyanc — post 11590
+
+<div align="center"><img src="files/post_11590_tasiyanc_11590.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+قیمت هر دلار 🇺🇸 302000 تومان
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11589
+
+<div align="center"><video src="files/post_11589_tasiyanc_11589.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11589_tasiyanc_11589.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵اینجا زندانِ جزیره «فوکوک» در ویتنامه؛ جایی که اسرای جنگی فقط با یه قاشق و قوطی حلبی تونستن زیرِ زمین تونل بزنن و از این جهنم فرار کنن.
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11588
 
@@ -249,33 +274,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 + ک*صکش هول راس میگی پسر سوار کن
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11567
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵مجموعه 15 کانفیگ وایرگارد «مخصوص گیم و دانلود » اختصاصی پرسرعت برای اندروید و آیفون برنامه WG TUNNEL & Windscribe
-
-تست شده با تمام اپراتورها و وای‌فای 🛜🛜🛜🛜
-با وارد کردن فایل zip داخل برنامه 15 کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید .
-حجم و کاربر نامحدود 🟢
-
-تست شده با تمام اپراتورها
-
-دانلود 🍏 Android 🏳️ iOS
-
-آموزش اتصال با WgTunnel
-
-آموزش اتصال با فیلترشکن Windscribe
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11566
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨با دو میلیون تومن 84 میلیون بردم 🚨 ⭐فقط رو فرمایی که می‌ذاره بکار صدرصد میگیره همه ی بازیاش لامصب ✔️💲 بیا تو قاب جا نمونی 📱🙂🅰r6 https://t.me/+RrGdOLHKcxVhNWM0
 </div>
 
