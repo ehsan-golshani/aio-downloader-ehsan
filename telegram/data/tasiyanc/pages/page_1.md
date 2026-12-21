@@ -1,12 +1,129 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/30 12:11
+📅 آخرین بروزرسانی: 1405/09/30 21:53
 
 ---
 
-## tasiyanc — post 11930
+## tasiyanc — post 11939
 
-<div align="center"><a href="files/post_11930_@Tasiyanc 🇫🇮.ovpn" target="_blank" class="file-link" style="color:#2ea4d9;">📎 @Tasiyanc 🇫🇮.ovpn</a></div>
+<div align="center"><video src="files/post_11939_tasiyanc_11939.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11939_tasiyanc_11939.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨خبرگزاری الحدث :
+
+ترور دو سردار سپاه در عراق به سبک ترور سردار سلیمانی با پهپادی آمریکایی
+
+
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11938
+
+<div align="center"><video src="files/post_11938_tasiyanc_11938.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11938_tasiyanc_11938.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 هوش‌ مصنوعی GPT6.3 Astar 🤖 داره آبروی همه رو میبره و تشخیص میده مردا تو مصاحبه با زنا کجای زنارو نگاه میکنن حالا تشخیصی داده رونالدو و مسی تو مصاحبه با مجری خانم همش داشتن ممه های مجریو دید میزدن :
+
+
+آپدیت جدید Open Ai واقعا ترکونده فعلا ده صفر از رقیباش زده جلو
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11937
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔥 می‌دونستید تیپیسترهای برتر تیپ رادار در هفته گذشته چند فرم وین ثبت کردند؟ 🥇 Rezake 📝 تعداد فرم‌های ثبت‌شده: ۱۰ ☑ تعداد فرم‌های وین: ۸ 📊 درصد موفقیت: ۸۰٪ 🥈 Alitipster 📝 تعداد فرم‌های ثبت‌شده: ۱۵ ☑ تعداد فرم‌های وین: ۱۲ 📊 درصد موفقیت: ۸۰٪ 🥉 Tipster1one…
+</div>
+
+## tasiyanc — post 11936
+
+<div align="center"><img src="files/post_11936_tasiyanc_11936.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔥 می‌دونستید تیپیسترهای برتر تیپ رادار در هفته گذشته چند فرم وین ثبت کردند؟
+
+🥇 Rezake
+📝 تعداد فرم‌های ثبت‌شده: ۱۰
+☑ تعداد فرم‌های وین: ۸
+📊 درصد موفقیت: ۸۰٪
+
+🥈 Alitipster
+📝 تعداد فرم‌های ثبت‌شده: ۱۵
+☑ تعداد فرم‌های وین: ۱۲
+📊 درصد موفقیت: ۸۰٪
+
+🥉 Tipster1one
+📝 تعداد فرم‌های ثبت‌شده: ۲۹
+☑ تعداد فرم‌های وین: ۲۰
+📊 درصد موفقیت: ۶۹٪
+
+🚀 مجموعاً ۴۰ فرم وین از ۵۴ فرم ثبت‌شده توسط سه تیپیستر برتر هفته!
+🆔 @TipradarAi
+
+🎯 همین حالا وارد تیپ رادار شوید، و آخرین تیپ های امروز رو ببینید 👇🅰g30
+🌐 https://tipradar.ai/fa/football/tips
+</div>
+
+## tasiyanc — post 11935
+
+<div align="center"><img src="files/post_11935_tasiyanc_11935.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨فوری؛ نتانیاهو: قرار بود امروز 21 دسامبر حمله‌ای گسترده به ایران انجام داده باشیم.
+
+نخستین تصمیمی که آیزنکوت و لیبرمن اتخاذ کردن، لغو حمله به ایران بود.
+۱۲ روز پیش دستور آماده‌سازی برای حمله‌ای گسترده به ایران رو صادر کردم.
+فرصت طلایی برای ضربه زدن به توانمندی‌های ایران رو از دست دادیم.
+ادامه محاصره دریایی در تنگه هرمز، مانع از توسعه توانمندی‌های نظامی ایران نخواهد شد.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11934
+
+<div align="center"><img src="files/post_11934_tasiyanc_11934.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+هه‌نگاو:
+طلبه «حسین تحریری» ۲۹ ساله اهل قم و ساکن مشهد به جرم کمک به مجروحان اعتراضات دی ماه در دادگاه ویژه روحانیت به اعـدام محکوم شد.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11933
+
+<div align="center"><video src="files/post_11933_tasiyanc_11933.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11933_tasiyanc_11933.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیوی وایرال شده در ۲۴ ساعت گذشته از حس حال زیبای ایران👑 پیش از انقلاب ( نزدیک به ۴۷ سال پیش)
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11932
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r30 ✈️@Tabanii_Mafia
+</div>
+
+## tasiyanc — post 11931
+
+<div align="center"><img src="files/post_11931_tasiyanc_11931.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r30
+✈️@Tabanii_Mafia
+</div>
+
+## tasiyanc — post 11930
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
@@ -159,116 +276,6 @@ https://jhet0n.online/fa/?btag=2786270
 🔴تو تهران چندتا پسر دو پیک عرق خوردن مست شدن دعواشون میشه و اینجوری وسط خیابون دارن همدیگه رو میزنن،که آخرش چند نفر با شوکر میریزن سرشون اینا هم میرینن تو شلوارشون و الفرار!
 
 دو پیک کمتر زندگی بهتر
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11915
-
-<div align="center"><video src="files/post_11915_tasiyanc_11915.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11915_tasiyanc_11915.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴دو روز پیش یه دختر و پسر توی مشهد، موقع پخش سرود جمهوری اسلامی در نزدیکی تجمعات، به شهدا و سرود ملی توهین کرده بودن.
-
-در کمتر از ۲۴ساعت، جفتشون بازداشت شدن و دختره اومد جلوی دوربین و گفت:
-من طرفدار جمهوری اسلامیم و امنیت ما بخاطر شهداست.
-پسرم اعلام کرد دیگه هیچ ارتباطی با دختره نداره
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11914
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️☑️🅰r29 ✔️@Tipster_Mafiaa
-</div>
-
-## tasiyanc — post 11913
-
-<div align="center"><img src="files/post_11913_tasiyanc_11913.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️☑️🅰r29
-✔️@Tipster_Mafiaa
-</div>
-
-## tasiyanc — post 11912
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-مناسب وبگردی و جمنای ✅
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11911
-
-<div align="center"><video src="files/post_11911_tasiyanc_11911.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11911_tasiyanc_11911.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴یه ویدیو وایرال شده وحشتناک از دکتری که داره میگه بیمار 12 سالم با نفخ شکم پیشم مراجعه کرده و فهمیدم حامله هست
-
-صدای گریه و التماس های دختر بچه هم پشت دوربین میاد که میگه توروخدا به خانوادم چیزی نگین پدرم متعصب و مذهبیه اول مامانم رو و بعد منو میکشه
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11910
-
-<div align="center"><img src="files/post_11910_tasiyanc_11910.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴امروز ۲۹ آذر، روزِ پسره.
-این برای اولین باره که روز پسر به تقویم کشور اضافه شده
-
-تبریک به پسرای بامعرفت کانالمون  💚
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11909
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰28 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11908
-
-<div align="center"><img src="files/post_11908_tasiyanc_11908.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷
-
-🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
-5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰28
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11906
-
-<div align="center"><video src="files/post_11906_tasiyanc_11906.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11906_tasiyanc_11906.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ایلان ماسک: تا ۴ـ۵ سال دیگه اصلا نیازی نیست پزشکی بخونین!
-
-تا ۵ سال دیگه ربات ها به کمک هوش مصنوعی، خیلی بهتر از پزشکای فعلی کارشون رو انجام میدن و دیگه نیازی به اونا نیست.
-اگرم میخواین پزشکی بخونین، فقط برای روابط اجتماعی توی اون محیطی که هستین خوبه.
-
-
 💋 @Tasiyanc
 </div>
 

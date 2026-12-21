@@ -1,8 +1,181 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/09/30 12:11
+📅 آخرین بروزرسانی: 1405/09/30 21:53
 
 ---
+
+## tasiyanc — post 11893
+
+<div align="center"><video src="files/post_11893_tasiyanc_11893.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11893_tasiyanc_11893.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️
+✅️
+✅️
+✅️
+
+1️⃣
+2️⃣
+1️⃣
+2️⃣
+1️⃣
+2️⃣
+1️⃣
+2️⃣
+1️⃣
+2️⃣
+
+🔔سایت رسمی وانیکس بت
+🔔
+
+8️⃣ کد هدیه بونوس 200% برای اولین واریز 
+💰
+💰
+💰
+👇
+
+1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)
+🪙
+IRANOFF
+
+1️⃣کانال فارسی 1Xbet
+👇
+
+📱
+https://t.me/IRANOFF_1XBET
+</div>
+
+## tasiyanc — post 11892
+
+<div align="center"><video src="files/post_11892_tasiyanc_11892.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11892_tasiyanc_11892.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 
+1️⃣
+
+
+🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!)
+
+1️⃣ کد هدیه (لمس برای کپی):
+IRANOFF
+
+🅰27
+
+🤩 دانلود اپلیکیشن بدون فیلتر + لینک ثبت‌نام 👇
+
+🚀
+T.ME/IRANOFF_1XBET
+
+🚀
+</div>
+
+## tasiyanc — post 11890
+
+<div align="center"><video src="files/post_11890_tasiyanc_11890.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11890_tasiyanc_11890.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیو وایرال شده از واکنش حیوانات مختلف وقتی یه نفر وانمود می‌کنه مُرده؛ واکنش‌هاشون خیلی جالب و پشم ریزونه حتما ببینید!
+
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11889
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵مجموعه 34 سرور اختصاصی آلمان 🇩🇪 پرسرعت برای اندروید و آیفون برنامه NPV Tunnel 🌟
+
+تست شده با تمام اپراتورها و وای‌فای 🛜🛜🛜🛜
+با وارد کردن این فایل داخل نپستر ۳۴ کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید
+آموزش اتصال
+
+برنامه اندروید🕹
+
+دانلود برنامه آیفون 📱
+
+
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 11888
+
+<div align="center"><video src="files/post_11888_tasiyanc_11888.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11888_tasiyanc_11888.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 خود هلال‌احمر تو برف گیر کرده و داشت به ماشین‌ها اخطار می‌داد مراقب باشن که تو همون لحظه یه نیسان آبی خیلی ریلکس یه جور گازشو گرفت انگار هوا آفتابیه ۳۰ متر جلوتر چپ کرد :)
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11887
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️✅️✅️✅️
+1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣
+🔔سایت رسمی وانیکس بت🔔
+8️⃣ کد هدیه بونوس 200% برای اولین واریز 💰💰💰👇
+1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)🪙
+IRANOFF
+1️⃣کانال فارسی 1Xbet👇
+📱
+https://t.me/IRANOFF_1XBET
+</div>
+
+## tasiyanc — post 11886
+
+<div align="center"><img src="files/post_11886_tasiyanc_11886.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 1️⃣
+
+🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!)
+1️⃣ کد هدیه (لمس برای کپی):
+IRANOFF
+
+🅰g27
+🤩 دانلود اپلیکیشن بدون فیلتر + لینک ثبت‌نام 👇
+🚀
+T.ME/IRANOFF_1XBET
+🚀
+</div>
+
+## tasiyanc — post 11885
+
+<div align="center"><video src="files/post_11885_tasiyanc_11885.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11885_tasiyanc_11885.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+« ویدیو وایرال شده » چندتا تیک تاکر ایرانی🇮🇷 که دارن مواد می‌زنن و مشروب میخورن توی تیک تاک پست کردن و حسابی سروصدا کرده!
+
+وضعیت خیلی خرابه
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11884
+
+<div align="center"><video src="files/post_11884_tasiyanc_11884.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11884_tasiyanc_11884.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یه زوج ایـرانـی به مناسبت ازدواجشون، این کلیپ خیره کننده رو منتشر کردن که حسابی سروصدا کرده :
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11883
 
@@ -176,151 +349,5 @@ IRANOFF
 1️⃣کانال فارسی 1Xbet👇
 📱
 https://t.me/IRANOFF_1XBET
-</div>
-
-## tasiyanc — post 11872
-
-<div align="center"><img src="files/post_11872_tasiyanc_11872.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 1️⃣
-
-🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!)
-1️⃣ کد هدیه (لمس برای کپی):
-IRANOFF
-
-🅰g26
-🤩 دانلود اپلیکیشن بدون فیلتر + لینک ثبت‌نام 👇
-🚀
-T.ME/IRANOFF_1XBET
-🚀
-</div>
-
-## tasiyanc — post 11871
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅ ترون،تتر و گرام نقد کن ، فوری پول بگیر 💸 خرید و فروش آسان ارز با پلتفرم ارزینکس ✅ بدون نیاز به احراز هویت ✅ تسویه ریالی اتوماتیک ✅ واریز و برداشت آنی ⛔ همچنین به‌ازای دعوت دوستانتون به ربات جایزه نقدی بگیرید! 🤖 @arrzinexbot ✅ arzinex.net 📞 @Arzinexsup…
-</div>
-
-## tasiyanc — post 11870
-
-<div align="center"><img src="files/post_11870_tasiyanc_11870.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅ ترون،تتر و گرام نقد کن ، فوری پول بگیر
-
-💸 خرید و فروش آسان ارز با پلتفرم ارزینکس
-
-✅ بدون نیاز به احراز هویت
-✅ تسویه ریالی اتوماتیک
-✅ واریز و برداشت آنی
-
-⛔ همچنین به‌ازای دعوت دوستانتون به ربات جایزه نقدی بگیرید!
-
-🤖 @arrzinexbot
-✅ arzinex.net
-📞 @Arzinexsup
-🚀 @Arrzinex
-</div>
-
-## tasiyanc — post 11869
-
-<div align="center"><video src="files/post_11869_tasiyanc_11869.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11869_tasiyanc_11869.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴به تازگی یه چالش راه افتاده که دخترا، ساعت ۳ صبح شوهرشون رو بیدار میکنن و میگن گشنمه!
-
-و اما واکنش شوهراشون خیلی جالبه:
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11868
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی پرسرعت OpenVPN 
-📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-در صورت ارور چند بار بزنید
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11867
-
-<div align="center"><video src="files/post_11867_tasiyanc_11867.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11867_tasiyanc_11867.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⏺طبق برآوردها؛ ایران
-🇮🇷 با ۲.۴ میلیون نفر همجـنسگرا
-🌈 در رتبه ۱۳ کشورهای دارای بیشترین همجـنسگرا قرار گرفته.
-
-1. 🇮🇳 هند — 38.6 میلیون نفر.
-2. 🇨🇳 چین — 37.4 میلیون نفر.
-3. 🇺🇸 آمریکا — 9.2 میلیون نفر.
-4. 🇮🇩 اندونزی — 7.5 میلیون نفر.
-5. 🇵🇰 پاکستان — 6.7 میلیون نفر.
-6. 🇳🇬 نیجریه — 6.3 میلیون نفر.
-7. 🇧🇷 برزیل — 5.6 میلیون نفر.
-8. 🇲🇽 مکزیک — 3.5 میلیون نفر.
-9. 🇯🇵 ژاپن — 3.2 میلیون نفر.
-10. 🇪🇬 مصر — 3.1 میلیون نفر.
-11. 🇨🇩 کنگو — 3.0 میلیون نفر.
-12. 🇻🇳 ویتنام — 2.7 میلیون نفر.
-13. 🇮🇷 ایران — 2.4 میلیون نفر.
-14. 🇩🇪 آلمان — 2.2 میلیون نفر.
-15. 🇹🇭 تایلند — 1.9 میلیون نفر.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11866
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️
-☑️🅰r26 
-✔️@Tipster_Mafiaa
-</div>
-
-## tasiyanc — post 11865
-
-<div align="center"><img src="files/post_11865_tasiyanc_11865.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️
-☑️🅰r26
-
-✔️@Tipster_Mafiaa
-</div>
-
-## tasiyanc — post 11864
-
-<div align="center"><video src="files/post_11864_tasiyanc_11864.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11864_tasiyanc_11864.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴جادوگر غنایی
-🇬🇭 معروف به پیشگو :
-
-هفته ی دیگه جنگ «ایران و آمریکا» مجددا آغاز میشه.
-
-
-💋 @Tasiyanc
 </div>
 

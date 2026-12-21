@@ -1,8 +1,123 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/09/30 12:11
+📅 آخرین بروزرسانی: 1405/09/30 21:53
 
 ---
+
+## tasiyanc — post 11811
+
+<div align="center"><img src="files/post_11811_tasiyanc_11811.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+↔️ بدون معطلی و زیر 30 ثانیه ارز نقد کن و آنی پول بگیر!
+
+✅بدون نیاز به احراز هویت
+✅واریز و برداشت فوری
+✅تسویه ریالی آنی
+🪙ترون ، 💲تتر ، 🪙گرام و ...
+
+✅ arzinex.net
+🤖 @arrzinexbot
+📞 @Arzinexsup
+🚀 @Arrzinex
+</div>
+
+## tasiyanc — post 11810
+
+<div align="center"><video src="files/post_11810_tasiyanc_11810.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11810_tasiyanc_11810.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻 این دخترخانم داشت تو بندرعباس تولید محتوا میکرد یه پسر بهش تیکه میپرونه، اما رفیق دختره شاهکار خلق کرد :
+
+صدا کم!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11809
+
+<div align="center"><video src="files/post_11809_tasiyanc_11809.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11809_tasiyanc_11809.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻میلاد خواه بلاگر معروف اینستاگرام که الان نزدیک به 8 میلیون فالوور داره، به جرم « معاونت تو سرقت مسلحانه » دستگیر شد!
+
+اظهارات میلاد خواه :
+فهمیدم یکی از کسایی که تو تبریز تبلیغ برند پوشاکش رو کردم، کلی ارز دیجیتال داره.
+دوتا از رفیقام رو فرستادم برن سر وقتش که موفق نشدن.
+نهایتا یه کیف آوردن که داخلش 31 بسته و نیم دلار + 2 کیلو شمش طلا بود.
+از روی نداری این نقشه رو کشیدم...
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11808
+
+<div align="center"><video src="files/post_11808_tasiyanc_11808.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11808_tasiyanc_11808.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تو مسابقه «زیباترین دختر ایتالیا»، شرکت‌کننده‌هارو مجبور کردن بیکینی بپوشن و جلوی یه مشت پیرمرد که سیخ کردن نشستن پشت میز داوری، بدنشون رو به نمایش بذارن تا آقایون درباره خوشگلی و اندامشون تصمیم بگیرن!
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11807
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r22 ✈️@Tabanii_Mafia
+</div>
+
+## tasiyanc — post 11806
+
+<div align="center"><img src="files/post_11806_tasiyanc_11806.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r22
+✈️@Tabanii_Mafia
+</div>
+
+## tasiyanc — post 11805
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+در صورت ارور چند بار بزنید « سرور شلوغه »
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11804
+
+<div align="center"><img src="files/post_11804_tasiyanc_11804.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻بعد از انتخاب نازنین شریفیان به عنوان یک ایرانی‌تبار دیگر در کابینه جدید اسرائیل🇮🇱؛ وزیر گردشگری شد!
+
+«مئیرَو بن‌آری» با ریشه خانوادگی ایرانی، به‌عنوان وزیر گردشگری در دولت جدید گادی آیزنکوت منصوب شده است. پدر او ایرانی‌تبار است و خانواده‌اش از ایران به اسرائیل مهاجرت کرده‌اند.
+تصور کنید در جمهوری اسلامی، فردی با ریشه اسرائیلی به یکی از جایگاه‌های مهم کابینه منصوب می‌شد؛ واکنش جریان‌های تندرو چه بود؟
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11803
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰21 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
 
 ## tasiyanc — post 11802
 
@@ -153,127 +268,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 میکسمون عالی برد شد ❤️✅🅰r21
 ✈️@Tabanii_Mafia
-</div>
-
-## tasiyanc — post 11791
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-@Tasiyanc 🇮🇹.ovpn
-</div>
-
-## tasiyanc — post 11790
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی OpenVPN 📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-در صورت ارور چند بار بزنید « سرور شلوغه »
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11789
-
-<div align="center"><video src="files/post_11789_tasiyanc_11789.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11789_tasiyanc_11789.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻 «پانچ» بچه میمون دوست داشتنی و محبوب در فضای مجازی در شانزده ماهگی جان باخت
-پانچ، بچه‌میمون ژاپنی که پس از طرد شدن از سوی مادرش با در آغوش گرفتن عروسک یک اورانگوتان به شهرت جهانی رسید، در باغ‌وحشی در نزدیکی توکیو جان باخت. مسئولان باغ‌وحش در حال بررسی علت دقیق مرگ او هستند.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11788
-
-<div align="center"><video src="files/post_11788_tasiyanc_11788.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11788_tasiyanc_11788.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻یه پسر ۲۳ ساله که از عشقش جدا شده، تو بیمارستان روان بستریش کردن و جوری میخونه، انگار خوده شادمهر اومده کنسرت زنده گذاشته.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11787
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
-</div>
-
-## tasiyanc — post 11786
-
-<div align="center"><img src="files/post_11786_tasiyanc_11786.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💎سایت بین المللی ژتون بت💎
-
-🆗معتبرترین سایت روسی فعال در ایران🆗
-
-⭐️شارژ از طریق کارت بانکی،ارز،ووچر
-⭐️تسویه حساب سریع و امن بدون احرازهویت
-
-➡️هدایا سایت جهانی ژتون بت:
-واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍
-5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی
-5️⃣1️⃣🔣  شارژ اضافی برای شارژ ارزی
-0️⃣0️⃣1️⃣ اسپین رایگان هفتگی
-0️⃣2️⃣🔣 برگشت باخت روزانه برای بازی های کازینویی
-0️⃣2️⃣🔣برگشت باخت هفتگی برای شرط بندی ورزشی
-
-🤩دنیای هدایا بینظیر در ژتون بت🙂
-
-🖥️ادرس ورود به سایت:
-https://jhet0n.online/fa/?btag=2786270
-🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
-💖کانال اطلاع رسانی:👇🅰20
-🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 11784
-
-<div align="center"><img src="files/post_11784_tasiyanc_11784.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-طی سال‌های گذشته کدوم کشور ها از سوی ایالات متحده آمریکا 🇺🇸 محاصره اقتصادی شدن و چه بلایی سر اون کشور و مردمشون اومده ؟!
-
-عمق فاجعه و خیلی خلاصه تو یه بنر زدیم و خیلی چیزا هم نوشته نشده !!!
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11783
-
-<div align="center"><video src="files/post_11783_tasiyanc_11783.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11783_tasiyanc_11783.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 این برج در خیابان فرشته تهران متری ۱۰ هزار دلار قیمت دارد
-یعنی یک واحد ۴۰۰ متری، ۴ میلیون دلار
-
-با ۴ میلیون دلار تو آمریکا میشه جزیره خرید.
-
-‌
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11782
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-اپلیکیشن اختصاصی آمیتیس‌بت📱
-سریع، آسان و آنی👑
-https://AmitisBet.com/
 </div>
 

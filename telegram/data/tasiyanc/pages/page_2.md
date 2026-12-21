@@ -1,8 +1,118 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/09/30 12:11
+📅 آخرین بروزرسانی: 1405/09/30 21:53
 
 ---
+
+## tasiyanc — post 11915
+
+<div align="center"><video src="files/post_11915_tasiyanc_11915.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11915_tasiyanc_11915.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴دو روز پیش یه دختر و پسر توی مشهد، موقع پخش سرود جمهوری اسلامی در نزدیکی تجمعات، به شهدا و سرود ملی توهین کرده بودن.
+
+در کمتر از ۲۴ساعت، جفتشون بازداشت شدن و دختره اومد جلوی دوربین و گفت:
+من طرفدار جمهوری اسلامیم و امنیت ما بخاطر شهداست.
+پسرم اعلام کرد دیگه هیچ ارتباطی با دختره نداره
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11914
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️☑️🅰r29 ✔️@Tipster_Mafiaa
+</div>
+
+## tasiyanc — post 11913
+
+<div align="center"><img src="files/post_11913_tasiyanc_11913.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️☑️🅰r29
+✔️@Tipster_Mafiaa
+</div>
+
+## tasiyanc — post 11912
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب وبگردی و جمنای ✅
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11911
+
+<div align="center"><video src="files/post_11911_tasiyanc_11911.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11911_tasiyanc_11911.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴یه ویدیو وایرال شده وحشتناک از دکتری که داره میگه بیمار 12 سالم با نفخ شکم پیشم مراجعه کرده و فهمیدم حامله هست
+
+صدای گریه و التماس های دختر بچه هم پشت دوربین میاد که میگه توروخدا به خانوادم چیزی نگین پدرم متعصب و مذهبیه اول مامانم رو و بعد منو میکشه
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11910
+
+<div align="center"><img src="files/post_11910_tasiyanc_11910.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴امروز ۲۹ آذر، روزِ پسره.
+این برای اولین باره که روز پسر به تقویم کشور اضافه شده
+
+تبریک به پسرای بامعرفت کانالمون  💚
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11909
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰28 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11908
+
+<div align="center"><img src="files/post_11908_tasiyanc_11908.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷
+
+🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
+5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰28
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11906
+
+<div align="center"><video src="files/post_11906_tasiyanc_11906.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11906_tasiyanc_11906.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ایلان ماسک: تا ۴ـ۵ سال دیگه اصلا نیازی نیست پزشکی بخونین!
+
+تا ۵ سال دیگه ربات ها به کمک هوش مصنوعی، خیلی بهتر از پزشکای فعلی کارشون رو انجام میدن و دیگه نیازی به اونا نیست.
+اگرم میخواین پزشکی بخونین، فقط برای روابط اجتماعی توی اون محیطی که هستین خوبه.
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11905
 
@@ -175,179 +285,6 @@
 🔴الهی غصه‌هاتون کم و خوشحالیتون بی‌نهایت باشه « صبحتون بخیر 🤩 »
 
 📍بلوار ساحلی، جزیره هرمز
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11893
-
-<div align="center"><video src="files/post_11893_tasiyanc_11893.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11893_tasiyanc_11893.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️
-✅️
-✅️
-✅️
-
-1️⃣
-2️⃣
-1️⃣
-2️⃣
-1️⃣
-2️⃣
-1️⃣
-2️⃣
-1️⃣
-2️⃣
-
-🔔سایت رسمی وانیکس بت
-🔔
-
-8️⃣ کد هدیه بونوس 200% برای اولین واریز 
-💰
-💰
-💰
-👇
-
-1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)
-🪙
-IRANOFF
-
-1️⃣کانال فارسی 1Xbet
-👇
-
-📱
-https://t.me/IRANOFF_1XBET
-</div>
-
-## tasiyanc — post 11892
-
-<div align="center"><video src="files/post_11892_tasiyanc_11892.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11892_tasiyanc_11892.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 
-1️⃣
-
-
-🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!)
-
-1️⃣ کد هدیه (لمس برای کپی):
-IRANOFF
-
-🅰27
-
-🤩 دانلود اپلیکیشن بدون فیلتر + لینک ثبت‌نام 👇
-
-🚀
-T.ME/IRANOFF_1XBET
-
-🚀
-</div>
-
-## tasiyanc — post 11890
-
-<div align="center"><video src="files/post_11890_tasiyanc_11890.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11890_tasiyanc_11890.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو وایرال شده از واکنش حیوانات مختلف وقتی یه نفر وانمود می‌کنه مُرده؛ واکنش‌هاشون خیلی جالب و پشم ریزونه حتما ببینید!
-
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11889
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵مجموعه 34 سرور اختصاصی آلمان 🇩🇪 پرسرعت برای اندروید و آیفون برنامه NPV Tunnel 🌟
-
-تست شده با تمام اپراتورها و وای‌فای 🛜🛜🛜🛜
-با وارد کردن این فایل داخل نپستر ۳۴ کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید
-آموزش اتصال
-
-برنامه اندروید🕹
-
-دانلود برنامه آیفون 📱
-
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 11888
-
-<div align="center"><video src="files/post_11888_tasiyanc_11888.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11888_tasiyanc_11888.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 خود هلال‌احمر تو برف گیر کرده و داشت به ماشین‌ها اخطار می‌داد مراقب باشن که تو همون لحظه یه نیسان آبی خیلی ریلکس یه جور گازشو گرفت انگار هوا آفتابیه ۳۰ متر جلوتر چپ کرد :)
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11887
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️✅️✅️✅️
-1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣
-🔔سایت رسمی وانیکس بت🔔
-8️⃣ کد هدیه بونوس 200% برای اولین واریز 💰💰💰👇
-1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)🪙
-IRANOFF
-1️⃣کانال فارسی 1Xbet👇
-📱
-https://t.me/IRANOFF_1XBET
-</div>
-
-## tasiyanc — post 11886
-
-<div align="center"><img src="files/post_11886_tasiyanc_11886.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 1️⃣
-
-🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!)
-1️⃣ کد هدیه (لمس برای کپی):
-IRANOFF
-
-🅰g27
-🤩 دانلود اپلیکیشن بدون فیلتر + لینک ثبت‌نام 👇
-🚀
-T.ME/IRANOFF_1XBET
-🚀
-</div>
-
-## tasiyanc — post 11885
-
-<div align="center"><video src="files/post_11885_tasiyanc_11885.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11885_tasiyanc_11885.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-« ویدیو وایرال شده » چندتا تیک تاکر ایرانی🇮🇷 که دارن مواد می‌زنن و مشروب میخورن توی تیک تاک پست کردن و حسابی سروصدا کرده!
-
-وضعیت خیلی خرابه
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11884
-
-<div align="center"><video src="files/post_11884_tasiyanc_11884.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11884_tasiyanc_11884.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-یه زوج ایـرانـی به مناسبت ازدواجشون، این کلیپ خیره کننده رو منتشر کردن که حسابی سروصدا کرده :
-
 
 💋 @Tasiyanc
 </div>
