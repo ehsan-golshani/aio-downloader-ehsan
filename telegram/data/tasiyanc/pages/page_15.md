@@ -1,8 +1,52 @@
 # آرشیو کانال tasiyanc - صفحه 15
 
-📅 آخرین بروزرسانی: 1405/09/30 02:17
+📅 آخرین بروزرسانی: 1405/09/30 12:11
 
 ---
+
+## tasiyanc — post 11625
+
+<div align="center"><img src="files/post_11625_tasiyanc_11625.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet
+
+🔥 مسابقات امروز 👍
+⚽️ بایرن مونیخ - هرتابرلین
+🌎 ساعت ۲۳:۱۵
+⚽️ اینتر میلان - جنوا
+🌎 ساعت ۲۳:۳۰
+
+💸 ضرایب ویژه و رقابتی
+⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
+
+🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
+
+✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
+🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
+
+کانال سایت:
+✅ https://t.me/BerryBetOfficial
+آدرس سایت:🅰r10
+🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+</div>
+
+## tasiyanc — post 11624
+
+<div align="center"><video src="files/post_11624_tasiyanc_11624.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11624_tasiyanc_11624.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴تو‌ ممسنی مانور زلزله برگزار کردن و این شاهکار خلق شده 😂
+
+همه‌اش سواله؛
+چرا به کلانتری زنگ زد…
+چرا گروهبانه در ماشین رو واسه سرباز وا کرد…
+چرا هلال احمر بی تفاوت از کنار مصدوم‌ها رد می‌شه…
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11623
 
@@ -260,34 +304,6 @@ R9🅰
 طلای ۱۸ عیار هم از ۸۶ صدم گرم رسیده به ۷۵ صدم گرم.
 یعنی تو یه هفته بدون اینکه یه تومن از حسابت کم بشه،
 حقوقت به دلار ۱۱ درصد و به طلا ۱۳ درصد آب رفت!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11604
-
-<div align="center"><video src="files/post_11604_tasiyanc_11604.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11604_tasiyanc_11604.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو وایرال شده از نـخست وزیـر ایتالیـا🇮🇹 که در جلسه رسمی گوزید هم گردن گرفت وهم باعث خنده و خوشحالی حضار شد ولی اینا ریدن توی کشور گردن نمی‌گیرن !
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11603
-
-<div align="center"><img src="files/post_11603_tasiyanc_11603.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تسنیم :
-با توجه به برگزاری اجلاس سازمان همکاری‌های اقتصادی (اکو) تو تهران؛
-
-همه‌ی دستگاه‌های اجرایی، ادارات، بانک‌ها و نهادهای عمومی شهر تهران روز چهارشنبه 11 آذر تعطیل و مدارس و دانشگاه‌ها به صورت مجازی برگزار میشن.
-
 
 💋 @Tasiyanc
 </div>

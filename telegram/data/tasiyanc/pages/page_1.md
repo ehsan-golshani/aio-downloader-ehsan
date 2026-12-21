@@ -1,8 +1,42 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/09/30 02:17
+📅 آخرین بروزرسانی: 1405/09/30 12:11
 
 ---
+
+## tasiyanc — post 11930
+
+<div align="center"><a href="files/post_11930_@Tasiyanc 🇫🇮.ovpn" target="_blank" class="file-link" style="color:#2ea4d9;">📎 @Tasiyanc 🇫🇮.ovpn</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب وبگردی و جمنای ✅
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11929
+
+<div align="center"><video src="files/post_11929_tasiyanc_11929.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11929_tasiyanc_11929.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴اظهارات‌ اخوند یونس ترابی راجب شب چله :
+شب یلدا منفورترین شب سال هست و مردم قبلا حالشون از این شب بهم میخورد. برای همین از روی عصبانیت میوه تابستونی رو توی زمستون میخوردن.
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11928
 
@@ -234,45 +268,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 تا ۵ سال دیگه ربات ها به کمک هوش مصنوعی، خیلی بهتر از پزشکای فعلی کارشون رو انجام میدن و دیگه نیازی به اونا نیست.
 اگرم میخواین پزشکی بخونین، فقط برای روابط اجتماعی توی اون محیطی که هستین خوبه.
 
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11905
-
-<div align="center"><video src="files/post_11905_tasiyanc_11905.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11905_tasiyanc_11905.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴توی وصیت‌نامه وارن بافت که کمتر از یک ماه پیش درگذشت، تقسیم اموال به این شکل انجام شده:
-
-- حدود ۰.۰۰۲٪ اموالش به دستیار و مدیر مالی ارشدش میرسه. (تقریبا ۲ میلیون دلار)
-- حدود ۰.۰۴٪ اموالش به فرزندانش میرسه. (تقریبا ۲۰ میلیون دلار)
-- حدود ۰.۰۶٪ اموالش به همسرش میرسه. (تقریبا ۱۰۰ میلیون دلار)
-- و در نهایت حدود ۹۹.۹٪ اموالش به خیریه‌ها اختصاص داده میشه. (بیش از ۱۵۰ میلیارد دلار!)
-
-حالا نکته داستان چیه که باعث میشه پشمای همه بریزه ؟
-خیریه‌هایی که تقریبا تمام اموال وارن بافت بهشون میرسه، توسط فرزندان خود بافت اداره میشن.
-در واقع وارن بافت با این کار باعث شد اداره اموالش دست خود فرزنداش بیفته، اما چون در قالب خیریه بهشون رسیده، دیگه از مالیات معاف میشن!
-
-خدابیامرز از اولش معامله‌گر خبره ای بود سر حکومت‌شون کلاه رف😂
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11904
-
-<div align="center"><video src="files/post_11904_tasiyanc_11904.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11904_tasiyanc_11904.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو عجیب «وایرال شده» از یه مهاجر زن هندی🇮🇳 که وسط مترو تورنتو
-🇨🇦 شلوارشو کشیده پایین داره میشاشه
-
-نکته عجیب ماجرا اینه وقتی رفتن به پلیس گزارش دادن ، کسی که فیلم گرفته متهم شده و به زن هندی چیزی نگفتن
 
 💋 @Tasiyanc
 </div>

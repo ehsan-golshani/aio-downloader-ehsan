@@ -1,8 +1,36 @@
 # آرشیو کانال tasiyanc - صفحه 20
 
-📅 آخرین بروزرسانی: 1405/09/30 02:17
+📅 آخرین بروزرسانی: 1405/09/30 12:11
 
 ---
+
+## tasiyanc — post 11520
+
+<div align="center"><img src="files/post_11520_tasiyanc_11520.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵چه خبره ؟! یه جنایت هولناک دیگه از طرف پدر و مادر ؛ این‌بار در سنندج...
+
+«هلیا فتاحی» دختر ۱۶ ساله اهل سنندج، ۳۰ آبان به دست پدر و مادرش و به دلایل ناموسی به قتل رسیده.
+پدر و مادر « هلیا » با قرص خواب‌آور اورا بیهوش کرده و با قرار دادن بالش روی صورت خفه‌اش میکنن و بچه کشته میشه ، و بعدش میرن خودشونو تحویل میدن و با افتخار میگن کشتیم
++برخی از دوستای هلیا میگن که از دوس‌پسرش حامله بوده، که ما نمی‌تونیم این موضوع رو تایید یا تکذیب کنیم
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11519
+
+<div align="center"><video src="files/post_11519_tasiyanc_11519.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11519_tasiyanc_11519.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیو وایرال شده از جا انداختن مهره‌های یه شیر!
+
+الکس، شیر بازیگوشی که چند جای گردن و کمرش مهره‌ها از جا دررفته بود، توسط یه دکتر متخصص ارتوپدی حیوانات معالجه میشه و مهره‌هاش رو جا میندازه
+الکس هم بعد از درمان، از درد خلاص میشه و انگار حسابی حالش جا میاد.
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11518
 
@@ -230,31 +258,5 @@ https://t.me/+gagcxCKK4QQzNGI8
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 قطعی بشه مام میشیم عزیز دل خیلیا مثل جنگ ۴۰ روزه!
-</div>
-
-## tasiyanc — post 11500
-
-<div align="center"><video src="files/post_11500_tasiyanc_11500.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11500_tasiyanc_11500.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو وایرال شده از حرکات دیدنی و خارج از تصور منصور بهرامی،تنیسور ایرانی🇮🇷 که با سبک بازی متفاوتش تماشاگرها رو غافلگیر می‌کنه؛ حرکاتی که بیشتر از یه مسابقه تنیس، شبیه اجرای زنده و نمایش هنریه!
-
-فقط یه ایرانی می‌تونه اینقدر کسخل و باحال باشه😂😂
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11499
-
-<div align="center"><video src="files/post_11499_tasiyanc_11499.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11499_tasiyanc_11499.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-یه دلقکی رفته 15 ساعت پشت هم با لوسیا تو GTA 6 بدنسازی کار کرده , لوسیارو تبدیل کرده به رونی کولمن با جیسون داره دمبل میزنه 🤣
-
-
-💋 @Tasiyanc
 </div>
 

@@ -1,8 +1,34 @@
 # آرشیو کانال tasiyanc - صفحه 48
 
-📅 آخرین بروزرسانی: 1405/09/30 02:17
+📅 آخرین بروزرسانی: 1405/09/30 12:11
 
 ---
+
+## tasiyanc — post 10875
+
+<div align="center"><video src="files/post_10875_tasiyanc_10875.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10875_tasiyanc_10875.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵خودروی پرنده تسلا بالاخره رونمایی شد!
+
+​ایلان ماسک از نسل جدید Tesla Roadster پرده‌برداری کرد؛ خودرویی با تکنولوژی اسپیس‌ایکس که در رویداد رونمایی رسماً پرواز کرد و از روی چند ماشین گذشت!
+
+​💖 خلاصه مشخصات:
+💖 شتاب ۰ تا ۹۶: زیر ۱ ثانیه
+💖 فناوری: پیکره و پیشران‌های موشکی اسپیس‌ایکس
+💖زمان عرضه: سال ۲۰۲۸
+
+
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 10874
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📢 تورنمنت پاییزی بری بت؛ 5️⃣🔣1️⃣ میلیارد تومان جایزه! 🏆 🙂 فقط 3️⃣ روز دیگر فرصت دارید از جوایز این تورنمنت بهره مند شوید 👾 🃏 پاییز رو با یک رقابت داغ در کازینوی زنده Creedroomz شروع کن! 🎰 🎁 هر هفته 0️⃣5️⃣7️⃣ میلیون تومان جایزه نقدی ⏰ ۱ تا ۱۵ اکتبر 🏆 جایزه…
+</div>
 
 ## tasiyanc — post 10873
 
@@ -293,21 +319,5 @@ https://t.me/+EhV1Lz5aPVVlNWI0
 
 
 ⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10854
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-برد دیناموزاگرب Odd:1.98 @Aron_tip
-</div>
-
-## tasiyanc — post 10853
-
-<div align="center"><img src="files/post_10853_tasiyanc_10853.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-برد دیناموزاگرب
-Odd:1.98
-@Aron_tip
 </div>
 

@@ -1,8 +1,40 @@
 # آرشیو کانال tasiyanc - صفحه 13
 
-📅 آخرین بروزرسانی: 1405/09/30 02:17
+📅 آخرین بروزرسانی: 1405/09/30 12:11
 
 ---
+
+## tasiyanc — post 11670
+
+<div align="center"><img src="files/post_11670_tasiyanc_11670.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+بانو ال فانینگ بازیگر ۲۸ ساله آمریکایی🔝 و کراش ۹۹٪ پسرا، ازدواج کرد!
+
+گاس، رئیس هیئت‌مدیره مجله معروف رولینگ استون و فرزند یکی از بنیان‌گذاران این مجله‌ست.
+اما نکته‌ای جالب اینکه، قد نامزدش از خودش کمتره!
+• قد ال فانینگ : حدود 175
+•قد گاس ونر : حدود 168
+با احترام ریدم تو سلیقت بانو 🤌🏻
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11669
+
+<div align="center"><video src="files/post_11669_tasiyanc_11669.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11669_tasiyanc_11669.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💫ناسا از دقیق‌ترین تصاویر ثبت‌شده از ماه🌚 رونمایی کرد
+
+تصاویری خیره‌کننده که رنگ‌های
+طبیعی و واقعی سطح ماه را با جزئیاتی بی‌نظیر به نمایش می‌گذارند.
+این تصاویر نگاهی متفاوت به نزدیک‌ترین همسایه زمین دارند و زیبایی‌های پنهان سطح ماه را آشکار می‌کنند.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11668
 
@@ -272,34 +304,6 @@ G12🅰
 🔵تلگرام با آپدیت خفنی که داد رسما از اکسپلور رونمایی کرد
 
 « این قابلیت فعلا برای کابران پرمیوم هست بزودی برای تمام کاربران اجرایی خواهد شد »
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11646
-
-<div align="center"><img src="files/post_11646_tasiyanc_11646.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴دنیا جهان‌بخت جدیدا داره علیه یه دختری به اسم سوزان که نامزد مهراد جم هستش پست می‌زاره ( کون لق هر سه تاشون ) طرف کسی نیستیم
-
-جا داره از فیلم کمیاب بانو دنیا رونمایی کنیم !!!
-
-« مشاهده فیلم ساک زدنش برا تتلو »
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11645
-
-<div align="center"><video src="files/post_11645_tasiyanc_11645.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11645_tasiyanc_11645.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 ساسی دوست دختر دریکو آورده واسه موزیک ویدیوش ایرانی برقصه که اینم بلد نیست کسخل میزنه😂😂
-
 
 💋 @Tasiyanc
 </div>

@@ -1,8 +1,40 @@
 # آرشیو کانال tasiyanc - صفحه 42
 
-📅 آخرین بروزرسانی: 1405/09/30 02:17
+📅 آخرین بروزرسانی: 1405/09/30 12:11
 
 ---
+
+## tasiyanc — post 10998
+
+<div align="center"><img src="files/post_10998_tasiyanc_10998.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔣از اولین شارژ تا هر واریز بعدی،
+انواع بونوس‌ها و هدایای ورود🔣
+
+🆕 بونوس🔣0️⃣0️⃣2️⃣ خوش‌آمدگویی برای شروعی قدرتمند
+💯 بونوس 🔤0️⃣0️⃣1️⃣روی هر واریز
+🎰 بونوس 🔤0️⃣0️⃣1️⃣مخصوص کازینو
+🔑 کد هدیه0️⃣2️⃣🔠🔠 بعد از واریز
+
+📈 امتیاز وفاداری و هدایای نقدی روزانه برای کاربران فعال
+💱 کش‌بک🔤0️⃣3️⃣ هفتگی
+💳 شارژ و برداشت با کارت‌به‌کارت آنلاین و ارز دیجیتال💵🅰3
+
+🔠🔠🔠🔠🔠🔠🔠
+
+📱@lenzbet_official
+
+📱 https://www.lenz89bet.online
+</div>
+
+## tasiyanc — post 10997
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨🚨🚨 3 انفجار شدید متوالی در سیـریک
+
+طبق گزارش ها آمریکا به یک لانچر در این منطقه حمله کرده
+</div>
 
 ## tasiyanc — post 10996
 
@@ -281,37 +313,5 @@
 بعد از این همه مدت، دیگه جدایی‌شون نه با قهر، بلکه با کمبود اکسیژن اعلام میکنم!
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 10978
-
-<div align="center"><video src="files/post_10978_tasiyanc_10978.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10978_tasiyanc_10978.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 سرقت خشونت‌آمیز طلاهای یک زن در یکی از مناطق تهران
-
-یک زن هنگام خرید در تهران هدف حمله سارق قرار گرفت و طلاهایش به‌زور سرقت شد.
-در کنار گرانی و فشارهای اقتصادی، حالا امنیت مردم هم زیر سؤال است!
-⚠️ مراقب باشید؛ طلا همراه نبرید و در خیابان گوشی دستتان نگیرید.
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10977
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✈️ اپلیکیشن اندروید Wepari 🥇
-
-🎁 کد هدیه 100 دلاری: Top100
-
-با ثبت یک میلیون شرط روی :
-برد چلسی ⚽️
-+برد دورتموند ⚽️
-
-برنده 2.500.000 شوید 🇪🇺
-
-✍️ ورود به کانال اطلاع رسانی وی پاری ✈️
 </div>
 

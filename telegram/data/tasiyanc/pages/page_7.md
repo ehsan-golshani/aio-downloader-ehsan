@@ -1,8 +1,36 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/09/30 02:17
+📅 آخرین بروزرسانی: 1405/09/30 12:11
 
 ---
+
+## tasiyanc — post 11802
+
+<div align="center"><img src="files/post_11802_tasiyanc_11802.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷
+
+🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
+5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰21
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11801
+
+<div align="center"><video src="files/post_11801_tasiyanc_11801.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11801_tasiyanc_11801.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 خدایا این هند🇮🇳 چی بود آفریدی؟
+
+هندیا توی یه جشن مذهبی داشتن یکی از بت‌هاشون رو توی خیابون رد میکردن که چون ابعادش بزرگ بود، نمیتونستن از کابلای برق ردش کنن و طی حرکتی بی‌نظیر رفتن با انبردست کابلای برق رو بریدن
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11800
 
@@ -247,41 +275,5 @@ https://jhet0n.online/fa/?btag=2786270
 اپلیکیشن اختصاصی آمیتیس‌بت📱
 سریع، آسان و آنی👑
 https://AmitisBet.com/
-</div>
-
-## tasiyanc — post 11781
-
-<div align="center"><img src="files/post_11781_tasiyanc_11781.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥شنبه 21 آذر | لیگ برتر ایران 🇮🇷
-
-امروز در چارچوب مسابقات لیگ برتر ایران، دو دیدار مهم برگزار خواهد شد که در بازی نخست ساعت 16:15 تیم Esteghlal F.C. در خانه میزبان Azar Shams Football Club است. همچنین از ساعت 16:30 تیم Fajr Sepasi Shiraz F.C. در شهر شیراز به مصاف Tractor S.C. می رود تا هواداران فوتبال شاهد برگزاری این رقابت ها باشند.
-✏️✏️✏️✏️✏️✏️
-🥾 بونوس‌های فعال:
-0️⃣0️⃣3️⃣🔣 3️⃣ اولین واریز
-0️⃣0️⃣2️⃣🔣 2️⃣ دومین واریز
-0️⃣0️⃣1️⃣🔣 1️⃣ سومین واریز
-
-📲دانلود مستقیم اپلیکیشن اندروید
-
-🌐 آدرس ثابت وبسایت
-
-📱 عضویت کانال تلگرام آمیتیس بت
-
-🚨 برای ورود به سایت، حتما از فیلترشکن با سرورهای آلمان، کانادا و سرورهای آسیایی استفاده نمایید.🅰g20
-</div>
-
-## tasiyanc — post 11780
-
-<div align="center"><video src="files/post_11780_tasiyanc_11780.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11780_tasiyanc_11780.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴یه نفر موقع رانندگی جاشو با زنش عوض کرده و مثل زنش رفتار می‌کنه، در نهایت همچین شاهکاری خلق کرده:
-
-
-💋 @Tasiyanc
 </div>
 

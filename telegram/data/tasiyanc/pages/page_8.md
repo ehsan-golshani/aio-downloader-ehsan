@@ -1,8 +1,44 @@
 # آرشیو کانال tasiyanc - صفحه 8
 
-📅 آخرین بروزرسانی: 1405/09/30 02:17
+📅 آخرین بروزرسانی: 1405/09/30 12:11
 
 ---
+
+## tasiyanc — post 11781
+
+<div align="center"><img src="files/post_11781_tasiyanc_11781.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔥شنبه 21 آذر | لیگ برتر ایران 🇮🇷
+
+امروز در چارچوب مسابقات لیگ برتر ایران، دو دیدار مهم برگزار خواهد شد که در بازی نخست ساعت 16:15 تیم Esteghlal F.C. در خانه میزبان Azar Shams Football Club است. همچنین از ساعت 16:30 تیم Fajr Sepasi Shiraz F.C. در شهر شیراز به مصاف Tractor S.C. می رود تا هواداران فوتبال شاهد برگزاری این رقابت ها باشند.
+✏️✏️✏️✏️✏️✏️
+🥾 بونوس‌های فعال:
+0️⃣0️⃣3️⃣🔣 3️⃣ اولین واریز
+0️⃣0️⃣2️⃣🔣 2️⃣ دومین واریز
+0️⃣0️⃣1️⃣🔣 1️⃣ سومین واریز
+
+📲دانلود مستقیم اپلیکیشن اندروید
+
+🌐 آدرس ثابت وبسایت
+
+📱 عضویت کانال تلگرام آمیتیس بت
+
+🚨 برای ورود به سایت، حتما از فیلترشکن با سرورهای آلمان، کانادا و سرورهای آسیایی استفاده نمایید.🅰g20
+</div>
+
+## tasiyanc — post 11780
+
+<div align="center"><video src="files/post_11780_tasiyanc_11780.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11780_tasiyanc_11780.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴یه نفر موقع رانندگی جاشو با زنش عوض کرده و مثل زنش رفتار می‌کنه، در نهایت همچین شاهکاری خلق کرده:
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11779
 
@@ -309,35 +345,5 @@ R20🅰
 R19🅰
 🌐پشتیبان فارسی سایت ریتزوبت 👇
 🟢@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11760
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی OpenVPN 🌟
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11759
-
-<div align="center"><video src="files/post_11759_tasiyanc_11759.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11759_tasiyanc_11759.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🟢ویدئوی وایرال شده از مقایسه تفاوت‌های میان کلاس‌های پروازی «اکونومی»، «بیزینس» و «فرست کلاس»
-
-
-
-💋 @Tasiyanc
 </div>
 

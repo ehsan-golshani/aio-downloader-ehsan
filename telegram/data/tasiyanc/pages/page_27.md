@@ -1,8 +1,35 @@
 # آرشیو کانال tasiyanc - صفحه 27
 
-📅 آخرین بروزرسانی: 1405/09/30 02:17
+📅 آخرین بروزرسانی: 1405/09/30 12:11
 
 ---
+
+## tasiyanc — post 11375
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+عضو کانال سیاوش شید ، تیپ هاش حرف نداره 💵
+
+https://t.me/+OwxQ7mRMaxpjOTQ8
+
+ده دقیقه دیگ پاک میکنم لینکو
+</div>
+
+## tasiyanc — post 11374
+
+<div align="center"><img src="files/post_11374_tasiyanc_11374.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+.
+❌ اگه هر هفته می‌بازی، شاید وقتشه قبول کنی روش قبلیت جواب نمی‌ده.😐
+
+⚽️ بازی‌های ملی دوبارع شروع شده و بازار پیش‌بینی و شرطبندی دوباره داغ شده 🔥
+
+
+https://t.me/+OwxQ7mRMaxpjOTQ8
+https://t.me/+OwxQ7mRMaxpjOTQ8
+
+⚡️ قبل از پیش‌بینی بعدیت، یه سر به داش سیاوش بزن 🐍🅰g23
+</div>
 
 ## tasiyanc — post 11373
 
@@ -283,43 +310,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 #شرطبندی
 ♦️ آموزش شارژ حساب با کریپتو
 ♦️ آموزش شارژ حساب ریالی در ریتزوبت
-</div>
-
-## tasiyanc — post 11354
-
-<div align="center"><img src="files/post_11354_tasiyanc_11354.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-👑واقعا چرا ریتزوبت انقدر در بین ایرانی ها محبوب شد ⁉️
-
-➕ریتزوبت اولین سایت پیش‌بینی فوتبال ، که تمام ارزهای دیجیتال رو برای شارژ حساب پوشش میده
-
-💳درگاه کارت به کارت امن ریالی برای کاربران ایرانی
-
-⚡️ اینجا با خیال راحت شرطبندی کن و درآمد دلاری کسب کن
-
-🚀همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
-
-📲اپلیکیشن موبایل برای اندروید
-
-🌐 https://RitzoBet.com
-
-پشتیبان فارسی سایت ریتزوبت 👇🅰r22
-⚡️@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11353
-
-<div align="center"><video src="files/post_11353_tasiyanc_11353.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11353_tasiyanc_11353.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 ویدیو پربازدید از مزاحمت یک مرد ایرانی برای گردشگر خانم روسی در استانبول!
-
-ویدیویی از تعقیب و آزار یک زن گردشگر روس توسط مردی با تابعیت ایرانی در خیابان‌های استانبول منتشر شده که حسابی در فضای مجازی و شبکه های ترکیه خبرساز شده و واکنش‌های زیادی به دنبال داشته است.
-
-
-💋 @Tasiyanc
 </div>
 

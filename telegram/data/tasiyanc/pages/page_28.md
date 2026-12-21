@@ -1,8 +1,46 @@
 # آرشیو کانال tasiyanc - صفحه 28
 
-📅 آخرین بروزرسانی: 1405/09/30 02:17
+📅 آخرین بروزرسانی: 1405/09/30 12:11
 
 ---
+
+## tasiyanc — post 11354
+
+<div align="center"><img src="files/post_11354_tasiyanc_11354.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑واقعا چرا ریتزوبت انقدر در بین ایرانی ها محبوب شد ⁉️
+
+➕ریتزوبت اولین سایت پیش‌بینی فوتبال ، که تمام ارزهای دیجیتال رو برای شارژ حساب پوشش میده
+
+💳درگاه کارت به کارت امن ریالی برای کاربران ایرانی
+
+⚡️ اینجا با خیال راحت شرطبندی کن و درآمد دلاری کسب کن
+
+🚀همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
+
+📲اپلیکیشن موبایل برای اندروید
+
+🌐 https://RitzoBet.com
+
+پشتیبان فارسی سایت ریتزوبت 👇🅰r22
+⚡️@RitzoBetsupports
+</div>
+
+## tasiyanc — post 11353
+
+<div align="center"><video src="files/post_11353_tasiyanc_11353.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11353_tasiyanc_11353.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 ویدیو پربازدید از مزاحمت یک مرد ایرانی برای گردشگر خانم روسی در استانبول!
+
+ویدیویی از تعقیب و آزار یک زن گردشگر روس توسط مردی با تابعیت ایرانی در خیابان‌های استانبول منتشر شده که حسابی در فضای مجازی و شبکه های ترکیه خبرساز شده و واکنش‌های زیادی به دنبال داشته است.
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11352
 
@@ -304,29 +342,5 @@
 
 پشتیبان فارسی سایت ریتزوبت 👇🅰20
 ⚡️@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11329
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 چینی‌ها رکورد سرعت جهان رو جابه‌جا کردن!
-
-کمپانی BYD با ابرخودروی تمام‌برقی Yangwang U9 Xtreme تونست در جاده‌ای در ابوظبی به سرعت باورنکردنی ۵۰۳ کیلومتر بر ساعت برسه و رکورد گینس سریع‌ترین خودروی تولیدی جهان رو بشکنه!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11328
-
-<div align="center"><video src="files/post_11328_tasiyanc_11328.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11328_tasiyanc_11328.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 جوادی آملی: معجزه می‌خواستید؟ اینم معجزه!
-
-میگه کی فکرشو می‌کرد یه روزی برسه که دو ابرقدرت دنیا رو مچاله کنیم؟! اگه این معجزه نیست، پس چیه؟!
-از کجا به کجا رسیدیم...
-💋 @Tasiyanc
 </div>
 

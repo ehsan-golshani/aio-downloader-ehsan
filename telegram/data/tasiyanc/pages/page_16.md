@@ -1,8 +1,36 @@
 # آرشیو کانال tasiyanc - صفحه 16
 
-📅 آخرین بروزرسانی: 1405/09/30 02:17
+📅 آخرین بروزرسانی: 1405/09/30 12:11
 
 ---
+
+## tasiyanc — post 11604
+
+<div align="center"><video src="files/post_11604_tasiyanc_11604.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11604_tasiyanc_11604.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیو وایرال شده از نـخست وزیـر ایتالیـا🇮🇹 که در جلسه رسمی گوزید هم گردن گرفت وهم باعث خنده و خوشحالی حضار شد ولی اینا ریدن توی کشور گردن نمی‌گیرن !
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11603
+
+<div align="center"><img src="files/post_11603_tasiyanc_11603.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تسنیم :
+با توجه به برگزاری اجلاس سازمان همکاری‌های اقتصادی (اکو) تو تهران؛
+
+همه‌ی دستگاه‌های اجرایی، ادارات، بانک‌ها و نهادهای عمومی شهر تهران روز چهارشنبه 11 آذر تعطیل و مدارس و دانشگاه‌ها به صورت مجازی برگزار میشن.
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11602
 
@@ -254,32 +282,6 @@ G7🅰
 در جریان این حمله، تمامی سرنشینان دو خودرو و محافظان به قتل رسیدند.
 مهاجمان پس از این کشتار، با دو چمدان حاوی شمش‌های طلا و جواهرات گران‌بها از محل گریختند.
 پلیس تاکنون موفق به دستگیری هیچ‌یک از عاملان این سرقت نشده است.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11584
-
-<div align="center"><video src="files/post_11584_tasiyanc_11584.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11584_tasiyanc_11584.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵یه خیر عجب‌شیری (استان آذربایجان شرقی) رو چندماه قبل جو گرفت و ۱۴۰میلیارد سرمایه‌اش رو وقف آموزش و پرورش کرده اما الان پشیمونه و میگه ببخشید پولمو پس بدید
-
-درس امروز : قبل از انجام کاری به عقل خود رجوع کنید نه شومبولتان
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11583
-
-<div align="center"><img src="files/post_11583_tasiyanc_11583.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-شات های جدید عشقتون سیدنی سویینی 🔥
-
-
 💋 @Tasiyanc
 </div>
 
