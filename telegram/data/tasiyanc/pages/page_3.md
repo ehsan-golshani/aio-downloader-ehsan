@@ -1,8 +1,90 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/10/01 18:49
+📅 آخرین بروزرسانی: 1405/10/02 00:41
 
 ---
+
+## tasiyanc — post 11908
+
+<div align="center"><img src="files/post_11908_tasiyanc_11908.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷
+
+🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
+5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰28
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11906
+
+<div align="center"><video src="files/post_11906_tasiyanc_11906.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11906_tasiyanc_11906.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ایلان ماسک: تا ۴ـ۵ سال دیگه اصلا نیازی نیست پزشکی بخونین!
+
+تا ۵ سال دیگه ربات ها به کمک هوش مصنوعی، خیلی بهتر از پزشکای فعلی کارشون رو انجام میدن و دیگه نیازی به اونا نیست.
+اگرم میخواین پزشکی بخونین، فقط برای روابط اجتماعی توی اون محیطی که هستین خوبه.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11905
+
+<div align="center"><video src="files/post_11905_tasiyanc_11905.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11905_tasiyanc_11905.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴توی وصیت‌نامه وارن بافت که کمتر از یک ماه پیش درگذشت، تقسیم اموال به این شکل انجام شده:
+
+- حدود ۰.۰۰۲٪ اموالش به دستیار و مدیر مالی ارشدش میرسه. (تقریبا ۲ میلیون دلار)
+- حدود ۰.۰۴٪ اموالش به فرزندانش میرسه. (تقریبا ۲۰ میلیون دلار)
+- حدود ۰.۰۶٪ اموالش به همسرش میرسه. (تقریبا ۱۰۰ میلیون دلار)
+- و در نهایت حدود ۹۹.۹٪ اموالش به خیریه‌ها اختصاص داده میشه. (بیش از ۱۵۰ میلیارد دلار!)
+
+حالا نکته داستان چیه که باعث میشه پشمای همه بریزه ؟
+خیریه‌هایی که تقریبا تمام اموال وارن بافت بهشون میرسه، توسط فرزندان خود بافت اداره میشن.
+در واقع وارن بافت با این کار باعث شد اداره اموالش دست خود فرزنداش بیفته، اما چون در قالب خیریه بهشون رسیده، دیگه از مالیات معاف میشن!
+
+خدابیامرز از اولش معامله‌گر خبره ای بود سر حکومت‌شون کلاه رف😂
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11904
+
+<div align="center"><video src="files/post_11904_tasiyanc_11904.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11904_tasiyanc_11904.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیو عجیب «وایرال شده» از یه مهاجر زن هندی🇮🇳 که وسط مترو تورنتو
+🇨🇦 شلوارشو کشیده پایین داره میشاشه
+
+نکته عجیب ماجرا اینه وقتی رفتن به پلیس گزارش دادن ، کسی که فیلم گرفته متهم شده و به زن هندی چیزی نگفتن
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11903
+
+<div align="center"><video src="files/post_11903_tasiyanc_11903.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11903_tasiyanc_11903.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴این شما و این جدیدترین دعوای دخترای «دهه نودی» که اگه فیلم نبود و صداشون پخش می‌شد فکر می‌کردم چندتا سیبیل یا اوباش دارن همو تهدید می‌کنن تا پاره کنن همو !
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11902
 
@@ -270,91 +352,5 @@ IRANOFF
 🚀
 T.ME/IRANOFF_1XBET
 🚀
-</div>
-
-## tasiyanc — post 11885
-
-<div align="center"><video src="files/post_11885_tasiyanc_11885.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11885_tasiyanc_11885.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-« ویدیو وایرال شده » چندتا تیک تاکر ایرانی🇮🇷 که دارن مواد می‌زنن و مشروب میخورن توی تیک تاک پست کردن و حسابی سروصدا کرده!
-
-وضعیت خیلی خرابه
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11884
-
-<div align="center"><video src="files/post_11884_tasiyanc_11884.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11884_tasiyanc_11884.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-یه زوج ایـرانـی به مناسبت ازدواجشون، این کلیپ خیره کننده رو منتشر کردن که حسابی سروصدا کرده :
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11883
-
-<div align="center"><img src="files/post_11883_tasiyanc_11883.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️‍🔥 با هر شارژ، بیشتر دریافت کن! 💰
-
-⚡️ در فارس بت با هر بار شارژ حساب، اعتبار اضافه دریافت کن و موجودی خودت رو افزایش بده!
-
-💳 شارژ بانکی: 🟥🟥 اعتبار اضافه
-₿ شارژ ارز دیجیتال: 🟥🟥🟥 اعتبار اضافه
-🎟 شارژ با ووچر: 🟥🟥 اعتبار اضافه
-
-💎 حداقل شارژ: 🟥 میلیون تومان
-💎 حداکثر شارژ: 🟥🟥🟥 میلیون تومان
-
-🚀 همین حالا شارژ کن و با اعتبار بیشتر وارد بازی شو!
-
-📱 ورود به سایت 👇
-✅ https://www.farsbet.com/fa/
-
-⭐️ کانال رسمی ما در تلگرام 👇🅰r27
-🌐 https://t.me/FarsBetIr
-</div>
-
-## tasiyanc — post 11882
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی پرسرعت OpenVPN 
-📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-مناسب وبگردی و جمنای 👀
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11881
-
-<div align="center"><video src="files/post_11881_tasiyanc_11881.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11881_tasiyanc_11881.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ترکیه🇹🇷 یه دوره‌ی آموزشی برای بوسیدن گذاشته که به‌ازای هر یه نفری که ببوسیش و بهش بوسیدن یاد بدی، ۱۰ دلار پول دریافت می‌کنی🗽
-
-
-💋 @Tasiyanc
 </div>
 

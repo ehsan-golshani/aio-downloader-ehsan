@@ -1,8 +1,90 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/10/01 18:49
+📅 آخرین بروزرسانی: 1405/10/02 00:41
 
 ---
+
+## tasiyanc — post 11865
+
+<div align="center"><img src="files/post_11865_tasiyanc_11865.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️
+☑️🅰r26
+
+✔️@Tipster_Mafiaa
+</div>
+
+## tasiyanc — post 11864
+
+<div align="center"><video src="files/post_11864_tasiyanc_11864.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11864_tasiyanc_11864.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴جادوگر غنایی
+🇬🇭 معروف به پیشگو :
+
+هفته ی دیگه جنگ «ایران و آمریکا» مجددا آغاز میشه.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11862
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 
+📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11861
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
+</div>
+
+## tasiyanc — post 11860
+
+<div align="center"><img src="files/post_11860_tasiyanc_11860.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💎سایت بین المللی ژتون بت💎
+
+🆗معتبرترین سایت روسی فعال در ایران🆗
+
+⭐️شارژ از طریق کارت بانکی،ارز،ووچر
+⭐️تسویه حساب سریع و امن بدون احرازهویت
+
+➡️هدایا سایت جهانی ژتون بت:
+واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍
+5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی
+5️⃣1️⃣🔣  شارژ اضافی برای شارژ ارزی
+0️⃣0️⃣1️⃣ اسپین رایگان هفتگی
+0️⃣2️⃣🔣 برگشت باخت روزانه برای بازی های کازینویی
+0️⃣2️⃣🔣برگشت باخت هفتگی برای شرط بندی ورزشی
+
+🤩دنیای هدایا بینظیر در ژتون بت🙂
+
+🖥️ادرس ورود به سایت:
+https://jhet0n.online/fa/?btag=2786270
+🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
+💖کانال اطلاع رسانی:👇🅰25
+🔔https://t.me/+wZXhBXGTHmsxMTk0
+</div>
 
 ## tasiyanc — post 11859
 
@@ -199,69 +281,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11844
-
-<div align="center"><video src="files/post_11844_tasiyanc_11844.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11844_tasiyanc_11844.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻 این کصخل روانی رو که میبینید اسمش آناهیتاس کلیه‌شو دراورده رفته کمرشو باریک کرده
-
-این هیولا تا امروز 400 عمل زیبایی داشته و با افتخار میگه می‌خوام دنده‌هامو هم می‌خوام دربیارم ، یه جا درشون بیارم مشکل ساز میشه ؛ تا عمل کنم
-
-جذابیت کون مرغ 🐓 برا پسرا از این مدل دخترا زیادتره
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11843
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💵خرید و فروش آسان ترون ، تتر و گرام ✔️بدون نیاز به احراز هویت و با خیال راحت درآمدتو نقد کن ✅ arzinex.net 🤖 @arrzinexbot 📞 @Arzinexsup 🚀 @Arrzinex
-</div>
-
-## tasiyanc — post 11842
-
-<div align="center"><img src="files/post_11842_tasiyanc_11842.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💵خرید و فروش آسان ترون ، تتر و گرام
-✔️بدون نیاز به احراز هویت و با خیال راحت درآمدتو نقد کن
-
-✅ arzinex.net
-🤖 @arrzinexbot
-📞 @Arzinexsup
-🚀 @Arrzinex
-</div>
-
-## tasiyanc — post 11841
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥🏆 یک گل جلو بیفت، برنده شو! ☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی! 🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده…
-</div>
-
-## tasiyanc — post 11840
-
-<div align="center"><img src="files/post_11840_tasiyanc_11840.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥🏆 یک گل جلو بیفت، برنده شو!
-
-☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی!
-
-🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده می‌شه! 🔝
-
-👍🔥 از لیگ برتر انگلیس تا لالیگا، سری آ و لیگ قهرمانان اروپا؛ هیجان برد زودهنگام رو تجربه کن!
-
-🎁 بری بت؛ یک گل تا برد فاصله داری!
-
-🌐 ورود به سایت 👇
-⭐️ https://vnjdifkoxksa.shop/fa/affiliates/?btag=914641_l303106
-
-🌐 کانال رسمی ما در تلگرام 👇🅰g24
-⭐️ https://t.me/BerryBetOfficial
 </div>
 
