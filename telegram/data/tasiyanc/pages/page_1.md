@@ -1,8 +1,75 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/01 10:47
+📅 آخرین بروزرسانی: 1405/10/01 18:49
 
 ---
+
+## tasiyanc — post 11947
+
+<div align="center"><a href="files/post_11947_@𝗧𝗮𝘀𝗶𝘆𝗮𝗻𝗰 𝗙𝗮𝘀𝘁 🇩🇪.npvs.dat" target="_blank" class="file-link" style="color:#2ea4d9;">📎 @𝗧𝗮𝘀𝗶𝘆𝗮𝗻𝗰 𝗙𝗮𝘀𝘁 🇩🇪.npvs</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵مجموعه 66 سرور اختصاصی آلمان 🇩🇪پرسرعت برای اندروید و آیفون برنامه NPV Tunnel 🌟
+
+تست شده با تمام اپراتورها و وای‌فای 🛜🛜🛜🛜
+با وارد کردن این فایل داخل نپستر 66 کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید
+آموزش اتصال
+
+برنامه اندروید🕹
+
+دانلود برنامه آیفون 📱
+
+
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 11946
+
+<div align="center"><video src="files/post_11946_tasiyanc_11946.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11946_tasiyanc_11946.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 دیشب توی لرستان کل شهر غرق دود شده بود! همه فکر میکردن حمله شده تا اینکه مشخص میشه لرهای غیور انقد توی شب یلدا کباب سیخ کردن که کل شهرو غرق در دود کردن :))
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11945
+
+<div align="center"><a href="files/post_11945_derbybet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 derbybet.apk</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
+
+## tasiyanc — post 11944
+
+<div align="center"><img src="files/post_11944_tasiyanc_11944.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
+✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
+
+✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
+
+⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
+⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
+⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
+⬅️ برداشت‌های آنی و بدون معطلی
+⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r1
+✅ https://DerbyBet.com
+📩 @Derbybet
+</div>
 
 ## tasiyanc — post 11943
 
@@ -206,67 +273,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 👑سایت بین المللی ژتون بت👑 🎖️معتبرترین سایت روسی فعال در ایران🎖️ 💎اسپانسر لیگ روسیه💎 ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15% …
-</div>
-
-## tasiyanc — post 11927
-
-<div align="center"><img src="files/post_11927_tasiyanc_11927.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-👑سایت بین المللی ژتون بت👑
-
-🎖️معتبرترین سایت روسی فعال در ایران🎖️
-
-💎اسپانسر لیگ روسیه💎
-
-⛔شارژ از طریق کارت بانکی،ارز،ووچر
-⛔تسویه حساب سریع و امن بدون احرازهویت
-
-💎هدایا سایت جهانی ژتون بت:
-➕واریز اول 100% بونوس😍
-➕15% فری بت هدیه برای شارژ بانکی
-➕15%  شارژ اضافی برای شارژ ارزی
-
-🎯ادرس ورود به سایت:
-https://jhet0n.online/fa/?btag=2786270
-💜فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،سنگاپور،فنلاند و..
-💖کانال اطلاع رسانی ما:👇🅰29
-🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 11924
-
-<div align="center"><img src="files/post_11924_tasiyanc_11924.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-سریال پایتخت ۸، نوروز سال ۱۴۰۷ پخش خواهد شد.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11923
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴رسمی : سه‌شنبه؛ یک دی کل کشور تعطیل شد
-
-+سه‌شنبه اول دیماه، تمامی مدارس (بدون آموزش مجازی) ادارات و مراکز دولتی کشور تعطیل شد.
-
-شعب کشیک بانک‌ها، مراکز خدمات‌رسانی و انتظامی به فعالیت خودشون ادامه میدن
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11922
-
-<div align="center"><video src="files/post_11922_tasiyanc_11922.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11922_tasiyanc_11922.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیویی پربازدید از مزاحمت پسران «دهه ۴۰» جلوی مدارس دخترونه 😂
-
-من فکر میکردم فقط دهه شصتیا و هفتادیا از این کارا میکردن .
-
-
-💋 @Tasiyanc
 </div>
 

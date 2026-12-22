@@ -1,8 +1,78 @@
 # آرشیو کانال tasiyanc - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/10/01 10:47
+📅 آخرین بروزرسانی: 1405/10/01 18:49
 
 ---
+
+## tasiyanc — post 11839
+
+<div align="center"><video src="files/post_11839_tasiyanc_11839.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11839_tasiyanc_11839.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻عجیب اما واقعی دو سارق «مرد و زن» وارد حیاط خونه‌ای میشن غافل از دوربین مداربسته و می‌خوان موتور رو سرقت کنن
+
+هموطن عزیز حواستون باشه دیگه وضع انقد خرابه باید تو حیاط خونه هم موتور وماشین خودتون روقفل کنید
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11838
+
+<div align="center"><video src="files/post_11838_tasiyanc_11838.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11838_tasiyanc_11838.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻تو ترکیه مراکزی برای آموزش تیراندازی با تفنگ واقعی وجود داره که مردم عادی با رفتن به اونجا می‌تونن آموزش ببینن
+
+یه مربی تیراندازی این ویدیو رو منتشر کرده که آدمای مبتدی چطوری با تفنگ کار می‌کنن.
+قسمت عجیب ماجرا این که بعضیا به قصد خودکشی یا کشتن همراهمون میان که مربی فورا می‌فهمه از از عملی شدن نقششون جلوگیری می‌کنه.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11837
+
+<div align="center"><img src="files/post_11837_tasiyanc_11837.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️‍🔥 با هر شارژ، بیشتر دریافت کن! 💰
+
+⚡️ در فارس بت با هر بار شارژ حساب، اعتبار اضافه دریافت کن و موجودی خودت رو افزایش بده!
+
+💳 شارژ بانکی: 🟥🟥 اعتبار اضافه
+₿ شارژ ارز دیجیتال: 🟥🟥🟥 اعتبار اضافه
+🎟 شارژ با ووچر: 🟥🟥 اعتبار اضافه
+
+💎 حداقل شارژ: 🟥 میلیون تومان
+💎 حداکثر شارژ: 🟥🟥🟥 میلیون تومان
+
+🚀 همین حالا شارژ کن و با اعتبار بیشتر وارد بازی شو!
+
+📱 ورود به سایت 👇
+✅ https://www.farsbet.com/fa/
+
+⭐️ کانال رسمی ما در تلگرام 👇🅰r24
+🌐 https://t.me/FarsBetIr
+</div>
+
+## tasiyanc — post 11836
+
+<div align="center"><video src="files/post_11836_tasiyanc_11836.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11836_tasiyanc_11836.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 ویدیوی وایرال شده از یه‌ دانش آموز دختر دبیرستانی :
+
+توی مدارس ایران وضعیت جوریه که نه پسر به پسر رحم میکنه و نه دختر به دختر.
+الان توی مدرسه ما دخترا میترسن برن دسشویی چون دخترای دیگه میان از نظر جنسی اذیتشون میکنن ( انگشت میکنن 😂)
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11835
 
@@ -241,53 +311,6 @@ https://jhet0n.online/fa/?btag=2786270
 
 
 
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11819
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰22 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11818
-
-<div align="center"><img src="files/post_11818_tasiyanc_11818.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷
-
-🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
-5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰22
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11817
-
-<div align="center"><video src="files/post_11817_tasiyanc_11817.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11817_tasiyanc_11817.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻ویدیوی وایرال شده از «مهدی یونس پور» دروازه‌ بان تیم ملوان بندرانزلی به همراه همسرش بیشترین بازدید در ۲۴ ساعت اخیر در فضای مجازی رو داشته و زیادی سر صدا کرده !
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11816
-
-<div align="center"><video src="files/post_11816_tasiyanc_11816.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11816_tasiyanc_11816.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻 چندتا دانشجوی IT رفتن میدون تره بار تهران از یه بارچین پرسیدن دانشگاه چی خوندی اونم میگه:
-
-+ بخدا روم نمیشه بگم ولی فوق لیسانس رشته IT و لیسانس هوافضا و فیزیک کوانتوم
-
-زیر ساخت این جوونهای تحصیل کرده و ناامید هستن ایرانی عزیز!
 💋 @Tasiyanc
 </div>
 

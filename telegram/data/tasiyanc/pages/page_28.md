@@ -1,8 +1,66 @@
 # آرشیو کانال tasiyanc - صفحه 28
 
-📅 آخرین بروزرسانی: 1405/10/01 10:47
+📅 آخرین بروزرسانی: 1405/10/01 18:49
 
 ---
+
+## tasiyanc — post 11372
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 اتفاقات عجیب در ۲۴ ساعت اخیر ایالات متحده آمریکا که به وقوع پیوسته و مشخص نیست پشت داستان چیه 🇺🇸
+
+از دسترس خارج شدن سرویس ایمیل مایکروسافت!
+ورود پهپاد به دو پایگاه نظامی آمریکا در بریتانیا.
+لغو تمام پروازها در سراسر آمریکا.
+اختلال در رادارهای هواشناسی در سراسر آمریکا.
+برخورد تانکر با کشتی کروز و زخمی شدن ۳۲ نفر در رودخانه می‌سی‌سی‌پی آمریکا
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11371
+
+<div align="center"><video src="files/post_11371_tasiyanc_11371.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11371_tasiyanc_11371.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 ویدیو وایرال شده در توییتر یک کاربر ناشناس این فیلم رو از نمای بالا در تهران منتشر کرده و گفته :
+
+تا کمتر از یک هفته دیگه قراره جنگ آغاز شه و مخصوصا تهران بمباران شدیداً بشه!
+متاسفانه هفته دیگه تهران این شکلی نیست و تمام زیرساخت‌ها نابود میشن.
+این آخرین فیلم از برج میلاد خواهد بود و در جنگ بعدی نابود میشه.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11370
+
+<div align="center"><video src="files/post_11370_tasiyanc_11370.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11370_tasiyanc_11370.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 شغل عجیب و رویایی در کره جنوبی؛ دوست‌پسر اجاره‌ای!
+
+ظاهراً تو کره جنوبی سرویسی وجود داره که اگه دلت یه دوست‌پسر خواست، می‌تونی از بین چند نفر انتخاب کنی و برای مدتی اجاره‌شون کنی!
+واکنش این دختر خارجی به شنیدن این موضوع دیدنیه؛ انگار هنوز باورش نشده همچین چیزی واقعاً وجود داره!
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11369
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
 
 ## tasiyanc — post 11368
 
@@ -265,71 +323,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11351
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکیشن اندروید سایت ریتزوبت 🔥
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 🤑
-#شرطبندی
-♦️ آموزش شارژ حساب با کریپتو
-♦️ آموزش شارژ حساب ریالی در ریتزوبت
-</div>
-
-## tasiyanc — post 11350
-
-<div align="center"><img src="files/post_11350_tasiyanc_11350.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡️ هیجان فوتبال رو با پیش‌بینی در یک پلتفرم حرفه ای جهانی چند برابر کن
-
-🇩🇪 آلمان 👊 🇷🇸 صربستان
-
-
-☑️چرا این دیدار حساس را در ریتزوبت شرطبندی کنیم ⁉️
-
-1️⃣ضرایب رقابتی با سایت های جهانی
-2️⃣داشتن گواهی نامه های معتبر اروپایی ریتزوبت
-3️⃣ 100% بونوس اولین واریز
-4️⃣ هدیه پروموکد هفتگی
-
-💳 درگاه کارت فعال برای کاربران ایرانی
-
-🚀همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
-
-📲اپلیکیشن موبایل برای اندروید
-
-🌐 https://RitzoBet.com
-
-پشتیبان فارسی سایت ریتزوبت 👇🅰21
-⚡️@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11347
-
-<div align="center"><video src="files/post_11347_tasiyanc_11347.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11347_tasiyanc_11347.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵شاید باورتون نشه، اما این مرد در ترکیه ۲۷ ساله که در یک مکان منتظر بازگشت دختریه که عاشقش بوده!
-ماجرا از جایی شروع شد که ۲۷ سال پیش، دختر بهش گفت: «منتظرم بمون، برمی‌گردم...»اما دیگه هیچ‌وقت برنگشت!
-با گذشت این همه سال، مرد همچنان به انتظارش ادامه می‌ده. مردم محلی هم وقتی دیدن دست از انتظار نمی‌کشه، براش آب و غذا می‌برن تا تنها نمونه...
-💋@Tasiyanc
-</div>
-
-## tasiyanc — post 11346
-
-<div align="center"><video src="files/post_11346_tasiyanc_11346.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11346_tasiyanc_11346.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیویی وایرال‌شده از پلیس برزیل، لحظه بازداشت مردی را نشان می‌دهد که به ضرب‌وشتم مادرش متهم شده ...
-
-یه جوری رید به خودش که دیگه از این غلطا نکنه
-💋@Tasiyanc
 </div>
 

@@ -1,8 +1,62 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/10/01 10:47
+📅 آخرین بروزرسانی: 1405/10/01 18:49
 
 ---
+
+## tasiyanc — post 11859
+
+<div align="center"><video src="files/post_11859_tasiyanc_11859.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11859_tasiyanc_11859.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴فوری، وزیر علوم:
+
+امتحانات پایان ترم همه دانشگاه‌های کشور بصورت حضوری برگذار میشه.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11858
+
+<div align="center"><video src="files/post_11858_tasiyanc_11858.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11858_tasiyanc_11858.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻ویدیویی وایرال شده از لحظه بمباران هولناک میدان فردوسی تهران در جنگ ۴۰ روزه
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11857
+
+<div align="center"><video src="files/post_11857_tasiyanc_11857.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11857_tasiyanc_11857.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵چند نکته مهم درباره اجلاس G20 آمریکا🔝 در میامی که ۲۰ کشور مختلف میزبان دونالد ترامپ بودن
+
+ترامپ اجلاس G20 رو برده تو هتل و زمین گلف خودش تو فلوریدا
+رهبرهای دنیا از فرودگاه «دونالد جی. ترامپ» میان پایین، تو بزرگراه «ترامپ» راه می‌رن
+با مجسمه طلایی مشت‌برافراشته «ترامپ» روبه‌رو می‌شن
+برگر «ترامپ» ۳۲ دلاری می‌خورن
+تو تخت و ملحفه «ترامپ» می‌خوابن
+با شامپو و حمام‌پوش ترامپ به حالی به خودشون میدن…
+یعنی همه چیز با برند اختصاصی خودش انجام شده ، هم پول درآورده، هم بهشون نشون داده کت تن کیه.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11856
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️ توی شرط‌بندی باختی؟ تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅ بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه. 📌 شرایط اولیه دریافت بیمه:…
+</div>
 
 ## tasiyanc — post 11855
 
@@ -209,75 +263,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 🌐 کانال رسمی ما در تلگرام 👇🅰g24
 ⭐️ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11839
-
-<div align="center"><video src="files/post_11839_tasiyanc_11839.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11839_tasiyanc_11839.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻عجیب اما واقعی دو سارق «مرد و زن» وارد حیاط خونه‌ای میشن غافل از دوربین مداربسته و می‌خوان موتور رو سرقت کنن
-
-هموطن عزیز حواستون باشه دیگه وضع انقد خرابه باید تو حیاط خونه هم موتور وماشین خودتون روقفل کنید
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11838
-
-<div align="center"><video src="files/post_11838_tasiyanc_11838.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11838_tasiyanc_11838.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻تو ترکیه مراکزی برای آموزش تیراندازی با تفنگ واقعی وجود داره که مردم عادی با رفتن به اونجا می‌تونن آموزش ببینن
-
-یه مربی تیراندازی این ویدیو رو منتشر کرده که آدمای مبتدی چطوری با تفنگ کار می‌کنن.
-قسمت عجیب ماجرا این که بعضیا به قصد خودکشی یا کشتن همراهمون میان که مربی فورا می‌فهمه از از عملی شدن نقششون جلوگیری می‌کنه.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11837
-
-<div align="center"><img src="files/post_11837_tasiyanc_11837.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️‍🔥 با هر شارژ، بیشتر دریافت کن! 💰
-
-⚡️ در فارس بت با هر بار شارژ حساب، اعتبار اضافه دریافت کن و موجودی خودت رو افزایش بده!
-
-💳 شارژ بانکی: 🟥🟥 اعتبار اضافه
-₿ شارژ ارز دیجیتال: 🟥🟥🟥 اعتبار اضافه
-🎟 شارژ با ووچر: 🟥🟥 اعتبار اضافه
-
-💎 حداقل شارژ: 🟥 میلیون تومان
-💎 حداکثر شارژ: 🟥🟥🟥 میلیون تومان
-
-🚀 همین حالا شارژ کن و با اعتبار بیشتر وارد بازی شو!
-
-📱 ورود به سایت 👇
-✅ https://www.farsbet.com/fa/
-
-⭐️ کانال رسمی ما در تلگرام 👇🅰r24
-🌐 https://t.me/FarsBetIr
-</div>
-
-## tasiyanc — post 11836
-
-<div align="center"><video src="files/post_11836_tasiyanc_11836.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11836_tasiyanc_11836.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 ویدیوی وایرال شده از یه‌ دانش آموز دختر دبیرستانی :
-
-توی مدارس ایران وضعیت جوریه که نه پسر به پسر رحم میکنه و نه دختر به دختر.
-الان توی مدرسه ما دخترا میترسن برن دسشویی چون دخترای دیگه میان از نظر جنسی اذیتشون میکنن ( انگشت میکنن 😂)
-
-
-💋 @Tasiyanc
 </div>
 

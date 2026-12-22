@@ -1,8 +1,55 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/10/01 10:47
+📅 آخرین بروزرسانی: 1405/10/01 18:49
 
 ---
+
+## tasiyanc — post 11819
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰22 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11818
+
+<div align="center"><img src="files/post_11818_tasiyanc_11818.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷
+
+🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
+5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰22
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11817
+
+<div align="center"><video src="files/post_11817_tasiyanc_11817.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11817_tasiyanc_11817.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻ویدیوی وایرال شده از «مهدی یونس پور» دروازه‌ بان تیم ملوان بندرانزلی به همراه همسرش بیشترین بازدید در ۲۴ ساعت اخیر در فضای مجازی رو داشته و زیادی سر صدا کرده !
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11816
+
+<div align="center"><video src="files/post_11816_tasiyanc_11816.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11816_tasiyanc_11816.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻 چندتا دانشجوی IT رفتن میدون تره بار تهران از یه بارچین پرسیدن دانشگاه چی خوندی اونم میگه:
+
++ بخدا روم نمیشه بگم ولی فوق لیسانس رشته IT و لیسانس هوافضا و فیزیک کوانتوم
+
+زیر ساخت این جوونهای تحصیل کرده و ناامید هستن ایرانی عزیز!
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11815
 
@@ -212,72 +259,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 🔻«ویدیو وایرال شده» این بانوی ۸۵ ساله برای تولدش رفته میکاب کرده و این شاهکار خلق شد :
 
 ۵۰ ساله شد رسما!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11799
-
-<div align="center"><img src="files/post_11799_tasiyanc_11799.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻 صنعت پـ‌*ورن در سوگ یکی دیگر از ستاره‌هاش!
-
-«شانتال دنیل» در ۳۱ سالگی بطور ناگهانی درگذشت
-
-درگذشت ناگهانی بانو بازتاب گسترده‌ای در فضای مجازی داشته و باعث ناراحتی طرفداران ایشون شده.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11798
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکیشن اندروید سایت ریتزوبت 🔥
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 🤑
-#شرطبندی
-♦️ آموزش شارژ حساب با کریپتو
-♦️ آموزش شارژ حساب ریالی در ریتزوبت
-</div>
-
-## tasiyanc — post 11797
-
-<div align="center"><video src="files/post_11797_tasiyanc_11797.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11797_tasiyanc_11797.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡️ هیجان فوتبال رو با پیش‌بینی در یک پلتفرم حرفه ای جهانی چند برابر کن
-
-1️⃣ضرایب رقابتی با سایت های جهانی
-2️⃣داشتن گواهی نامه های معتبر اروپایی ریتزوبت
-3️⃣ 100% بونوس اولین واریز
-4️⃣ هدیه پروموکد هفتگی
-
-💳 درگاه کارت فعال برای کاربران ایرانی
-
-🚀همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
-
-📲اپلیکیشن موبایل برای اندروید
-
-🌐 https://RitzoBet.com
-
-پشتیبان فارسی سایت ریتزوبت 👇🅰g21
-⚡️@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11796
-
-<div align="center"><video src="files/post_11796_tasiyanc_11796.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11796_tasiyanc_11796.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻تو کرج یه مغازه دار با مشتریش دعواش میشه و طرف میزنه شیشه ماشین مشتری رو می شکنه؛ اونم کم نمیاره با ماشین میره تو بساط طرف و طرفو زیر میگیره
-
-اینجا GTA رو بازی نمیکنن؛ زندگیش میکنن.
 
 💋 @Tasiyanc
 </div>
