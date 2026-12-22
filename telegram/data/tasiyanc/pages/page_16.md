@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 16
 
-📅 آخرین بروزرسانی: 1405/10/01 04:12
+📅 آخرین بروزرسانی: 1405/10/01 10:47
 
 ---
+
+## tasiyanc — post 11618
+
+<div align="center"><video src="files/post_11618_tasiyanc_11618.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11618_tasiyanc_11618.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 سرقت هالیوودی دستگاه خودپرداز در شیکاگو!
+
+سارقان با یک خودروی شاسی‌بلند به داخل یک دکه خیابانی کوبیدند، پس از تخریب کامل محل، دستگاه خودپرداز را بیرون کشیده و به سرقت بردند!
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11617
 
@@ -272,18 +286,6 @@ G8🅰
 🔵امروز November 29، روزِ ابراز عشق به کسیه که رابطه لانگ و از راه دور باهاش داریم.
 
 امروز روزِ بهانه‌ای قشنگ برای گفتنِ «دوستت دارم» به کسیه که شاید کیلومترها ازت فاصله داشته باشه، اما هنوز نزدیک‌ترین آدم به قلبته.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11597
-
-<div align="center"><video src="files/post_11597_tasiyanc_11597.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11597_tasiyanc_11597.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو وایرال شده از یه کافه دار که روی در مغازه اش زده «با رقص وارد شوید قهوه رایگان میگیرید» و چنین شاهکاری رو خلق کرده:
-
 💋 @Tasiyanc
 </div>
 

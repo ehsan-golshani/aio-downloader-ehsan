@@ -1,8 +1,14 @@
 # آرشیو کانال tasiyanc - صفحه 190
 
-📅 آخرین بروزرسانی: 1405/10/01 04:12
+📅 آخرین بروزرسانی: 1405/10/01 10:47
 
 ---
+
+## tasiyanc — post 6785
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+VIP⚡ APEX ⛓️.npvt
+</div>
 
 ## tasiyanc — post 6784
 
@@ -184,15 +190,6 @@ VİP - ⛓️OMEGA ⚡.npvt
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ايران از زمان قاجار تا قبل پزشكيان ۵ تا جنگ داشته از پزشكيان به بعد شده يه روز در ميون
-@Tasiyanc ✅
-</div>
-
-## tasiyanc — post 6728
-
-<div align="center"><img src="files/post_6728_tasiyanc_6728.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-هیچی سلامتی هنوز آتش بسه
 @Tasiyanc ✅
 </div>
 

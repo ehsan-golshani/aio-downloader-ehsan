@@ -1,8 +1,26 @@
 # آرشیو کانال tasiyanc - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/10/01 04:12
+📅 آخرین بروزرسانی: 1405/10/01 10:47
 
 ---
+
+## tasiyanc — post 11835
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب دانلود ⬇️ جمنای 🤖 اینستاگرام 📸
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11834
 
@@ -270,20 +288,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 + بخدا روم نمیشه بگم ولی فوق لیسانس رشته IT و لیسانس هوافضا و فیزیک کوانتوم
 
 زیر ساخت این جوونهای تحصیل کرده و ناامید هستن ایرانی عزیز!
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11815
-
-<div align="center"><video src="files/post_11815_tasiyanc_11815.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11815_tasiyanc_11815.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تلویزیون هند بدون اینکه فکر ایست قلبی مخاطباش باشه این شعبده بازی عجیب و شاهکارو پخش کرد و باعث ریختن پشماشون شد
-
-اصنم نخ بهش وصل نیست 😐😂
-
 💋 @Tasiyanc
 </div>
 

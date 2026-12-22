@@ -1,8 +1,14 @@
 # آرشیو کانال tasiyanc - صفحه 18
 
-📅 آخرین بروزرسانی: 1405/10/01 04:12
+📅 آخرین بروزرسانی: 1405/10/01 10:47
 
 ---
+
+## tasiyanc — post 11576
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏴󠁧󠁢󠁥󠁮󠁧󠁿برد شوت های چلسی🔄 🔝 ضریب:3.20 👀‼️سایت های شرط بندی به دنبال صاحب کانال ARON_TIP میگردن https://t.me/+6L9plEThEMk5YTJk آمار روزانه 90 درصد برد🔥✅ با آنالیز حرفه‌ای و تخصصی که روی ، فرم ها انجام میدیم میتونید به سود مد نظرتون برسید🅰6 🆔 @ARON_TIP      …
+</div>
 
 ## tasiyanc — post 11575
 
@@ -261,19 +267,5 @@ https://jhet0n.online/fa/?btag=2786270
 🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
 💖کانال اطلاع رسانی:👇🅰g5
 🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 11554
-
-<div align="center"><video src="files/post_11554_tasiyanc_11554.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11554_tasiyanc_11554.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵«ویدیو وایرال شده» از بدل نتانیاهو آقای « علیاهو» که رفته مراسم تشییع زنده‌یاد نیکخواه ، مردم بازیگرا و ... ول کردن ریختن سرش باهاش عکس میگیرن :
-
-
-
-💋 @Tasiyanc
 </div>
 

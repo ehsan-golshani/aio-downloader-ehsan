@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 8
 
-📅 آخرین بروزرسانی: 1405/10/01 04:12
+📅 آخرین بروزرسانی: 1405/10/01 10:47
 
 ---
+
+## tasiyanc — post 11795
+
+<div align="center"><img src="files/post_11795_tasiyanc_11795.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻امروز ۲۱ آذر؛ سالروز نجات آذربایجان در دوران محمدرضا شاه پهلوی از دست فرقه های تجزیه طلب
+
+۲۱ آذر ۱۳۲۵، روزی ماندگار در تاریخ معاصر ایران؛ روزی که پس از پایان حکومت یک‌ساله فرقه دموکرات آذربایجان، نیروهای ارتش ایران وارد تبریز شدند و حاکمیت دولت مرکزی بار دیگر برقرار شد.
+این رویداد تاریخی در دوران سلطنت محمدرضا پهلوی رقم خورد؛ فصلی مهم در تاریخ معاصر کشور که با بازگشت حاکمیت دولت مرکزی به آذربایجان همراه شد.
+۲۱ آذر، یادآور پیوند دیرینه آذربایجان با ایران، یکپارچگی ملی و تمامیت ارضی کشور است.
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11794
 
@@ -272,21 +285,6 @@ R20🅰
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔴اگه ننوشته بود این ترند با مادرم، محال بود فکرکنم مامانشه. از دخترش حتی خوشگل تره
-
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11774
-
-<div align="center"><video src="files/post_11774_tasiyanc_11774.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11774_tasiyanc_11774.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔹یه موضوع پر بحثی جدیدا توی اینستاگرام راه افتاده، یه دختره با انتشار این ویدیو گفت: «فکر میکردم با یه پسر 10/10 آشنا شدم تا اینکه بعد از دیت این پیام رو بهم داد...
 
 
 

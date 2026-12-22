@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 11
 
-📅 آخرین بروزرسانی: 1405/10/01 04:12
+📅 آخرین بروزرسانی: 1405/10/01 10:47
 
 ---
+
+## tasiyanc — post 11727
+
+<div align="center"><video src="files/post_11727_tasiyanc_11727.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11727_tasiyanc_11727.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨شاید جالب باشه بدونید که فقط خانم‌ها ساعت بیولوژیکی ندارن؛ آقایون هم با افزایش سن، قدرت باروری و کیفیت اسپرمشون به‌تدریج کاهش پیدا می‌کنه.
+
+هرچقدر سن پدر بالاتر بره، احتمال بروز تغییرات ژنتیکی در اسپرم بیشتر می‌شه و در نتیجه، خطر بعضی بیماری‌ها و اختلالات در فرزند هم می‌تونه افزایش پیدا کنه.
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11726
 
@@ -295,19 +308,5 @@ https://jhet0n.online/fa/?btag=2786270
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11706
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️✅️✅️✅️
-1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣
-🔔سایت رسمی وانیکس بت🔔
-8️⃣ کد هدیه بونوس 100% برای اولین واریز 💰💰💰👇
-1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)🪙
-IRANOFF
-1️⃣کانال فارسی 1Xbet👇
-📱
-https://t.me/IRANOFF_1XBET
 </div>
 

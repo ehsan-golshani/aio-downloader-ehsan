@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/10/01 04:12
+📅 آخرین بروزرسانی: 1405/10/01 10:47
 
 ---
+
+## tasiyanc — post 11815
+
+<div align="center"><video src="files/post_11815_tasiyanc_11815.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11815_tasiyanc_11815.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تلویزیون هند بدون اینکه فکر ایست قلبی مخاطباش باشه این شعبده بازی عجیب و شاهکارو پخش کرد و باعث ریختن پشماشون شد
+
+اصنم نخ بهش وصل نیست 😐😂
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11814
 
@@ -265,19 +279,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 اینجا GTA رو بازی نمیکنن؛ زندگیش میکنن.
 
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11795
-
-<div align="center"><img src="files/post_11795_tasiyanc_11795.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻امروز ۲۱ آذر؛ سالروز نجات آذربایجان در دوران محمدرضا شاه پهلوی از دست فرقه های تجزیه طلب
-
-۲۱ آذر ۱۳۲۵، روزی ماندگار در تاریخ معاصر ایران؛ روزی که پس از پایان حکومت یک‌ساله فرقه دموکرات آذربایجان، نیروهای ارتش ایران وارد تبریز شدند و حاکمیت دولت مرکزی بار دیگر برقرار شد.
-این رویداد تاریخی در دوران سلطنت محمدرضا پهلوی رقم خورد؛ فصلی مهم در تاریخ معاصر کشور که با بازگشت حاکمیت دولت مرکزی به آذربایجان همراه شد.
-۲۱ آذر، یادآور پیوند دیرینه آذربایجان با ایران، یکپارچگی ملی و تمامیت ارضی کشور است.
 💋 @Tasiyanc
 </div>
 

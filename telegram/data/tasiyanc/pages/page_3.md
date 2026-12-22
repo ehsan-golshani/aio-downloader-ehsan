@@ -1,8 +1,14 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/10/01 04:12
+📅 آخرین بروزرسانی: 1405/10/01 10:47
 
 ---
+
+## tasiyanc — post 11898
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس سیف ضریب 1.80 وین شد.🅰r28 ✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️ @Bet_Giant
+</div>
 
 ## tasiyanc — post 11897
 
@@ -334,20 +340,6 @@ T.ME/IRANOFF_1XBET
 🔴افشاگری یکی از نیروی های امنیتی:
 
 تو جنگ «۴۰ روزه» یه ساختمون مسکونی تو فلکه چهارم تهرانپارس رو مورد هدف قرار دادن که در واقع اونجا ۶۶ عضو یگان سایبری «سپـاه پاسداران🇮🇷» فعالیت میکردن که یکجا توسط ارتش اسرائیل🇮🇱 کشته شدن.
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11876
-
-<div align="center"><video src="files/post_11876_tasiyanc_11876.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11876_tasiyanc_11876.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴پشمااااااااتون قطعا میریزه ویدیویی وایرال شده از سیگار کشیدن چند تا بچه دهه نودی که پسربچه داره به دختره شات میده 😐
 
 
 

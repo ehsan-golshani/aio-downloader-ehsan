@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 39
 
-📅 آخرین بروزرسانی: 1405/10/01 04:12
+📅 آخرین بروزرسانی: 1405/10/01 10:47
 
 ---
+
+## tasiyanc — post 11071
+
+<div align="center"><video src="files/post_11071_tasiyanc_11071.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11071_tasiyanc_11071.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵آخوند شجاعی:
+
+بعد از فوت پیامبر، حضرت زهرا ۳ ماه تمام گریه میکرد!
+تا اینکه خدا به جبرئیل دستور داد که به حضرت زهرا خبر انقلاب اسلامی ایران رو بده و ایشون آروم شدن.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11070
 
@@ -243,18 +258,6 @@
 
 طبق گزارش‌ها، اون با کمک همدستش وارد خونه قربانی‌ها می‌شده و بعد از قتل، اجسادشون رو می‌خورده.
 حالا این پرونده جنجالی در جهان خبرساز و وایرال شده و جزئیاتش همچنان در حال بررسیه!
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11051
-
-<div align="center"><img src="files/post_11051_tasiyanc_11051.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 کراش جدید آوردم براتون بانو « ریـحانه فـلاح » هستن مجری اینترنشنال
-
 
 
 💋 @Tasiyanc

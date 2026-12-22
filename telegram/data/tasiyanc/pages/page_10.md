@@ -1,8 +1,19 @@
 # آرشیو کانال tasiyanc - صفحه 10
 
-📅 آخرین بروزرسانی: 1405/10/01 04:12
+📅 آخرین بروزرسانی: 1405/10/01 10:47
 
 ---
+
+## tasiyanc — post 11749
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
+#شرطبندی
+📰 آموزش شارژ حساب با کریپتو
+📰 آموزش شارژ حساب ریالی در ریتزوبت
+</div>
 
 ## tasiyanc — post 11748
 
@@ -343,18 +354,5 @@ G18🅰
 
 🌐پشتیبان فارسی سایت ریتزوبت 👇
 🟢@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11727
-
-<div align="center"><video src="files/post_11727_tasiyanc_11727.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11727_tasiyanc_11727.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨شاید جالب باشه بدونید که فقط خانم‌ها ساعت بیولوژیکی ندارن؛ آقایون هم با افزایش سن، قدرت باروری و کیفیت اسپرمشون به‌تدریج کاهش پیدا می‌کنه.
-
-هرچقدر سن پدر بالاتر بره، احتمال بروز تغییرات ژنتیکی در اسپرم بیشتر می‌شه و در نتیجه، خطر بعضی بیماری‌ها و اختلالات در فرزند هم می‌تونه افزایش پیدا کنه.
-💋 @Tasiyanc
 </div>
 

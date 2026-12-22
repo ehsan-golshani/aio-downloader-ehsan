@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 25
 
-📅 آخرین بروزرسانی: 1405/10/01 04:12
+📅 آخرین بروزرسانی: 1405/10/01 10:47
 
 ---
+
+## tasiyanc — post 11432
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵نتایج نهایی کنکور سراسری ۱۴۰۵ اعلام شد.
+
+برای دیدن نتایج میتونید به سایت سنجش مراجعه کنید.
+
+http://my.sanjesh.org/
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11431
 
@@ -274,11 +287,5 @@ https://t.me/+gYDRnUG5OX03MWJk
 
 
 💋@Tasiyanc
-</div>
-
-## tasiyanc — post 11410
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-. ⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐 اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦 📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇 https://t.me/+yVBxmxCAtms5ZjBk https://t.me/+yVBxmxCAtms5ZjBk 🅰g25 🎯نمونه…
 </div>
 
