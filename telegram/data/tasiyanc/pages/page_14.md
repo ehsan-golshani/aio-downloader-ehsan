@@ -1,8 +1,51 @@
 # آرشیو کانال tasiyanc - صفحه 14
 
-📅 آخرین بروزرسانی: 1405/09/30 21:53
+📅 آخرین بروزرسانی: 1405/10/01 04:12
 
 ---
+
+## tasiyanc — post 11660
+
+<div align="center"><video src="files/post_11660_tasiyanc_11660.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11660_tasiyanc_11660.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+این دختر چند وقت پیش مادرش رو از دست داده... اما یه اتفاق احساسی براش میوفته؛ یه پروانه🦋 میاد پیشش و لحظه‌ای خاص رو رقم می‌زنه...
+
+ادامه‌ش رو خودتون ببینید...
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11659
+
+<div align="center"><video src="files/post_11659_tasiyanc_11659.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11659_tasiyanc_11659.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+وضعیت اینستاگرام :
+فقط برام جای سوال شد ، اون تتوی وسط می‌می دختره براتون آشنا نیست؟؟ قطعا تو فیلمای وطنی دیدیمش 😐
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11658
+
+<div align="center"><img src="files/post_11658_tasiyanc_11658.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 آزار جنسی کودکان در محیط خانواده را جدی بگیرید!
+
+به گفته یک پرستار، شب گذشته دختری که بر اثر تجاوز دایی خود باردار شده بود، تحت عمل جراحی قرار گرفته است؛ خبری تلخ و تکان‌دهنده که بار دیگر اهمیت مراقبت از کودکان را یادآوری می‌کند.
+متأسفانه گاهی خطر از سوی کسانی است که به‌دلیل نسبت فامیلی به آن‌ها اعتماد داریم.
+فرزندانتان را با هیچ‌کس، حتی نزدیک‌ترین اعضای فامیل، بدون نظارت تنها نگذارید. به کودکان خود درباره حریم خصوصی بدن آموزش دهید و به آن‌ها اطمینان بدهید که می‌توانند هر اتفاقی را بدون ترس و خجالت با شما در میان بگذارند.
+نسبت خانوادگی، تضمین‌کننده امنیت نیست؛ مراقبت از کودکان مسئولیت ماست.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11657
 
@@ -248,59 +291,5 @@ G11🅰
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ لیورپول - ساندرلند 🌎 ساعت ۲۳:۰۰ ⚽️ برنتفورد - آرسنال 🌎 ساعت ۲۳:۴۵ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
-</div>
-
-## tasiyanc — post 11638
-
-<div align="center"><img src="files/post_11638_tasiyanc_11638.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-⚽️ لیورپول - ساندرلند
-🌎 ساعت ۲۳:۰۰
-⚽️ برنتفورد - آرسنال
-🌎 ساعت ۲۳:۴۵
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r11
-🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-</div>
-
-## tasiyanc — post 11636
-
-<div align="center"><video src="files/post_11636_tasiyanc_11636.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11636_tasiyanc_11636.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تصاویر شگفت انگیز از آسمان شب در سیاره مریخ 🪐
-
-«ناسا»
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11635
-
-<div align="center"><img src="files/post_11635_tasiyanc_11635.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵رنگ سال 2027 توسط کمپانی پنتون اعلام شد
-
-آبی فیروزه‌ای 💎
-
-
-💋@Tasiyanc
 </div>
 

@@ -1,8 +1,49 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/09/30 21:53
+📅 آخرین بروزرسانی: 1405/10/01 04:12
 
 ---
+
+## tasiyanc — post 11814
+
+<div align="center"><video src="files/post_11814_tasiyanc_11814.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11814_tasiyanc_11814.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻یه شهروند ایرانی خطاب به ترامپ و نتانیاهو:
+شما میخواستین مارو بکشین ولی ما از گرسنگی میمیریم اینجا از سرما میمیریم
+نیازی نکرده شما مارو بکشین مسئولین ما خودشون قاتلن
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11813
+
+<div align="center"><img src="files/post_11813_tasiyanc_11813.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🎁 بیمه صد درصدی هفته پانزدهم سری آ ایتالیا 💯
+⚽️ با ثبت حداقل ۶ میلیون ریال پیش‌بینی میکس بر روی رقابت‌های هفته پانزدهم سری آ ایتالیا، در صورت ناموفق شدن نتیجه پیش‌بینی، بت‌فوروارد ۱۰۰ درصد مبلغ پیش‌بینی را تا سقف ۱۵۰٫۰۰۰٫۰۰۰ ریال به عنوان اعتبار پیش‌بینی رایگان ورزشی به شما هدیه خواهد داد.
+
+اطلاعات بیش‌تر و قوانین بونوس:
+🔗 bwrd.link/SEA100
+
+👍 ورود به سایت با فیلترشکن
+
+کلیک کنید BetForward.com
+کلیک کنید BetForward.com
+
+🟢 دریافت سرورفیلترشکن رایگان
+🅰g22
+💻 @BetForward
+</div>
+
+## tasiyanc — post 11812
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+↔️ بدون معطلی و زیر 30 ثانیه ارز نقد کن و آنی پول بگیر! ✅بدون نیاز به احراز هویت ✅واریز و برداشت فوری ✅تسویه ریالی آنی 🪙ترون ، 💲تتر ، 🪙گرام و ... ✅ arzinex.net 🤖 @arrzinexbot 📞 @Arzinexsup 🚀 @Arrzinex
+</div>
 
 ## tasiyanc — post 11811
 
@@ -238,35 +279,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 این رویداد تاریخی در دوران سلطنت محمدرضا پهلوی رقم خورد؛ فصلی مهم در تاریخ معاصر کشور که با بازگشت حاکمیت دولت مرکزی به آذربایجان همراه شد.
 ۲۱ آذر، یادآور پیوند دیرینه آذربایجان با ایران، یکپارچگی ملی و تمامیت ارضی کشور است.
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11794
-
-<div align="center"><img src="files/post_11794_tasiyanc_11794.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻دختر ۱۳ سالیه ای که باباشو با گنج ساسانی لو داد!
-
-ماجرای عجیب توی شیراز؛ دختر ۱۳ ساله جای گنج مخفی‌شده‌ی باباش رو به مأمورا لو میده!
-این گنج شامل ۳۷۱ سکه، ۶۶ شیء تزئینی و آثار ارزشمند مربوط به دوره ساسانی بوده
-مأمورا خونه رو می‌گردن و چیزی پیدا نمی‌کنن، اما دختره جای دقیق گنج رو لو میده: «زیر سرامیک آشپزخونه‌ست!»
-خلاصه هم گنج کشف و ضبط می‌شه، هم بابای طرف به جرم قاچاق آثارباستانی دستگیر می‌شه که جرم خیلی سنگینه
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11793
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکسمون عالی برد شد ❤️✅🅰r21 ✈️@Tabanii_Mafia
-</div>
-
-## tasiyanc — post 11792
-
-<div align="center"><img src="files/post_11792_tasiyanc_11792.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکسمون عالی برد شد ❤️✅🅰r21
-✈️@Tabanii_Mafia
 </div>
 

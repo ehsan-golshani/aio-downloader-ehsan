@@ -1,8 +1,56 @@
 # آرشیو کانال tasiyanc - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/09/30 21:53
+📅 آخرین بروزرسانی: 1405/10/01 04:12
 
 ---
+
+## tasiyanc — post 11834
+
+<div align="center"><video src="files/post_11834_tasiyanc_11834.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11834_tasiyanc_11834.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻به تازگی یه چالش راه افتاده که پسرا برای اولین بار، دوس دخترشون رو «همسرم» صدا میزنن و اما جوری که دخترا ذوق میکنن جالبه.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11833
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
+</div>
+
+## tasiyanc — post 11832
+
+<div align="center"><img src="files/post_11832_tasiyanc_11832.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💎سایت بین المللی ژتون بت💎
+
+🆗معتبرترین سایت روسی فعال در ایران🆗
+
+⭐️شارژ از طریق کارت بانکی،ارز،ووچر
+⭐️تسویه حساب سریع و امن بدون احرازهویت
+
+➡️هدایا سایت جهانی ژتون بت:
+واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍
+5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی
+5️⃣1️⃣🔣  شارژ اضافی برای شارژ ارزی
+0️⃣0️⃣1️⃣ اسپین رایگان هفتگی
+0️⃣2️⃣🔣 برگشت باخت روزانه برای بازی های کازینویی
+0️⃣2️⃣🔣برگشت باخت هفتگی برای شرط بندی ورزشی
+
+🤩دنیای هدایا بینظیر در ژتون بت🙂
+
+🖥️ادرس ورود به سایت:
+https://jhet0n.online/fa/?btag=2786270
+🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
+💖کانال اطلاع رسانی:👇🅰23
+🔔https://t.me/+wZXhBXGTHmsxMTk0
+</div>
 
 ## tasiyanc — post 11831
 
@@ -237,46 +285,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 اصنم نخ بهش وصل نیست 😐😂
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11814
-
-<div align="center"><video src="files/post_11814_tasiyanc_11814.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11814_tasiyanc_11814.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻یه شهروند ایرانی خطاب به ترامپ و نتانیاهو:
-شما میخواستین مارو بکشین ولی ما از گرسنگی میمیریم اینجا از سرما میمیریم
-نیازی نکرده شما مارو بکشین مسئولین ما خودشون قاتلن
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11813
-
-<div align="center"><img src="files/post_11813_tasiyanc_11813.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🎁 بیمه صد درصدی هفته پانزدهم سری آ ایتالیا 💯
-⚽️ با ثبت حداقل ۶ میلیون ریال پیش‌بینی میکس بر روی رقابت‌های هفته پانزدهم سری آ ایتالیا، در صورت ناموفق شدن نتیجه پیش‌بینی، بت‌فوروارد ۱۰۰ درصد مبلغ پیش‌بینی را تا سقف ۱۵۰٫۰۰۰٫۰۰۰ ریال به عنوان اعتبار پیش‌بینی رایگان ورزشی به شما هدیه خواهد داد.
-
-اطلاعات بیش‌تر و قوانین بونوس:
-🔗 bwrd.link/SEA100
-
-👍 ورود به سایت با فیلترشکن
-
-کلیک کنید BetForward.com
-کلیک کنید BetForward.com
-
-🟢 دریافت سرورفیلترشکن رایگان
-🅰g22
-💻 @BetForward
-</div>
-
-## tasiyanc — post 11812
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-↔️ بدون معطلی و زیر 30 ثانیه ارز نقد کن و آنی پول بگیر! ✅بدون نیاز به احراز هویت ✅واریز و برداشت فوری ✅تسویه ریالی آنی 🪙ترون ، 💲تتر ، 🪙گرام و ... ✅ arzinex.net 🤖 @arrzinexbot 📞 @Arzinexsup 🚀 @Arrzinex
 </div>
 

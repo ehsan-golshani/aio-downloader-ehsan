@@ -1,8 +1,40 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/09/30 21:53
+📅 آخرین بروزرسانی: 1405/10/01 04:12
 
 ---
+
+## tasiyanc — post 11854
+
+<div align="center"><video src="files/post_11854_tasiyanc_11854.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11854_tasiyanc_11854.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+توی هند🇮🇳 یه پسر توی شهربازی جلوی دخترا جو گیر شد خواست حرکتی بزنه که به این شکل خودشو بگا داد و فوت کرد :
+با دلقک بازی هیچ دختری عاشق پسری نمیشه خودتو بگا نده رفیق
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11853
+
+<div align="center"><video src="files/post_11853_tasiyanc_11853.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11853_tasiyanc_11853.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 این ویدیوی جذاب از ازدواج یه زوج ایرانی حسابی تو فضای مجازی وایرال شده:
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11852
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r25 ✈️@Tabanii_Mafia
+</div>
 
 ## tasiyanc — post 11851
 
@@ -241,53 +273,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11834
-
-<div align="center"><video src="files/post_11834_tasiyanc_11834.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11834_tasiyanc_11834.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻به تازگی یه چالش راه افتاده که پسرا برای اولین بار، دوس دخترشون رو «همسرم» صدا میزنن و اما جوری که دخترا ذوق میکنن جالبه.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11833
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
-</div>
-
-## tasiyanc — post 11832
-
-<div align="center"><img src="files/post_11832_tasiyanc_11832.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💎سایت بین المللی ژتون بت💎
-
-🆗معتبرترین سایت روسی فعال در ایران🆗
-
-⭐️شارژ از طریق کارت بانکی،ارز،ووچر
-⭐️تسویه حساب سریع و امن بدون احرازهویت
-
-➡️هدایا سایت جهانی ژتون بت:
-واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍
-5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی
-5️⃣1️⃣🔣  شارژ اضافی برای شارژ ارزی
-0️⃣0️⃣1️⃣ اسپین رایگان هفتگی
-0️⃣2️⃣🔣 برگشت باخت روزانه برای بازی های کازینویی
-0️⃣2️⃣🔣برگشت باخت هفتگی برای شرط بندی ورزشی
-
-🤩دنیای هدایا بینظیر در ژتون بت🙂
-
-🖥️ادرس ورود به سایت:
-https://jhet0n.online/fa/?btag=2786270
-🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
-💖کانال اطلاع رسانی:👇🅰23
-🔔https://t.me/+wZXhBXGTHmsxMTk0
 </div>
 
