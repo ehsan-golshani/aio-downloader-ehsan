@@ -1,8 +1,70 @@
 # آرشیو کانال tasiyanc - صفحه 13
 
-📅 آخرین بروزرسانی: 1405/10/02 10:51
+📅 آخرین بروزرسانی: 1405/10/02 18:45
 
 ---
+
+## tasiyanc — post 11703
+
+<div align="center"><video src="files/post_11703_tasiyanc_11703.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11703_tasiyanc_11703.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+قبیله‌ای در گینه نو🇵🇬 که سر دشمنانش را به‌عنوان غنیمت جنگی نگه می‌دارد !
+
+در دل پاپوآ گینه نو، در حوالی رودخانه سپیک، قومی زندگی می‌کند که یتمول (Iatmul) نام دارد؛ قومی که به‌دلیل آیین‌های خاص و پیوند نمادینش با کروکودیل‌ها، به «مردان کروکودیل» معروف است!
+در سنت‌های جنگی این منطقه، جنگجویان به روستاهای قبایل رقیب حمله می‌کنند، دشمنان خود را می‌کشند و سر آن‌ها را به‌عنوان غنیمت به روستا می‌آورند. جمجمه‌ها نگهداری می‌شوند و گاهی با گل و رنگ، چهره‌ای شبیه فرد متوفی روی آن‌ها ساخته می‌شود تا در خانه‌های آیینی به نمایش درآیند.
+اما ماجرا به همین‌جا ختم نمی‌شود! گزارش‌های تاریخی از منطقه سپیک، به‌ویژه در اوایل قرن بیستم، از وجود آدم‌خواری در برخی جوامع این منطقه و خوردن گوشت دشمنان نیز حکایت دارند.
+یکی دیگر از آیین‌های شگفت‌انگیز قوم یتمول، مراسم بلوغ پسران است؛ مراسمی که طی آن با ایجاد برش‌ها و زخم‌های متعدد روی پوست بدن، نقش‌هایی شبیه پوست کروکودیل ایجاد می‌کنند.
+💋 @Tasiyanc | Tribal Culture ✍
+</div>
+
+## tasiyanc — post 11702
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️☑️ ✔️@Tipster_Mafiaa
+</div>
+
+## tasiyanc — post 11701
+
+<div align="center"><img src="files/post_11701_tasiyanc_11701.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️☑️
+✔️@Tipster_Mafiaa
+</div>
+
+## tasiyanc — post 11700
+
+<div align="center"><video src="files/post_11700_tasiyanc_11700.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11700_tasiyanc_11700.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+وسط درس و توضیحات معلم، یکی از دانش‌آموزها تصمیم می‌گیره یه حرکت کاملاً غیرمنتظره بزنه که این شاهکار خلق بشه 😂
+
+
+پشمای معلم ریخت :)
+
+
+💋 @Tasiyanc | Funny ✍
+</div>
+
+## tasiyanc — post 11699
+
+<div align="center"><video src="files/post_11699_tasiyanc_11699.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11699_tasiyanc_11699.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵خونواده‌ یه دندون‌ پزشک، وسط درمان یکی از مراجعه‌ کننده‌هاش تصمیم گرفتن با جشن تولد سورپرایزش کنن؛ که واکنش مراجعه‌ کننده‌اش، این صحنه‌ شاهکار رو خلق کرد!
+
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11698
 
@@ -226,78 +288,6 @@
 
 
 عکس رو کامل باز کنید
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11681
-
-<div align="center"><video src="files/post_11681_tasiyanc_11681.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11681_tasiyanc_11681.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو‌ جدید از لحظه‌ ای که پدافند ایران جنگنده F-16 آمریکا رو تو تنگه هرمز رهگیری می‌کنه، منتشر شد:
-
-کله زرد املاکی توییت بزن حالا 🤣
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11680
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن 13🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/?…
-</div>
-
-## tasiyanc — post 11679
-
-<div align="center"><img src="files/post_11679_tasiyanc_11679.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-13🅰
-🛒 ورود به سایت 👇
-✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11677
-
-<div align="center"><img src="files/post_11677_tasiyanc_11677.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-هشدار سرمای شدید در راه ایران❄️!
-
-هواشناسی : توده هوای بسیار سرد سیبری در مسیر ورود به فلات ایران قرار گرفته و احتمال شکل‌گیری یک موج سرمای قطبی در کشور وجود دارد.
-بر اساس پیش‌بینی‌ها، از اواسط هفته آینده بسیاری از مناطق ایران می‌توانند شاهد افت محسوس دما، بارش برف و یخبندان باشند.
- از اواسط هفته آینده، زمستان تماشایی‌تر از همیشه خواهد شد!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11676
-
-<div align="center"><video src="files/post_11676_tasiyanc_11676.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11676_tasiyanc_11676.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-عجیب اما واقعی !!!
-
-🔵 تو‌ برخی کشتی های کروز برای اینکه به هم علامت بدن که برای رابطه سویینگ (عوض کردن پارتنر) آمادگی دارن، پشت در استیکر آناناس برعکس‌ میچسبونن و طرف اوکی باشه می‌ره اتاق طرف باهم سک‌*س میکنن
 
 💋 @Tasiyanc
 </div>

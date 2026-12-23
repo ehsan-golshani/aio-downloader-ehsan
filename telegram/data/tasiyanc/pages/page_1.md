@@ -1,8 +1,74 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/02 10:51
+📅 آخرین بروزرسانی: 1405/10/02 18:45
 
 ---
+
+## tasiyanc — post 11960
+
+<div align="center"><video src="files/post_11960_tasiyanc_11960.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11960_tasiyanc_11960.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴هوش مصنوعی قراره چند تا شغل رو تو آینده بگا بده و رسما طرف بیکار بشه :
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11959
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند! 🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند. 🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅ ⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی…
+</div>
+
+## tasiyanc — post 11958
+
+<div align="center"><img src="files/post_11958_tasiyanc_11958.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند!
+
+🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند.
+
+🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅
+
+⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی به پرداخت هیچ هزینه‌ای ندارد.
+
+🔒 همین حالا در مسابقه حدس نتایج هفته آینده شرکت کن:🅰g2
+
+🌐 https://tipradar.ai/fa/weekly-prediction
+</div>
+
+## tasiyanc — post 11957
+
+<div align="center"><video src="files/post_11957_tasiyanc_11957.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11957_tasiyanc_11957.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 تو ملاقات دیشب آیزنکوت با ترامپ،؛
+
+آیزنکوت در جواب دادن به خبرنگارهای امریکایی هنگ کرد جوابشونو نتونست بده چون انگلیسی رو در حد شیرفرهاد هم بلد نیست ، ترامپ هم به خبرنگارها گفت فقط از من سوال بپرسید این کسخلو ولش کنین:
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11956
+
+<div align="center"><video src="files/post_11956_tasiyanc_11956.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11956_tasiyanc_11956.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴وقتی یکی یهو بهت میگه « چه مامان خوبی داری 😂 » مصداق بارز این فیلمه
+
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 11955
 
@@ -212,80 +278,5 @@ https://t.me/+RwLfYa9xoVE4ZGVk
 دریافت بصورت رایگان از کانال زیر 👇🅰30
 https://t.me/+Kj9X7ZcvJe02NTVk
 https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11940
-
-<div align="center"><video src="files/post_11940_tasiyanc_11940.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11940_tasiyanc_11940.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨خبرگزاری الحدث : ترور دو سردار سپاه در عراق به سبک ترور سردار سلیمانی با پهپاد آمریکایی 
-💋@Tasiyanc
-</div>
-
-## tasiyanc — post 11939
-
-<div align="center"><video src="files/post_11939_tasiyanc_11939.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11939_tasiyanc_11939.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨خبرگزاری الحدث :
-
-ترور دو سردار سپاه در عراق به سبک ترور سردار سلیمانی با پهپادی آمریکایی
-
-
-💋@Tasiyanc
-</div>
-
-## tasiyanc — post 11938
-
-<div align="center"><video src="files/post_11938_tasiyanc_11938.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11938_tasiyanc_11938.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 هوش‌ مصنوعی GPT6.3 Astar 🤖 داره آبروی همه رو میبره و تشخیص میده مردا تو مصاحبه با زنا کجای زنارو نگاه میکنن حالا تشخیصی داده رونالدو و مسی تو مصاحبه با مجری خانم همش داشتن ممه های مجریو دید میزدن :
-
-
-آپدیت جدید Open Ai واقعا ترکونده فعلا ده صفر از رقیباش زده جلو
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11937
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥 می‌دونستید تیپیسترهای برتر تیپ رادار در هفته گذشته چند فرم وین ثبت کردند؟ 🥇 Rezake 📝 تعداد فرم‌های ثبت‌شده: ۱۰ ☑ تعداد فرم‌های وین: ۸ 📊 درصد موفقیت: ۸۰٪ 🥈 Alitipster 📝 تعداد فرم‌های ثبت‌شده: ۱۵ ☑ تعداد فرم‌های وین: ۱۲ 📊 درصد موفقیت: ۸۰٪ 🥉 Tipster1one…
-</div>
-
-## tasiyanc — post 11936
-
-<div align="center"><img src="files/post_11936_tasiyanc_11936.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥 می‌دونستید تیپیسترهای برتر تیپ رادار در هفته گذشته چند فرم وین ثبت کردند؟
-
-🥇 Rezake
-📝 تعداد فرم‌های ثبت‌شده: ۱۰
-☑ تعداد فرم‌های وین: ۸
-📊 درصد موفقیت: ۸۰٪
-
-🥈 Alitipster
-📝 تعداد فرم‌های ثبت‌شده: ۱۵
-☑ تعداد فرم‌های وین: ۱۲
-📊 درصد موفقیت: ۸۰٪
-
-🥉 Tipster1one
-📝 تعداد فرم‌های ثبت‌شده: ۲۹
-☑ تعداد فرم‌های وین: ۲۰
-📊 درصد موفقیت: ۶۹٪
-
-🚀 مجموعاً ۴۰ فرم وین از ۵۴ فرم ثبت‌شده توسط سه تیپیستر برتر هفته!
-🆔 @TipradarAi
-
-🎯 همین حالا وارد تیپ رادار شوید، و آخرین تیپ های امروز رو ببینید 👇🅰g30
-🌐 https://tipradar.ai/fa/football/tips
 </div>
 

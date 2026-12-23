@@ -1,8 +1,62 @@
 # آرشیو کانال tasiyanc - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/10/02 10:51
+📅 آخرین بروزرسانی: 1405/10/02 18:45
 
 ---
+
+## tasiyanc — post 11852
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r25 ✈️@Tabanii_Mafia
+</div>
+
+## tasiyanc — post 11851
+
+<div align="center"><img src="files/post_11851_tasiyanc_11851.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r25
+✈️@Tabanii_Mafia
+</div>
+
+## tasiyanc — post 11850
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب دانلود ⬇️ جمنای 🤖
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11849
+
+<div align="center"><video src="files/post_11849_tasiyanc_11849.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11849_tasiyanc_11849.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+امروز روز خوبیه برات، مطمئن باش...
+
+صبحتون سرشار از اتفاقهای خوب 💚
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11848
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇24🅰 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
 
 ## tasiyanc — post 11847
 
@@ -212,81 +266,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
-</div>
-
-## tasiyanc — post 11832
-
-<div align="center"><img src="files/post_11832_tasiyanc_11832.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💎سایت بین المللی ژتون بت💎
-
-🆗معتبرترین سایت روسی فعال در ایران🆗
-
-⭐️شارژ از طریق کارت بانکی،ارز،ووچر
-⭐️تسویه حساب سریع و امن بدون احرازهویت
-
-➡️هدایا سایت جهانی ژتون بت:
-واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍
-5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی
-5️⃣1️⃣🔣  شارژ اضافی برای شارژ ارزی
-0️⃣0️⃣1️⃣ اسپین رایگان هفتگی
-0️⃣2️⃣🔣 برگشت باخت روزانه برای بازی های کازینویی
-0️⃣2️⃣🔣برگشت باخت هفتگی برای شرط بندی ورزشی
-
-🤩دنیای هدایا بینظیر در ژتون بت🙂
-
-🖥️ادرس ورود به سایت:
-https://jhet0n.online/fa/?btag=2786270
-🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
-💖کانال اطلاع رسانی:👇🅰23
-🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 11831
-
-<div align="center"><video src="files/post_11831_tasiyanc_11831.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11831_tasiyanc_11831.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻ملاک های مهم دخترا برای انتخاب پارتنر از سال ۲۰۰۰ تا امروز : 1- پول 2- قد 3- قیافه 4- فیزیک بدنی هر کی گفت پول مهم نیست همینو بفرست بهش 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11830
-
-<div align="center"><video src="files/post_11830_tasiyanc_11830.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11830_tasiyanc_11830.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻ملاک های مهم دخترا برای انتخاب پارتنر از سال ۲۰۰۰ تا امروز :
-
-1- پول
-2- قد
-3- قیافه
-4- فیزیک بدنی
-هر کی گفت پول مهم نیست همینو بفرست بهش
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11829
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻مسابقه‌ای متفاوت برای انتخاب زیباترین دختر جهان بدون آرایش!
-
-در رقابت بین‌المللی Miss Grand International All Stars 2026 در بانکوک تایلند🇹🇭، ۵۳ شرکت‌کننده از کشورهای مختلف در بخشی متفاوت به نام «چالش چهره طبیعی» حضور پیدا کردند.
-
-+ داورها از دخترها خواستند آرایش خود را پاک کنند تا زیبایی طبیعی چهره‌شان را بدون هیچ‌گونه آرایشی به نمایش بگذارند!
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11828
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🟥🟥🟥 بازگشت نقدی در شرط‌بندی ورزشی فارس بت! ⚽️💰 ⚡️ دیروز در پیش‌بینی‌های ورزشی موفق نبودی؟ نگران نباش! بخشی از پولت رو پس بگیر و دوباره شانس خودت رو امتحان کن! 🎁 🟥🟥🟥 شرط رایگان 💰 حداقل مبلغ: 🟥 میلیون تومان 🚀 با فارس بت، هر شرط ناموفق می‌تونه شروع یه فرصت…
 </div>
 
