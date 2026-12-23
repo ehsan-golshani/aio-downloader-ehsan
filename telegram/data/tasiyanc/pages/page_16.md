@@ -1,8 +1,49 @@
 # آرشیو کانال tasiyanc - صفحه 16
 
-📅 آخرین بروزرسانی: 1405/10/02 18:45
+📅 آخرین بروزرسانی: 1405/10/03 00:19
 
 ---
+
+## tasiyanc — post 11638
+
+<div align="center"><img src="files/post_11638_tasiyanc_11638.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet
+
+🔥 مسابقات امروز 👍
+⚽️ لیورپول - ساندرلند
+🌎 ساعت ۲۳:۰۰
+⚽️ برنتفورد - آرسنال
+🌎 ساعت ۲۳:۴۵
+💸 ضرایب ویژه و رقابتی
+⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
+
+🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
+
+✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
+🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
+
+کانال سایت:
+✅ https://t.me/BerryBetOfficial
+آدرس سایت:🅰r11
+🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
+</div>
+
+## tasiyanc — post 11636
+
+<div align="center"><video src="files/post_11636_tasiyanc_11636.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11636_tasiyanc_11636.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تصاویر شگفت انگیز از آسمان شب در سیاره مریخ 🪐
+
+«ناسا»
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11635
 
@@ -268,37 +309,5 @@ G10🅰
 سارقان با یک خودروی شاسی‌بلند به داخل یک دکه خیابانی کوبیدند، پس از تخریب کامل محل، دستگاه خودپرداز را بیرون کشیده و به سرقت بردند!
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11617
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ لچه - اتالانتا 🌎 ساعت ۲۱:۰۰ ⚽️ کالیاری - آث میلان 🌎 ساعت ۲۳:۱۵ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ بیشتر…
-</div>
-
-## tasiyanc — post 11616
-
-<div align="center"><img src="files/post_11616_tasiyanc_11616.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-⚽️ لچه - اتالانتا
-🌎 ساعت ۲۱:۰۰
-⚽️ کالیاری - آث میلان
-🌎 ساعت ۲۳:۱۵
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰g9
-🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
 </div>
 

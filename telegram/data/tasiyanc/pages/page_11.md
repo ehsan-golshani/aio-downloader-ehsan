@@ -1,8 +1,54 @@
 # آرشیو کانال tasiyanc - صفحه 11
 
-📅 آخرین بروزرسانی: 1405/10/02 18:45
+📅 آخرین بروزرسانی: 1405/10/03 00:19
 
 ---
+
+## tasiyanc — post 11748
+
+<div align="center"><img src="files/post_11748_tasiyanc_11748.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡️ ریتزوبت  ⚙️ آنلاین، آسان، مطمئن
+
+‌‌‌‌‌ 🔥آرسنال_رئال مادرید🔥
+⚽️🔥کسب‌درآمد با پیشبینی فوتبال 🔥⚽️
+
+🔹در سایت معتبر ریتزوبت🔹
+
+💎امنیت مالی شما 0️⃣0️⃣1️⃣🔤تضمینی
+💎ضرایب رقابتی با سایت های جهانی
+💎داشتن گواهی نامه های معتبر اروپایی ریتزوبت
+💎 0️⃣0️⃣1️⃣🔤 بونوس اولین واریز
+💎 هدیه پروموکد هفتگی
+💎انواع روش‌های شارژ با درگاه امن🗝
+💳  درگاه کارت فعال برای کاربران ایرانی
+
+👾اپلیکیشن موبایل برای اندروید👾
+
+💎ثبتنام کن، سرمایتو چندبرابر کن👇
+🌐 https://RitzoBet.com
+G18🅰
+🌐پشتیبان فارسی سایت ریتزوبت 👇
+🟢@RitzoBetsupports
+</div>
+
+## tasiyanc — post 11747
+
+<div align="center"><video src="files/post_11747_tasiyanc_11747.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11747_tasiyanc_11747.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تنها جایی که ما پسرا با نظر پدر خودآزاری ایران موافقیم :
+
+دیت اول غذا سفارش بدیم؟
+پدر خودازاری ایران: دیت اول غذا سفارش نمیدن، فقط قهوه!
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11746
 
@@ -310,27 +356,5 @@
 
 هرچقدر سن پدر بالاتر بره، احتمال بروز تغییرات ژنتیکی در اسپرم بیشتر می‌شه و در نتیجه، خطر بعضی بیماری‌ها و اختلالات در فرزند هم می‌تونه افزایش پیدا کنه.
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11726
-
-<div align="center"><video src="files/post_11726_tasiyanc_11726.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11726_tasiyanc_11726.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-مردم شریف ایران این دو تا احمق بلاگر رو به Bmw رسوندن :)
-
-مجددا میگم دم مردم فهیم😂 ایران گرم که با بازدید بالای استوری ها به پولدار شدن این کودن ها کمک میکنن و خودشونم تو حسرت یه ۲۰۷ یا پرشیا هستن .
-
-ایران هیچوقت درست نمیشه
-﻿
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11725
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰16 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
 </div>
 
