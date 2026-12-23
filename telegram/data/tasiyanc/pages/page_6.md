@@ -1,8 +1,34 @@
 # آرشیو کانال tasiyanc - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/10/02 00:41
+📅 آخرین بروزرسانی: 1405/10/02 04:36
 
 ---
+
+## tasiyanc — post 11846
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻«ویدیو وایرال شده» مرد لندنی در تظاهرات حامیان فلسطین🇵🇸 وقتی از کنارشون عبور می‌کرد این دکلمه عجیب را خواند:
+
+نام او نتانیاهوست، کلاه جادویی دارد
+وقتی یک بمب برسرش بریزید؛
+او با هزاران بمب پاسخ می‌دهد؛
+از چپ می زند، از راست می زند
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11845
+
+<div align="center"><video src="files/post_11845_tasiyanc_11845.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11845_tasiyanc_11845.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻«ویدیو وایرال شده» از رژه موتوری باشکوه دختران و سیلی محکم به گوش کوچک‌زاده (نماینده مجلس) که به دختران موتور سوار توهین کرده بود
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11844
 
@@ -270,31 +296,5 @@ https://jhet0n.online/fa/?btag=2786270
 
 🌐 کانال رسمی ما در تلگرام: 👇
 🆗 https://t.me/FarsBetIr
-</div>
-
-## tasiyanc — post 11826
-
-<div align="center"><video src="files/post_11826_tasiyanc_11826.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11826_tasiyanc_11826.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ویدیو پر بازدید در ۲۴ ساعت اخیر از « زوج ایرانی » خوش‌ذوقی که هر دو گواهینامه پایه یک دارند و پشت فرمان تریلی میشینن و عشق میکنن :
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11825
-
-<div align="center"><img src="files/post_11825_tasiyanc_11825.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴هه‌نگاو:
-سرباز وظیفه «آرمان بهرامی» ۲۷ ساله؛ توسط فرمانده‌اش در پادگان روانسر کرمانشاه به قتل رسیده.
-آرمان که فارغ‌التحصیل پرستاری بوده و فقط یه ماه به پایان خدمتش مونده بوده؛ بعد از اینکه فرمانده بهش توهین میکنه با فرمانده درگیری فیزیکی پیدا میکنه و نهایتا توی این درگیری دو گلوله به پشتش شلیک میشه که فوت میکنه.
-گویا آرمان سابقه دستگیری توی اعتراضاته سال ۱۴۰۱ هم داشته.
-
-💋 @Tasiyanc
 </div>
 

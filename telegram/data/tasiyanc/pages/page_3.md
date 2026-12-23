@@ -1,8 +1,26 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/10/02 00:41
+📅 آخرین بروزرسانی: 1405/10/02 04:36
 
 ---
+
+## tasiyanc — post 11910
+
+<div align="center"><img src="files/post_11910_tasiyanc_11910.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴امروز ۲۹ آذر، روزِ پسره.
+این برای اولین باره که روز پسر به تقویم کشور اضافه شده
+
+تبریک به پسرای بامعرفت کانالمون  💚
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11909
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰28 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
 
 ## tasiyanc — post 11908
 
@@ -320,37 +338,5 @@ T.ME/IRANOFF_1XBET
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11887
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️✅️✅️✅️
-1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣
-🔔سایت رسمی وانیکس بت🔔
-8️⃣ کد هدیه بونوس 200% برای اولین واریز 💰💰💰👇
-1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)🪙
-IRANOFF
-1️⃣کانال فارسی 1Xbet👇
-📱
-https://t.me/IRANOFF_1XBET
-</div>
-
-## tasiyanc — post 11886
-
-<div align="center"><img src="files/post_11886_tasiyanc_11886.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 1️⃣
-
-🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!)
-1️⃣ کد هدیه (لمس برای کپی):
-IRANOFF
-
-🅰g27
-🤩 دانلود اپلیکیشن بدون فیلتر + لینک ثبت‌نام 👇
-🚀
-T.ME/IRANOFF_1XBET
-🚀
 </div>
 

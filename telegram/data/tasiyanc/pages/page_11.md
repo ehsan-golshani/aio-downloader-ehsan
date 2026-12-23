@@ -1,8 +1,35 @@
 # آرشیو کانال tasiyanc - صفحه 11
 
-📅 آخرین بروزرسانی: 1405/10/02 00:41
+📅 آخرین بروزرسانی: 1405/10/02 04:36
 
 ---
+
+## tasiyanc — post 11740
+
+<div align="center"><img src="files/post_11740_tasiyanc_11740.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 رادان؛ فرمانده نیروی انتظامی:
+
+برخورد با بدحجابی و کافه ها و رستوران هایی که هنجارشکنی میکنن رو شروع کردیم. البته فعلا اول راهیم و به زودی برخوردها شدید میشه.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11738
+
+<div align="center"><img src="files/post_11738_tasiyanc_11738.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+این بانوی عزیزی که می‌بینید، میستی رابرتز، شهردار سابق شهری در ایالت لوئیزیانای آمریکاست!
+
+ماجرا از یه مهمونی شروع شد؛ جایی که این عزیز با دوست ۱۶ ساله پسرش سکـ٬س کرد و پسر نوجوان ازش شکایت کرد.
+
+دادگاه محکومش کرد؛ در حالی که با حداکثر ۱۷ سال زندان روبه‌رو بود، حکم نهایی فقط ۹۰ روز حبس و ۵ هزار دلار جریمه شد!
+خوشبختانه این قورمه‌سبزی جاافتاده آمریکایی بعد از ۹۰ روز آب‌خنک خوردن، از زندان آزاد شد!
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11737
 
@@ -282,34 +309,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 مثلا تصویر حاج قاسم توی خیلی از پلتفرمای خارجی سانسور میشه که اصلا درست نیست.
 یا جوونا روزانه بین ۵-۸ ساعت توی فضای مجازی میچرخن که غیر قابل قبوله. بزودی با طرح «اینترنت اسلامی» ، یه سری محدودیت اعمال میکنیم!
 ⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 11717
-
-<div align="center"><video src="files/post_11717_tasiyanc_11717.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11717_tasiyanc_11717.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-یه دختر توی قزاقستان🇰🇿 داشت توی خیابون راه می‌رفت که اتفاقی به یه پسر برخورد کرد و همین برخورد ساده تبدیل به دعوا شد! اما چیزی که ماجرا رو جالب‌تر کرد، واکنش رفیق بدلکارش بود که این شاهکار رو خلق کرد :
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11716
-
-<div align="center"><video src="files/post_11716_tasiyanc_11716.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11716_tasiyanc_11716.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-«پرویز فلاحتی‌پور» بازیگر معروف سینما امروز بر اثر عفونت ریه ( کرونا ) در سن ۶۹ سالگی فوت کرد
-
-این سکانس چند ثانیه ای از این بازیگر خوب رو حتما ببینید
-
-
-💋 @Tasiyanc
 </div>
 

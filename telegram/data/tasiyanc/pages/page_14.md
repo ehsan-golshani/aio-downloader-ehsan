@@ -1,8 +1,30 @@
 # آرشیو کانال tasiyanc - صفحه 14
 
-📅 آخرین بروزرسانی: 1405/10/02 00:41
+📅 آخرین بروزرسانی: 1405/10/02 04:36
 
 ---
+
+## tasiyanc — post 11674
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 فعالیت آموزشی تمامی مدارس دوره ابتدایی استان تهران در روزهای شنبه و یکشنبه، ۱۴ و ۱۵ آذرماه، به‌صورت غیرحضوری میباشد
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11673
+
+<div align="center"><video src="files/post_11673_tasiyanc_11673.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11673_tasiyanc_11673.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیویی بامزه و وایرال از نوزادی که درست در لحظه تولد، هم اشک می‌ریزه و هم لبخند می‌زنه!
+
++ وقتی با تصور تولد در ایران چشماتو باز می‌کنی، ولی یهو پرچم نروژ🇳🇴 رو روی دیوار می‌بینی!
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11672
 
@@ -273,25 +295,5 @@ G12🅰
 اما نقشه‌شون لو رفت و چهار متهم بازداشت شدن!
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11652
-
-<div align="center"><video src="files/post_11652_tasiyanc_11652.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11652_tasiyanc_11652.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵محتوای پیج کلینیک‌های زیبایی روز به روز داره جالب‌تر و عجیب‌تر میشه کم مونده طرف کامل لخت شه فیلمشو آپلود کنن !
-
-+بیشتر دنبال کننده های این پیج‌ها پسر ها هستن 😂
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11651
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ ذوب آهن - استقلال 🌎 ساعت ۱۶:۱۵ ⚽️ تاتنهام - فولام 🌎 ساعت ۲۳:۳۰ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
 </div>
 

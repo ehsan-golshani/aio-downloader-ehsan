@@ -1,8 +1,34 @@
 # آرشیو کانال tasiyanc - صفحه 19
 
-📅 آخرین بروزرسانی: 1405/10/02 00:41
+📅 آخرین بروزرسانی: 1405/10/02 04:36
 
 ---
+
+## tasiyanc — post 11565
+
+<div align="center"><img src="files/post_11565_tasiyanc_11565.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨با دو میلیون تومن 84 میلیون بردم 🚨
+
+⭐فقط رو فرمایی که می‌ذاره بکار صدرصد
+
+میگیره همه ی بازیاش لامصب ✔️💲
+
+بیا تو قاب جا نمونی 📱🙂🅰r6
+https://t.me/+RrGdOLHKcxVhNWM0
+</div>
+
+## tasiyanc — post 11564
+
+<div align="center"><img src="files/post_11564_tasiyanc_11564.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دوستان گلم این جزیره‌ها تخفیف بلک فرایدی خورده تا آخر امروز وقت دارید بخرید
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11563
 
@@ -249,28 +275,5 @@ https://t.me/+Qej4hrwIZsU0NmQ0
 شکـیرا خبر نداره تو ایــران یه بـدل داره که با اجـــراهای تولــد داره حسابـی وایـرال میشه ؛
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11545
-
-<div align="center"><img src="files/post_11545_tasiyanc_11545.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵دیـشب بانو « جـنیـفر بـارتو » نماینده پورتوریکو، به عنوان زیـباتـرین زن جــهان در سال ۲۰۲۶ انتخـاب شد و تاج ملکه زیبایی رو گذاشت روی سرش؛ رقابتی که نماینده کشورهای مختلف توش حضور داشتن و در نهایت این عنوان به پورتوریکو رسید.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11544
-
-<div align="center"><video src="files/post_11544_tasiyanc_11544.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11544_tasiyanc_11544.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵این بلاگر خانم با چند حرکت ساده نشون می‌ده چقدر چیزی که تو فضای مجازی می‌بینیم با واقعیت فرق داره؛ از چهره بزک‌شده و فیلترخورده تا ظاهر واقعی.
-
-جالب اینجاست که چهره طبیعی خودش هم هیچ مشکلی نداره، اتفاقاً به‌نظر زنده‌تر و دوست‌داشتنی‌تره؛ ولی اختلاف بین این دو چهره واقعاً زیاده. خلاصه اینستاگرام رو با واقعیت اشتباه نگیرید، خیلی چیزا اون چیزی نیست که بهتون نشون میدن.
-💋﻿ @Tasiyanc
 </div>
 

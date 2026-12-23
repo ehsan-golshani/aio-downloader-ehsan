@@ -1,8 +1,37 @@
 # آرشیو کانال tasiyanc - صفحه 12
 
-📅 آخرین بروزرسانی: 1405/10/02 00:41
+📅 آخرین بروزرسانی: 1405/10/02 04:36
 
 ---
+
+## tasiyanc — post 11717
+
+<div align="center"><video src="files/post_11717_tasiyanc_11717.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11717_tasiyanc_11717.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یه دختر توی قزاقستان🇰🇿 داشت توی خیابون راه می‌رفت که اتفاقی به یه پسر برخورد کرد و همین برخورد ساده تبدیل به دعوا شد! اما چیزی که ماجرا رو جالب‌تر کرد، واکنش رفیق بدلکارش بود که این شاهکار رو خلق کرد :
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11716
+
+<div align="center"><video src="files/post_11716_tasiyanc_11716.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11716_tasiyanc_11716.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+«پرویز فلاحتی‌پور» بازیگر معروف سینما امروز بر اثر عفونت ریه ( کرونا ) در سن ۶۹ سالگی فوت کرد
+
+این سکانس چند ثانیه ای از این بازیگر خوب رو حتما ببینید
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11715
 
@@ -282,47 +311,5 @@ Https://1XBET.COM
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن 14🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/?…
-</div>
-
-## tasiyanc — post 11697
-
-<div align="center"><img src="files/post_11697_tasiyanc_11697.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-14🅰
-🛒 ورود به سایت 👇
-✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11694
-
-<div align="center"><video src="files/post_11694_tasiyanc_11694.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11694_tasiyanc_11694.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 الکل؛ دشمن خاموش قلب و اندام‌های حیاتی بدن!
-
-دکتر رضانیا، متخصص قلب و عروق، با هشدار درباره عوارض مصرف «مشروبات الکلی» تأکید می‌کند که الکل نه‌تنها فایده‌ای برای سلامت بدن ندارد، بلکه می‌تواند به‌مرور زمان آسیب‌های جدی و جبران‌ناپذیری به اندام‌های حیاتی وارد کند.
-
-آسیب به قلب
-تخریب کبد و پانکراس
-افزایش خطر ابتلا به بیماری‌های جدی
-او همچنین از تجربه تلخ بیماری می‌گوید که پس از نخستین تجربه مصرف الکل، دچار پانکراتیت (التهاب لوزالمعده) شد و جان خود را از دست داد.
-💋 @Tasiyanc
 </div>
 

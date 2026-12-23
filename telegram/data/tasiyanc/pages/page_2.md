@@ -1,8 +1,33 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/10/02 00:41
+📅 آخرین بروزرسانی: 1405/10/02 04:36
 
 ---
+
+## tasiyanc — post 11934
+
+<div align="center"><img src="files/post_11934_tasiyanc_11934.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+هه‌نگاو:
+طلبه «حسین تحریری» ۲۹ ساله اهل قم و ساکن مشهد به جرم کمک به مجروحان اعتراضات دی ماه در دادگاه ویژه روحانیت به اعـدام محکوم شد.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11933
+
+<div align="center"><video src="files/post_11933_tasiyanc_11933.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11933_tasiyanc_11933.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیوی وایرال شده در ۲۴ ساعت گذشته از حس حال زیبای ایران👑 پیش از انقلاب ( نزدیک به ۴۷ سال پیش)
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11932
 
@@ -236,23 +261,5 @@ https://jhet0n.online/fa/?btag=2786270
 صدای گریه و التماس های دختر بچه هم پشت دوربین میاد که میگه توروخدا به خانوادم چیزی نگین پدرم متعصب و مذهبیه اول مامانم رو و بعد منو میکشه
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11910
-
-<div align="center"><img src="files/post_11910_tasiyanc_11910.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴امروز ۲۹ آذر، روزِ پسره.
-این برای اولین باره که روز پسر به تقویم کشور اضافه شده
-
-تبریک به پسرای بامعرفت کانالمون  💚
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11909
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰28 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
 </div>
 

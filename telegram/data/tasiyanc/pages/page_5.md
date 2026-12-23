@@ -1,8 +1,46 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/10/02 00:41
+📅 آخرین بروزرسانی: 1405/10/02 04:36
 
 ---
+
+## tasiyanc — post 11867
+
+<div align="center"><video src="files/post_11867_tasiyanc_11867.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11867_tasiyanc_11867.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⏺طبق برآوردها؛ ایران
+🇮🇷 با ۲.۴ میلیون نفر همجـنسگرا
+🌈 در رتبه ۱۳ کشورهای دارای بیشترین همجـنسگرا قرار گرفته.
+
+1. 🇮🇳 هند — 38.6 میلیون نفر.
+2. 🇨🇳 چین — 37.4 میلیون نفر.
+3. 🇺🇸 آمریکا — 9.2 میلیون نفر.
+4. 🇮🇩 اندونزی — 7.5 میلیون نفر.
+5. 🇵🇰 پاکستان — 6.7 میلیون نفر.
+6. 🇳🇬 نیجریه — 6.3 میلیون نفر.
+7. 🇧🇷 برزیل — 5.6 میلیون نفر.
+8. 🇲🇽 مکزیک — 3.5 میلیون نفر.
+9. 🇯🇵 ژاپن — 3.2 میلیون نفر.
+10. 🇪🇬 مصر — 3.1 میلیون نفر.
+11. 🇨🇩 کنگو — 3.0 میلیون نفر.
+12. 🇻🇳 ویتنام — 2.7 میلیون نفر.
+13. 🇮🇷 ایران — 2.4 میلیون نفر.
+14. 🇩🇪 آلمان — 2.2 میلیون نفر.
+15. 🇹🇭 تایلند — 1.9 میلیون نفر.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11866
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️
+☑️🅰r26 
+✔️@Tipster_Mafiaa
+</div>
 
 ## tasiyanc — post 11865
 
@@ -255,31 +293,5 @@ https://jhet0n.online/fa/?btag=2786270
 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇24🅰
 https://t.me/+Kj9X7ZcvJe02NTVk
 https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11846
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻«ویدیو وایرال شده» مرد لندنی در تظاهرات حامیان فلسطین🇵🇸 وقتی از کنارشون عبور می‌کرد این دکلمه عجیب را خواند:
-
-نام او نتانیاهوست، کلاه جادویی دارد
-وقتی یک بمب برسرش بریزید؛
-او با هزاران بمب پاسخ می‌دهد؛
-از چپ می زند، از راست می زند
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11845
-
-<div align="center"><video src="files/post_11845_tasiyanc_11845.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11845_tasiyanc_11845.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻«ویدیو وایرال شده» از رژه موتوری باشکوه دختران و سیلی محکم به گوش کوچک‌زاده (نماینده مجلس) که به دختران موتور سوار توهین کرده بود
-
-
-💋 @Tasiyanc
 </div>
 
