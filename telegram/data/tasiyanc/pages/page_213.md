@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 213
 
-📅 آخرین بروزرسانی: 1405/10/02 04:36
+📅 آخرین بروزرسانی: 1405/10/02 10:51
 
 ---
+
+## tasiyanc — post 6143
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+اختصاصی وایرگارد  👑
+
+تست شده 🎚
+
+دانلود برنامه Wg tunnel 🕹
+
+آموزش ویدیویی ⏩
+
+@Tasiyanc ✅
+</div>
 
 ## tasiyanc — post 6142
 
@@ -191,14 +205,6 @@ Fast2⚡@Tasiyanc.conf
 </div>
 
 ## tasiyanc — post 6119
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-@Tasiyanc چنل تاسیان.conf
-</div>
-
-## tasiyanc — post 6118
-
-<div align="center"><img src="files/post_6118_tasiyanc_6118.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 @Tasiyanc چنل تاسیان.conf

@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/02 04:36
+📅 آخرین بروزرسانی: 1405/10/02 10:51
 
 ---
+
+## tasiyanc — post 11955
+
+<div align="center"><video src="files/post_11955_tasiyanc_11955.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11955_tasiyanc_11955.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیو وایرال شده دو بلاگر برای ضبط دوربین مخفی به سراغ یک دستفروش رفتند، اما از معرفت و انسانیت او شگفت‌زده شدند.
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11954
 
@@ -274,20 +287,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 🎯 همین حالا وارد تیپ رادار شوید، و آخرین تیپ های امروز رو ببینید 👇🅰g30
 🌐 https://tipradar.ai/fa/football/tips
-</div>
-
-## tasiyanc — post 11935
-
-<div align="center"><img src="files/post_11935_tasiyanc_11935.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨فوری؛ نتانیاهو: قرار بود امروز 21 دسامبر حمله‌ای گسترده به ایران انجام داده باشیم.
-
-نخستین تصمیمی که آیزنکوت و لیبرمن اتخاذ کردن، لغو حمله به ایران بود.
-۱۲ روز پیش دستور آماده‌سازی برای حمله‌ای گسترده به ایران رو صادر کردم.
-فرصت طلایی برای ضربه زدن به توانمندی‌های ایران رو از دست دادیم.
-ادامه محاصره دریایی در تنگه هرمز، مانع از توسعه توانمندی‌های نظامی ایران نخواهد شد.
-
-💋 @Tasiyanc
 </div>
 

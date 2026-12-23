@@ -1,8 +1,29 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/10/02 04:36
+📅 آخرین بروزرسانی: 1405/10/02 10:51
 
 ---
+
+## tasiyanc — post 11827
+
+<div align="center"><img src="files/post_11827_tasiyanc_11827.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🟥🟥🟥 بازگشت نقدی در شرط‌بندی ورزشی فارس بت! ⚽️💰
+
+⚡️ دیروز در پیش‌بینی‌های ورزشی موفق نبودی؟ نگران نباش! بخشی از پولت رو پس بگیر و دوباره شانس خودت رو امتحان کن!
+
+🎁 🟥🟥🟥 شرط رایگان
+💰 حداقل مبلغ: 🟥 میلیون تومان
+
+🚀 با فارس بت، هر شرط ناموفق می‌تونه شروع یه فرصت تازه باشه!
+
+🌐ورود به سایت:👇 🅰g23
+🆗 https://www.farsbet.com/fa/
+
+🌐 کانال رسمی ما در تلگرام: 👇
+🆗 https://t.me/FarsBetIr
+</div>
 
 ## tasiyanc — post 11826
 
@@ -273,11 +294,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11807
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکسمون عالی برد شد ❤️✅🅰r22 ✈️@Tabanii_Mafia
 </div>
 
