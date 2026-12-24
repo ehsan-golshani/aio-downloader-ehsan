@@ -1,8 +1,33 @@
 # آرشیو کانال tasiyanc - صفحه 51
 
-📅 آخرین بروزرسانی: 1405/10/03 00:19
+📅 آخرین بروزرسانی: 1405/10/03 04:42
 
 ---
+
+## tasiyanc — post 10848
+
+<div align="center"><video src="files/post_10848_tasiyanc_10848.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10848_tasiyanc_10848.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 فیلم بسیار وایرال شده از رانندگی خفن این دختر شیرازی که اکثر پسرا تو کامنتاش پشماشون ریخته بود :
+
+
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 10847
+
+<div align="center"><img src="files/post_10847_tasiyanc_10847.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 فوری، خبرگزاری جماران:
+
+احتمالا از ساعت ۱۲ امشب، قیمت اینترنت ۴۰ درصد افزایش خواهد یافت!
+
+⚡ @Tasiyanc
+</div>
 
 ## tasiyanc — post 10846
 
@@ -243,34 +268,5 @@ https://t.me/+zhWRXOtmyEE5ZjVk
 
 
 ⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10828
-
-<div align="center"><video src="files/post_10828_tasiyanc_10828.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10828_tasiyanc_10828.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵پارت سوم / ویدیو های وایرال شده از حـال و هـوای ویـلاهای شـمـال در پاییـز
-
-📍خزرشـهر
-
-اگر اینا زندگی میکنن قطعا زندگی مارو می‌کنه .
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10827
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✈️ اپلیکیشن MelBet 🥇
-
-🎁 کد هدیه 100 دلاری: Sport100
-
-🔒 برای تعیین رمز ورود حداقل از 8 کاراکتر و حروف بزرگ و کوچک انگلیسی و اعداد انگلیسی استفاده کنید، مانند Hamid120
-
-🇮🇷 برای تغییر زبان برنامه، زبان موبایل خود را تغییر دهید. R21🅰
-✅ ورود به اپلیکیشن بدون فیلترشکن
 </div>
 

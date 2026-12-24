@@ -1,8 +1,33 @@
 # آرشیو کانال tasiyanc - صفحه 38
 
-📅 آخرین بروزرسانی: 1405/10/03 00:19
+📅 آخرین بروزرسانی: 1405/10/03 04:42
 
 ---
+
+## tasiyanc — post 11114
+
+<div align="center"><video src="files/post_11114_tasiyanc_11114.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11114_tasiyanc_11114.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵چالش جدید وایرال شده دخترای دبیرستانی
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11113
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📱 اپلیکیشن MelBet 🥇
+
+🎁 کد هدیه 100 دلاری: Sport100
+
+🔒 برای تعیین رمز ورود حداقل از 8 کاراکتر و حروف بزرگ و کوچک انگلیسی و اعداد انگلیسی استفاده کنید، مانند Hamid120
+
+🇮🇷 برای تغییر زبان برنامه، زبان موبایل خود را تغییر دهید.🅰r11
+✅ ورود به اپلیکیشن بدون فیلترشکن
+</div>
 
 ## tasiyanc — post 11112
 
@@ -261,34 +286,6 @@ https://t.me/+M_YAiGu22l05YzM0
 🔵 بیلی آیلیش با انتشار تصویری از خودش و دوس‌پسر جدیدش در حال بوسیدن همدیگه، رابطه‌شون رو علنی کرد.
 
 اما حاشیه اصلی به ماجرای عمل کوچک کردن سینه‌هاش برمی‌گرده؛ گفته می‌شه دلیل این تصمیم، خواسته پارتنرش بوده که نمی‌خواسته سینه‌های بیلی در معرض دید مردم و طرفدارها باشه!
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11093
-
-<div align="center"><img src="files/post_11093_tasiyanc_11093.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-آریا استارک بازیگر گیم آف ترونز طی یک حرکت کاملا پشم‌افکن اومد توی اینستا عکس و فیلم لختی خودشو و دوستاش رو پست کرد.
-ولی متاسفانه کمی بعد حذف شد،معلوم نیست خودش حذف کرد یا اینستا حذف کرد
-اما خوشبختانه ما ذخیره کردیم نشونتون بدیم 🤣
-مشاهده بدون سانسور ❤️‍🔥 👉
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11092
-
-<div align="center"><video src="files/post_11092_tasiyanc_11092.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11092_tasiyanc_11092.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 حقیقت تکان‌دهنده درباره قرص برنج؛ از مرگبارترین قرص‌های دنیا!
-
-با خوردن این قرص مرگ شما حتمی و یکی از دردناکترین مرگ‌ها در جهان خواهد بود !
-با آزاد کردن گاز فسفین، در فاصله زمانی مشخص وقتی که کاملا به هوش هستید و درد رو حس میکنید تک به تک اعضای بدن‌تون مثل معده ، روده ، قلب ، کلیه ، کبد تجزیه میشه و باعث درد و رنج شدیدتون میشه
-
 💋 @Tasiyanc
 </div>
 

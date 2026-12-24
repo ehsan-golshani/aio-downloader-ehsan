@@ -1,8 +1,38 @@
 # آرشیو کانال tasiyanc - صفحه 10
 
-📅 آخرین بروزرسانی: 1405/10/03 00:19
+📅 آخرین بروزرسانی: 1405/10/03 04:42
 
 ---
+
+## tasiyanc — post 11775
+
+<div align="center"><video src="files/post_11775_tasiyanc_11775.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11775_tasiyanc_11775.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴اگه ننوشته بود این ترند با مادرم، محال بود فکرکنم مامانشه. از دخترش حتی خوشگل تره
+
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11774
+
+<div align="center"><video src="files/post_11774_tasiyanc_11774.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11774_tasiyanc_11774.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔹یه موضوع پر بحثی جدیدا توی اینستاگرام راه افتاده، یه دختره با انتشار این ویدیو گفت: «فکر میکردم با یه پسر 10/10 آشنا شدم تا اینکه بعد از دیت این پیام رو بهم داد...
+
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11773
 
@@ -301,33 +331,5 @@ R19🅰
 
 
 💋@Tasiyanc
-</div>
-
-## tasiyanc — post 11750
-
-<div align="center"><img src="files/post_11750_tasiyanc_11750.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-یکی از عجیب ترین پرونده های ایران:
-‌
-۱۳ سال پیش یعنی در سال ۱۳۹۲ یه پسر بچه به اسم «محمد امین وکیلی» در شهر «نقاب» خراسان رضوی، جلوی خونشون ربوده میشه.
-۲۴ ساعت بعد رباینده با خانواده تماس میگیره و اطلاع میده که در ازای ۵۰ میلیون تومن، بچه رو برمیگردونه
-در نهایت متهم به اسم «براتعلی» توی اسفراین توسط پلیس دستگیر میشه اما همون لحظه از ترس سکته میکنه و میمیره؛ بدون اینکه بگه محمد امین کجاست
-‌
-پسر بچه‌ای که تا به الان هم اثری ازش پیدا نشده و حتی خانواده‌اش از زنده یا مرده بودنش اطلاع ندارن.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11749
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
 </div>
 

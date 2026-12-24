@@ -1,8 +1,42 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/10/03 00:19
+📅 آخرین بروزرسانی: 1405/10/03 04:42
 
 ---
+
+## tasiyanc — post 11836
+
+<div align="center"><video src="files/post_11836_tasiyanc_11836.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11836_tasiyanc_11836.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 ویدیوی وایرال شده از یه‌ دانش آموز دختر دبیرستانی :
+
+توی مدارس ایران وضعیت جوریه که نه پسر به پسر رحم میکنه و نه دختر به دختر.
+الان توی مدرسه ما دخترا میترسن برن دسشویی چون دخترای دیگه میان از نظر جنسی اذیتشون میکنن ( انگشت میکنن 😂)
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11835
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب دانلود ⬇️ جمنای 🤖 اینستاگرام 📸
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11834
 
@@ -254,35 +288,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔻ویدیوی وایرال شده از «مهدی یونس پور» دروازه‌ بان تیم ملوان بندرانزلی به همراه همسرش بیشترین بازدید در ۲۴ ساعت اخیر در فضای مجازی رو داشته و زیادی سر صدا کرده !
 
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11816
-
-<div align="center"><video src="files/post_11816_tasiyanc_11816.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11816_tasiyanc_11816.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻 چندتا دانشجوی IT رفتن میدون تره بار تهران از یه بارچین پرسیدن دانشگاه چی خوندی اونم میگه:
-
-+ بخدا روم نمیشه بگم ولی فوق لیسانس رشته IT و لیسانس هوافضا و فیزیک کوانتوم
-
-زیر ساخت این جوونهای تحصیل کرده و ناامید هستن ایرانی عزیز!
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11815
-
-<div align="center"><video src="files/post_11815_tasiyanc_11815.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11815_tasiyanc_11815.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تلویزیون هند بدون اینکه فکر ایست قلبی مخاطباش باشه این شعبده بازی عجیب و شاهکارو پخش کرد و باعث ریختن پشماشون شد
-
-اصنم نخ بهش وصل نیست 😐😂
 
 💋 @Tasiyanc
 </div>

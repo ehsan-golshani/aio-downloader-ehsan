@@ -1,8 +1,28 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/10/03 00:19
+📅 آخرین بروزرسانی: 1405/10/03 04:42
 
 ---
+
+## tasiyanc — post 11899
+
+<div align="center"><video src="files/post_11899_tasiyanc_11899.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11899_tasiyanc_11899.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴طناز «عشق ابدی» به یک تار مو بنده٬ یکم دیگه ویوش بیاد پایین کامل لخت میشه
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11898
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس سیف ضریب 1.80 وین شد.🅰r28 ✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️ @Bet_Giant
+</div>
 
 ## tasiyanc — post 11897
 
@@ -318,36 +338,6 @@ T.ME/IRANOFF_1XBET
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔴توی مسابقه « زنِ روز» ، یه شرکت کننده به اسم «فرنوش» داشت در مورد تاریخ صحبت میکرد که خیلی عادی این شکلی «قرون وُسطی» رو تلفظ کرد:
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11877
-
-<div align="center"><video src="files/post_11877_tasiyanc_11877.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11877_tasiyanc_11877.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴افشاگری یکی از نیروی های امنیتی:
-
-تو جنگ «۴۰ روزه» یه ساختمون مسکونی تو فلکه چهارم تهرانپارس رو مورد هدف قرار دادن که در واقع اونجا ۶۶ عضو یگان سایبری «سپـاه پاسداران🇮🇷» فعالیت میکردن که یکجا توسط ارتش اسرائیل🇮🇱 کشته شدن.
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11876
-
-<div align="center"><video src="files/post_11876_tasiyanc_11876.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11876_tasiyanc_11876.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴پشمااااااااتون قطعا میریزه ویدیویی وایرال شده از سیگار کشیدن چند تا بچه دهه نودی که پسربچه داره به دختره شات میده 😐
 
 
 

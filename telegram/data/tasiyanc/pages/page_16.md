@@ -1,8 +1,27 @@
 # آرشیو کانال tasiyanc - صفحه 16
 
-📅 آخرین بروزرسانی: 1405/10/03 00:19
+📅 آخرین بروزرسانی: 1405/10/03 04:42
 
 ---
+
+## tasiyanc — post 11640
+
+<div align="center"><img src="files/post_11640_tasiyanc_11640.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵این بستنی می‌تونه آخرین چیزی باشه که می‌خوری !
+
+اسمش «نفس شیطان» (Devil’s Breath)ـه؛ یکی از تندترین بستنی‌های دنیاست که در اسکاتلند ساخته شده!
+این بستنی اون‌قدر تنده که حتی موقع سرو کردنش باید دستکش مخصوص بپوشن! جالب‌تر اینکه برای خوردنش باید یک برگه رضایت‌نامه امضا کنی و مسئولیت عواقبش رو بپذیری!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11639
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ لیورپول - ساندرلند 🌎 ساعت ۲۳:۰۰ ⚽️ برنتفورد - آرسنال 🌎 ساعت ۲۳:۴۵ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
+</div>
 
 ## tasiyanc — post 11638
 
@@ -280,33 +299,6 @@ G10🅰
 🔴 امروز ۹ آذر ماه
 
 روز خـدای روی زمین، یعنی مـادره.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11619
-
-<div align="center"><video src="files/post_11619_tasiyanc_11619.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11619_tasiyanc_11619.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🟠امروز ۹ آذر؛ سالروز بازگشت جزایر سه‌گانه به حاکمیت ایران در دوران محمدرضا شاه پهلوی
-
-در ۹ آذر ۱۳۵۰، پس از حدود ۷۰ سال حضور و کنترل بریتانیا، نیروهای ارتش شاهنشاهی ایران وارد جزایر تنب بزرگ و تنب کوچک شدند و حاکمیت ایران بر آن‌ها اعمال شد. هم‌زمان، در جزیره ابوموسی نیز توافق ایران و شارجه به اجرا درآمد.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11618
-
-<div align="center"><video src="files/post_11618_tasiyanc_11618.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11618_tasiyanc_11618.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 سرقت هالیوودی دستگاه خودپرداز در شیکاگو!
-
-سارقان با یک خودروی شاسی‌بلند به داخل یک دکه خیابانی کوبیدند، پس از تخریب کامل محل، دستگاه خودپرداز را بیرون کشیده و به سرقت بردند!
 
 💋 @Tasiyanc
 </div>
