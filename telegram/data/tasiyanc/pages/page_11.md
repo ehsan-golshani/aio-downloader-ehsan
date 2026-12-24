@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 11
 
-📅 آخرین بروزرسانی: 1405/10/03 18:48
+📅 آخرین بروزرسانی: 1405/10/04 00:34
 
 ---
+
+## tasiyanc — post 11764
+
+<div align="center"><video src="files/post_11764_tasiyanc_11764.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11764_tasiyanc_11764.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تو عراق🇮🇶 این مرد به جای اینکه تو‌ بخاری نفتی «نفت» بریزه اومد بنزین ریخت و خونه رو بگا داد :
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11763
 
@@ -340,18 +354,5 @@ G18🅰
 🎯 همین حالا وارد تیپ رادار شوید، و آخرین تیپ های امروز رو ببینید 👇
 
 😀 https://tipradar.ai/fa/football/tips
-</div>
-
-## tasiyanc — post 11740
-
-<div align="center"><img src="files/post_11740_tasiyanc_11740.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 رادان؛ فرمانده نیروی انتظامی:
-
-برخورد با بدحجابی و کافه ها و رستوران هایی که هنجارشکنی میکنن رو شروع کردیم. البته فعلا اول راهیم و به زودی برخوردها شدید میشه.
-
-
-💋 @Tasiyanc
 </div>
 

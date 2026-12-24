@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 12
 
-📅 آخرین بروزرسانی: 1405/10/03 18:48
+📅 آخرین بروزرسانی: 1405/10/04 00:34
 
 ---
+
+## tasiyanc — post 11740
+
+<div align="center"><img src="files/post_11740_tasiyanc_11740.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 رادان؛ فرمانده نیروی انتظامی:
+
+برخورد با بدحجابی و کافه ها و رستوران هایی که هنجارشکنی میکنن رو شروع کردیم. البته فعلا اول راهیم و به زودی برخوردها شدید میشه.
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11738
 
@@ -296,19 +309,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 مثلا تصویر حاج قاسم توی خیلی از پلتفرمای خارجی سانسور میشه که اصلا درست نیست.
 یا جوونا روزانه بین ۵-۸ ساعت توی فضای مجازی میچرخن که غیر قابل قبوله. بزودی با طرح «اینترنت اسلامی» ، یه سری محدودیت اعمال میکنیم!
 ⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 11717
-
-<div align="center"><video src="files/post_11717_tasiyanc_11717.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11717_tasiyanc_11717.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-یه دختر توی قزاقستان🇰🇿 داشت توی خیابون راه می‌رفت که اتفاقی به یه پسر برخورد کرد و همین برخورد ساده تبدیل به دعوا شد! اما چیزی که ماجرا رو جالب‌تر کرد، واکنش رفیق بدلکارش بود که این شاهکار رو خلق کرد :
-
-
-
-💋 @Tasiyanc
 </div>
 

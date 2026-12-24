@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 16
 
-📅 آخرین بروزرسانی: 1405/10/03 18:48
+📅 آخرین بروزرسانی: 1405/10/04 00:34
 
 ---
+
+## tasiyanc — post 11652
+
+<div align="center"><video src="files/post_11652_tasiyanc_11652.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11652_tasiyanc_11652.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵محتوای پیج کلینیک‌های زیبایی روز به روز داره جالب‌تر و عجیب‌تر میشه کم مونده طرف کامل لخت شه فیلمشو آپلود کنن !
+
++بیشتر دنبال کننده های این پیج‌ها پسر ها هستن 😂
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11651
 
@@ -287,19 +301,5 @@ G10🅰
 
 ⚡️ کانال رسمی ما در تلگرام 👇
 ✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11629
-
-<div align="center"><video src="files/post_11629_tasiyanc_11629.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11629_tasiyanc_11629.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴زنی برای اینکه بفهمه طرف مقابلش هوش مصنوعیه یا انسان، از چت‌بات خواست حرف A رو صد بار تکرار کنه. چت بات هوش‌مصنوعی رسما مثل پژو ۴۰۵ واشر سوزند و صداهای عجیب غریب تولید کرد
-
-یادمون باشه گاهی برای تشخیص انسان از ماشین، لازم نیست سؤال پیچیده‌ای بپرسیم؛ کافیه یک کار ساده رو صد بار تکرار کنیم.
-﻿
-💋 @Tasiyanc
 </div>
 

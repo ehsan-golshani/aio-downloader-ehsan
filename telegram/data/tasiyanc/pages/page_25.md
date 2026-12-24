@@ -1,8 +1,24 @@
 # آرشیو کانال tasiyanc - صفحه 25
 
-📅 آخرین بروزرسانی: 1405/10/03 18:48
+📅 آخرین بروزرسانی: 1405/10/04 00:34
 
 ---
+
+## tasiyanc — post 11463
+
+<div align="center"><video src="files/post_11463_tasiyanc_11463.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11463_tasiyanc_11463.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 این ویدیو گیم‌پلی GTA VI نیست، متروی تهرانه که وایرال شده!
+
+امروز توی مترو تهران دو نفر با هم درگیر می‌شن که یهو یکی‌شون چاقو درمیاره و ماجرا از یه دعوای معمولی به یه صحنه عجیب و پرتنش تبدیل می‌شه.
+تهران هر روز یه DLC جدید می‌ده بیرون
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11462
 
@@ -354,11 +370,5 @@ https://jhet0n.online/fa/?btag=2786270
 کمپین : #سوگند_تنها_نیست
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11443
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-. ⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐 اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦 📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇 🅰27 https://t.me/+gagcxCKK4QQzNGI8 https://t.me/+gagcxCKK4QQzNGI8 🎯نمونه سود…
 </div>
 

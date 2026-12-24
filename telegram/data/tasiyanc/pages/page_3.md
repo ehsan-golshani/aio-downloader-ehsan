@@ -1,8 +1,20 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/10/03 18:48
+📅 آخرین بروزرسانی: 1405/10/04 00:34
 
 ---
+
+## tasiyanc — post 11934
+
+<div align="center"><img src="files/post_11934_tasiyanc_11934.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+هه‌نگاو:
+طلبه «حسین تحریری» ۲۹ ساله اهل قم و ساکن مشهد به جرم کمک به مجروحان اعتراضات دی ماه در دادگاه ویژه روحانیت به اعـدام محکوم شد.
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11933
 
@@ -248,18 +260,6 @@ https://jhet0n.online/fa/?btag=2786270
 
 صدای گریه و التماس های دختر بچه هم پشت دوربین میاد که میگه توروخدا به خانوادم چیزی نگین پدرم متعصب و مذهبیه اول مامانم رو و بعد منو میکشه
 
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11910
-
-<div align="center"><img src="files/post_11910_tasiyanc_11910.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴امروز ۲۹ آذر، روزِ پسره.
-این برای اولین باره که روز پسر به تقویم کشور اضافه شده
-
-تبریک به پسرای بامعرفت کانالمون  💚
 💋 @Tasiyanc
 </div>
 

@@ -1,8 +1,20 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/10/03 18:48
+📅 آخرین بروزرسانی: 1405/10/04 00:34
 
 ---
+
+## tasiyanc — post 11910
+
+<div align="center"><img src="files/post_11910_tasiyanc_11910.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴امروز ۲۹ آذر، روزِ پسره.
+این برای اولین باره که روز پسر به تقویم کشور اضافه شده
+
+تبریک به پسرای بامعرفت کانالمون  💚
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11909
 
@@ -326,19 +338,5 @@ T.ME/IRANOFF_1XBET
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11887
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️✅️✅️✅️
-1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣
-🔔سایت رسمی وانیکس بت🔔
-8️⃣ کد هدیه بونوس 200% برای اولین واریز 💰💰💰👇
-1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)🪙
-IRANOFF
-1️⃣کانال فارسی 1Xbet👇
-📱
-https://t.me/IRANOFF_1XBET
 </div>
 

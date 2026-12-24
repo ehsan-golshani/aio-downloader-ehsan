@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/10/03 18:48
+📅 آخرین بروزرسانی: 1405/10/04 00:34
 
 ---
+
+## tasiyanc — post 11846
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻«ویدیو وایرال شده» مرد لندنی در تظاهرات حامیان فلسطین🇵🇸 وقتی از کنارشون عبور می‌کرد این دکلمه عجیب را خواند:
+
+نام او نتانیاهوست، کلاه جادویی دارد
+وقتی یک بمب برسرش بریزید؛
+او با هزاران بمب پاسخ می‌دهد؛
+از چپ می زند، از راست می زند
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11845
 
@@ -283,18 +296,5 @@ https://jhet0n.online/fa/?btag=2786270
 
 🌐 کانال رسمی ما در تلگرام: 👇
 🆗 https://t.me/FarsBetIr
-</div>
-
-## tasiyanc — post 11826
-
-<div align="center"><video src="files/post_11826_tasiyanc_11826.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11826_tasiyanc_11826.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ویدیو پر بازدید در ۲۴ ساعت اخیر از « زوج ایرانی » خوش‌ذوقی که هر دو گواهینامه پایه یک دارند و پشت فرمان تریلی میشینن و عشق میکنن :
-
-
-💋 @Tasiyanc
 </div>
 

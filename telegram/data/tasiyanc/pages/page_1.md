@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/03 18:48
+📅 آخرین بروزرسانی: 1405/10/04 00:34
 
 ---
+
+## tasiyanc — post 11976
+
+<div align="center"><video src="files/post_11976_tasiyanc_11976.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11976_tasiyanc_11976.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴شاهکاری دیگر با هوش مصنوعی ، الان دیگه میتونید به راحتی برید تایلند🇹🇭 و کون مبارکتون در امان باشه 😂
+
+تو عجیب‌ترین تست از مدل جدید هوش‌مصنوعی GPT 6.3 Astra که جواب داده ؛ یه برنامه‌نویس حرفه ای یه اسکنر ساخته که بهتون میگه که طرف ترنسه یا زن !
+
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 11975
 
@@ -49,8 +64,6 @@
 
 ## tasiyanc — post 11972
 
-<div align="center"><a href="files/post_11972_@Tasiyanc Vip🇧🇪.ovpn" target="_blank" class="file-link" style="color:#2ea4d9;">📎 @Tasiyanc Vip🇧🇪.ovpn</a></div>
-
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
 
@@ -81,8 +94,6 @@
 </div>
 
 ## tasiyanc — post 11970
-
-<div align="center"><a href="files/post_11970_derbybet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 derbybet.apk</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 📲 اپلیکشن رسمی سایت دربی بت
@@ -270,11 +281,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11954
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-👑سایت بین المللی ژتون بت👑 🎖️معتبرترین سایت روسی فعال در ایران🎖️ 💎اسپانسر لیگ روسیه💎 ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15% …
 </div>
 

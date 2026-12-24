@@ -1,8 +1,14 @@
 # آرشیو کانال tasiyanc - صفحه 29
 
-📅 آخرین بروزرسانی: 1405/10/03 18:48
+📅 آخرین بروزرسانی: 1405/10/04 00:34
 
 ---
+
+## tasiyanc — post 11379
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+شما هم ویروسی گرفتید خوب نمیشید؟ 😐 ۷ روزه درگیرم
+</div>
 
 ## tasiyanc — post 11378
 
@@ -303,16 +309,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 پشتیبان فارسی سایت ریتزوبت 👇🅰g22
 ⚡️@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11359
-
-<div align="center"><img src="files/post_11359_tasiyanc_11359.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵شات جدید بانو آنا دِ آرماس و پارتنرش :|
-
-
-💋 @Tasiyanc
 </div>
 

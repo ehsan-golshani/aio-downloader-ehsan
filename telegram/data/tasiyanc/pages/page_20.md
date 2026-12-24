@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 20
 
-📅 آخرین بروزرسانی: 1405/10/03 18:48
+📅 آخرین بروزرسانی: 1405/10/04 00:34
 
 ---
+
+## tasiyanc — post 11565
+
+<div align="center"><img src="files/post_11565_tasiyanc_11565.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨با دو میلیون تومن 84 میلیون بردم 🚨
+
+⭐فقط رو فرمایی که می‌ذاره بکار صدرصد
+
+میگیره همه ی بازیاش لامصب ✔️💲
+
+بیا تو قاب جا نمونی 📱🙂🅰r6
+https://t.me/+RrGdOLHKcxVhNWM0
+</div>
 
 ## tasiyanc — post 11564
 
@@ -258,16 +273,6 @@ https://t.me/+Qej4hrwIZsU0NmQ0
 🔵 نسـخه ایرانــی شکیــــرا هــم آنلـاک شـد !
 
 شکـیرا خبر نداره تو ایــران یه بـدل داره که با اجـــراهای تولــد داره حسابـی وایـرال میشه ؛
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11545
-
-<div align="center"><img src="files/post_11545_tasiyanc_11545.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵دیـشب بانو « جـنیـفر بـارتو » نماینده پورتوریکو، به عنوان زیـباتـرین زن جــهان در سال ۲۰۲۶ انتخـاب شد و تاج ملکه زیبایی رو گذاشت روی سرش؛ رقابتی که نماینده کشورهای مختلف توش حضور داشتن و در نهایت این عنوان به پورتوریکو رسید.
 
 💋 @Tasiyanc
 </div>

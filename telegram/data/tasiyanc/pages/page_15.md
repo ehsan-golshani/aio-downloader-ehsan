@@ -1,8 +1,16 @@
 # آرشیو کانال tasiyanc - صفحه 15
 
-📅 آخرین بروزرسانی: 1405/10/03 18:48
+📅 آخرین بروزرسانی: 1405/10/04 00:34
 
 ---
+
+## tasiyanc — post 11674
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 فعالیت آموزشی تمامی مدارس دوره ابتدایی استان تهران در روزهای شنبه و یکشنبه، ۱۴ و ۱۵ آذرماه، به‌صورت غیرحضوری میباشد
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11673
 
@@ -285,20 +293,6 @@ G12🅰
 بعد از بیهوش شدن همسرش اورا خفه کردند و کشتند
 +جسد رو به ویلایی در شمال بردن و داخل بشکه اسید قرار دادن تا آثار قتل رو از بین ببرن! و جسد مرد کاملا از بین رفت !
 اما نقشه‌شون لو رفت و چهار متهم بازداشت شدن!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11652
-
-<div align="center"><video src="files/post_11652_tasiyanc_11652.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11652_tasiyanc_11652.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵محتوای پیج کلینیک‌های زیبایی روز به روز داره جالب‌تر و عجیب‌تر میشه کم مونده طرف کامل لخت شه فیلمشو آپلود کنن !
-
-+بیشتر دنبال کننده های این پیج‌ها پسر ها هستن 😂
 
 💋 @Tasiyanc
 </div>
