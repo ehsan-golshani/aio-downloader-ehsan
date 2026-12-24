@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 23
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 11495
+
+<div align="center"><video src="files/post_11495_tasiyanc_11495.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11495_tasiyanc_11495.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵پشماتون بریزه از واقعی‌سازی‌های راکستار!
+
+​یه گیمر آمریکایی وسط بازی GTA 6 سرش رو از مانیتور می‌گیره بالا و می‌بینه جیسون دقیقاً توی بالکن خونه‌ش وایساده بود!
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11494
 
@@ -255,19 +269,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 ✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰29
 ✅ https://DerbyBet.com
 📩 @Derbybet
-</div>
-
-## tasiyanc — post 11474
-
-<div align="center"><img src="files/post_11474_tasiyanc_11474.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 پایان دوران بازیگری در صنعت پ*ورن برای یکی دیگر از معروف‌ترین چهره‌ی ژاپنی!
-
-بانو ری لیل بلک (Rae Lil Black)، بازیگر فیلم‌های پ*ورن که ۷ سال در این صنعت فعالیت داشت، از مسلمان‌شدن خودش خبر داده و نام «نورای استقلال» رو انتخاب کرده!
-اون می‌گه آشنایی با قرآن و شرکت در یک سمینار سه‌ساعته باعث شد تصمیم بگیره مسیر زندگیش رو تغییر بده.
-نکته جالب اینکه این تصمیم براش بدون هزینه نبوده؛ صدها هزار نفر از فالوئرهاش رو از دست داده، اما می‌گه حاضر نیست به خاطر حفظ مخاطب‌هاش از تصمیمش برگرده.
-
-💋 @Tasiyanc
 </div>
 

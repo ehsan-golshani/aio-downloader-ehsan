@@ -1,8 +1,71 @@
 # آرشیو کانال ProxyMTProto - صفحه 8
 
-📅 آخرین بروزرسانی: 1405/10/03 00:18
+📅 آخرین بروزرسانی: 1405/10/03 11:02
 
 ---
+
+## ProxyMTProto — post 54254
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 8443
+Secret: EERighJJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54253
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 443
+Secret: ede6397df0e9f9e084513bc792cc4250
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54252
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: azure.valencaroast.com
+Port: 8443
+Secret: eec8c59c69280e0bb57e5f4e90cbf7c876617a7572652e76616c656e6361726f6173742e636f6d
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54251
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 8443
+Secret: EERighJJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54250
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: matrixxx.wtf
+Port: 443
+Secret: ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54249
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 8443
+Secret: EERighJJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54248
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: www.prxtg.top
+Port: 443
+Secret: ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54247
 
@@ -118,69 +181,6 @@ Secret: ee8e1c710afb4e07e6d6baed0c8c2881a172697665722e6f737472656c63726166742e63
 Server: 85.133.219.45
 Port: 8443
 Secret: EERighJJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54234
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 7443
-Secret: AAAAAAAAAAAAAAAAAAAAABQ=
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54233
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: ir.icecube.cl
-Port: 443
-Secret: dd197136a7e28c19e32db508aefb9fde73
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54232
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: oak.ostrelcraft.com
-Port: 443
-Secret: ee8e1c710afb4e07e6d6baed0c8c2881a16f616b2e6f737472656c63726166742e636f6d
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54231
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: bimeh.my-moon.co.uk.
-Port: 8443
-Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54230
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: mistbrook.valencaroast.com
-Port: 8443
-Secret: eec8c59c69280e0bb57e5f4e90cbf7c8766d69737462726f6f6b2e76616c656e6361726f6173742e636f6d
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54229
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: web.mtp-roto.info
-Port: 8443
-Secret: EERighJJvXrFGRMCIMjdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54228
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: proxtstar.live
-Port: 443
-Secret: eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 @ProxyMTProto
 </div>
 

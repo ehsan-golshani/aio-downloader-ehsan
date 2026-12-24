@@ -1,8 +1,20 @@
 # آرشیو کانال tasiyanc - صفحه 11
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 11751
+
+<div align="center"><img src="files/post_11751_tasiyanc_11751.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+شاهزاده رضا پهلوی:
+میخوایم یه سالگرد باشکوه برای جاویدنام های ۱۸ و ۱۹ دی بگیریم. دارم براش برنامه ریزی میکنم.
+
+
+💋@Tasiyanc
+</div>
 
 ## tasiyanc — post 11750
 
@@ -331,16 +343,5 @@ G18🅰
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11729
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی r17🅰
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
 </div>
 

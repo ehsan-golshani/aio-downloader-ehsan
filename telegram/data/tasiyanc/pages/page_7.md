@@ -1,8 +1,33 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 11837
+
+<div align="center"><img src="files/post_11837_tasiyanc_11837.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️‍🔥 با هر شارژ، بیشتر دریافت کن! 💰
+
+⚡️ در فارس بت با هر بار شارژ حساب، اعتبار اضافه دریافت کن و موجودی خودت رو افزایش بده!
+
+💳 شارژ بانکی: 🟥🟥 اعتبار اضافه
+₿ شارژ ارز دیجیتال: 🟥🟥🟥 اعتبار اضافه
+🎟 شارژ با ووچر: 🟥🟥 اعتبار اضافه
+
+💎 حداقل شارژ: 🟥 میلیون تومان
+💎 حداکثر شارژ: 🟥🟥🟥 میلیون تومان
+
+🚀 همین حالا شارژ کن و با اعتبار بیشتر وارد بازی شو!
+
+📱 ورود به سایت 👇
+✅ https://www.farsbet.com/fa/
+
+⭐️ کانال رسمی ما در تلگرام 👇🅰r24
+🌐 https://t.me/FarsBetIr
+</div>
 
 ## tasiyanc — post 11836
 
@@ -277,18 +302,5 @@ https://jhet0n.online/fa/?btag=2786270
 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰22
 https://t.me/+Kj9X7ZcvJe02NTVk
 https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11817
-
-<div align="center"><video src="files/post_11817_tasiyanc_11817.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11817_tasiyanc_11817.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻ویدیوی وایرال شده از «مهدی یونس پور» دروازه‌ بان تیم ملوان بندرانزلی به همراه همسرش بیشترین بازدید در ۲۴ ساعت اخیر در فضای مجازی رو داشته و زیادی سر صدا کرده !
-
-
-💋 @Tasiyanc
 </div>
 

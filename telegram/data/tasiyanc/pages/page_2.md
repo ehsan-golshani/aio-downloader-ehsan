@@ -1,8 +1,20 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 11945
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
 
 ## tasiyanc — post 11944
 
@@ -262,17 +274,6 @@ https://jhet0n.online/fa/?btag=2786270
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 سریال پایتخت ۸، نوروز سال ۱۴۰۷ پخش خواهد شد.
 
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11923
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴رسمی : سه‌شنبه؛ یک دی کل کشور تعطیل شد
-
-+سه‌شنبه اول دیماه، تمامی مدارس (بدون آموزش مجازی) ادارات و مراکز دولتی کشور تعطیل شد.
-
-شعب کشیک بانک‌ها، مراکز خدمات‌رسانی و انتظامی به فعالیت خودشون ادامه میدن
 💋 @Tasiyanc
 </div>
 

@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 28
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 11390
+
+<div align="center"><video src="files/post_11390_tasiyanc_11390.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11390_tasiyanc_11390.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 اگه با دخترای ۱۸ تا ۲۵ سال در رابطه‌ای یا قصد آشنایی باهاشون رو داری، یه‌سری نکته مهم هست که بهتره حتماً قبلش بدونی ؛
+ویدیو رو کامل ببینید !
+
+
+💋@Tasiyanc
+</div>
 
 ## tasiyanc — post 11389
 
@@ -265,20 +279,6 @@ https://t.me/+OwxQ7mRMaxpjOTQ8
 این آخرین فیلم از برج میلاد خواهد بود و در جنگ بعدی نابود میشه.
 
 
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11370
-
-<div align="center"><video src="files/post_11370_tasiyanc_11370.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11370_tasiyanc_11370.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 شغل عجیب و رویایی در کره جنوبی؛ دوست‌پسر اجاره‌ای!
-
-ظاهراً تو کره جنوبی سرویسی وجود داره که اگه دلت یه دوست‌پسر خواست، می‌تونی از بین چند نفر انتخاب کنی و برای مدتی اجاره‌شون کنی!
-واکنش این دختر خارجی به شنیدن این موضوع دیدنیه؛ انگار هنوز باورش نشده همچین چیزی واقعاً وجود داره!
 💋 @Tasiyanc
 </div>
 

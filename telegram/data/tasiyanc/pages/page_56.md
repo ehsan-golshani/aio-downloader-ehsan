@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 56
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 10744
+
+<div align="center"><video src="files/post_10744_tasiyanc_10744.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10744_tasiyanc_10744.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 یه خانم طرفدار حکومت:
+
+من برای مطالبه ملی این مدت جلوی مجلس تو تجمعات شرکت میکردم حالا اطلاعات سپاه دوبار باهام تماس گرفته و احضارم کرده.
+
+
+⚡ @Tasiyanc
+</div>
 
 ## tasiyanc — post 10743
 
@@ -281,21 +296,6 @@ https://t.me/+KpqdIyXNfcMzOWFk
 مادر جاویدنام نازنین زهرا صالحی، دختر ۱۳ ساله‌ای که در اعتراضات دی ماه کشته شد،
 رفته پرونده بچه‌اش رو گرفته، همه نمرات دخترش رو ۷-۸ دادن تا مادرش زجر بکشه !
 مامانش اشک میریزه و میگه دخترم شاگرد ممتاز بود، حداقل براش غیبت میزدین...
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10723
-
-<div align="center"><video src="files/post_10723_tasiyanc_10723.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10723_tasiyanc_10723.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴بافت عجیب کشور چین
-
-روی یه شهرک یه شهرک دیگه هم ساخته شده. شبیه فیلم inception شده.
-
 
 ⚡ @Tasiyanc
 </div>

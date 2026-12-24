@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 11900
+
+<div align="center"><video src="files/post_11900_tasiyanc_11900.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11900_tasiyanc_11900.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ترند جدید و سسشر تیک تاک🎵، دخترا سوار گردن دوست پسرشون میشن و اینجوری آشپزی میکنن.
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11899
 
@@ -328,19 +342,5 @@ IRANOFF
 🚀
 T.ME/IRANOFF_1XBET
 🚀
-</div>
-
-## tasiyanc — post 11878
-
-<div align="center"><video src="files/post_11878_tasiyanc_11878.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11878_tasiyanc_11878.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴توی مسابقه « زنِ روز» ، یه شرکت کننده به اسم «فرنوش» داشت در مورد تاریخ صحبت میکرد که خیلی عادی این شکلی «قرون وُسطی» رو تلفظ کرد:
-
-
-
-💋 @Tasiyanc
 </div>
 

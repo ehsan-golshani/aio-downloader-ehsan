@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 39
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 11095
+
+<div align="center"><video src="files/post_11095_tasiyanc_11095.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11095_tasiyanc_11095.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 بیلی آیلیش با انتشار تصویری از خودش و دوس‌پسر جدیدش در حال بوسیدن همدیگه، رابطه‌شون رو علنی کرد.
+
+اما حاشیه اصلی به ماجرای عمل کوچک کردن سینه‌هاش برمی‌گرده؛ گفته می‌شه دلیل این تصمیم، خواسته پارتنرش بوده که نمی‌خواسته سینه‌های بیلی در معرض دید مردم و طرفدارها باشه!
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11093
 
@@ -322,19 +335,5 @@ https://t.me/+RwajvZ55XSo5OWM0
 🎯 سود 3 ملیونی ما از میکس لیگ عربستان 
 ⚽️
 💵🅰g8
-</div>
-
-## tasiyanc — post 11073
-
-<div align="center"><video src="files/post_11073_tasiyanc_11073.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11073_tasiyanc_11073.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 مجری احمق مکزیکی وسط پخش زنده جوگیر شد پهپاد رو لگد زد، مستقیم خورد تو صورت مدل برنامه!
-
-ارنستو چاوانا، مجری مکزیکی، وسط برنامه زنده خواست پهپاد رو با لگد بزنه، اما پهپاد منحرف شد و خورد تو صورت ایزابلا روخاس، مدل حاضر تو برنامه!
-ایزابلا با صورت زخمی صحنه رو ترک کرد و رسانه‌ها از بریدگی لبش خبر دادن ایزابلا بعد از دریافت درمان دوباره برگشت استودیو.
-💋 @Tasiyanc
 </div>
 

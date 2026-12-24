@@ -1,8 +1,29 @@
 # آرشیو کانال tasiyanc - صفحه 55
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 10764
+
+<div align="center"><video src="files/post_10764_tasiyanc_10764.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10764_tasiyanc_10764.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️ واسه توعم آشناست؟ 🧐
+
+همون کاری که سایتای شرط‌بندی هر شب با جیبت می‌کنن: 😐
+
+دقیقاً با توعم!🫥
+
+📊حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین ⭐👇
+
+https://t.me/+ramzL0orpc5hMTBk
+https://t.me/+ramzL0orpc5hMTBk
+🅰g17
+🎯عشق کردم تیمم بزرگتر شه ، رایگان🔫
+</div>
 
 ## tasiyanc — post 10763
 
@@ -245,20 +266,5 @@ https://t.me/+wLFODtl1yCEwYzFk
 
 🆔@Aron_tip 🆔 @Aron_tip
 🆔@Aron_tip 🆔 @Aron_tip
-</div>
-
-## tasiyanc — post 10744
-
-<div align="center"><video src="files/post_10744_tasiyanc_10744.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10744_tasiyanc_10744.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 یه خانم طرفدار حکومت:
-
-من برای مطالبه ملی این مدت جلوی مجلس تو تجمعات شرکت میکردم حالا اطلاعات سپاه دوبار باهام تماس گرفته و احضارم کرده.
-
-
-⚡ @Tasiyanc
 </div>
 

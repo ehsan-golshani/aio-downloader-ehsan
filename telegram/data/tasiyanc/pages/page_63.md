@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 63
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 10594
+
+<div align="center"><video src="files/post_10594_tasiyanc_10594.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10594_tasiyanc_10594.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+اینجا موزه ملی ماشین‌های تاریخی ایرانه 
+👑
+
+تو این موزه از کالسکه تاج‌گذاری «محمد رضا شاه پهلوی» تا کالسکه‌ای که «ناصرالدین شاه» داخلش ترور شد نگهداری میشه.
+کلکسیونی ماشینایی که داخل این موزه نگهداری میشه یکی از گرون‌ قیمت‌ ترین کلکسیونای ماشین داخل خاورمیانه هست.
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 10593
 
@@ -261,13 +276,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 دانشگاه آزاد اسلامی، با شعبه های متعدد سراسر ایران.
 @Tasiyanc
-</div>
-
-## tasiyanc — post 10569
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-اپلیکیشن اختصاصی آمیتیس‌بت📱
-سریع، آسان و آنی👑
-https://AmitisBet.com/
 </div>
 

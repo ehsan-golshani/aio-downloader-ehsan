@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 11878
+
+<div align="center"><video src="files/post_11878_tasiyanc_11878.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11878_tasiyanc_11878.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴توی مسابقه « زنِ روز» ، یه شرکت کننده به اسم «فرنوش» داشت در مورد تاریخ صحبت میکرد که خیلی عادی این شکلی «قرون وُسطی» رو تلفظ کرد:
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11877
 
@@ -298,26 +312,6 @@ https://jhet0n.online/fa/?btag=2786270
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔻ویدیویی وایرال شده از لحظه بمباران هولناک میدان فردوسی تهران در جنگ ۴۰ روزه
 
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11857
-
-<div align="center"><video src="files/post_11857_tasiyanc_11857.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11857_tasiyanc_11857.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵چند نکته مهم درباره اجلاس G20 آمریکا🔝 در میامی که ۲۰ کشور مختلف میزبان دونالد ترامپ بودن
-
-ترامپ اجلاس G20 رو برده تو هتل و زمین گلف خودش تو فلوریدا
-رهبرهای دنیا از فرودگاه «دونالد جی. ترامپ» میان پایین، تو بزرگراه «ترامپ» راه می‌رن
-با مجسمه طلایی مشت‌برافراشته «ترامپ» روبه‌رو می‌شن
-برگر «ترامپ» ۳۲ دلاری می‌خورن
-تو تخت و ملحفه «ترامپ» می‌خوابن
-با شامپو و حمام‌پوش ترامپ به حالی به خودشون میدن…
-یعنی همه چیز با برند اختصاصی خودش انجام شده ، هم پول درآورده، هم بهشون نشون داده کت تن کیه.
 
 💋 @Tasiyanc
 </div>

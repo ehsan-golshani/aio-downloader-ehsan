@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 15
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 11664
+
+<div align="center"><video src="files/post_11664_tasiyanc_11664.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11664_tasiyanc_11664.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+امروز، ۱۳ آذرماه، زادروز جاویدنام دیانا بهادر، ملقب به «بیبی رایدر» است؛ دختری شجاع که نام و یادش برای همیشه در قلب‌مون زنده خواهد ماند.
+
+تولدت در آسمان‌ها مبارک، دختر قهرمان. 🖤
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11663
 
@@ -285,23 +300,5 @@ G11🅰
 
 ⚡️ کانال رسمی ما در تلگرام 👇
 ✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11641
-
-<div align="center"><video src="files/post_11641_tasiyanc_11641.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11641_tasiyanc_11641.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 وارن بافت، غول سرمایه‌گذاری جهان در ۹۶ سالگی درگذشت
-
-شرکت برکشایر هاتاوی خبر درگذشت وارن بافت، سرمایه‌گذار سرشناس آمریکایی و یکی از ثروتمندترین مردان جهان را تأیید کرد.
-بافت که به «پیشگوی اوماها» شهرت داشت، مسیر ثروتمند شدنش را از کودکی آغاز کرد؛ زمانی که در ۶ سالگی با فروش آدامس و نوشابه پول درمی‌آورد. او در ۱۱ سالگی اولین سهام خود را خرید و بعدها با سرمایه‌گذاری‌های هوشمندانه به یکی از بزرگ‌ترین چهره‌های دنیای اقتصاد تبدیل شد.
-او با وجود ثروت میلیاردی، به زندگی ساده معروف بود و همچنان در خانه‌ای زندگی می‌کرد که در سال ۱۹۵۸ خریده بود.
-بافت همچنین متعهد شده بود بخش عمده ثروتش را صرف امور خیریه کند.
-علت دقیق درگذشت او هنوز در بیانیه رسمی اعلام نشده است.
-
-💋 @Tasiyanc
 </div>
 

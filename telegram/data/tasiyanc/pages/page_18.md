@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 18
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 11599
+
+<div align="center"><video src="files/post_11599_tasiyanc_11599.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11599_tasiyanc_11599.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵رقص خاص و زیبای این عروس و داماد در ۲۴ ساعت اخیر در اینستاگرام حسابی دیده شده و میلیون‌ها بازدید گرفته است.
+
+
++شادباش به این زوج عزیز 💕
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11598
 
@@ -274,19 +289,5 @@ G7🅰
 ✅ https://t.me/BerryBetOfficial
 آدرس سایت:🅰r7
 🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-</div>
-
-## tasiyanc — post 11579
-
-<div align="center"><img src="files/post_11579_tasiyanc_11579.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵حادثه تلخ گازگرفتگی ویلا در اورمیه روستای تزخراب ، جاده‌ی سرو؛ جان‌باختن دو پسر و دو دختر
-
-🔺چهار نفر شب گذشته به ویلایی در جاده سرو مراجعه کرده بودند و بر اثر مسمومیت با گاز مونوکسیدکربن جان باخته‌اند.
-🔺پیکر بی‌جان این چهار جوان عصر امروز کشف شد و علت دقیق حادثه همچنان در دست بررسی است.
-مراقب قاتل خاموش باشید! اکثر ویلا ها و خانه باغ ها فاقد سیستم گرمایشی هستن، مونوکسیدکربن گازی بی‌رنگ و بی‌بو هست. حتماً وسایل گرمایشی و دودکش‌ها رو بررسی کنید و از تهویه مناسب محیط اطمینان داشته باشید. این خطر را جدی بگیرید؛ یک غفلت می‌تواند جبران‌ناپذیر باشد.
-
-💋 @Tasiyanc
 </div>
 

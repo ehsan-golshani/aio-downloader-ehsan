@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 11967
+
+<div align="center"><video src="files/post_11967_tasiyanc_11967.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11967_tasiyanc_11967.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴توی مشهد دو تا عراقی‌🇮🇶 داشتن به یه دختر ایرانی مزاحمت ایجاد میکردن که یه پسر از راه رسید و این شکلی از خجالت‌شون در اومد.
+
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 11966
 
@@ -262,17 +275,5 @@ https://jhet0n.online/fa/?btag=2786270
 
 
 @Tasiyanc
-</div>
-
-## tasiyanc — post 11945
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکشن رسمی سایت دربی بت
-
-🌐 DerbyBet.com
-
-💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
-
-🆔 @DerbyBet
 </div>
 

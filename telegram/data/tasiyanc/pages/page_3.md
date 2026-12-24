@@ -1,8 +1,19 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 11923
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴رسمی : سه‌شنبه؛ یک دی کل کشور تعطیل شد
+
++سه‌شنبه اول دیماه، تمامی مدارس (بدون آموزش مجازی) ادارات و مراکز دولتی کشور تعطیل شد.
+
+شعب کشیک بانک‌ها، مراکز خدمات‌رسانی و انتظامی به فعالیت خودشون ادامه میدن
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11922
 
@@ -282,19 +293,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 📲 @BimeLoss
 🌐 https://Bimeloss.com
-</div>
-
-## tasiyanc — post 11900
-
-<div align="center"><video src="files/post_11900_tasiyanc_11900.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11900_tasiyanc_11900.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ترند جدید و سسشر تیک تاک🎵، دخترا سوار گردن دوست پسرشون میشن و اینجوری آشپزی میکنن.
-
-
-
-💋 @Tasiyanc
 </div>
 

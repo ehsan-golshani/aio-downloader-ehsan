@@ -1,8 +1,20 @@
 # آرشیو کانال tasiyanc - صفحه 27
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 11412
+
+<div align="center"><img src="files/post_11412_tasiyanc_11412.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+وضعیت خیابونا روز به روز داره ترسناک میشه با خانواده نمیشه رد شد :|
+
+
+
+💋@Tasiyanc
+</div>
 
 ## tasiyanc — post 11411
 
@@ -283,19 +295,5 @@ https://t.me/+hyp2m5whNPg2Y2I8
 قبل از جنگ ۴۰ روز
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11390
-
-<div align="center"><video src="files/post_11390_tasiyanc_11390.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11390_tasiyanc_11390.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 اگه با دخترای ۱۸ تا ۲۵ سال در رابطه‌ای یا قصد آشنایی باهاشون رو داری، یه‌سری نکته مهم هست که بهتره حتماً قبلش بدونی ؛
-ویدیو رو کامل ببینید !
-
-
-💋@Tasiyanc
 </div>
 

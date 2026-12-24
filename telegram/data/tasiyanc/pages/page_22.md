@@ -1,8 +1,24 @@
 # آرشیو کانال tasiyanc - صفحه 22
 
-📅 آخرین بروزرسانی: 1405/10/03 04:42
+📅 آخرین بروزرسانی: 1405/10/03 11:04
 
 ---
+
+## tasiyanc — post 11515
+
+<div align="center"><video src="files/post_11515_tasiyanc_11515.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11515_tasiyanc_11515.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵خانم دکتر: پیرمرد ۹۰ ساله با مصرف همزمان ۴ قرص سیلدنافیل (ویاگرا)، دچار سکته قلبی و مغزی شد!
+
+ظاهراً پیرمرد تصمیم گرفته بود دوباره به دوران جوونی برگرده، اما این بار کار به بیمارستان و سکته کشیده شد!
+
+خانم دکتر عزیز، بنظرم فرار کن 😂
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11514
 
@@ -253,19 +269,5 @@ https://jhet0n.online/fa/?btag=2786270
 🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
 💖کانال اطلاع رسانی:👇
 🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 11495
-
-<div align="center"><video src="files/post_11495_tasiyanc_11495.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11495_tasiyanc_11495.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵پشماتون بریزه از واقعی‌سازی‌های راکستار!
-
-​یه گیمر آمریکایی وسط بازی GTA 6 سرش رو از مانیتور می‌گیره بالا و می‌بینه جیسون دقیقاً توی بالکن خونه‌ش وایساده بود!
-
-💋 @Tasiyanc
 </div>
 
