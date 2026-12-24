@@ -1,8 +1,110 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/10/03 11:04
+📅 آخرین بروزرسانی: 1405/10/03 18:48
 
 ---
+
+## tasiyanc — post 11933
+
+<div align="center"><video src="files/post_11933_tasiyanc_11933.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11933_tasiyanc_11933.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیوی وایرال شده در ۲۴ ساعت گذشته از حس حال زیبای ایران👑 پیش از انقلاب ( نزدیک به ۴۷ سال پیش)
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11932
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r30 ✈️@Tabanii_Mafia
+</div>
+
+## tasiyanc — post 11931
+
+<div align="center"><img src="files/post_11931_tasiyanc_11931.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r30
+✈️@Tabanii_Mafia
+</div>
+
+## tasiyanc — post 11930
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب وبگردی و جمنای ✅
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11929
+
+<div align="center"><video src="files/post_11929_tasiyanc_11929.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11929_tasiyanc_11929.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴اظهارات‌ اخوند یونس ترابی راجب شب چله :
+شب یلدا منفورترین شب سال هست و مردم قبلا حالشون از این شب بهم میخورد. برای همین از روی عصبانیت میوه تابستونی رو توی زمستون میخوردن.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11928
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑سایت بین المللی ژتون بت👑 🎖️معتبرترین سایت روسی فعال در ایران🎖️ 💎اسپانسر لیگ روسیه💎 ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15% …
+</div>
+
+## tasiyanc — post 11927
+
+<div align="center"><img src="files/post_11927_tasiyanc_11927.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑سایت بین المللی ژتون بت👑
+
+🎖️معتبرترین سایت روسی فعال در ایران🎖️
+
+💎اسپانسر لیگ روسیه💎
+
+⛔شارژ از طریق کارت بانکی،ارز،ووچر
+⛔تسویه حساب سریع و امن بدون احرازهویت
+
+💎هدایا سایت جهانی ژتون بت:
+➕واریز اول 100% بونوس😍
+➕15% فری بت هدیه برای شارژ بانکی
+➕15%  شارژ اضافی برای شارژ ارزی
+
+🎯ادرس ورود به سایت:
+https://jhet0n.online/fa/?btag=2786270
+💜فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،سنگاپور،فنلاند و..
+💖کانال اطلاع رسانی ما:👇🅰29
+🔔https://t.me/+wZXhBXGTHmsxMTk0
+</div>
+
+## tasiyanc — post 11924
+
+<div align="center"><img src="files/post_11924_tasiyanc_11924.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+سریال پایتخت ۸، نوروز سال ۱۴۰۷ پخش خواهد شد.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11923
 
@@ -159,139 +261,5 @@
 
 تبریک به پسرای بامعرفت کانالمون  💚
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11909
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰28 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11908
-
-<div align="center"><img src="files/post_11908_tasiyanc_11908.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷
-
-🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
-5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰28
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11906
-
-<div align="center"><video src="files/post_11906_tasiyanc_11906.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11906_tasiyanc_11906.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ایلان ماسک: تا ۴ـ۵ سال دیگه اصلا نیازی نیست پزشکی بخونین!
-
-تا ۵ سال دیگه ربات ها به کمک هوش مصنوعی، خیلی بهتر از پزشکای فعلی کارشون رو انجام میدن و دیگه نیازی به اونا نیست.
-اگرم میخواین پزشکی بخونین، فقط برای روابط اجتماعی توی اون محیطی که هستین خوبه.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11905
-
-<div align="center"><video src="files/post_11905_tasiyanc_11905.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11905_tasiyanc_11905.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴توی وصیت‌نامه وارن بافت که کمتر از یک ماه پیش درگذشت، تقسیم اموال به این شکل انجام شده:
-
-- حدود ۰.۰۰۲٪ اموالش به دستیار و مدیر مالی ارشدش میرسه. (تقریبا ۲ میلیون دلار)
-- حدود ۰.۰۴٪ اموالش به فرزندانش میرسه. (تقریبا ۲۰ میلیون دلار)
-- حدود ۰.۰۶٪ اموالش به همسرش میرسه. (تقریبا ۱۰۰ میلیون دلار)
-- و در نهایت حدود ۹۹.۹٪ اموالش به خیریه‌ها اختصاص داده میشه. (بیش از ۱۵۰ میلیارد دلار!)
-
-حالا نکته داستان چیه که باعث میشه پشمای همه بریزه ؟
-خیریه‌هایی که تقریبا تمام اموال وارن بافت بهشون میرسه، توسط فرزندان خود بافت اداره میشن.
-در واقع وارن بافت با این کار باعث شد اداره اموالش دست خود فرزنداش بیفته، اما چون در قالب خیریه بهشون رسیده، دیگه از مالیات معاف میشن!
-
-خدابیامرز از اولش معامله‌گر خبره ای بود سر حکومت‌شون کلاه رف😂
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11904
-
-<div align="center"><video src="files/post_11904_tasiyanc_11904.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11904_tasiyanc_11904.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو عجیب «وایرال شده» از یه مهاجر زن هندی🇮🇳 که وسط مترو تورنتو
-🇨🇦 شلوارشو کشیده پایین داره میشاشه
-
-نکته عجیب ماجرا اینه وقتی رفتن به پلیس گزارش دادن ، کسی که فیلم گرفته متهم شده و به زن هندی چیزی نگفتن
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11903
-
-<div align="center"><video src="files/post_11903_tasiyanc_11903.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11903_tasiyanc_11903.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴این شما و این جدیدترین دعوای دخترای «دهه نودی» که اگه فیلم نبود و صداشون پخش می‌شد فکر می‌کردم چندتا سیبیل یا اوباش دارن همو تهدید می‌کنن تا پاره کنن همو !
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11902
-
-<div align="center"><video src="files/post_11902_tasiyanc_11902.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11902_tasiyanc_11902.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️ توی شرط‌بندی باختی؟ تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 
-💸
-✅ بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه. 📌 شرایط اولیه دریافت بیمه:…
-</div>
-
-## tasiyanc — post 11901
-
-<div align="center"><video src="files/post_11901_tasiyanc_11901.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11901_tasiyanc_11901.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️ توی شرط‌بندی باختی؟
-
-تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 
-💸
-✅
-
-بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه.
-
-📌 شرایط اولیه دریافت بیمه:
-
-
-🎯 حداقل 
-0️⃣
-0️⃣1️⃣ دلار واریز
-
-🎯 حداقل 
-5️⃣2️⃣ دلار باخت
-
-اگر شرایط بالا رو داری، همین حالا وارد وب‌سایت شو، ثبت‌نام کن و برای بررسی درخواستت تیکت بزن. 
-👇
-#بیمه
-🛡 بیمه‌ی باخت؛ سبک جدید کش‌بک در دنیای شرط‌بندی🅰28g
-
-📲 @BimeLoss
-🌐 https://Bimeloss.com
 </div>
 
