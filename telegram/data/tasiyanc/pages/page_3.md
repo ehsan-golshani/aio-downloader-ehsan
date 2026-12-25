@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/10/04 19:03
+📅 آخرین بروزرسانی: 1405/10/05 00:29
 
 ---
+
+## tasiyanc — post 11946
+
+<div align="center"><video src="files/post_11946_tasiyanc_11946.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11946_tasiyanc_11946.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 دیشب توی لرستان کل شهر غرق دود شده بود! همه فکر میکردن حمله شده تا اینکه مشخص میشه لرهای غیور انقد توی شب یلدا کباب سیخ کردن که کل شهرو غرق در دود کردن :))
+
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 11945
 
@@ -265,15 +278,5 @@ https://jhet0n.online/fa/?btag=2786270
 💜فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،سنگاپور،فنلاند و..
 💖کانال اطلاع رسانی ما:👇🅰29
 🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 11924
-
-<div align="center"><img src="files/post_11924_tasiyanc_11924.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-سریال پایتخت ۸، نوروز سال ۱۴۰۷ پخش خواهد شد.
-
-💋 @Tasiyanc
 </div>
 

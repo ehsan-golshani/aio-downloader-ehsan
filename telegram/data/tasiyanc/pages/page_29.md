@@ -1,8 +1,27 @@
 # آرشیو کانال tasiyanc - صفحه 29
 
-📅 آخرین بروزرسانی: 1405/10/04 19:03
+📅 آخرین بروزرسانی: 1405/10/05 00:29
 
 ---
+
+## tasiyanc — post 11391
+
+<div align="center"><video src="files/post_11391_tasiyanc_11391.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11391_tasiyanc_11391.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵امروز پرواز باشکوه پرنده «همای سعادت» در طالقان !
+
+امروز تصاویری از پرواز این پرنده زیبا در ارتفاعات طالقان ثبت شده که مورد توجه قرار گرفته.
+در باورهای ایران باستان، همای سعادت نماد خوش‌یمنی، بخت بلند و آمدن روزهای روشن بوده؛ پرنده‌ای افسانه‌ای که دیدنش را به فال نیک می‌گرفتند.
+این پرنده کلا سه بار دیده شده در ایران که :
+قبل جنگ ۱۲ روزه
+قبل اعتراضات دی ماه
+قبل از جنگ ۴۰ روز
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11390
 
@@ -260,23 +279,6 @@ https://t.me/+OwxQ7mRMaxpjOTQ8
 لغو تمام پروازها در سراسر آمریکا.
 اختلال در رادارهای هواشناسی در سراسر آمریکا.
 برخورد تانکر با کشتی کروز و زخمی شدن ۳۲ نفر در رودخانه می‌سی‌سی‌پی آمریکا
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11371
-
-<div align="center"><video src="files/post_11371_tasiyanc_11371.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11371_tasiyanc_11371.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 ویدیو وایرال شده در توییتر یک کاربر ناشناس این فیلم رو از نمای بالا در تهران منتشر کرده و گفته :
-
-تا کمتر از یک هفته دیگه قراره جنگ آغاز شه و مخصوصا تهران بمباران شدیداً بشه!
-متاسفانه هفته دیگه تهران این شکلی نیست و تمام زیرساخت‌ها نابود میشن.
-این آخرین فیلم از برج میلاد خواهد بود و در جنگ بعدی نابود میشه.
 
 
 💋 @Tasiyanc

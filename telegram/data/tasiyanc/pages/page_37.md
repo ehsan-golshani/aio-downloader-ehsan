@@ -1,8 +1,26 @@
 # آرشیو کانال tasiyanc - صفحه 37
 
-📅 آخرین بروزرسانی: 1405/10/04 19:03
+📅 آخرین بروزرسانی: 1405/10/05 00:29
 
 ---
+
+## tasiyanc — post 11160
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+نتا قطع بود کی پیشتون بود؟ تاسیان!!!
+
+کی کانفیگ فروشی نداشت؟ تاسیان!!!
+
+کی هواتونو همیشه خواهد داشت ؟ تاسیان !
+
+فردا نت قطع شد کی پیشته ؟ تاسیان!!
+
+منتظر حمایتتون هستیم! چون کم نزاشتیم
+
+آیدی کانالو بفرستید به دوستاتون.
+بنظرم جای این حرفا نبود موقع قطعی‌ها خودمون ثابت کردیم !!!!
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 11159
 
@@ -297,18 +315,5 @@ https://t.me/+gYDRnUG5OX03MWJk
 🌐 آدرس ورود به سایت پیش بینی وی پاری
 
 بازپرداخت شرط میکس در صورت تک باخت شدن پیش‌بینی ها 💸🅰g12
-</div>
-
-## tasiyanc — post 11139
-
-<div align="center"><video src="files/post_11139_tasiyanc_11139.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11139_tasiyanc_11139.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵فیلم دیده نشده و «وایرال شده» پشم ریزون از حملات آمریکا و اسرائیل در جنگ 40 روزه به خیابان شریعتی تهران.
-
-
-💋 @Tasiyanc
 </div>
 

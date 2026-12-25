@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/04 19:03
+📅 آخرین بروزرسانی: 1405/10/05 00:29
 
 ---
+
+## tasiyanc — post 11989
+
+<div align="center"><video src="files/post_11989_tasiyanc_11989.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11989_tasiyanc_11989.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴این پسر اهل کردستان عراق🇮🇶 همزمان با دوتا داف خوشگل ازدواج کرده و جشن عروسی مجللی برای خودش میگیره؛
+
++ ولی خوشی ایشون چندان دوام نمیاره و پس از ده روز از ازدواجش تصادف می‌کنه و میمیره
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 11988
 
@@ -69,8 +83,6 @@
 </div>
 
 ## tasiyanc — post 11983
-
-<div align="center"><a href="files/post_11983_derbybet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 derbybet.apk</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 📲 اپلیکشن رسمی سایت دربی بت
@@ -289,17 +301,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 ✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r3
 ✅ https://DerbyBet.com
 📩 @Derbybet
-</div>
-
-## tasiyanc — post 11968
-
-<div align="center"><video src="files/post_11968_tasiyanc_11968.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11968_tasiyanc_11968.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴فیلمی وایرال شده از یه بلاگر و یوتوبر معروف هندی 🇮🇳 که هندیارو دعوت میکرد بیاید روسیه عشق و حال کنین ، بلاخره چند تا روس میرن بالا سرش انقد میزنن صدا سگ میده :
-
-@Tasiyanc
 </div>
 

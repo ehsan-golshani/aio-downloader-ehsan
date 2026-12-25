@@ -1,8 +1,16 @@
 # آرشیو کانال tasiyanc - صفحه 28
 
-📅 آخرین بروزرسانی: 1405/10/04 19:03
+📅 آخرین بروزرسانی: 1405/10/05 00:29
 
 ---
+
+## tasiyanc — post 11413
+
+<div align="center"><img src="files/post_11413_tasiyanc_11413.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 «سوگند صیادی» دختر 16 ساله اهل کرمانشاه، به دست پدرش به قتل رسید! سوگند لزبین بود و با یک دختر رابطه عاطفی داشت. همکلاسی‌هایی که باهاش مشکل داشتن، موضوع رو به مدیر مدرسه اطلاع می‌دن و سوگند رو لو می‌دن. سوگند در دفتر مدیر بهش التماس می‌کنه که به پدرش چیزی…
+</div>
 
 ## tasiyanc — post 11412
 
@@ -276,24 +284,5 @@ https://t.me/+hyp2m5whNPg2Y2I8
 https://t.me/+hyp2m5whNPg2Y2I8
 
 این همه گفتید سیاوش فقد میبری ، بلاخره باختم 🤦❌🅰g24
-</div>
-
-## tasiyanc — post 11391
-
-<div align="center"><video src="files/post_11391_tasiyanc_11391.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11391_tasiyanc_11391.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵امروز پرواز باشکوه پرنده «همای سعادت» در طالقان !
-
-امروز تصاویری از پرواز این پرنده زیبا در ارتفاعات طالقان ثبت شده که مورد توجه قرار گرفته.
-در باورهای ایران باستان، همای سعادت نماد خوش‌یمنی، بخت بلند و آمدن روزهای روشن بوده؛ پرنده‌ای افسانه‌ای که دیدنش را به فال نیک می‌گرفتند.
-این پرنده کلا سه بار دیده شده در ایران که :
-قبل جنگ ۱۲ روزه
-قبل اعتراضات دی ماه
-قبل از جنگ ۴۰ روز
-
-💋 @Tasiyanc
 </div>
 

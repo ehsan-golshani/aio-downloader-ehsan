@@ -1,8 +1,24 @@
 # آرشیو کانال tasiyanc - صفحه 44
 
-📅 آخرین بروزرسانی: 1405/10/04 19:03
+📅 آخرین بروزرسانی: 1405/10/05 00:29
 
 ---
+
+## tasiyanc — post 11014
+
+<div align="center"><video src="files/post_11014_tasiyanc_11014.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11014_tasiyanc_11014.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+فوری 
+🚨ممنوعیت بنزین آزاد جایگاه‌داران در ۱۲ استان اجرا شد!
+
+با اجرای این طرح، سفرهای بین‌استانی می‌تونه برای راننده‌ها - مسافر ها دردسرساز بشه؛ مثلاً با ۱۱۰ لیتر بنزین شخصی خودت از تهران راهی مشهد بشی، اما برای برگشت با مشکل تأمین سوخت مواجه بشی!
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11013
 
@@ -271,20 +287,6 @@
 
 ⚠️ روی لینک‌های ناشناس که بارها گفتیم از حساب‌های شخصی و کانال‌های نامعتبر کلیک نکنید و قبل از باز کردن هر لینک، آدرس واقعی آن را بررسی کنید.
 اطلاع رسانی کنید
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 10994
-
-<div align="center"><video src="files/post_10994_tasiyanc_10994.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10994_tasiyanc_10994.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 فقط چند ساعت پس از افتتاح؛ مجموعه تفریحی کاشان پلمب شد!
-هنوز چند ساعت از افتتاح این مجموعه نگذشته بود که به‌دلیل مسائل مرتبط با حجاب و رقص زنان، دستور پلمب آن از سوی دادستانی کاشان صادر شد!
-
-
 💋 @Tasiyanc
 </div>
 

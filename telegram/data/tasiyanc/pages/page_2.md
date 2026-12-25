@@ -1,8 +1,20 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/10/04 19:03
+📅 آخرین بروزرسانی: 1405/10/05 00:29
 
 ---
+
+## tasiyanc — post 11968
+
+<div align="center"><video src="files/post_11968_tasiyanc_11968.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11968_tasiyanc_11968.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴فیلمی وایرال شده از یه بلاگر و یوتوبر معروف هندی 🇮🇳 که هندیارو دعوت میکرد بیاید روسیه عشق و حال کنین ، بلاخره چند تا روس میرن بالا سرش انقد میزنن صدا سگ میده :
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 11967
 
@@ -262,18 +274,5 @@ https://jhet0n.online/fa/?btag=2786270
 
 
 ⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 11946
-
-<div align="center"><video src="files/post_11946_tasiyanc_11946.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11946_tasiyanc_11946.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 دیشب توی لرستان کل شهر غرق دود شده بود! همه فکر میکردن حمله شده تا اینکه مشخص میشه لرهای غیور انقد توی شب یلدا کباب سیخ کردن که کل شهرو غرق در دود کردن :))
-
-
-@Tasiyanc
 </div>
 

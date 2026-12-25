@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/10/04 19:03
+📅 آخرین بروزرسانی: 1405/10/05 00:29
 
 ---
+
+## tasiyanc — post 11858
+
+<div align="center"><video src="files/post_11858_tasiyanc_11858.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11858_tasiyanc_11858.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻ویدیویی وایرال شده از لحظه بمباران هولناک میدان فردوسی تهران در جنگ ۴۰ روزه
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11857
 
@@ -247,22 +260,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 🔻عجیب اما واقعی دو سارق «مرد و زن» وارد حیاط خونه‌ای میشن غافل از دوربین مداربسته و می‌خوان موتور رو سرقت کنن
 
 هموطن عزیز حواستون باشه دیگه وضع انقد خرابه باید تو حیاط خونه هم موتور وماشین خودتون روقفل کنید
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11838
-
-<div align="center"><video src="files/post_11838_tasiyanc_11838.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11838_tasiyanc_11838.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻تو ترکیه مراکزی برای آموزش تیراندازی با تفنگ واقعی وجود داره که مردم عادی با رفتن به اونجا می‌تونن آموزش ببینن
-
-یه مربی تیراندازی این ویدیو رو منتشر کرده که آدمای مبتدی چطوری با تفنگ کار می‌کنن.
-قسمت عجیب ماجرا این که بعضیا به قصد خودکشی یا کشتن همراهمون میان که مربی فورا می‌فهمه از از عملی شدن نقششون جلوگیری می‌کنه.
-
-
 💋 @Tasiyanc
 </div>
 
