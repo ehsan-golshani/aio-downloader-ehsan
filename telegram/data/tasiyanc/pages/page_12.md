@@ -1,8 +1,52 @@
 # آرشیو کانال tasiyanc - صفحه 12
 
-📅 آخرین بروزرسانی: 1405/10/04 04:39
+📅 آخرین بروزرسانی: 1405/10/04 11:21
 
 ---
+
+## tasiyanc — post 11744
+
+<div align="center"><img src="files/post_11744_tasiyanc_11744.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️⭕️. ⭕️⭕️. ⭕️⭕️
+
+میدونستی یک بار شارژ کنی
+،دوبار شارژ میشی⁉️😎
+
+🪐اولین پلتفرم جهانی و اسپانسر لیگ هلند
+🪐واریز آنی با کریپتو
+🪐 تسویه‌حساب سریع و مطمئن
+🪐 دسترسی آسان و بدون دردسر
+🪐 محیط حرفه‌ای برای شرط‌بندی و کازینو
+
+⚡️ بونوس 0️⃣0️⃣1️⃣🔤بونوس اولین واریز
+⚡️ بونوس 0️⃣0️⃣1️⃣🔤 ورزشی یکشنبه‌ ها
+⚡️ آپشن های متنوع با ضریب بالا
+
+🚀 همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
+
+👾 اپلیکیشن موبایل برای اندروید 👾
+
+🌐 https://RitzoBet.com
+🅰r18
+🛩پشتیبان فارسی سایت ریتزوبت 👇
+📱 @RitzoBetsupports
+</div>
+
+## tasiyanc — post 11743
+
+<div align="center"><img src="files/post_11743_tasiyanc_11743.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دختران ایران🇮🇷، تاریخ‌ساز شدند!
+
+برای نخستین بار، دختران پرافتخار ایرانی موفق شدند مدال طلای مسابقات جهانی نجات‌غریق را کسب کنند 🥇
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11742
 
@@ -289,33 +333,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11721
-
-<div align="center"><video src="files/post_11721_tasiyanc_11721.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11721_tasiyanc_11721.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو های عجیب نیلی افشار اکس پویان مختاری که جدیدا تو اون*لی فنز مشغول بکار جنـ*دگی شده
-
-مشاهده رسانه ها
-</div>
-
-## tasiyanc — post 11720
-
-<div align="center"><video src="files/post_11720_tasiyanc_11720.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11720_tasiyanc_11720.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-قسمتی از وضعیت اسفبار جامعه...
-
-مرد بعد از ۲۰ سال فهمیده عقیم بوده و از همون اول امکان بچه‌دار شدن نداشته؛ اما زنی که باهاش زندگی می‌کرده، با یکی از آشنایان رابطه داشته و سه بچه رو به اسم اون مرد جا زده!
-۲۰ سال طرف پدری کرده، زحمت کشیده و عشق ورزیده، در حالی که این زن جنده، تمام این سال‌ها با دروغ و خیانت زندگی‌ش رو به بازی گرفته!
-
-
-💋 ﻿@Tasiyanc
 </div>
 

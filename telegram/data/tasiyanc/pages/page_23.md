@@ -1,8 +1,40 @@
 # آرشیو کانال tasiyanc - صفحه 23
 
-📅 آخرین بروزرسانی: 1405/10/04 04:39
+📅 آخرین بروزرسانی: 1405/10/04 11:21
 
 ---
+
+## tasiyanc — post 11508
+
+<div align="center"><img src="files/post_11508_tasiyanc_11508.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✈️ تلگرام قابلیت جالب تبدیل ویس به متن را قبل از ارسال اضافه کرد!
+
+از این به بعد می‌تونید بدون ارسال پیام صوتی، صدای ضبط‌شده رو مستقیماً روی گوشی به متن تبدیل کنید و فقط متنش رو برای طرف مقابل بفرستید.
+
+نحوه فعال‌سازی و استفاده:
+۱. گزینه On-device transcription رو فعال کنید.
+۲. مدل آفلاین زبان موردنظرتون رو دانلود کنید.
+۳. وارد چت بشید و دکمه ضبط ویس رو به بالا بکشید تا قفل بشه.
+۴. متن ویس به‌صورت زنده روی گوشی نمایش داده می‌شه.
+۵. بعد از بررسی، گزینه Send رو بزنید تا فقط متن ارسال بشه.
+حواستون باشه: دکمه آبی ارسال، ویس رو می‌فرسته، نه متن رو!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11507
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
 
 ## tasiyanc — post 11506
 
@@ -251,28 +283,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11488
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-. 🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐 📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇 https://t.me/+4iOoNe8EvMNkY2Vk https://t.me/+4iOoNe8EvMNkY2Vk 🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰30
-</div>
-
-## tasiyanc — post 11487
-
-<div align="center"><img src="files/post_11487_tasiyanc_11487.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-.
-
-🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐
-
-📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇
-
-https://t.me/+4iOoNe8EvMNkY2Vk
-https://t.me/+4iOoNe8EvMNkY2Vk
-
-🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰30
 </div>
 

@@ -1,8 +1,41 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/10/04 04:39
+📅 آخرین بروزرسانی: 1405/10/04 11:21
 
 ---
+
+## tasiyanc — post 11850
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب دانلود ⬇️ جمنای 🤖
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11849
+
+<div align="center"><video src="files/post_11849_tasiyanc_11849.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11849_tasiyanc_11849.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+امروز روز خوبیه برات، مطمئن باش...
+
+صبحتون سرشار از اتفاقهای خوب 💚
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11848
 
@@ -257,36 +290,5 @@ https://jhet0n.online/fa/?btag=2786270
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔻ملاک های مهم دخترا برای انتخاب پارتنر از سال ۲۰۰۰ تا امروز : 1- پول 2- قد 3- قیافه 4- فیزیک بدنی هر کی گفت پول مهم نیست همینو بفرست بهش 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11830
-
-<div align="center"><video src="files/post_11830_tasiyanc_11830.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11830_tasiyanc_11830.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻ملاک های مهم دخترا برای انتخاب پارتنر از سال ۲۰۰۰ تا امروز :
-
-1- پول
-2- قد
-3- قیافه
-4- فیزیک بدنی
-هر کی گفت پول مهم نیست همینو بفرست بهش
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11829
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻مسابقه‌ای متفاوت برای انتخاب زیباترین دختر جهان بدون آرایش!
-
-در رقابت بین‌المللی Miss Grand International All Stars 2026 در بانکوک تایلند🇹🇭، ۵۳ شرکت‌کننده از کشورهای مختلف در بخشی متفاوت به نام «چالش چهره طبیعی» حضور پیدا کردند.
-
-+ داورها از دخترها خواستند آرایش خود را پاک کنند تا زیبایی طبیعی چهره‌شان را بدون هیچ‌گونه آرایشی به نمایش بگذارند!
-
-
-💋 @Tasiyanc
 </div>
 

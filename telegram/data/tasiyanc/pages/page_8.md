@@ -1,8 +1,39 @@
 # آرشیو کانال tasiyanc - صفحه 8
 
-📅 آخرین بروزرسانی: 1405/10/04 04:39
+📅 آخرین بروزرسانی: 1405/10/04 11:21
 
 ---
+
+## tasiyanc — post 11830
+
+<div align="center"><video src="files/post_11830_tasiyanc_11830.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11830_tasiyanc_11830.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻ملاک های مهم دخترا برای انتخاب پارتنر از سال ۲۰۰۰ تا امروز :
+
+1- پول
+2- قد
+3- قیافه
+4- فیزیک بدنی
+هر کی گفت پول مهم نیست همینو بفرست بهش
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11829
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻مسابقه‌ای متفاوت برای انتخاب زیباترین دختر جهان بدون آرایش!
+
+در رقابت بین‌المللی Miss Grand International All Stars 2026 در بانکوک تایلند🇹🇭، ۵۳ شرکت‌کننده از کشورهای مختلف در بخشی متفاوت به نام «چالش چهره طبیعی» حضور پیدا کردند.
+
++ داورها از دخترها خواستند آرایش خود را پاک کنند تا زیبایی طبیعی چهره‌شان را بدون هیچ‌گونه آرایشی به نمایش بگذارند!
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11828
 
@@ -255,37 +286,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 🤖 @arrzinexbot
 📞 @Arzinexsup
 🚀 @Arrzinex
-</div>
-
-## tasiyanc — post 11810
-
-<div align="center"><video src="files/post_11810_tasiyanc_11810.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11810_tasiyanc_11810.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻 این دخترخانم داشت تو بندرعباس تولید محتوا میکرد یه پسر بهش تیکه میپرونه، اما رفیق دختره شاهکار خلق کرد :
-
-صدا کم!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11809
-
-<div align="center"><video src="files/post_11809_tasiyanc_11809.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11809_tasiyanc_11809.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻میلاد خواه بلاگر معروف اینستاگرام که الان نزدیک به 8 میلیون فالوور داره، به جرم « معاونت تو سرقت مسلحانه » دستگیر شد!
-
-اظهارات میلاد خواه :
-فهمیدم یکی از کسایی که تو تبریز تبلیغ برند پوشاکش رو کردم، کلی ارز دیجیتال داره.
-دوتا از رفیقام رو فرستادم برن سر وقتش که موفق نشدن.
-نهایتا یه کیف آوردن که داخلش 31 بسته و نیم دلار + 2 کیلو شمش طلا بود.
-از روی نداری این نقشه رو کشیدم...
-
-💋 @Tasiyanc
 </div>
 

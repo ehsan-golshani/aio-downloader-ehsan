@@ -1,8 +1,28 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/10/04 04:39
+📅 آخرین بروزرسانی: 1405/10/04 11:21
 
 ---
+
+## tasiyanc — post 11938
+
+<div align="center"><video src="files/post_11938_tasiyanc_11938.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11938_tasiyanc_11938.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 هوش‌ مصنوعی GPT6.3 Astar 🤖 داره آبروی همه رو میبره و تشخیص میده مردا تو مصاحبه با زنا کجای زنارو نگاه میکنن حالا تشخیصی داده رونالدو و مسی تو مصاحبه با مجری خانم همش داشتن ممه های مجریو دید میزدن :
+
+
+آپدیت جدید Open Ai واقعا ترکونده فعلا ده صفر از رقیباش زده جلو
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11937
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔥 می‌دونستید تیپیسترهای برتر تیپ رادار در هفته گذشته چند فرم وین ثبت کردند؟ 🥇 Rezake 📝 تعداد فرم‌های ثبت‌شده: ۱۰ ☑ تعداد فرم‌های وین: ۸ 📊 درصد موفقیت: ۸۰٪ 🥈 Alitipster 📝 تعداد فرم‌های ثبت‌شده: ۱۵ ☑ تعداد فرم‌های وین: ۱۲ 📊 درصد موفقیت: ۸۰٪ 🥉 Tipster1one…
+</div>
 
 ## tasiyanc — post 11936
 
@@ -258,20 +278,5 @@ https://jhet0n.online/fa/?btag=2786270
 پسرم اعلام کرد دیگه هیچ ارتباطی با دختره نداره
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11914
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️☑️🅰r29 ✔️@Tipster_Mafiaa
-</div>
-
-## tasiyanc — post 11913
-
-<div align="center"><img src="files/post_11913_tasiyanc_11913.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️☑️🅰r29
-✔️@Tipster_Mafiaa
 </div>
 

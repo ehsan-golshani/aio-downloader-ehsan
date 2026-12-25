@@ -1,8 +1,38 @@
 # آرشیو کانال tasiyanc - صفحه 11
 
-📅 آخرین بروزرسانی: 1405/10/04 04:39
+📅 آخرین بروزرسانی: 1405/10/04 11:21
 
 ---
+
+## tasiyanc — post 11768
+
+<div align="center"><video src="files/post_11768_tasiyanc_11768.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11768_tasiyanc_11768.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴یه خانم با ماشین 8 تا مرد رو زیر گرفته بردنشون اورژانس؛ به خانم میگن چی شده زیرشون گرفتی ؟
+
+میگه کنترل ماشین از دستم در رفت یه طرف جاده یه خانم بود، یه طرف هم 8 تا اقا، منم رفتم سمت اقایون و زیرشون گرفتم، چون اون ور جاده خانم بود نمیشد. شوهرمم باهام بده گفتم پس مردا رو زیر بگیرم !!!
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11767
+
+<div align="center"><video src="files/post_11767_tasiyanc_11767.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11767_tasiyanc_11767.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دختره اکسش بهش پیام داده، اونم این ویدیو مسيج شاهکارو رو براش فرستاده 😂
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11766
 
@@ -306,49 +336,5 @@ G18🅰
 #شرطبندی
 📰 آموزش شارژ حساب با کریپتو
 📰 آموزش شارژ حساب ریالی در ریتزوبت
-</div>
-
-## tasiyanc — post 11744
-
-<div align="center"><img src="files/post_11744_tasiyanc_11744.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️⭕️. ⭕️⭕️. ⭕️⭕️
-
-میدونستی یک بار شارژ کنی
-،دوبار شارژ میشی⁉️😎
-
-🪐اولین پلتفرم جهانی و اسپانسر لیگ هلند
-🪐واریز آنی با کریپتو
-🪐 تسویه‌حساب سریع و مطمئن
-🪐 دسترسی آسان و بدون دردسر
-🪐 محیط حرفه‌ای برای شرط‌بندی و کازینو
-
-⚡️ بونوس 0️⃣0️⃣1️⃣🔤بونوس اولین واریز
-⚡️ بونوس 0️⃣0️⃣1️⃣🔤 ورزشی یکشنبه‌ ها
-⚡️ آپشن های متنوع با ضریب بالا
-
-🚀 همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
-
-👾 اپلیکیشن موبایل برای اندروید 👾
-
-🌐 https://RitzoBet.com
-🅰r18
-🛩پشتیبان فارسی سایت ریتزوبت 👇
-📱 @RitzoBetsupports
-</div>
-
-## tasiyanc — post 11743
-
-<div align="center"><img src="files/post_11743_tasiyanc_11743.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دختران ایران🇮🇷، تاریخ‌ساز شدند!
-
-برای نخستین بار، دختران پرافتخار ایرانی موفق شدند مدال طلای مسابقات جهانی نجات‌غریق را کسب کنند 🥇
-
-
-
-💋 @Tasiyanc
 </div>
 

@@ -1,8 +1,35 @@
 # آرشیو کانال tasiyanc - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/10/04 04:39
+📅 آخرین بروزرسانی: 1405/10/04 11:21
 
 ---
+
+## tasiyanc — post 11871
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅ ترون،تتر و گرام نقد کن ، فوری پول بگیر 💸 خرید و فروش آسان ارز با پلتفرم ارزینکس ✅ بدون نیاز به احراز هویت ✅ تسویه ریالی اتوماتیک ✅ واریز و برداشت آنی ⛔ همچنین به‌ازای دعوت دوستانتون به ربات جایزه نقدی بگیرید! 🤖 @arrzinexbot ✅ arzinex.net 📞 @Arzinexsup…
+</div>
+
+## tasiyanc — post 11870
+
+<div align="center"><img src="files/post_11870_tasiyanc_11870.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅ ترون،تتر و گرام نقد کن ، فوری پول بگیر
+
+💸 خرید و فروش آسان ارز با پلتفرم ارزینکس
+
+✅ بدون نیاز به احراز هویت
+✅ تسویه ریالی اتوماتیک
+✅ واریز و برداشت آنی
+
+⛔ همچنین به‌ازای دعوت دوستانتون به ربات جایزه نقدی بگیرید!
+
+🤖 @arrzinexbot
+✅ arzinex.net
+📞 @Arzinexsup
+🚀 @Arrzinex
+</div>
 
 ## tasiyanc — post 11869
 
@@ -277,38 +304,5 @@ https://jhet0n.online/fa/?btag=2786270
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 میکسمون عالی برد شد ❤️✅🅰r25
 ✈️@Tabanii_Mafia
-</div>
-
-## tasiyanc — post 11850
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-مناسب دانلود ⬇️ جمنای 🤖
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11849
-
-<div align="center"><video src="files/post_11849_tasiyanc_11849.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11849_tasiyanc_11849.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-امروز روز خوبیه برات، مطمئن باش...
-
-صبحتون سرشار از اتفاقهای خوب 💚
-
-
-💋 @Tasiyanc
 </div>
 

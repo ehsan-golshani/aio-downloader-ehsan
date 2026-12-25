@@ -1,8 +1,28 @@
 # آرشیو کانال tasiyanc - صفحه 21
 
-📅 آخرین بروزرسانی: 1405/10/04 04:39
+📅 آخرین بروزرسانی: 1405/10/04 11:21
 
 ---
+
+## tasiyanc — post 11549
+
+<div align="center"><video src="files/post_11549_tasiyanc_11549.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11549_tasiyanc_11549.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵پشـم‌ریزون‌ترین اتفاق تاریخ ف‍ـوتبال؛ داور سوری✌️ بازی مست کرده بود! 😂
+
+داور دیدار گل‌گهر و الجزیره، بین دو نیمه تعویض شد و داور چهارم جاش رو گرفت!
+گفته می‌شه ناظر بازی بین دو نیمه متوجه وضعیت غیرعادی داور شده؛ جالب‌تر اینکه مهدی رحمتی، سرمربی گل‌گهر هم اواخر نیمه اول رو به نیمکت تیمش گفته بود: «داور مسته!»
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11548
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+. ⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐 اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦 📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇 https://t.me/+Qej4hrwIZsU0NmQ0 https://t.me/+Qej4hrwIZsU0NmQ0 🎯نمونه سود…
+</div>
 
 ## tasiyanc — post 11547
 
@@ -252,72 +272,5 @@ https://t.me/+Qej4hrwIZsU0NmQ0
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11529
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖سایت بین المللی ژتون بت
-💖 
-🎖️معتبرترین سایت روسی فعال در ایران
-🎖️ 
-⛔شارژ از طریق کارت بانکی،ارز،ووچر 
-⛔تسویه حساب سریع و امن بدون احرازهویت 
-💎هدایا سایت جهانی ژتون بت: 
-➕واریز اول 100% بونوس
-😍 
-➕15% فری بت هدیه برای شارژ بانکی 
-➕15%  شارژ اضافی برای شارژ ارزی 
-➕100…
-</div>
-
-## tasiyanc — post 11528
-
-<div align="center"><video src="files/post_11528_tasiyanc_11528.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11528_tasiyanc_11528.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖سایت بین المللی ژتون بت
-💖
-
-
-🎖️معتبرترین سایت روسی فعال در ایران
-🎖️
-
-
-⛔شارژ از طریق کارت بانکی،ارز،ووچر
-
-⛔تسویه حساب سریع و امن بدون احرازهویت
-
-
-💎هدایا سایت جهانی ژتون بت:
-
-➕واریز اول 100% بونوس
-😍
-
-➕15% فری بت هدیه برای شارژ بانکی
-
-➕15%  شارژ اضافی برای شارژ ارزی
-
-➕100 اسپین رایگان هفتگی
-
-➕20% برگشت باخت روزانه برای بازی های کازینویی
-
-➕20% برگشت باخت هفتگی برای شرط بندی ورزشی
-
-
-🤩دنیای هدایا بی نظیر در ژتون بت
-
-
-🖥️ادرس ورود به سایت:🅰g3
-https://jhet0n.online/fa/?btag=2786270
-
-🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
-
-💖کانال اطلاع رسانی:
-👇
-
-🔔https://t.me/+wZXhBXGTHmsxMTk0
 </div>
 

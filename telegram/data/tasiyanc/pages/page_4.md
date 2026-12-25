@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/10/04 04:39
+📅 آخرین بروزرسانی: 1405/10/04 11:21
 
 ---
+
+## tasiyanc — post 11914
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️☑️🅰r29 ✔️@Tipster_Mafiaa
+</div>
+
+## tasiyanc — post 11913
+
+<div align="center"><img src="files/post_11913_tasiyanc_11913.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️☑️🅰r29
+✔️@Tipster_Mafiaa
+</div>
 
 ## tasiyanc — post 11912
 
@@ -299,46 +314,5 @@ IRANOFF
 
 📱
 https://t.me/IRANOFF_1XBET
-</div>
-
-## tasiyanc — post 11892
-
-<div align="center"><video src="files/post_11892_tasiyanc_11892.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11892_tasiyanc_11892.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 
-1️⃣
-
-
-🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!)
-
-1️⃣ کد هدیه (لمس برای کپی):
-IRANOFF
-
-🅰27
-
-🤩 دانلود اپلیکیشن بدون فیلتر + لینک ثبت‌نام 👇
-
-🚀
-T.ME/IRANOFF_1XBET
-
-🚀
-</div>
-
-## tasiyanc — post 11890
-
-<div align="center"><video src="files/post_11890_tasiyanc_11890.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11890_tasiyanc_11890.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو وایرال شده از واکنش حیوانات مختلف وقتی یه نفر وانمود می‌کنه مُرده؛ واکنش‌هاشون خیلی جالب و پشم ریزونه حتما ببینید!
-
-
-
-
-💋 @Tasiyanc
 </div>
 

@@ -1,8 +1,42 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/10/04 04:39
+📅 آخرین بروزرسانی: 1405/10/04 11:21
 
 ---
+
+## tasiyanc — post 11958
+
+<div align="center"><img src="files/post_11958_tasiyanc_11958.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند!
+
+🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند.
+
+🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅
+
+⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی به پرداخت هیچ هزینه‌ای ندارد.
+
+🔒 همین حالا در مسابقه حدس نتایج هفته آینده شرکت کن:🅰g2
+
+🌐 https://tipradar.ai/fa/weekly-prediction
+</div>
+
+## tasiyanc — post 11957
+
+<div align="center"><video src="files/post_11957_tasiyanc_11957.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11957_tasiyanc_11957.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 تو ملاقات دیشب آیزنکوت با ترامپ،؛
+
+آیزنکوت در جواب دادن به خبرنگارهای امریکایی هنگ کرد جوابشونو نتونست بده چون انگلیسی رو در حد شیرفرهاد هم بلد نیست ، ترامپ هم به خبرنگارها گفت فقط از من سوال بپرسید این کسخلو ولش کنین:
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11956
 
@@ -251,25 +285,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 
 💋@Tasiyanc
-</div>
-
-## tasiyanc — post 11938
-
-<div align="center"><video src="files/post_11938_tasiyanc_11938.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11938_tasiyanc_11938.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 هوش‌ مصنوعی GPT6.3 Astar 🤖 داره آبروی همه رو میبره و تشخیص میده مردا تو مصاحبه با زنا کجای زنارو نگاه میکنن حالا تشخیصی داده رونالدو و مسی تو مصاحبه با مجری خانم همش داشتن ممه های مجریو دید میزدن :
-
-
-آپدیت جدید Open Ai واقعا ترکونده فعلا ده صفر از رقیباش زده جلو
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11937
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥 می‌دونستید تیپیسترهای برتر تیپ رادار در هفته گذشته چند فرم وین ثبت کردند؟ 🥇 Rezake 📝 تعداد فرم‌های ثبت‌شده: ۱۰ ☑ تعداد فرم‌های وین: ۸ 📊 درصد موفقیت: ۸۰٪ 🥈 Alitipster 📝 تعداد فرم‌های ثبت‌شده: ۱۵ ☑ تعداد فرم‌های وین: ۱۲ 📊 درصد موفقیت: ۸۰٪ 🥉 Tipster1one…
 </div>
 
