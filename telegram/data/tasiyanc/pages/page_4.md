@@ -1,8 +1,40 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/10/04 00:34
+📅 آخرین بروزرسانی: 1405/10/04 04:39
 
 ---
+
+## tasiyanc — post 11912
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب وبگردی و جمنای ✅
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11911
+
+<div align="center"><video src="files/post_11911_tasiyanc_11911.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11911_tasiyanc_11911.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴یه ویدیو وایرال شده وحشتناک از دکتری که داره میگه بیمار 12 سالم با نفخ شکم پیشم مراجعه کرده و فهمیدم حامله هست
+
+صدای گریه و التماس های دختر بچه هم پشت دوربین میاد که میگه توروخدا به خانوادم چیزی نگین پدرم متعصب و مذهبیه اول مامانم رو و بعد منو میکشه
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11910
 
@@ -305,36 +337,6 @@ T.ME/IRANOFF_1XBET
 🔴ویدیو وایرال شده از واکنش حیوانات مختلف وقتی یه نفر وانمود می‌کنه مُرده؛ واکنش‌هاشون خیلی جالب و پشم ریزونه حتما ببینید!
 
 
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11889
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵مجموعه 34 سرور اختصاصی آلمان 🇩🇪 پرسرعت برای اندروید و آیفون برنامه NPV Tunnel 🌟
-
-تست شده با تمام اپراتورها و وای‌فای 🛜🛜🛜🛜
-با وارد کردن این فایل داخل نپستر ۳۴ کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید
-آموزش اتصال
-
-برنامه اندروید🕹
-
-دانلود برنامه آیفون 📱
-
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 11888
-
-<div align="center"><video src="files/post_11888_tasiyanc_11888.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11888_tasiyanc_11888.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 خود هلال‌احمر تو برف گیر کرده و داشت به ماشین‌ها اخطار می‌داد مراقب باشن که تو همون لحظه یه نیسان آبی خیلی ریلکس یه جور گازشو گرفت انگار هوا آفتابیه ۳۰ متر جلوتر چپ کرد :)
 
 
 💋 @Tasiyanc

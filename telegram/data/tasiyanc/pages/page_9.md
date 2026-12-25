@@ -1,8 +1,27 @@
 # آرشیو کانال tasiyanc - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/10/04 00:34
+📅 آخرین بروزرسانی: 1405/10/04 04:39
 
 ---
+
+## tasiyanc — post 11808
+
+<div align="center"><video src="files/post_11808_tasiyanc_11808.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11808_tasiyanc_11808.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تو مسابقه «زیباترین دختر ایتالیا»، شرکت‌کننده‌هارو مجبور کردن بیکینی بپوشن و جلوی یه مشت پیرمرد که سیخ کردن نشستن پشت میز داوری، بدنشون رو به نمایش بذارن تا آقایون درباره خوشگلی و اندامشون تصمیم بگیرن!
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11807
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r22 ✈️@Tabanii_Mafia
+</div>
 
 ## tasiyanc — post 11806
 
@@ -235,24 +254,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 پانچ، بچه‌میمون ژاپنی که پس از طرد شدن از سوی مادرش با در آغوش گرفتن عروسک یک اورانگوتان به شهرت جهانی رسید، در باغ‌وحشی در نزدیکی توکیو جان باخت. مسئولان باغ‌وحش در حال بررسی علت دقیق مرگ او هستند.
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11788
-
-<div align="center"><video src="files/post_11788_tasiyanc_11788.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11788_tasiyanc_11788.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻یه پسر ۲۳ ساله که از عشقش جدا شده، تو بیمارستان روان بستریش کردن و جوری میخونه، انگار خوده شادمهر اومده کنسرت زنده گذاشته.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11787
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
 </div>
 

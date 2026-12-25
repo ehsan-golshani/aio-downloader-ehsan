@@ -1,8 +1,27 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/10/04 00:34
+📅 آخرین بروزرسانی: 1405/10/04 04:39
 
 ---
+
+## tasiyanc — post 11848
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇24🅰 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11847
+
+<div align="center"><img src="files/post_11847_tasiyanc_11847.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷
+
+🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
+5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇24🅰
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
 
 ## tasiyanc — post 11846
 
@@ -269,32 +288,5 @@ https://jhet0n.online/fa/?btag=2786270
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11828
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🟥🟥🟥 بازگشت نقدی در شرط‌بندی ورزشی فارس بت! ⚽️💰 ⚡️ دیروز در پیش‌بینی‌های ورزشی موفق نبودی؟ نگران نباش! بخشی از پولت رو پس بگیر و دوباره شانس خودت رو امتحان کن! 🎁 🟥🟥🟥 شرط رایگان 💰 حداقل مبلغ: 🟥 میلیون تومان 🚀 با فارس بت، هر شرط ناموفق می‌تونه شروع یه فرصت…
-</div>
-
-## tasiyanc — post 11827
-
-<div align="center"><img src="files/post_11827_tasiyanc_11827.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🟥🟥🟥 بازگشت نقدی در شرط‌بندی ورزشی فارس بت! ⚽️💰
-
-⚡️ دیروز در پیش‌بینی‌های ورزشی موفق نبودی؟ نگران نباش! بخشی از پولت رو پس بگیر و دوباره شانس خودت رو امتحان کن!
-
-🎁 🟥🟥🟥 شرط رایگان
-💰 حداقل مبلغ: 🟥 میلیون تومان
-
-🚀 با فارس بت، هر شرط ناموفق می‌تونه شروع یه فرصت تازه باشه!
-
-🌐ورود به سایت:👇 🅰g23
-🆗 https://www.farsbet.com/fa/
-
-🌐 کانال رسمی ما در تلگرام: 👇
-🆗 https://t.me/FarsBetIr
 </div>
 

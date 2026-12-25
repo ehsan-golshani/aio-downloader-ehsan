@@ -1,8 +1,35 @@
 # آرشیو کانال tasiyanc - صفحه 8
 
-📅 آخرین بروزرسانی: 1405/10/04 00:34
+📅 آخرین بروزرسانی: 1405/10/04 04:39
 
 ---
+
+## tasiyanc — post 11828
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🟥🟥🟥 بازگشت نقدی در شرط‌بندی ورزشی فارس بت! ⚽️💰 ⚡️ دیروز در پیش‌بینی‌های ورزشی موفق نبودی؟ نگران نباش! بخشی از پولت رو پس بگیر و دوباره شانس خودت رو امتحان کن! 🎁 🟥🟥🟥 شرط رایگان 💰 حداقل مبلغ: 🟥 میلیون تومان 🚀 با فارس بت، هر شرط ناموفق می‌تونه شروع یه فرصت…
+</div>
+
+## tasiyanc — post 11827
+
+<div align="center"><img src="files/post_11827_tasiyanc_11827.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🟥🟥🟥 بازگشت نقدی در شرط‌بندی ورزشی فارس بت! ⚽️💰
+
+⚡️ دیروز در پیش‌بینی‌های ورزشی موفق نبودی؟ نگران نباش! بخشی از پولت رو پس بگیر و دوباره شانس خودت رو امتحان کن!
+
+🎁 🟥🟥🟥 شرط رایگان
+💰 حداقل مبلغ: 🟥 میلیون تومان
+
+🚀 با فارس بت، هر شرط ناموفق می‌تونه شروع یه فرصت تازه باشه!
+
+🌐ورود به سایت:👇 🅰g23
+🆗 https://www.farsbet.com/fa/
+
+🌐 کانال رسمی ما در تلگرام: 👇
+🆗 https://t.me/FarsBetIr
+</div>
 
 ## tasiyanc — post 11826
 
@@ -260,24 +287,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 از روی نداری این نقشه رو کشیدم...
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11808
-
-<div align="center"><video src="files/post_11808_tasiyanc_11808.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11808_tasiyanc_11808.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تو مسابقه «زیباترین دختر ایتالیا»، شرکت‌کننده‌هارو مجبور کردن بیکینی بپوشن و جلوی یه مشت پیرمرد که سیخ کردن نشستن پشت میز داوری، بدنشون رو به نمایش بذارن تا آقایون درباره خوشگلی و اندامشون تصمیم بگیرن!
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11807
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکسمون عالی برد شد ❤️✅🅰r22 ✈️@Tabanii_Mafia
 </div>
 
