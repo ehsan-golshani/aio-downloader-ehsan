@@ -1,8 +1,119 @@
 # آرشیو کانال tasiyanc - صفحه 12
 
-📅 آخرین بروزرسانی: 1405/10/04 11:21
+📅 آخرین بروزرسانی: 1405/10/04 19:03
 
 ---
+
+## tasiyanc — post 11751
+
+<div align="center"><img src="files/post_11751_tasiyanc_11751.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+شاهزاده رضا پهلوی:
+میخوایم یه سالگرد باشکوه برای جاویدنام های ۱۸ و ۱۹ دی بگیریم. دارم براش برنامه ریزی میکنم.
+
+
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11750
+
+<div align="center"><img src="files/post_11750_tasiyanc_11750.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یکی از عجیب ترین پرونده های ایران:
+‌
+۱۳ سال پیش یعنی در سال ۱۳۹۲ یه پسر بچه به اسم «محمد امین وکیلی» در شهر «نقاب» خراسان رضوی، جلوی خونشون ربوده میشه.
+۲۴ ساعت بعد رباینده با خانواده تماس میگیره و اطلاع میده که در ازای ۵۰ میلیون تومن، بچه رو برمیگردونه
+در نهایت متهم به اسم «براتعلی» توی اسفراین توسط پلیس دستگیر میشه اما همون لحظه از ترس سکته میکنه و میمیره؛ بدون اینکه بگه محمد امین کجاست
+‌
+پسر بچه‌ای که تا به الان هم اثری ازش پیدا نشده و حتی خانواده‌اش از زنده یا مرده بودنش اطلاع ندارن.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11749
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
+#شرطبندی
+📰 آموزش شارژ حساب با کریپتو
+📰 آموزش شارژ حساب ریالی در ریتزوبت
+</div>
+
+## tasiyanc — post 11748
+
+<div align="center"><img src="files/post_11748_tasiyanc_11748.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡️ ریتزوبت  ⚙️ آنلاین، آسان، مطمئن
+
+‌‌‌‌‌ 🔥آرسنال_رئال مادرید🔥
+⚽️🔥کسب‌درآمد با پیشبینی فوتبال 🔥⚽️
+
+🔹در سایت معتبر ریتزوبت🔹
+
+💎امنیت مالی شما 0️⃣0️⃣1️⃣🔤تضمینی
+💎ضرایب رقابتی با سایت های جهانی
+💎داشتن گواهی نامه های معتبر اروپایی ریتزوبت
+💎 0️⃣0️⃣1️⃣🔤 بونوس اولین واریز
+💎 هدیه پروموکد هفتگی
+💎انواع روش‌های شارژ با درگاه امن🗝
+💳  درگاه کارت فعال برای کاربران ایرانی
+
+👾اپلیکیشن موبایل برای اندروید👾
+
+💎ثبتنام کن، سرمایتو چندبرابر کن👇
+🌐 https://RitzoBet.com
+G18🅰
+🌐پشتیبان فارسی سایت ریتزوبت 👇
+🟢@RitzoBetsupports
+</div>
+
+## tasiyanc — post 11747
+
+<div align="center"><video src="files/post_11747_tasiyanc_11747.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11747_tasiyanc_11747.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تنها جایی که ما پسرا با نظر پدر خودآزاری ایران موافقیم :
+
+دیت اول غذا سفارش بدیم؟
+پدر خودازاری ایران: دیت اول غذا سفارش نمیدن، فقط قهوه!
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11746
+
+<div align="center"><video src="files/post_11746_tasiyanc_11746.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11746_tasiyanc_11746.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴تو عراق🇮🇶 یه رستوران به اسم «کص ام‌کلثوم» باز شده و از دیروز تا حالا هموطنان پیجش رو ترکوندن😂
+
+در اصلش کَص هست یعنی ساندویچ
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11745
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
+#شرطبندی
+📰 آموزش شارژ حساب با کریپتو
+📰 آموزش شارژ حساب ریالی در ریتزوبت
+</div>
 
 ## tasiyanc — post 11744
 
@@ -229,107 +340,6 @@
 موسی عبدالرحیم، بوکسور سابق ۵۲ ساله، در جریان حادثه گروگان‌گیری در فرودگاه آلماتی قزاقستان🇰🇿 ، داوطلب شد تا جای مهمانداری را که از سوی فرد مهاجم با چاقو تهدید می‌شد، به‌عنوان گروگان بگیرد.
 
 او سپس با دستان خالی برای خلع سلاح مهاجم اقدام کرد و تیغه چاقو را از دست او خارج کرد و پلیس هم وارد عمل شد فرد مهاجم بازداشت شد
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11729
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی r17🅰
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
-</div>
-
-## tasiyanc — post 11728
-
-<div align="center"><img src="files/post_11728_tasiyanc_11728.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡️ ریتزوبت  ⚙️ آنلاین، آسان، مطمئن
-
-‌‌‌‌‌ 🔥منچسترسیتی_بارسلونا🔥
-⚽️🔥کسب‌درآمد با پیشبینی فوتبال 🔥⚽️
-
-🔹در سایت معتبر ریتزوبت🔹
-
-💎امنیت مالی شما 0️⃣0️⃣1️⃣🔤تضمینی
-💎ضرایب رقابتی با سایت های جهانی
-💎داشتن گواهی نامه های معتبر اروپایی ریتزوبت
-💎 0️⃣0️⃣1️⃣🔤 بونوس اولین واریز
-💎 هدیه پروموکد هفتگی
-💎انواع روش‌های شارژ با درگاه امن🗝
-💳  درگاه کارت فعال برای کاربران ایرانی
-
-👾اپلیکیشن موبایل برای اندروید👾
-
-💎ثبتنام کن، سرمایتو چندبرابر کن👇
-🌐 https://RitzoBet.com
-
-🌐پشتیبان فارسی سایت ریتزوبت 👇
-🟢@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11727
-
-<div align="center"><video src="files/post_11727_tasiyanc_11727.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11727_tasiyanc_11727.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨شاید جالب باشه بدونید که فقط خانم‌ها ساعت بیولوژیکی ندارن؛ آقایون هم با افزایش سن، قدرت باروری و کیفیت اسپرمشون به‌تدریج کاهش پیدا می‌کنه.
-
-هرچقدر سن پدر بالاتر بره، احتمال بروز تغییرات ژنتیکی در اسپرم بیشتر می‌شه و در نتیجه، خطر بعضی بیماری‌ها و اختلالات در فرزند هم می‌تونه افزایش پیدا کنه.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11726
-
-<div align="center"><video src="files/post_11726_tasiyanc_11726.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11726_tasiyanc_11726.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-مردم شریف ایران این دو تا احمق بلاگر رو به Bmw رسوندن :)
-
-مجددا میگم دم مردم فهیم😂 ایران گرم که با بازدید بالای استوری ها به پولدار شدن این کودن ها کمک میکنن و خودشونم تو حسرت یه ۲۰۷ یا پرشیا هستن .
-
-ایران هیچوقت درست نمیشه
-﻿
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11725
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰16 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11724
-
-<div align="center"><img src="files/post_11724_tasiyanc_11724.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷
-
-🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
-5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰16
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11723
-
-<div align="center"><img src="files/post_11723_tasiyanc_11723.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-پشماتون بریزه / یه دختر چینی🇨🇳 با درد وحشتناک شکم به اورژانس مراجعه کرد و به دکترا گفت چند روزه نتونسته مدفوع کنه و احساس می‌کنه شکمش داره می‌ترکه!
-
-دکترا اول فکر کردن با یه یبوست شدید طرفن، اما وقتی ازش عکس رادیولوژی گرفتن، از چیزی که دیدن شاخ درآوردن ، دختره یه شیشه نوشابه کوکاکولا رو تو خودش فرو کرده بوده و تحت عمل جراحی قرار گرفت
 
 
 💋 @Tasiyanc
