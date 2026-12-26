@@ -1,8 +1,95 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/10/05 10:37
+📅 آخرین بروزرسانی: 1405/10/05 17:45
 
 ---
+
+## tasiyanc — post 11955
+
+<div align="center"><video src="files/post_11955_tasiyanc_11955.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11955_tasiyanc_11955.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیو وایرال شده دو بلاگر برای ضبط دوربین مخفی به سراغ یک دستفروش رفتند، اما از معرفت و انسانیت او شگفت‌زده شدند.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11954
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑سایت بین المللی ژتون بت👑 🎖️معتبرترین سایت روسی فعال در ایران🎖️ 💎اسپانسر لیگ روسیه💎 ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15% …
+</div>
+
+## tasiyanc — post 11953
+
+<div align="center"><img src="files/post_11953_tasiyanc_11953.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑سایت بین المللی ژتون بت👑
+
+🎖️معتبرترین سایت روسی فعال در ایران🎖️
+
+💎اسپانسر لیگ روسیه💎
+
+⛔شارژ از طریق کارت بانکی،ارز،ووچر
+⛔تسویه حساب سریع و امن بدون احرازهویت
+
+💎هدایا سایت جهانی ژتون بت:
+➕واریز اول 100% بونوس😍
+➕15% فری بت هدیه برای شارژ بانکی
+➕15%  شارژ اضافی برای شارژ ارزی
+
+🎯ادرس ورود به سایت:
+https://jhet0n.online/fa/?btag=2786270
+💜فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،سنگاپور،فنلاند و..
+💖کانال اطلاع رسانی ما:👇🅰1
+🔔https://t.me/+wZXhBXGTHmsxMTk0
+</div>
+
+## tasiyanc — post 11952
+
+<div align="center"><img src="files/post_11952_tasiyanc_11952.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 فوری، رسانه صابرین نیوز وابسته به سپاه🇮🇷:
+تا ساعاتی دیگر عملیات انتقام ترور «شهید مجید یوسف پرسه» انجام می‌شود.
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11951
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب وبگردی و جمنای ✅
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11950
+
+<div align="center"><video src="files/post_11950_tasiyanc_11950.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11950_tasiyanc_11950.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ویدیو وایرال شده از خلاقیت اصفهانیا از درست کردن آدم برفی🍪 :
+
+
+بنظر میاد بارش برف ادامه پیدا کنه از سوژه های جالبی دیدن کنیم تو اصفهان .
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 11949
 
@@ -200,78 +287,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 🎯 همین حالا وارد تیپ رادار شوید، و آخرین تیپ های امروز رو ببینید 👇🅰g30
 🌐 https://tipradar.ai/fa/football/tips
-</div>
-
-## tasiyanc — post 11935
-
-<div align="center"><img src="files/post_11935_tasiyanc_11935.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨فوری؛ نتانیاهو: قرار بود امروز 21 دسامبر حمله‌ای گسترده به ایران انجام داده باشیم.
-
-نخستین تصمیمی که آیزنکوت و لیبرمن اتخاذ کردن، لغو حمله به ایران بود.
-۱۲ روز پیش دستور آماده‌سازی برای حمله‌ای گسترده به ایران رو صادر کردم.
-فرصت طلایی برای ضربه زدن به توانمندی‌های ایران رو از دست دادیم.
-ادامه محاصره دریایی در تنگه هرمز، مانع از توسعه توانمندی‌های نظامی ایران نخواهد شد.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11934
-
-<div align="center"><img src="files/post_11934_tasiyanc_11934.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-هه‌نگاو:
-طلبه «حسین تحریری» ۲۹ ساله اهل قم و ساکن مشهد به جرم کمک به مجروحان اعتراضات دی ماه در دادگاه ویژه روحانیت به اعـدام محکوم شد.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11933
-
-<div align="center"><video src="files/post_11933_tasiyanc_11933.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11933_tasiyanc_11933.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیوی وایرال شده در ۲۴ ساعت گذشته از حس حال زیبای ایران👑 پیش از انقلاب ( نزدیک به ۴۷ سال پیش)
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11932
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکسمون عالی برد شد ❤️✅🅰r30 ✈️@Tabanii_Mafia
-</div>
-
-## tasiyanc — post 11931
-
-<div align="center"><img src="files/post_11931_tasiyanc_11931.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکسمون عالی برد شد ❤️✅🅰r30
-✈️@Tabanii_Mafia
-</div>
-
-## tasiyanc — post 11930
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-مناسب وبگردی و جمنای ✅
-
-
-💋 @Tasiyanc
 </div>
 

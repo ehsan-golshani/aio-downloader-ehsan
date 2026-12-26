@@ -1,8 +1,93 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/10/05 10:37
+📅 آخرین بروزرسانی: 1405/10/05 17:45
 
 ---
+
+## tasiyanc — post 11911
+
+<div align="center"><video src="files/post_11911_tasiyanc_11911.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11911_tasiyanc_11911.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴یه ویدیو وایرال شده وحشتناک از دکتری که داره میگه بیمار 12 سالم با نفخ شکم پیشم مراجعه کرده و فهمیدم حامله هست
+
+صدای گریه و التماس های دختر بچه هم پشت دوربین میاد که میگه توروخدا به خانوادم چیزی نگین پدرم متعصب و مذهبیه اول مامانم رو و بعد منو میکشه
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11910
+
+<div align="center"><img src="files/post_11910_tasiyanc_11910.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴امروز ۲۹ آذر، روزِ پسره.
+این برای اولین باره که روز پسر به تقویم کشور اضافه شده
+
+تبریک به پسرای بامعرفت کانالمون  💚
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11909
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰28 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11908
+
+<div align="center"><img src="files/post_11908_tasiyanc_11908.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷
+
+🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
+5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰28
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11906
+
+<div align="center"><video src="files/post_11906_tasiyanc_11906.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11906_tasiyanc_11906.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ایلان ماسک: تا ۴ـ۵ سال دیگه اصلا نیازی نیست پزشکی بخونین!
+
+تا ۵ سال دیگه ربات ها به کمک هوش مصنوعی، خیلی بهتر از پزشکای فعلی کارشون رو انجام میدن و دیگه نیازی به اونا نیست.
+اگرم میخواین پزشکی بخونین، فقط برای روابط اجتماعی توی اون محیطی که هستین خوبه.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11905
+
+<div align="center"><video src="files/post_11905_tasiyanc_11905.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11905_tasiyanc_11905.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴توی وصیت‌نامه وارن بافت که کمتر از یک ماه پیش درگذشت، تقسیم اموال به این شکل انجام شده:
+
+- حدود ۰.۰۰۲٪ اموالش به دستیار و مدیر مالی ارشدش میرسه. (تقریبا ۲ میلیون دلار)
+- حدود ۰.۰۴٪ اموالش به فرزندانش میرسه. (تقریبا ۲۰ میلیون دلار)
+- حدود ۰.۰۶٪ اموالش به همسرش میرسه. (تقریبا ۱۰۰ میلیون دلار)
+- و در نهایت حدود ۹۹.۹٪ اموالش به خیریه‌ها اختصاص داده میشه. (بیش از ۱۵۰ میلیارد دلار!)
+
+حالا نکته داستان چیه که باعث میشه پشمای همه بریزه ؟
+خیریه‌هایی که تقریبا تمام اموال وارن بافت بهشون میرسه، توسط فرزندان خود بافت اداره میشن.
+در واقع وارن بافت با این کار باعث شد اداره اموالش دست خود فرزنداش بیفته، اما چون در قالب خیریه بهشون رسیده، دیگه از مالیات معاف میشن!
+
+خدابیامرز از اولش معامله‌گر خبره ای بود سر حکومت‌شون کلاه رف😂
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11904
 
@@ -254,102 +339,5 @@ T.ME/IRANOFF_1XBET
 
 
 ⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 11888
-
-<div align="center"><video src="files/post_11888_tasiyanc_11888.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11888_tasiyanc_11888.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 خود هلال‌احمر تو برف گیر کرده و داشت به ماشین‌ها اخطار می‌داد مراقب باشن که تو همون لحظه یه نیسان آبی خیلی ریلکس یه جور گازشو گرفت انگار هوا آفتابیه ۳۰ متر جلوتر چپ کرد :)
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11887
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️✅️✅️✅️
-1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣
-🔔سایت رسمی وانیکس بت🔔
-8️⃣ کد هدیه بونوس 200% برای اولین واریز 💰💰💰👇
-1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)🪙
-IRANOFF
-1️⃣کانال فارسی 1Xbet👇
-📱
-https://t.me/IRANOFF_1XBET
-</div>
-
-## tasiyanc — post 11886
-
-<div align="center"><img src="files/post_11886_tasiyanc_11886.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 1️⃣
-
-🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!)
-1️⃣ کد هدیه (لمس برای کپی):
-IRANOFF
-
-🅰g27
-🤩 دانلود اپلیکیشن بدون فیلتر + لینک ثبت‌نام 👇
-🚀
-T.ME/IRANOFF_1XBET
-🚀
-</div>
-
-## tasiyanc — post 11885
-
-<div align="center"><video src="files/post_11885_tasiyanc_11885.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11885_tasiyanc_11885.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-« ویدیو وایرال شده » چندتا تیک تاکر ایرانی🇮🇷 که دارن مواد می‌زنن و مشروب میخورن توی تیک تاک پست کردن و حسابی سروصدا کرده!
-
-وضعیت خیلی خرابه
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11884
-
-<div align="center"><video src="files/post_11884_tasiyanc_11884.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11884_tasiyanc_11884.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-یه زوج ایـرانـی به مناسبت ازدواجشون، این کلیپ خیره کننده رو منتشر کردن که حسابی سروصدا کرده :
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11883
-
-<div align="center"><img src="files/post_11883_tasiyanc_11883.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️‍🔥 با هر شارژ، بیشتر دریافت کن! 💰
-
-⚡️ در فارس بت با هر بار شارژ حساب، اعتبار اضافه دریافت کن و موجودی خودت رو افزایش بده!
-
-💳 شارژ بانکی: 🟥🟥 اعتبار اضافه
-₿ شارژ ارز دیجیتال: 🟥🟥🟥 اعتبار اضافه
-🎟 شارژ با ووچر: 🟥🟥 اعتبار اضافه
-
-💎 حداقل شارژ: 🟥 میلیون تومان
-💎 حداکثر شارژ: 🟥🟥🟥 میلیون تومان
-
-🚀 همین حالا شارژ کن و با اعتبار بیشتر وارد بازی شو!
-
-📱 ورود به سایت 👇
-✅ https://www.farsbet.com/fa/
-
-⭐️ کانال رسمی ما در تلگرام 👇🅰r27
-🌐 https://t.me/FarsBetIr
 </div>
 
