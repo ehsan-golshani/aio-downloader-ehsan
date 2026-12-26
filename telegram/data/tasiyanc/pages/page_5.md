@@ -1,8 +1,34 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/10/05 00:29
+📅 آخرین بروزرسانی: 1405/10/05 04:26
 
 ---
+
+## tasiyanc — post 11903
+
+<div align="center"><video src="files/post_11903_tasiyanc_11903.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11903_tasiyanc_11903.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴این شما و این جدیدترین دعوای دخترای «دهه نودی» که اگه فیلم نبود و صداشون پخش می‌شد فکر می‌کردم چندتا سیبیل یا اوباش دارن همو تهدید می‌کنن تا پاره کنن همو !
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11902
+
+<div align="center"><video src="files/post_11902_tasiyanc_11902.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11902_tasiyanc_11902.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️ توی شرط‌بندی باختی؟ تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 
+💸
+✅ بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه. 📌 شرایط اولیه دریافت بیمه:…
+</div>
 
 ## tasiyanc — post 11901
 
@@ -331,32 +357,5 @@ T.ME/IRANOFF_1XBET
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11881
-
-<div align="center"><video src="files/post_11881_tasiyanc_11881.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11881_tasiyanc_11881.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ترکیه🇹🇷 یه دوره‌ی آموزشی برای بوسیدن گذاشته که به‌ازای هر یه نفری که ببوسیش و بهش بوسیدن یاد بدی، ۱۰ دلار پول دریافت می‌کنی🗽
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11880
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️✅️✅️✅️
-1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣2️⃣
-🔔سایت رسمی وانیکس بت🔔
-8️⃣ کد هدیه بونوس 200% برای اولین واریز 💰💰💰👇
-1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)🪙
-IRANOFF
-1️⃣کانال فارسی 1Xbet👇
-📱
-https://t.me/IRANOFF_1XBET
 </div>
 

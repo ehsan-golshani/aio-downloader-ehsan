@@ -1,8 +1,35 @@
 # آرشیو کانال tasiyanc - صفحه 22
 
-📅 آخرین بروزرسانی: 1405/10/05 00:29
+📅 آخرین بروزرسانی: 1405/10/05 04:26
 
 ---
+
+## tasiyanc — post 11539
+
+<div align="center"><video src="files/post_11539_tasiyanc_11539.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11539_tasiyanc_11539.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵روایـت تلـخ خانم دکتر از دخـتر دانشـجو که قـربانی اعـتمادش شد
+دو سه ماه پیش یه بیمار داشتم که دختر دانشجو بود و بدون ازدواج حامله شده بود قضیه رو که جویا شدم گفت:
+یکی از پسرای پولدار دانشگاهمون بهم گفت یه مهمونی هست تو خونمون و دعوتم کرد، لحظه اخر همه کنسل کردن،
+ولی من با پسره و دو تا از دوستاش رفتم خونشون و درینک خوردیم و بعدش بیهوش شدم تا اینکه تو یکی از بیابونای اطراف شهر به‌هوش اومدم و بعدش متوجه شدم هر سه نفرشون بهم تجاوز کردن و الانم حاملم.
+بخاطر ترس از پدر و مادرمم جرئت شکایت کرده و پزشک قانونی رفتن نداشتم.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11538
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
 
 ## tasiyanc — post 11537
 
@@ -295,28 +322,5 @@ https://jhet0n.online/fa/?btag=2786270
 الکس، شیر بازیگوشی که چند جای گردن و کمرش مهره‌ها از جا دررفته بود، توسط یه دکتر متخصص ارتوپدی حیوانات معالجه میشه و مهره‌هاش رو جا میندازه
 الکس هم بعد از درمان، از درد خلاص میشه و انگار حسابی حالش جا میاد.
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11518
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-. 🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐 📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇 https://t.me/+4iOoNe8EvMNkY2Vk https://t.me/+4iOoNe8EvMNkY2Vk 🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰2
-</div>
-
-## tasiyanc — post 11517
-
-<div align="center"><img src="files/post_11517_tasiyanc_11517.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-.
-
-🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐
-
-📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇
-
-https://t.me/+4iOoNe8EvMNkY2Vk
-https://t.me/+4iOoNe8EvMNkY2Vk
-
-🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰2
 </div>
 

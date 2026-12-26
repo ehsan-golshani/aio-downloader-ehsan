@@ -1,8 +1,40 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/10/05 00:29
+📅 آخرین بروزرسانی: 1405/10/05 04:26
 
 ---
+
+## tasiyanc — post 11928
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑سایت بین المللی ژتون بت👑 🎖️معتبرترین سایت روسی فعال در ایران🎖️ 💎اسپانسر لیگ روسیه💎 ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15% …
+</div>
+
+## tasiyanc — post 11927
+
+<div align="center"><img src="files/post_11927_tasiyanc_11927.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑سایت بین المللی ژتون بت👑
+
+🎖️معتبرترین سایت روسی فعال در ایران🎖️
+
+💎اسپانسر لیگ روسیه💎
+
+⛔شارژ از طریق کارت بانکی،ارز،ووچر
+⛔تسویه حساب سریع و امن بدون احرازهویت
+
+💎هدایا سایت جهانی ژتون بت:
+➕واریز اول 100% بونوس😍
+➕15% فری بت هدیه برای شارژ بانکی
+➕15%  شارژ اضافی برای شارژ ارزی
+
+🎯ادرس ورود به سایت:
+https://jhet0n.online/fa/?btag=2786270
+💜فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،سنگاپور،فنلاند و..
+💖کانال اطلاع رسانی ما:👇🅰29
+🔔https://t.me/+wZXhBXGTHmsxMTk0
+</div>
 
 ## tasiyanc — post 11924
 
@@ -243,31 +275,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 نکته عجیب ماجرا اینه وقتی رفتن به پلیس گزارش دادن ، کسی که فیلم گرفته متهم شده و به زن هندی چیزی نگفتن
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11903
-
-<div align="center"><video src="files/post_11903_tasiyanc_11903.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11903_tasiyanc_11903.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴این شما و این جدیدترین دعوای دخترای «دهه نودی» که اگه فیلم نبود و صداشون پخش می‌شد فکر می‌کردم چندتا سیبیل یا اوباش دارن همو تهدید می‌کنن تا پاره کنن همو !
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11902
-
-<div align="center"><video src="files/post_11902_tasiyanc_11902.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11902_tasiyanc_11902.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️ توی شرط‌بندی باختی؟ تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 
-💸
-✅ بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه. 📌 شرایط اولیه دریافت بیمه:…
 </div>
 

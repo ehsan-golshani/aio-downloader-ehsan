@@ -1,8 +1,36 @@
 # آرشیو کانال tasiyanc - صفحه 13
 
-📅 آخرین بروزرسانی: 1405/10/05 00:29
+📅 آخرین بروزرسانی: 1405/10/05 04:26
 
 ---
+
+## tasiyanc — post 11732
+
+<div align="center"><img src="files/post_11732_tasiyanc_11732.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨فوری، مهاجرانی سخنگوی دولت:
+
+با توجه به شیوع آنفولانزا و مدیریت مصرف انرژی، فردا [چهارشنبه] تمام مدارس، دانشگاه‌ و ادارات سراسر کشور تعطیله.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11731
+
+<div align="center"><video src="files/post_11731_tasiyanc_11731.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11731_tasiyanc_11731.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+اسپایدرمن🤩 اینو ببینه برگاش میریزه
+
+یه هموطن تو طبقه ۱۹، با پای برهنه و کفی اومده این ور پنجره، داره شیشه‌ی خونشو پاک میکنه😐
+
+یه بزار بمیرم راحت شم خاصی تو کاراشه
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11730
 
@@ -277,24 +305,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11711
-
-<div align="center"><video src="files/post_11711_tasiyanc_11711.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11711_tasiyanc_11711.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵دختر بچه‌ای که استیکرش تو کل تلگرام معروف شده بود، حالا بزرگ شده و مامانش این ویدیو رو ازش پست کرده؛
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11710
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
 </div>
 

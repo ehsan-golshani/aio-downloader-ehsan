@@ -1,8 +1,36 @@
 # آرشیو کانال tasiyanc - صفحه 15
 
-📅 آخرین بروزرسانی: 1405/10/05 00:29
+📅 آخرین بروزرسانی: 1405/10/05 04:26
 
 ---
+
+## tasiyanc — post 11689
+
+<div align="center"><video src="files/post_11689_tasiyanc_11689.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11689_tasiyanc_11689.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵«بنجامین دی» پسر ۲۰ ساله اهل بریتانیا که به‌شدت به سریال جنایی «دکستر» علاقه داشت، با فریب زنی (سک‌/س ورکر) به نام ماریا ساچیانو ۲۴ ساله اهل رومانی که بریتانیا کار میکرد، او را به محل اقامت خود در Airbnb کشاند و به طرز فجیخ قتل رساند.
+
+او طبق اعترافاتش، ماه‌ها برای اجرای این جنایت برنامه‌ریزی کرده و حتی بخشی از محل اقامتش را از قبل برای عملی کردن نقشه خود آماده کرده بود.
+در نهایت بنجامین‌دی به ۲۵ سال حبس محکوم شد
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11688
+
+<div align="center"><video src="files/post_11688_tasiyanc_11688.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11688_tasiyanc_11688.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 این خانم بلاگر داشت فالوراشو نصیحت میکرد که یهو شوهرش با یه حرکت شاهکار، رید تو کل محتوای خانوم !
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11687
 
@@ -254,37 +282,5 @@
 این تصاویر نگاهی متفاوت به نزدیک‌ترین همسایه زمین دارند و زیبایی‌های پنهان سطح ماه را آشکار می‌کنند.
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11668
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ پرسپولیس - سپاهان 🌎 ساعت ۱۶:۱۵ ⚽️ تولوز - پاری سن ژرمن 🌎 ساعت ۲۳:۱۵ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
-</div>
-
-## tasiyanc — post 11667
-
-<div align="center"><img src="files/post_11667_tasiyanc_11667.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-⚽️ پرسپولیس - سپاهان
-🌎 ساعت ۱۶:۱۵
-⚽️ تولوز - پاری سن ژرمن
-🌎 ساعت ۲۳:۱۵
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r13
-🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
 </div>
 

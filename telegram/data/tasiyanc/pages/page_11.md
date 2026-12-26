@@ -1,8 +1,40 @@
 # آرشیو کانال tasiyanc - صفحه 11
 
-📅 آخرین بروزرسانی: 1405/10/05 00:29
+📅 آخرین بروزرسانی: 1405/10/05 04:26
 
 ---
+
+## tasiyanc — post 11779
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11778
+
+<div align="center"><video src="files/post_11778_tasiyanc_11778.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11778_tasiyanc_11778.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+پارت سوم مهدکودک بزرگسالان
+
+🔹توی تهران جدیدا ترند شده و دهه شصت و هفتادیا میشینن کنار هم درس میخونن و نقاشی میکشن :
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11777
 
@@ -307,45 +339,5 @@ R19🅰
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11758
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
-</div>
-
-## tasiyanc — post 11757
-
-<div align="center"><img src="files/post_11757_tasiyanc_11757.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏀🏐🎾پیشبینی ورزشی و کازینو❤️♠️🎲
-💯😉👈فقط سایت معتبر و مطمئن ریتزوبت
-
-⭐️ 🟥🟥🟥🟥 بونوس اولین واریز
-👑 🟥🟥🟥🟥 ورزشی یکشنبه‌ ها
-
-💰درگاه کارت به کارت امن ریالی برای کاربران ایرانی
-🔄ضرایب رقابتی با سایت های جهانی
-👑داشتن گواهی نامه های معتبر اروپایی ریتزوبت
-🙂اپشن‌های جذاب و کامل بازی و فوتبال
-⭐پشتیبانی ۲۴ ساعته🏪
-⭐️انواع روش‌های شارژ
-
-👾اپلیکیشن موبایل برای اندروید👾
-
-🔐قدیمی با سالها سابقه درخشان و عالی👍
-
-💎ثبتنام کن، سرمایتو چندبرابر کن👇
-🌐 https://RitzoBet.com
-18🅰
-🌐پشتیبان فارسی سایت ریتزوبت 👇
-✅ @RitzoBetsupports
 </div>
 

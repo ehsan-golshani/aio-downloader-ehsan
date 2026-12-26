@@ -1,8 +1,31 @@
 # آرشیو کانال tasiyanc - صفحه 26
 
-📅 آخرین بروزرسانی: 1405/10/05 00:29
+📅 آخرین بروزرسانی: 1405/10/05 04:26
 
 ---
+
+## tasiyanc — post 11457
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+. 🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐 📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇 https://t.me/+QfLVEylr-2c2YzQ0 https://t.me/+QfLVEylr-2c2YzQ0 🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰28
+</div>
+
+## tasiyanc — post 11456
+
+<div align="center"><img src="files/post_11456_tasiyanc_11456.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+.
+
+🔞رک بگم، بیشترتون اصلاً شرط‌بندی بلد نیستید!😐
+
+📊 آنالیزهای سیاوش رو ببین، بعد متوجه میشی داستان چیه.⭐👇
+
+https://t.me/+QfLVEylr-2c2YzQ0
+https://t.me/+QfLVEylr-2c2YzQ0
+
+🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰28
+</div>
 
 ## tasiyanc — post 11455
 
@@ -307,38 +330,5 @@ https://t.me/+gagcxCKK4QQzNGI8
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 سود 19 میلیونی ما از میکس شب گذشته😍💵 🔥توم میخوای هر شب سود کنی؟ همین حالا بیا توی کانال انتن بت 💵اگ هر شب با 500هزارتومن بیای کانال ما حداقل با 5 میلیون برمیگردی 😍 🔥عضو کانال شو و ببین چطور همه دارن سود میکنن👌 ادرس عضویت کانال👇🅰g27 https://t.me/+gYDRnUG5OX03MWJk…
-</div>
-
-## tasiyanc — post 11437
-
-<div align="center"><img src="files/post_11437_tasiyanc_11437.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-سود 19 میلیونی ما از میکس شب گذشته😍💵
-
-🔥توم میخوای هر شب سود کنی؟
-همین حالا بیا توی کانال انتن بت
-
-💵اگ هر شب با 500هزارتومن بیای کانال ما حداقل با 5 میلیون برمیگردی 😍
-
-🔥عضو کانال شو و ببین چطور همه دارن سود میکنن👌
-
-ادرس عضویت کانال👇🅰g27
-https://t.me/+gYDRnUG5OX03MWJk
-https://t.me/+gYDRnUG5OX03MWJk
-</div>
-
-## tasiyanc — post 11436
-
-<div align="center"><video src="files/post_11436_tasiyanc_11436.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11436_tasiyanc_11436.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵کوچک‌زاده، نماینده مجلس:
-هدف انقلاب ارزونی و سیر کردن شکم مردم نبوده
-گرسنگی و گرونی هم امتحان الهیه! همین که تو خیابون حضور داریم، یعنی پیروز شدیم!
-
-💋 @Tasiyanc
 </div>
 
