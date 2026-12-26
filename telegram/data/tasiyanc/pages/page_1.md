@@ -1,12 +1,60 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/05 17:45
+📅 آخرین بروزرسانی: 1405/10/05 22:38
 
 ---
 
-## tasiyanc — post 11998
+## tasiyanc — post 12002
 
-<div align="center"><a href="files/post_11998_Germany VIP 🇩🇪.ovpn" target="_blank" class="file-link" style="color:#2ea4d9;">📎 Germany VIP 🇩🇪.ovpn</a></div>
+<div align="center"><video src="files/post_12002_tasiyanc_12002.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12002_tasiyanc_12002.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیو وایرال شده از یه جوان ۲۴ ساله اردنی🇯🇴 که از طریق تیندر با یه قورمه‌سبزی ۴۶ ساله آمریکایی🇺🇸 آشنا شده، حالا زن به اردن اومده و قصد ازدواج و مهاجرت به آمریکا رو دارن.
+
+این ماجرا با واکنش منفی اردنی‌ها روبه‌رو شده که معتقدن پای عشق در میان نیست و آقای جوان بیشتر از دلِ خانم، دل به گرین‌کارت بسته.
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12001
+
+<div align="center"><video src="files/post_12001_tasiyanc_12001.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12001_tasiyanc_12001.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴این ویدیو ایرانی تو توییتر غیر ایرانیا شدیدا وایرال شده که دقیقا فرهنگ ایرانیارو رو نشون میده که الکی پشت یکی حرف درمیارن😂
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12000
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚽️ نتیجه دقیق بازی هال سیتی 🏴󠁧󠁢󠁥󠁮󠁧󠁿 و لیورپول 🏴󠁧󠁢󠁥󠁮󠁧󠁿 را حدس بزن و برنده پریمیوم ووچر شو! 🎁 برای شرکت در مسابقه: 1️⃣ وارد حساب خود در TipRadar شو. 2️⃣ نتیجه دقیق بازی را پیش‌بینی کن. 3️⃣ پیش‌بینی خود را قبل از شروع مسابقه ثبت کن. 🎁 15.000.000 تومان پریمیوم…
+</div>
+
+## tasiyanc — post 11999
+
+<div align="center"><img src="files/post_11999_tasiyanc_11999.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚽️ نتیجه دقیق بازی هال سیتی 🏴󠁧󠁢󠁥󠁮󠁧󠁿 و لیورپول 🏴󠁧󠁢󠁥󠁮󠁧󠁿 را حدس بزن و برنده پریمیوم ووچر شو! 🎁
+
+برای شرکت در مسابقه:
+
+1️⃣ وارد حساب خود در TipRadar شو.
+2️⃣ نتیجه دقیق بازی را پیش‌بینی کن.
+3️⃣ پیش‌بینی خود را قبل از شروع مسابقه ثبت کن.
+
+🎁 15.000.000 تومان پریمیوم ووچر برای 10 نفر ، نتیجه رو حدس بزن و شانست رو امتحان کن 🔥
+🅰g5
+🌐️ https://tipradar.ai/fa/weekly-prediction
+</div>
+
+## tasiyanc — post 11998
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 کانفیگ جدید نامحدود پرسرعت OpenVPN 🌟
@@ -55,8 +103,6 @@
 </div>
 
 ## tasiyanc — post 11995
-
-<div align="center"><a href="files/post_11995_derbybet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 derbybet.apk</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 📲 اپلیکشن رسمی سایت دربی بت
@@ -227,66 +273,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
 
 🆔 @DerbyBet
-</div>
-
-## tasiyanc — post 11982
-
-<div align="center"><img src="files/post_11982_tasiyanc_11982.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
-✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
-
-✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
-
-⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
-⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
-⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
-⬅️ برداشت‌های آنی و بدون معطلی
-⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r4
-✅ https://DerbyBet.com
-📩 @Derbybet
-</div>
-
-## tasiyanc — post 11980
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید نامحدود پرسرعت OpenVPN 🌟
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android 🕹 | iOS 📱
-
-آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-مناسب دانلود ، وبگردی و جمنای ✅
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11979
-
-<div align="center"><img src="files/post_11979_tasiyanc_11979.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴امروز تولد عیـسی مسـیح و روز کریسمسه 🎄
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11978
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-رفقا سایت ژتون بت از دست ندین چون به شدت معتبر و سایت بروز و خفنی 🚩
-
-⭐️پر اپشن
-⭐️هدایا بی نظیری داره
-⭐️محیط سایتش خیلی خفن
-⭐️پولتونم بی دردسر میده
-https://t.me/+wZXhBXGTHmsxMTk0
 </div>
 

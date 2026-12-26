@@ -1,8 +1,57 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/10/05 17:45
+📅 آخرین بروزرسانی: 1405/10/05 22:38
 
 ---
+
+## tasiyanc — post 11915
+
+<div align="center"><video src="files/post_11915_tasiyanc_11915.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11915_tasiyanc_11915.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴دو روز پیش یه دختر و پسر توی مشهد، موقع پخش سرود جمهوری اسلامی در نزدیکی تجمعات، به شهدا و سرود ملی توهین کرده بودن.
+
+در کمتر از ۲۴ساعت، جفتشون بازداشت شدن و دختره اومد جلوی دوربین و گفت:
+من طرفدار جمهوری اسلامیم و امنیت ما بخاطر شهداست.
+پسرم اعلام کرد دیگه هیچ ارتباطی با دختره نداره
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11914
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️☑️🅰r29 ✔️@Tipster_Mafiaa
+</div>
+
+## tasiyanc — post 11913
+
+<div align="center"><img src="files/post_11913_tasiyanc_11913.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️☑️🅰r29
+✔️@Tipster_Mafiaa
+</div>
+
+## tasiyanc — post 11912
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب وبگردی و جمنای ✅
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11911
 
@@ -238,106 +287,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 📍بلوار ساحلی، جزیره هرمز
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11893
-
-<div align="center"><video src="files/post_11893_tasiyanc_11893.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11893_tasiyanc_11893.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️
-✅️
-✅️
-✅️
-
-1️⃣
-2️⃣
-1️⃣
-2️⃣
-1️⃣
-2️⃣
-1️⃣
-2️⃣
-1️⃣
-2️⃣
-
-🔔سایت رسمی وانیکس بت
-🔔
-
-8️⃣ کد هدیه بونوس 200% برای اولین واریز 
-💰
-💰
-💰
-👇
-
-1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)
-🪙
-IRANOFF
-
-1️⃣کانال فارسی 1Xbet
-👇
-
-📱
-https://t.me/IRANOFF_1XBET
-</div>
-
-## tasiyanc — post 11892
-
-<div align="center"><video src="files/post_11892_tasiyanc_11892.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11892_tasiyanc_11892.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 
-1️⃣
-
-
-🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!)
-
-1️⃣ کد هدیه (لمس برای کپی):
-IRANOFF
-
-🅰27
-
-🤩 دانلود اپلیکیشن بدون فیلتر + لینک ثبت‌نام 👇
-
-🚀
-T.ME/IRANOFF_1XBET
-
-🚀
-</div>
-
-## tasiyanc — post 11890
-
-<div align="center"><video src="files/post_11890_tasiyanc_11890.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11890_tasiyanc_11890.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو وایرال شده از واکنش حیوانات مختلف وقتی یه نفر وانمود می‌کنه مُرده؛ واکنش‌هاشون خیلی جالب و پشم ریزونه حتما ببینید!
-
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11889
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵مجموعه 34 سرور اختصاصی آلمان 🇩🇪 پرسرعت برای اندروید و آیفون برنامه NPV Tunnel 🌟
-
-تست شده با تمام اپراتورها و وای‌فای 🛜🛜🛜🛜
-با وارد کردن این فایل داخل نپستر ۳۴ کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید
-آموزش اتصال
-
-برنامه اندروید🕹
-
-دانلود برنامه آیفون 📱
-
-
-⚡ @Tasiyanc
 </div>
 

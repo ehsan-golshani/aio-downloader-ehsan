@@ -1,8 +1,78 @@
 # آرشیو کانال tasiyanc - صفحه 13
 
-📅 آخرین بروزرسانی: 1405/10/05 17:45
+📅 آخرین بروزرسانی: 1405/10/05 22:38
 
 ---
+
+## tasiyanc — post 11745
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
+#شرطبندی
+📰 آموزش شارژ حساب با کریپتو
+📰 آموزش شارژ حساب ریالی در ریتزوبت
+</div>
+
+## tasiyanc — post 11744
+
+<div align="center"><img src="files/post_11744_tasiyanc_11744.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️⭕️. ⭕️⭕️. ⭕️⭕️
+
+میدونستی یک بار شارژ کنی
+،دوبار شارژ میشی⁉️😎
+
+🪐اولین پلتفرم جهانی و اسپانسر لیگ هلند
+🪐واریز آنی با کریپتو
+🪐 تسویه‌حساب سریع و مطمئن
+🪐 دسترسی آسان و بدون دردسر
+🪐 محیط حرفه‌ای برای شرط‌بندی و کازینو
+
+⚡️ بونوس 0️⃣0️⃣1️⃣🔤بونوس اولین واریز
+⚡️ بونوس 0️⃣0️⃣1️⃣🔤 ورزشی یکشنبه‌ ها
+⚡️ آپشن های متنوع با ضریب بالا
+
+🚀 همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
+
+👾 اپلیکیشن موبایل برای اندروید 👾
+
+🌐 https://RitzoBet.com
+🅰r18
+🛩پشتیبان فارسی سایت ریتزوبت 👇
+📱 @RitzoBetsupports
+</div>
+
+## tasiyanc — post 11743
+
+<div align="center"><img src="files/post_11743_tasiyanc_11743.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دختران ایران🇮🇷، تاریخ‌ساز شدند!
+
+برای نخستین بار، دختران پرافتخار ایرانی موفق شدند مدال طلای مسابقات جهانی نجات‌غریق را کسب کنند 🥇
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11742
+
+<div align="center"><video src="files/post_11742_tasiyanc_11742.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11742_tasiyanc_11742.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+این یکی از جذاب‌ترین ویدیوهاییه که امروز می‌بینی!
+
+این دختر کوچولو روزش رو نه با گوشی و PS5، بلکه با حیوانات، طبیعت و زندگی واقعی می‌گذرونه.
+ما هزاران سال در دل طبیعت، با تحرک، ارتباط با حیوانات و تعامل مستقیم با دنیای اطرافمون زندگی کردیم. سبک زندگی مدرن خیلی سریع تغییر کرده، اما نیازهای عمیق بدن و ذهن ما لزوماً باهاش تغییر نکرده.
+
+💋 ﻿@Tasiyanc
+</div>
 
 ## tasiyanc — post 11741
 
@@ -261,70 +331,5 @@
 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰16
 https://t.me/+Kj9X7ZcvJe02NTVk
 https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11723
-
-<div align="center"><img src="files/post_11723_tasiyanc_11723.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-پشماتون بریزه / یه دختر چینی🇨🇳 با درد وحشتناک شکم به اورژانس مراجعه کرد و به دکترا گفت چند روزه نتونسته مدفوع کنه و احساس می‌کنه شکمش داره می‌ترکه!
-
-دکترا اول فکر کردن با یه یبوست شدید طرفن، اما وقتی ازش عکس رادیولوژی گرفتن، از چیزی که دیدن شاخ درآوردن ، دختره یه شیشه نوشابه کوکاکولا رو تو خودش فرو کرده بوده و تحت عمل جراحی قرار گرفت
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11721
-
-<div align="center"><video src="files/post_11721_tasiyanc_11721.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11721_tasiyanc_11721.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو های عجیب نیلی افشار اکس پویان مختاری که جدیدا تو اون*لی فنز مشغول بکار جنـ*دگی شده
-
-مشاهده رسانه ها
-</div>
-
-## tasiyanc — post 11720
-
-<div align="center"><video src="files/post_11720_tasiyanc_11720.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11720_tasiyanc_11720.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-قسمتی از وضعیت اسفبار جامعه...
-
-مرد بعد از ۲۰ سال فهمیده عقیم بوده و از همون اول امکان بچه‌دار شدن نداشته؛ اما زنی که باهاش زندگی می‌کرده، با یکی از آشنایان رابطه داشته و سه بچه رو به اسم اون مرد جا زده!
-۲۰ سال طرف پدری کرده، زحمت کشیده و عشق ورزیده، در حالی که این زن جنده، تمام این سال‌ها با دروغ و خیانت زندگی‌ش رو به بازی گرفته!
-
-
-💋 ﻿@Tasiyanc
-</div>
-
-## tasiyanc — post 11719
-
-<div align="center"><img src="files/post_11719_tasiyanc_11719.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚽️ دنیای گسترده رقابت‌های ورزشی در بت‌فوروارد! ⚽️
-
-⏩ با پوشش بیش از ۳۵ هزار رقابت ورزشی در هفته و پشتیبانی از بیش از ۱۲۰ نوع رویداد ورزشی، بت‌فوروارد مجموعه‌ای گسترده از مسابقات داخلی و بین‌المللی را در دسترس کاربران قرار داده است.
-
-🔥 پوشش لحظه‌ای مسابقات، تنوع چشمگیر بازارهای پیش‌بینی، ضرایب متنوع و شگفت‌انگیز، در کنار ابزارهای پیشرفته تحلیل فوتبال، تجربه‌ای جامع و حرفه‌ای در بخش ورزشی بت‌فوروارد برای شما فراهم می‌کنند.
-
-👍 همین حالا وارد بت‌فوروارد شوید و با گستردگی رقابت‌های ورزشی و امکانات حرفه‌ای این بخش بیشتر آشنا شوید!
-
-👍 ورود به سایت با فیلترشکن
-
-کلیک کنید BetForward.com
-کلیک کنید BetForward.com
-
-🟢 دریافت سرورفیلترشکن رایگان
-📹 دانلود مستقیم اپلیکیشن بت‌فوروارد
-🅰g16
-💻 @BetForward
 </div>
 

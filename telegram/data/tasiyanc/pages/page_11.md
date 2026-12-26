@@ -1,8 +1,57 @@
 # آرشیو کانال tasiyanc - صفحه 11
 
-📅 آخرین بروزرسانی: 1405/10/05 17:45
+📅 آخرین بروزرسانی: 1405/10/05 22:38
 
 ---
+
+## tasiyanc — post 11791
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+@Tasiyanc 🇮🇹.ovpn
+</div>
+
+## tasiyanc — post 11790
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+در صورت ارور چند بار بزنید « سرور شلوغه »
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11789
+
+<div align="center"><video src="files/post_11789_tasiyanc_11789.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11789_tasiyanc_11789.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻 «پانچ» بچه میمون دوست داشتنی و محبوب در فضای مجازی در شانزده ماهگی جان باخت
+پانچ، بچه‌میمون ژاپنی که پس از طرد شدن از سوی مادرش با در آغوش گرفتن عروسک یک اورانگوتان به شهرت جهانی رسید، در باغ‌وحشی در نزدیکی توکیو جان باخت. مسئولان باغ‌وحش در حال بررسی علت دقیق مرگ او هستند.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11788
+
+<div align="center"><video src="files/post_11788_tasiyanc_11788.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11788_tasiyanc_11788.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻یه پسر ۲۳ ساله که از عشقش جدا شده، تو بیمارستان روان بستریش کردن و جوری میخونه، انگار خوده شادمهر اومده کنسرت زنده گذاشته.
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11787
 
@@ -263,60 +312,5 @@ R20🅰
 🚨فوری و رسمی / نتانیاهو پس از ۱۸ سال از مقام نخست وزیری اسرائیل🇮🇱 کنار رفت !
 
 پانزدهمین نخست وزیر اسرائیل گدی آیزنکوت اعلام شد
-</div>
-
-## tasiyanc — post 11769
-
-<div align="center"><video src="files/post_11769_tasiyanc_11769.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11769_tasiyanc_11769.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-شاهکار نمایندگان طالبان🇦🇫 در فرودگاه تهران :
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11768
-
-<div align="center"><video src="files/post_11768_tasiyanc_11768.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11768_tasiyanc_11768.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴یه خانم با ماشین 8 تا مرد رو زیر گرفته بردنشون اورژانس؛ به خانم میگن چی شده زیرشون گرفتی ؟
-
-میگه کنترل ماشین از دستم در رفت یه طرف جاده یه خانم بود، یه طرف هم 8 تا اقا، منم رفتم سمت اقایون و زیرشون گرفتم، چون اون ور جاده خانم بود نمیشد. شوهرمم باهام بده گفتم پس مردا رو زیر بگیرم !!!
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11767
-
-<div align="center"><video src="files/post_11767_tasiyanc_11767.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11767_tasiyanc_11767.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دختره اکسش بهش پیام داده، اونم این ویدیو مسيج شاهکارو رو براش فرستاده 😂
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11766
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
 </div>
 

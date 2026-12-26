@@ -1,8 +1,68 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/10/05 17:45
+📅 آخرین بروزرسانی: 1405/10/05 22:38
 
 ---
+
+## tasiyanc — post 11872
+
+<div align="center"><img src="files/post_11872_tasiyanc_11872.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 1️⃣
+
+🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!)
+1️⃣ کد هدیه (لمس برای کپی):
+IRANOFF
+
+🅰g26
+🤩 دانلود اپلیکیشن بدون فیلتر + لینک ثبت‌نام 👇
+🚀
+T.ME/IRANOFF_1XBET
+🚀
+</div>
+
+## tasiyanc — post 11871
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅ ترون،تتر و گرام نقد کن ، فوری پول بگیر 💸 خرید و فروش آسان ارز با پلتفرم ارزینکس ✅ بدون نیاز به احراز هویت ✅ تسویه ریالی اتوماتیک ✅ واریز و برداشت آنی ⛔ همچنین به‌ازای دعوت دوستانتون به ربات جایزه نقدی بگیرید! 🤖 @arrzinexbot ✅ arzinex.net 📞 @Arzinexsup…
+</div>
+
+## tasiyanc — post 11870
+
+<div align="center"><img src="files/post_11870_tasiyanc_11870.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅ ترون،تتر و گرام نقد کن ، فوری پول بگیر
+
+💸 خرید و فروش آسان ارز با پلتفرم ارزینکس
+
+✅ بدون نیاز به احراز هویت
+✅ تسویه ریالی اتوماتیک
+✅ واریز و برداشت آنی
+
+⛔ همچنین به‌ازای دعوت دوستانتون به ربات جایزه نقدی بگیرید!
+
+🤖 @arrzinexbot
+✅ arzinex.net
+📞 @Arzinexsup
+🚀 @Arrzinex
+</div>
+
+## tasiyanc — post 11869
+
+<div align="center"><video src="files/post_11869_tasiyanc_11869.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11869_tasiyanc_11869.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴به تازگی یه چالش راه افتاده که دخترا، ساعت ۳ صبح شوهرشون رو بیدار میکنن و میگن گشنمه!
+
+و اما واکنش شوهراشون خیلی جالبه:
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11868
 
@@ -253,53 +313,5 @@ https://jhet0n.online/fa/?btag=2786270
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 میکسمون عالی برد شد ❤️✅🅰r25 ✈️@Tabanii_Mafia
-</div>
-
-## tasiyanc — post 11851
-
-<div align="center"><img src="files/post_11851_tasiyanc_11851.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکسمون عالی برد شد ❤️✅🅰r25
-✈️@Tabanii_Mafia
-</div>
-
-## tasiyanc — post 11850
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-مناسب دانلود ⬇️ جمنای 🤖
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11849
-
-<div align="center"><video src="files/post_11849_tasiyanc_11849.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11849_tasiyanc_11849.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-امروز روز خوبیه برات، مطمئن باش...
-
-صبحتون سرشار از اتفاقهای خوب 💚
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11848
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇24🅰 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
 </div>
 
