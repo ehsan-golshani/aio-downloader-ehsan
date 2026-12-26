@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 21
 
-📅 آخرین بروزرسانی: 1405/10/05 04:26
+📅 آخرین بروزرسانی: 1405/10/05 10:37
 
 ---
+
+## tasiyanc — post 11560
+
+<div align="center"><video src="files/post_11560_tasiyanc_11560.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11560_tasiyanc_11560.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵دیروز تو «دزفول» خوزستان پدر یکی از دانش‌آموزها بخاطر اینکه پسرش تو مدرسه دعوا کرده و کتک خورده بود؛ اينجوری وحشیانه به مدرسه حمله کرد و ۲ دانش‌آموز رو به شدید‌ترین شکل ممکن و تا حد مرگ کتک زد امروز این حرو*مزاده توسط پلیس توسط دستگیر شد.
+حاوی تصاویر دلخراش دلشو نداری نبین ⚠️
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11559
 
@@ -257,20 +270,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 منم برای اینکه بهش اسیب بزنم رفتم قرص برنج خریدم و یک چهارمشو انداختم تو کپسول قرصی که هر روز صبح میخورد تا کشته بشه
 البته قصد کشتنش رو نداشتم فقط میخواستم بهش آسیب بزنم حتی پشیمون شدم خواستم برگردم قرص رو بردارم نخوره ولی سرکار بودم دیگه.
 اگه میدونستم موقعیت شغلیم خراب میشه هیچ وقت قرص برنج بهش نمیدادم.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11540
-
-<div align="center"><video src="files/post_11540_tasiyanc_11540.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11540_tasiyanc_11540.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵چندتا از دخترای مملکت‌مون که دانشجو بودن از بس که تعداد نفراتشون بالا بوده، یه فکر بکر به سرشون میزنه؛
-
-و با وانت اسنپ به سمت دانشگاه راهی میشن:
-
 💋 @Tasiyanc
 </div>
 

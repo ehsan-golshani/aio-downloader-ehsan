@@ -1,8 +1,20 @@
 # آرشیو کانال tasiyanc - صفحه 39
 
-📅 آخرین بروزرسانی: 1405/10/05 04:26
+📅 آخرین بروزرسانی: 1405/10/05 10:37
 
 ---
+
+## tasiyanc — post 11121
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
 
 ## tasiyanc — post 11120
 
@@ -265,21 +277,5 @@ https://t.me/+M_YAiGu22l05YzM0
 
 ✅ معرفی سایت و اپلیکیشن مل‌بت
 💯 ورود به سایت مل‌بت (فیلترشکن خاموش)
-</div>
-
-## tasiyanc — post 11099
-
-<div align="center"><video src="files/post_11099_tasiyanc_11099.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11099_tasiyanc_11099.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 یه نفر رفته تو تجمعات حکومتیا و ازشون می پرسه به نظرتون اگه کوروش کبیر بین مردم بود، چی میگفت بهشون؟!
-
-ـ حالا جواباشون جوالبه:
-به نظرم رهبر ما از کوروش هم بالاتر بود. کوروش بزرگ اگه الان بود، میگفت که پشت ولایت فقیه و خامنه ای باشید.
-خودش آستین بالا میزد و زیر پرچم جمهوری اسلامی میومد همینطور که ما الان رفتیم زیر یه خم صدام رو گرفتیم!
-
-💋 @Tasiyanc
 </div>
 

@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 17
 
-📅 آخرین بروزرسانی: 1405/10/05 04:26
+📅 آخرین بروزرسانی: 1405/10/05 10:37
 
 ---
+
+## tasiyanc — post 11645
+
+<div align="center"><video src="files/post_11645_tasiyanc_11645.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11645_tasiyanc_11645.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 ساسی دوست دختر دریکو آورده واسه موزیک ویدیوش ایرانی برقصه که اینم بلد نیست کسخل میزنه😂😂
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11644
 
@@ -287,22 +300,5 @@ G10🅰
 ✅ https://t.me/BerryBetOfficial
 آدرس سایت:🅰r10
 🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-</div>
-
-## tasiyanc — post 11624
-
-<div align="center"><video src="files/post_11624_tasiyanc_11624.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11624_tasiyanc_11624.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴تو‌ ممسنی مانور زلزله برگزار کردن و این شاهکار خلق شده 😂
-
-همه‌اش سواله؛
-چرا به کلانتری زنگ زد…
-چرا گروهبانه در ماشین رو واسه سرباز وا کرد…
-چرا هلال احمر بی تفاوت از کنار مصدوم‌ها رد می‌شه…
-
-💋 @Tasiyanc
 </div>
 

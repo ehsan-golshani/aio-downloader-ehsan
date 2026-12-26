@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 10
 
-📅 آخرین بروزرسانی: 1405/10/05 04:26
+📅 آخرین بروزرسانی: 1405/10/05 10:37
 
 ---
+
+## tasiyanc — post 11801
+
+<div align="center"><video src="files/post_11801_tasiyanc_11801.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11801_tasiyanc_11801.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 خدایا این هند🇮🇳 چی بود آفریدی؟
+
+هندیا توی یه جشن مذهبی داشتن یکی از بت‌هاشون رو توی خیابون رد میکردن که چون ابعادش بزرگ بود، نمیتونستن از کابلای برق ردش کنن و طی حرکتی بی‌نظیر رفتن با انبردست کابلای برق رو بریدن
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11800
 
@@ -270,18 +285,5 @@ https://AmitisBet.com/
 📱 عضویت کانال تلگرام آمیتیس بت
 
 🚨 برای ورود به سایت، حتما از فیلترشکن با سرورهای آلمان، کانادا و سرورهای آسیایی استفاده نمایید.🅰g20
-</div>
-
-## tasiyanc — post 11780
-
-<div align="center"><video src="files/post_11780_tasiyanc_11780.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11780_tasiyanc_11780.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴یه نفر موقع رانندگی جاشو با زنش عوض کرده و مثل زنش رفتار می‌کنه، در نهایت همچین شاهکاری خلق کرده:
-
-
-💋 @Tasiyanc
 </div>
 

@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 12
 
-📅 آخرین بروزرسانی: 1405/10/05 04:26
+📅 آخرین بروزرسانی: 1405/10/05 10:37
 
 ---
+
+## tasiyanc — post 11759
+
+<div align="center"><video src="files/post_11759_tasiyanc_11759.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11759_tasiyanc_11759.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🟢ویدئوی وایرال شده از مقایسه تفاوت‌های میان کلاس‌های پروازی «اکونومی»، «بیزینس» و «فرست کلاس»
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11758
 
@@ -337,18 +351,5 @@ G18🅰
 🅰g17
 🛩پشتیبان فارسی سایت ریتزوبت 👇
 📱 @RitzoBetsupports
-</div>
-
-## tasiyanc — post 11733
-
-<div align="center"><video src="files/post_11733_tasiyanc_11733.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11733_tasiyanc_11733.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ویدیوی وایرال شده از پیرمرد ایرانی که موقع خواستگاری از دوس دخترش به جای زانو زدن جلوی دختره پاهاشو ۱۸۰ باز میکنه.
-
-جنس شلوارش میزون بود واقن👍
-💋 @Tasiyanc
 </div>
 

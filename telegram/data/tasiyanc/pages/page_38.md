@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 38
 
-📅 آخرین بروزرسانی: 1405/10/05 04:26
+📅 آخرین بروزرسانی: 1405/10/05 10:37
 
 ---
+
+## tasiyanc — post 11142
+
+<div align="center"><video src="files/post_11142_tasiyanc_11142.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11142_tasiyanc_11142.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 حمیده راسخی، بلاگر ایرانی ساکن خارج از کشور، تمامی ویدیو هایی که توشون اکثرا میمی های ۸۵ش رو به نمایش میزاشت رو از پیجش پاک کرد و با انتشار یک ویدیو اعلام کرد که به ایران اومده، توبه کرده ...
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11141
 
@@ -254,17 +267,5 @@ https://t.me/+R2nwb5FUo0RjYTVk
 یعنی واقعا هدفشون همینه و اینکار رو میکنن چون همین آدم ده روز قبل از جنگ ۱۲ روزه گفت اسرائیل به زودی به ایران حمله میکنه ولی کسی جدی نگرفت اون از پشت پرده ها مطلعه....
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11121
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکشن رسمی سایت دربی بت
-
-🌐 DerbyBet.com
-
-💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
-
-🆔 @DerbyBet
 </div>
 

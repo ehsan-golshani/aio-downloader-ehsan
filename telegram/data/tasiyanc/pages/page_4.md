@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/10/05 04:26
+📅 آخرین بروزرسانی: 1405/10/05 10:37
 
 ---
+
+## tasiyanc — post 11929
+
+<div align="center"><video src="files/post_11929_tasiyanc_11929.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11929_tasiyanc_11929.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴اظهارات‌ اخوند یونس ترابی راجب شب چله :
+شب یلدا منفورترین شب سال هست و مردم قبلا حالشون از این شب بهم میخورد. برای همین از روی عصبانیت میوه تابستونی رو توی زمستون میخوردن.
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11928
 
@@ -258,21 +272,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 خدابیامرز از اولش معامله‌گر خبره ای بود سر حکومت‌شون کلاه رف😂
 
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11904
-
-<div align="center"><video src="files/post_11904_tasiyanc_11904.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11904_tasiyanc_11904.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو عجیب «وایرال شده» از یه مهاجر زن هندی🇮🇳 که وسط مترو تورنتو
-🇨🇦 شلوارشو کشیده پایین داره میشاشه
-
-نکته عجیب ماجرا اینه وقتی رفتن به پلیس گزارش دادن ، کسی که فیلم گرفته متهم شده و به زن هندی چیزی نگفتن
 
 💋 @Tasiyanc
 </div>

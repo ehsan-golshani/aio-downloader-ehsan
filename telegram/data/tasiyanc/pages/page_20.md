@@ -1,8 +1,19 @@
 # آرشیو کانال tasiyanc - صفحه 20
 
-📅 آخرین بروزرسانی: 1405/10/05 04:26
+📅 آخرین بروزرسانی: 1405/10/05 10:37
 
 ---
+
+## tasiyanc — post 11583
+
+<div align="center"><img src="files/post_11583_tasiyanc_11583.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+شات های جدید عشقتون سیدنی سویینی 🔥
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11582
 
@@ -258,18 +269,5 @@ https://t.me/+vzPDG_6Rg9E5YmNk
 https://t.me/+vzPDG_6Rg9E5YmNk
 
 🎯سود 3 ملیونی ما از میکس لیگ عربستان ⚽️💵🅰5
-</div>
-
-## tasiyanc — post 11560
-
-<div align="center"><video src="files/post_11560_tasiyanc_11560.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11560_tasiyanc_11560.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵دیروز تو «دزفول» خوزستان پدر یکی از دانش‌آموزها بخاطر اینکه پسرش تو مدرسه دعوا کرده و کتک خورده بود؛ اينجوری وحشیانه به مدرسه حمله کرد و ۲ دانش‌آموز رو به شدید‌ترین شکل ممکن و تا حد مرگ کتک زد امروز این حرو*مزاده توسط پلیس توسط دستگیر شد.
-حاوی تصاویر دلخراش دلشو نداری نبین ⚠️
-
-💋 @Tasiyanc
 </div>
 

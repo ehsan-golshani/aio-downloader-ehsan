@@ -1,8 +1,24 @@
 # آرشیو کانال tasiyanc - صفحه 40
 
-📅 آخرین بروزرسانی: 1405/10/05 04:26
+📅 آخرین بروزرسانی: 1405/10/05 10:37
 
 ---
+
+## tasiyanc — post 11099
+
+<div align="center"><video src="files/post_11099_tasiyanc_11099.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11099_tasiyanc_11099.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 یه نفر رفته تو تجمعات حکومتیا و ازشون می پرسه به نظرتون اگه کوروش کبیر بین مردم بود، چی میگفت بهشون؟!
+
+ـ حالا جواباشون جوالبه:
+به نظرم رهبر ما از کوروش هم بالاتر بود. کوروش بزرگ اگه الان بود، میگفت که پشت ولایت فقیه و خامنه ای باشید.
+خودش آستین بالا میزد و زیر پرچم جمهوری اسلامی میومد همینطور که ما الان رفتیم زیر یه خم صدام رو گرفتیم!
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11098
 
@@ -310,21 +326,5 @@ Tasiyan | تاسیان pinned «⭕️ ⭕️ دوستانی ک میپرسن د�
 
 کانفیگای رایگان در قطعی و جنگ در این کانالهای تلگرامی بصورت رایگان منتشر خواهد شد :
 ➡️ @Tasiyanc - @TasiyanProxy
-</div>
-
-## tasiyanc — post 11077
-
-<div align="center"><video src="files/post_11077_tasiyanc_11077.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11077_tasiyanc_11077.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 وفاداری‌ای که حتی مرگ هم نتونست از بین ببره، سگ مومیایی ۳۳۰۰ ساله پادشاه مصر پیدا شد!
-
-بیش از ۳۳۰۰ سال پیش، در آرامگاه سلطنتی فرعون آمنهوتپ دوم، مومیایی یک سگ کشف شد؛ سگی که ظاهراً جایگاهی ویژه در زندگی پادشاه داشته و حتی پس از مرگ هم در کنار او آرام گرفته است.
-انگار بعضی پیوندها، حتی با گذشت هزاران سال هم فراموش نمی‌شن...
-
-
-💋 @Tasiyanc
 </div>
 

@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/10/05 04:26
+📅 آخرین بروزرسانی: 1405/10/05 10:37
 
 ---
+
+## tasiyanc — post 11971
+
+<div align="center"><video src="files/post_11971_tasiyanc_11971.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11971_tasiyanc_11971.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 سری جدید 😺 GBT3 ASTRA تشخیص داد که حتی آنا د آرماس هم نتونست جلوی خودشو بگیره و تو مصاحبه با سیدنی سوئینی همش به ممه های سیدنی خیره شده بود :
+
+
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 11970
 
@@ -266,11 +280,5 @@ https://jhet0n.online/fa/?btag=2786270
 
 بنظر میاد بارش برف ادامه پیدا کنه از سوژه های جالبی دیدن کنیم تو اصفهان .
 @Tasiyanc
-</div>
-
-## tasiyanc — post 11949
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند! 🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند. 🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅ ⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی…
 </div>
 

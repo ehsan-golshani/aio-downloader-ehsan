@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 32
 
-📅 آخرین بروزرسانی: 1405/10/05 04:26
+📅 آخرین بروزرسانی: 1405/10/05 10:37
 
 ---
+
+## tasiyanc — post 11328
+
+<div align="center"><video src="files/post_11328_tasiyanc_11328.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11328_tasiyanc_11328.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 جوادی آملی: معجزه می‌خواستید؟ اینم معجزه!
+
+میگه کی فکرشو می‌کرد یه روزی برسه که دو ابرقدرت دنیا رو مچاله کنیم؟! اگه این معجزه نیست، پس چیه؟!
+از کجا به کجا رسیدیم...
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11327
 
@@ -270,11 +284,5 @@
 
 هدف این اقدام، مواجهه مستقیم متخلفان با پیامدهای مرگبار رانندگی در حالت مستی است؛ تا ببینند بی‌احتیاطی پشت فرمان چگونه می‌تواند به قیمت جان خودشان یا دیگران تمام شود.
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11303
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دلار در یه اتفاق نادر به 206 سقوط کرد ، بعدش برگشت 250 تومن !
 </div>
 
