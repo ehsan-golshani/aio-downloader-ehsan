@@ -1,8 +1,35 @@
 # آرشیو کانال ProxyMTProto - صفحه 43
 
-📅 آخرین بروزرسانی: 1405/10/05 22:36
+📅 آخرین بروزرسانی: 1405/10/06 02:36
 
 ---
+
+## ProxyMTProto — post 53570
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: dl.linux-orggv.co.uk
+Port: 8443
+Secret: EERighJJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53569
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 443
+Secret: eebec6acb2a5464709485d7cbeedd8612b686f66662e7275
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53568
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 443
+Secret: ddf0eeb0bd9adc4fd4a93994ee3b2a216b
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 53567
 
@@ -157,33 +184,6 @@ Secret: reserve your spot ↓
 Server: Unknown
 Port: 443
 Secret: 7t3d3d3d3d3d3d3d3d3d3d1tLmJlYm9vLnJ1
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53550
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 4455
-Secret: dd104462821249bd7ac519130220c25d09
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53549
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: pesar.nanaz.co.uk
-Port: 8443
-Secret: EERighJJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53548
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: xmatrixx.co.uk
-Port: 443
-Secret: 2f48b03cc79d4d2861100273256bfcb3
 @ProxyMTProto
 </div>
 

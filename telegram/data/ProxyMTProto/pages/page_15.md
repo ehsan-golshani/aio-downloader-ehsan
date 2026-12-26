@@ -1,8 +1,35 @@
 # آرشیو کانال ProxyMTProto - صفحه 15
 
-📅 آخرین بروزرسانی: 1405/10/05 22:36
+📅 آخرین بروزرسانی: 1405/10/06 02:36
 
 ---
+
+## ProxyMTProto — post 54205
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: ivory.valencaroast.com
+Port: 8443
+Secret: eea7ec724379e500245d253e3dd4ad59b769766f72792e76616c656e6361726f6173742e636f6d
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54204
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 443
+Secret: ddf0eeb0bd9adc4fd4a93994ee3b2a216b
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54203
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: sparkwillow.valencaroast.com
+Port: 8443
+Secret: eea7ec724379e500245d253e3dd4ad59b7737061726b77696c6c6f772e76616c656e6361726f6173742e636f6d
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54202
 
@@ -154,33 +181,6 @@ Secret: EERighJJvXrFGRMCIMJdCQ
 Server: amber.dornavolt.com
 Port: 8443
 Secret: eeacef3237ee0e341cde2b41542daced31616d6265722e646f726e61766f6c742e636f6d
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54183
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: 65.109.147.39
-Port: 443
-Secret: 3XnnAQIAAQAH8AMDhuJMOt0
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54182
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: mobile.prxtg.top
-Port: 443
-Secret: ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54181
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 443
-Secret: 15b83ef5e77d275f178d060abf6abeca
 @ProxyMTProto
 </div>
 

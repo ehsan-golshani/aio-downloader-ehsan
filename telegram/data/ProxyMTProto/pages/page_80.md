@@ -1,8 +1,35 @@
 # آرشیو کانال ProxyMTProto - صفحه 80
 
-📅 آخرین بروزرسانی: 1405/10/05 22:36
+📅 آخرین بروزرسانی: 1405/10/06 02:36
 
 ---
+
+## ProxyMTProto — post 52818
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 7443
+Secret: AAAAAAAAAAAAAAAAAAAAABQ=
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 52817
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: 65.21.227.250
+Port: 443
+Secret: 3XnnAQIAAQAH8AMDhuJMOt0
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 52816
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: upyachka.bid
+Port: 443
+Secret: e6e22259be2e49be662189ee3b5ab606
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 52815
 
@@ -158,33 +185,6 @@ Secret: EERighJJvXrFGRMCIMjdCQ
 Server: zov.anixart.my/ed890cfffb18
 Port: 443
 Secret: ddda1386b107b1d90b21c6c395105ef450
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 52798
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: darya.saheledarya.co.uk.
-Port: 8443
-Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 52797
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: zolo25.quillmarsh.xyz
-Port: 8443
-Secret: ee24c8636b7e946779a023ee708370719b706574726f766963682e7275
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 52796
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: dashi.estabonita.co.uk
-Port: 8443
-Secret: EERighJJvXrFGRMCIMJdCQ
 @ProxyMTProto
 </div>
 

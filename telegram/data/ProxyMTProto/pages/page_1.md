@@ -1,8 +1,35 @@
 # آرشیو کانال ProxyMTProto - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/05 22:36
+📅 آخرین بروزرسانی: 1405/10/06 02:36
 
 ---
+
+## ProxyMTProto — post 54485
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: boost.fastprx.top
+Port: 443
+Secret: ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54484
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: pooriyaye-vali.ir.igakwvwa.info,
+Port: 7443
+Secret: eeNEgYdJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54483
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: max.fastprx.top
+Port: 443
+Secret: eecfa453767a4b15622b61914eced57051706574726f766963682e7275
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54482
 
@@ -154,33 +181,6 @@ Secret: ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
 Server: Unknown
 Port: 8443
 Secret: EERighJJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54465
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: xxxxxxxxxxxxxx.top
-Port: 443
-Secret: ee7878787878787878b66e57cc03438ef678787878787878787878787878782e746f70
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54464
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: 85.133.196.65
-Port: 8443
-Secret: EERighJJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54463
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: vseti.lol
-Port: 443
-Secret: ee2a2fde6145109dee685fb20442f2012376736574692e6c6f6c
 @ProxyMTProto
 </div>
 

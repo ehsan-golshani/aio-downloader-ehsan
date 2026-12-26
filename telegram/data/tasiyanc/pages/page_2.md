@@ -1,8 +1,34 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/10/05 22:38
+📅 آخرین بروزرسانی: 1405/10/06 02:38
 
 ---
+
+## tasiyanc — post 11984
+
+<div align="center"><video src="files/post_11984_tasiyanc_11984.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11984_tasiyanc_11984.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 کارمند یک شرکت خصوصی:
+
+تو یه شرکت خصوصی ۵ سال دارم کار میکنم، اخرش هم مدیر عامل اون شرکت مرد متاهلی بهم پیشنهاد دوستی و رابطه جنسی داد که قبول نکردم و فرم تسویه اورد پر کردم منم اومدم بیرون..
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11983
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
 
 ## tasiyanc — post 11982
 
@@ -271,34 +297,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔴 آنلاین شاپ های ایرانی از هر راهی که به ذهنشون برسه برای جذب مشتری دریغ نمیکنن :
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11961
-
-<div align="center"><video src="files/post_11961_tasiyanc_11961.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11961_tasiyanc_11961.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴پشماتون بریزه با GPT6.3 ASTRA 😺 دیگه میوه‌های به دردنخور و نرسیده نخرید!
-
-این هوش‌‌مصنوعی روی عینک یه نفر که رفته میوه بخره اجرا شده و درجا بعد از تحلیل میوه‌ها، میزان رسیده بودن و کیفیت‌شون رو بهش اعلام میکنه.
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11960
-
-<div align="center"><video src="files/post_11960_tasiyanc_11960.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11960_tasiyanc_11960.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴هوش مصنوعی قراره چند تا شغل رو تو آینده بگا بده و رسما طرف بیکار بشه :
 
 
 @Tasiyanc
