@@ -1,8 +1,81 @@
 # آرشیو کانال tasiyanc - صفحه 194
 
-📅 آخرین بروزرسانی: 1405/10/06 12:22
+📅 آخرین بروزرسانی: 1405/10/06 19:24
 
 ---
+
+## tasiyanc — post 6768
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡️اختصاصی وایرگارد مخصوص  گیم ، وب‌گردی 👑
+
+حجم و کاربر نامحدود 🟢
+
+دانلود 📱 WG tunnel 🕹 iOS WG
+
+آموزش اتصال ⛓
+
+✔️ T.me/Tasiyanc ✅
+</div>
+
+## tasiyanc — post 6767
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+شرمنده ادمین تبادل پستهارو اشتباهی زده ❤️
+</div>
+
+## tasiyanc — post 6762
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تاسیان ( خانواده بزرگ من) ❤️
+</div>
+
+## tasiyanc — post 6732
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+VİP - ⛓️OMEGA ⚡.npvt
+</div>
+
+## tasiyanc — post 6731
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📶 اختصاصی تاسیان 😎
+
+۳سرور سرعتی همه نت ها 🔥
+
+دانلود  وب‌گردی ، اینستاگرام🚀
+
+دانلود برنامه 🕹 IOS 📱 Android 
+
+آموزش اتصال 🔹
+
+✔️ T.me/Tasiyanc ✅
+</div>
+
+## tasiyanc — post 6730
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️⭕️وزیر انرژی آمریکا:
+
+🔻  ممکن است به عنوان بخشی از امتیازاتی که ما ارائه می‌دهیم، بخشی از تحریم‌های ایران لغو شود
+@Tasiyanc ✅
+</div>
+
+## tasiyanc — post 6729
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ايران از زمان قاجار تا قبل پزشكيان ۵ تا جنگ داشته از پزشكيان به بعد شده يه روز در ميون
+@Tasiyanc ✅
+</div>
+
+## tasiyanc — post 6728
+
+<div align="center"><img src="files/post_6728_tasiyanc_6728.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+هیچی سلامتی هنوز آتش بسه
+@Tasiyanc ✅
+</div>
 
 ## tasiyanc — post 6727
 
@@ -122,76 +195,6 @@ INFERNO ⚡ vip.npvt
 🔴شکیرا در جام جهانی 2006 & 2010 & 2014 & 2026
 
 ‏شکیرا حتی از پیکه هم تو فوتبال موفق تره 🤣
-
-@Tasiyanc ✅
-</div>
-
-## tasiyanc — post 6715
-
-<div align="center"><img src="files/post_6715_tasiyanc_6715.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-روز جهانی دوس داشتنو بهتون تبریک میگیم
-@Tasiyanc ✅
-</div>
-
-## tasiyanc — post 6714
-
-<div align="center"><img src="files/post_6714_tasiyanc_6714.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-مسی و رونالدو اگه ایران بدنیا میومدن :
-@Tasiyanc ✅
-</div>
-
-## tasiyanc — post 6712
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-امروز 12 June ، روز جهانی تشکر از آدمیه که زندگی رو برات قشنگتر کرده.
-@Tasiyanc ✅
-</div>
-
-## tasiyanc — post 6711
-
-<div align="center"><img src="files/post_6711_tasiyanc_6711.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تجمعات شبانه
-گشت ارشاد به چاک سینه توجهی نداره اگه بمالید
-@tasiyanc✅
-</div>
-
-## tasiyanc — post 6710
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ری اکشن خنده بازه
-</div>
-
-## tasiyanc — post 6709
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⏺قوه قضایی جمهوری اسلامی حکم اعدام نتانیاهو و ترامپ صادر کرد.
-@Tasiyanc ✅
-</div>
-
-## tasiyanc — post 6708
-
-<div align="center"><img src="files/post_6708_tasiyanc_6708.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-@Tasiyanc Configs⚡🚀.txt
-</div>
-
-## tasiyanc — post 6707
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡️اختصاصی تاسیان 🆕
-
-✅50 کانفیگ تست شده سرعتی
-
-مناسب وب‌گردی ، استریم ، اینستاگرام 🦦
-
-فایل Txt رو باز کنین کانفیگ رو تو آپ 🔐 & 🔐 & 🔐 بزنید پینگ بگیرید وصل شید  🚀
 
 @Tasiyanc ✅
 </div>

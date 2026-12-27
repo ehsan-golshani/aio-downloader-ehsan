@@ -1,8 +1,109 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/10/06 12:22
+📅 آخرین بروزرسانی: 1405/10/06 19:24
 
 ---
+
+## tasiyanc — post 11993
+
+<div align="center"><img src="files/post_11993_tasiyanc_11993.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+پلی‌استیشن ۵ پرو🎮 نیم میلیارد تومان!
+
+قیمتی معادل حدود ۳۰ ماه حداقل دستمزد پایه یک کارگر ایرانی؛ آن هم به شرطی که در تمام این ۳۰ ماه، نه غذا بخورد، نه اجاره‌خانه بدهد و نه اصلاً زندگی کند!
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11992
+
+<div align="center"><video src="files/post_11992_tasiyanc_11992.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11992_tasiyanc_11992.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+مردم استرالیا
+🇦🇺 «کریسمس» رو به این شکل ریختن خیابونا عشق حال کردن
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11991
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸 🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵 💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵 دریافت بصورت رایگان…
+</div>
+
+## tasiyanc — post 11990
+
+<div align="center"><img src="files/post_11990_tasiyanc_11990.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸
+
+🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵
+
+
+💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵
+
+دریافت بصورت رایگان از کانال زیر 👇🅰4
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11989
+
+<div align="center"><video src="files/post_11989_tasiyanc_11989.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11989_tasiyanc_11989.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴این پسر اهل کردستان عراق🇮🇶 همزمان با دوتا داف خوشگل ازدواج کرده و جشن عروسی مجللی برای خودش میگیره؛
+
++ ولی خوشی ایشون چندان دوام نمیاره و پس از ده روز از ازدواجش تصادف می‌کنه و میمیره
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11988
+
+<div align="center"><video src="files/post_11988_tasiyanc_11988.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11988_tasiyanc_11988.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴زنی چند بار به صورت مرد سیلی زد، اما مرد هیچ واکنشی نشون نمیده؛ زن وقتی خواست خودرو طرفو داغون کنه، یه اتفاق غیر منتظره براش افتاد :
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11987
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند! 🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند. 🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅ ⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی…
+</div>
+
+## tasiyanc — post 11986
+
+<div align="center"><img src="files/post_11986_tasiyanc_11986.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند!
+
+🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند.
+
+🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅
+
+⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی به پرداخت هیچ هزینه‌ای ندارد.
+
+🔒 همین حالا در مسابقه حدس نتایج هفته آینده شرکت کن:🅰g4
+
+🌐 https://tipradar.ai/fa/weekly-prediction
+</div>
 
 ## tasiyanc — post 11985
 
@@ -186,119 +287,5 @@ https://jhet0n.online/fa/?btag=2786270
 🔒 همین حالا در مسابقه حدس نتایج هفته آینده شرکت کن:🅰g3
 
 🌐 https://tipradar.ai/fa/weekly-prediction
-</div>
-
-## tasiyanc — post 11972
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-مناسب وبگردی و جمنای ✅
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11971
-
-<div align="center"><video src="files/post_11971_tasiyanc_11971.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11971_tasiyanc_11971.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 سری جدید 😺 GBT3 ASTRA تشخیص داد که حتی آنا د آرماس هم نتونست جلوی خودشو بگیره و تو مصاحبه با سیدنی سوئینی همش به ممه های سیدنی خیره شده بود :
-
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11970
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکشن رسمی سایت دربی بت
-
-🌐 DerbyBet.com
-
-💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
-
-🆔 @DerbyBet
-</div>
-
-## tasiyanc — post 11969
-
-<div align="center"><img src="files/post_11969_tasiyanc_11969.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
-✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
-
-✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
-
-⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
-⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
-⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
-⬅️ برداشت‌های آنی و بدون معطلی
-⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r3
-✅ https://DerbyBet.com
-📩 @Derbybet
-</div>
-
-## tasiyanc — post 11968
-
-<div align="center"><video src="files/post_11968_tasiyanc_11968.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11968_tasiyanc_11968.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴فیلمی وایرال شده از یه بلاگر و یوتوبر معروف هندی 🇮🇳 که هندیارو دعوت میکرد بیاید روسیه عشق و حال کنین ، بلاخره چند تا روس میرن بالا سرش انقد میزنن صدا سگ میده :
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11967
-
-<div align="center"><video src="files/post_11967_tasiyanc_11967.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11967_tasiyanc_11967.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴توی مشهد دو تا عراقی‌🇮🇶 داشتن به یه دختر ایرانی مزاحمت ایجاد میکردن که یه پسر از راه رسید و این شکلی از خجالت‌شون در اومد.
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11966
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸 🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵 
-💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵 دریافت بصورت رایگان…
-</div>
-
-## tasiyanc — post 11965
-
-<div align="center"><img src="files/post_11965_tasiyanc_11965.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸
-
-🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵
-
-
-
-💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵
-
-دریافت بصورت رایگان از کانال زیر 👇🅰2
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
 </div>
 
