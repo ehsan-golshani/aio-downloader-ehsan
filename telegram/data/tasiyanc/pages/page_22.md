@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 22
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 11553
+
+<div align="center"><video src="files/post_11553_tasiyanc_11553.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11553_tasiyanc_11553.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵پشـماتون بـریزه ، یه نـفر از خـانواده این دخـترخانم کلاهـبرداری میکنه، اینا بعد چند سال رفتن تو دادگـاه، بالاخره حکم جـلبش رو میگیرن و با پـلیس میرن سراغ کلاهبرداره که بگیرنش؛
+پلـیس از این دخترخانـم خوشش میاد و همون‌جا ازش خواستگاری می‌کنه که بابای دختره جواب منفی میده، پلیسه هم متهمو ول‌میکنه فرار کنه
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11552
 
@@ -247,23 +262,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 . ⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐 اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦 📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇 https://t.me/+Qej4hrwIZsU0NmQ0 https://t.me/+Qej4hrwIZsU0NmQ0 🎯نمونه سود…
-</div>
-
-## tasiyanc — post 11533
-
-<div align="center"><img src="files/post_11533_tasiyanc_11533.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-.
-⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐
-
-اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦
-
-📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇
-
-https://t.me/+Qej4hrwIZsU0NmQ0
-https://t.me/+Qej4hrwIZsU0NmQ0
-
-🎯نمونه سود 5 ملیونی ما از میکس فوتبال اروپا💵🅰3
 </div>
 

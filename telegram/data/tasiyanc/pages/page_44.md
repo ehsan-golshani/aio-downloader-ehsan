@@ -1,8 +1,14 @@
 # آرشیو کانال tasiyanc - صفحه 44
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 11030
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+طبق برخی گزارشات رسانه های اسراییل بی‌بی نتانیاهو از آیزنکوت پیشی گرفته
+</div>
 
 ## tasiyanc — post 11029
 
@@ -260,19 +266,6 @@
 🔵 پدری که یک‌تنه یک شبکه قاچاق انسان رو متلاشی کرد تا دختر ۱۴ سالشو نجات بده!
 
 یک ماه کابوس، یک دختر ربوده‌شده و پدری که حاضر نبود تسلیم بشه… «فرانک جروسی» اهل نیویورک برای پیدا کردن دخترش به دل خطر زد و به یک کشتی یورش برد؛ اقدامی که به متلاشی شدن یک شبکه قاچاق انسان هم کمک کرد...
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11010
-
-<div align="center"><video src="files/post_11010_tasiyanc_11010.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11010_tasiyanc_11010.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵«ویدیو وایرال شده پشم ریزون» از دعوا و درگیری یکی از زنان حامی حکومت با ترامپ پلاستیکی در تجریش که پشت میله ها وایستاده ، ترامپ پلاستیکی پشماش ریخته :
-
 
 💋 @Tasiyanc
 </div>

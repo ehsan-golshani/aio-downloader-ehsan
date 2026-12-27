@@ -1,8 +1,24 @@
 # آرشیو کانال tasiyanc - صفحه 41
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 11091
+
+<div align="center"><video src="files/post_11091_tasiyanc_11091.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11091_tasiyanc_11091.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 وقتی مسافرای اسنپ، راننده رو هم به مقصد می‌رسونن!
+این دو رفیق از ساری به مقصد رشت اسنپ می‌گیرن، اما وسط راه راننده خوابش می‌گیره و ماجرا یه‌جور دیگه پیش می‌ره!
+در نهایت این دوتا مسافر مجبور می‌شن خودشون پشت فرمون بشینن و راننده رو از ساری تا رشت برسونن!
+ایرانی جماعت واقعاً از هر موقعیتی یه خاطره می‌سازه!
+
+
+⚡ @Tasiyanc
+</div>
 
 ## tasiyanc — post 11090
 
@@ -319,17 +335,5 @@ https://t.me/+RwajvZ55XSo5OWM0
 تا اینکه خدا به جبرئیل دستور داد که به حضرت زهرا خبر انقلاب اسلامی ایران رو بده و ایشون آروم شدن.
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11070
-
-<div align="center"><video src="files/post_11070_tasiyanc_11070.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11070_tasiyanc_11070.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 ویدیو وایرال شده ۲۴ ساعت اخیر با ۱۱ میلیون ویو از دانشگاه آزاد مشهد
-
-⚡ @Tasiyanc
 </div>
 

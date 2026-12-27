@@ -1,8 +1,24 @@
 # آرشیو کانال tasiyanc - صفحه 43
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 11050
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🆕 اپلیکیشن MelBet 🔄
+
+🎁 کد هدیه 100 دلاری: Sport100
+
+🤝 اسپانسر رسمی جام جهانی
+🚨 کاملترین برنامه موبایل
+☄️ صرافی معتبر
+🤖 ربات راهنما
+
+🇮🇷 برای تغییر زبان برنامه، زبان موبایل خود را تغییر دهید.🅰r7
+✅ ورود به اپلیکیشن بدون فیلترشکن
+</div>
 
 ## tasiyanc — post 11049
 
@@ -268,11 +284,5 @@ https://t.me/+VmekrTukXnphNmU0
 📱@lenzbet_official
 
 📱 https://www.lenz89bet.online
-</div>
-
-## tasiyanc — post 11030
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-طبق برخی گزارشات رسانه های اسراییل بی‌بی نتانیاهو از آیزنکوت پیشی گرفته
 </div>
 

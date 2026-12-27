@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 64
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 10612
+
+<div align="center"><video src="files/post_10612_tasiyanc_10612.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10612_tasiyanc_10612.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+فک کن طرف چند میلیارد هزینه کرده واسه عروسیش کلی کلاس رقص رفتن بعد یه توله سگ فامیل تو جایی که نباید بیاد ، میاد میرینه به فیلم :
+
+پیونشت : درس امروز توله سگ به عروسی دعوت نکردن رو مد کنیم
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 10610
 
@@ -302,19 +316,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 💎عضویت محدود سریع اقدام کنید
 ✅
-</div>
-
-## tasiyanc — post 10591
-
-<div align="center"><video src="files/post_10591_tasiyanc_10591.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10591_tasiyanc_10591.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴فک کن داری با خیال راحت تو مسیر خودت رانندگی میکنی، بی خبر از اینکه یه حرومزاده و حیوان دوپا رم کرده، سر پیچ تو جاده دو طرفه یهو تصمیم میگیره که سبقت میگیره و با سرعت میاد به سمت شما...!
-
-اینجور آدما باید برن زندان و گواهینامشون برای همیشه باطل بشه.
-
-@Tasiyanc
 </div>
 

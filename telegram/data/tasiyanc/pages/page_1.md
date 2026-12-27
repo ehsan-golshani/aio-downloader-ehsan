@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 12005
+
+<div align="center"><video src="files/post_12005_tasiyanc_12005.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12005_tasiyanc_12005.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴یه دختر جانفدا: بچه‌هاتون بفرستید ماست و نوشابه بخرن چون اگه ۱۸ام بیان بیرون و بکشیمشون تقصیر خودشونه
+
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 12004
 
@@ -266,18 +279,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 🔒 همین حالا در مسابقه حدس نتایج هفته آینده شرکت کن:🅰g4
 
 🌐 https://tipradar.ai/fa/weekly-prediction
-</div>
-
-## tasiyanc — post 11985
-
-<div align="center"><video src="files/post_11985_tasiyanc_11985.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11985_tasiyanc_11985.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴این شاهکار جدید در یکی از مساجد اصفهان اتفاق افتاده که با نوای «زینب،زینب» حاضرین دارن بالشت هاشونو رو میکوبن زمین یا به اصطلاح «بالشت بازی» میکنن :
-
-
-@Tasiyanc
 </div>
 

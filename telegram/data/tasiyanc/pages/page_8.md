@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 8
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 11854
+
+<div align="center"><video src="files/post_11854_tasiyanc_11854.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11854_tasiyanc_11854.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+توی هند🇮🇳 یه پسر توی شهربازی جلوی دخترا جو گیر شد خواست حرکتی بزنه که به این شکل خودشو بگا داد و فوت کرد :
+با دلقک بازی هیچ دختری عاشق پسری نمیشه خودتو بگا نده رفیق
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11853
 
@@ -257,19 +270,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 ⛓آموزش اتصال تصویری
 برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
 مناسب دانلود ⬇️ جمنای 🤖 اینستاگرام 📸
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11834
-
-<div align="center"><video src="files/post_11834_tasiyanc_11834.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11834_tasiyanc_11834.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻به تازگی یه چالش راه افتاده که پسرا برای اولین بار، دوس دخترشون رو «همسرم» صدا میزنن و اما جوری که دخترا ذوق میکنن جالبه.
 
 
 💋 @Tasiyanc

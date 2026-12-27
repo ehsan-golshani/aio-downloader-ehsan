@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 11962
+
+<div align="center"><video src="files/post_11962_tasiyanc_11962.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11962_tasiyanc_11962.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 آنلاین شاپ های ایرانی از هر راهی که به ذهنشون برسه برای جذب مشتری دریغ نمیکنن :
+
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 11961
 
@@ -268,13 +281,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11942
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️‍🔥 به دلیل برد سنگین $4000 دلاری دیشب - به 100 نفر اولی که جوین بدن 50دلار هدیه تعلق میگیره - عجله کن پس‼️
-اینجا هم پول درمیاری هم هدیه میگیری🚀
-https://t.me/+RwLfYa9xoVE4ZGVk
 </div>
 

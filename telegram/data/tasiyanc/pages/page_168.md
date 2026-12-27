@@ -1,8 +1,14 @@
 # آرشیو کانال tasiyanc - صفحه 168
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 7689
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+گللللللللللل برا نروژ 🔥 هالللللند
+</div>
 
 ## tasiyanc — post 7688
 
@@ -179,11 +185,5 @@ Fast ⚡ Unlimited.npvt
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 فستیوال این مادرقهبه ها تموم نشد؟
-</div>
-
-## tasiyanc — post 7652
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-☕⚡Mocha Fast.npvt
 </div>
 

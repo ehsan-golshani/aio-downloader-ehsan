@@ -1,8 +1,12 @@
 # آرشیو کانال tasiyanc - صفحه 219
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 6044
+
+<div align="center"><img src="files/post_6044_tasiyanc_6044.jpg" alt="Photo"></div>
 
 ## tasiyanc — post 6043
 
@@ -127,11 +131,5 @@
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 اپل آیدی لاک میشه
-</div>
-
-## tasiyanc — post 6021
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-من سه تا اپل ایدی سرش بگا دادم
 </div>
 

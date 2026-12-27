@@ -1,8 +1,20 @@
 # آرشیو کانال tasiyanc - صفحه 30
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 11387
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
 
 ## tasiyanc — post 11386
 
@@ -273,21 +285,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 ✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r23
 ✅ https://DerbyBet.com
 📩 @Derbybet
-</div>
-
-## tasiyanc — post 11367
-
-<div align="center"><video src="files/post_11367_tasiyanc_11367.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11367_tasiyanc_11367.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵وقتی امپراتوری روم مقابل قدرت ایران زانو زد 👑
-
-روایتی حماسی از نبرد شاپور دوم ساسانی و ژولیان امپراتور روم؛ جایی که شکوه و اقتدار ایران، تاریخ رو به لرزه درآورد!
-این ویدیو اون‌قدر باشکوه و تأثیرگذاره که بعیده فقط یک‌بار تماشاش کنید. من چندین بار دیدمش و هر بار حس غرور عجیبی وجودم رو فرا گرفت...
-ایران فقط یک سرزمین نیست؛ پشت این نام، هزاران سال تاریخ و شکوه خوابیده...
-
-💋 @Tasiyanc
 </div>
 

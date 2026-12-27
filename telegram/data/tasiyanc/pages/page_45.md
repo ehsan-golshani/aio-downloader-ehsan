@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 45
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 11010
+
+<div align="center"><video src="files/post_11010_tasiyanc_11010.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11010_tasiyanc_11010.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵«ویدیو وایرال شده پشم ریزون» از دعوا و درگیری یکی از زنان حامی حکومت با ترامپ پلاستیکی در تجریش که پشت میله ها وایستاده ، ترامپ پلاستیکی پشماش ریخته :
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11009
 
@@ -298,19 +311,5 @@
 
 بازپرداخت شرط میکس در صورت تک باخت شدن پیش‌بینی ها 
 💸🅰g3
-</div>
-
-## tasiyanc — post 10990
-
-<div align="center"><video src="files/post_10990_tasiyanc_10990.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10990_tasiyanc_10990.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 دکتر فاطمه آژیر درباره ترکیبات مایع منی و بلعیدن آن که می‌تونه بد باشه یا خوب توضیح داد ؛
-
-به گفته‌ی او، مایع منی سمی یا کثیف نیست و بخش عمده‌ش از آب تشکیل شده؛ در کنار پروتئین‌ها، آنزیم‌ها و ترکیبات دیگه‌ای مثل PH قلیایی‌ه‍ که باعث بوی خاصش می‌شه.
-به گفته‌ی دکتر آژیر، بلعیدن مایع منی در صورت مشخص بودن وضعیت عفونت‌های مقاربتی شریک جنسی، لزوماً خطرناک نیست؛ بااین‌حال، احتمال انتقال عفونت از طریق رابطه دهانی همچنان وجود داره.
-💋 @Tasiyanc
 </div>
 

@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 53
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 10846
+
+<div align="center"><video src="files/post_10846_tasiyanc_10846.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10846_tasiyanc_10846.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵اینجا میفهمید دقیقا چرا باید عکس بچه‌مونو تو فضای مجازی پست یا استوری کنیم ( حتما ببینید ویدیو رو)
+
+جدیدا یکی از فامیلای من وقتی اینستاگرام میرم ۱۰ تا استوری پشت هم توله سگشو استوری می‌کنه حس می‌کنه همه عاشقشن
+﻿
+⚡ @Tasiyanc
+</div>
 
 ## tasiyanc — post 10845
 
@@ -258,24 +272,5 @@ https://t.me/+zhWRXOtmyEE5ZjVk
 
 🇮🇷 برای تغییر زبان برنامه، زبان موبایل خود را تغییر دهید. R21🅰
 ✅ ورود به اپلیکیشن بدون فیلترشکن
-</div>
-
-## tasiyanc — post 10826
-
-<div align="center"><img src="files/post_10826_tasiyanc_10826.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-▶️ دیدار فوق حساااااس منچستر یونایتد و اتلتیکو مادرید رو با آپشن های تخصصی در MelBet پیشبینی کنید! 🔥
-
-💵 امکان شارژ کارت بکارت و هات ووچر
-🎁 قرعه کشی و آفر های جذاب با جوایز ویژه
-🌐 دانلود مستقیم اپلیکیشن اندروید
-🤝 اسپانسر رسمی لالیگا
-🇮🇷 پشتیبانی از زبان فارسی
-✍️ حرفه ای، مطمئن و در کلاس جهانی پیشبینی کنید!
-
-برای ورود به سایت فیلترشکن خود را خاموش کنید!
-‌✅ Link 🔜 MelBet1.net
-✅‌ Link 🔜 MelBet1.net
 </div>
 

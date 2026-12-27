@@ -1,8 +1,14 @@
 # آرشیو کانال tasiyanc - صفحه 215
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 6150
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+New🚀@Tasiyanc.conf
+</div>
 
 ## tasiyanc — post 6149
 
@@ -199,11 +205,5 @@ Fast2⚡@Tasiyanc.conf
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ⚡Premium Fast 🗿.npvt
-</div>
-
-## tasiyanc — post 6126
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-هردفم باید بگیم دیگه ری اکشنو😭
 </div>
 

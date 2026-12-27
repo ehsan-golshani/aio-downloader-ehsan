@@ -1,8 +1,14 @@
 # آرشیو کانال tasiyanc - صفحه 205
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 6404
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+نتا داره بگ* می‌ره اختلال رو همراه اول
+</div>
 
 ## tasiyanc — post 6403
 
@@ -190,12 +196,5 @@
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ۸۰۰ گیگ ـ کانفیگ همراه با ساب در چنل پروکسی درج شد T.me/TasiyanProxy
-</div>
-
-## tasiyanc — post 6374
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-۸۰۰ گیگ ـ کانفیگ همراه با ساب در چنل پروکسی درج شد
-T.me/TasiyanProxy
 </div>
 

@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 59
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 10720
+
+<div align="center"><video src="files/post_10720_tasiyanc_10720.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10720_tasiyanc_10720.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 خبرنگار: خبر داری دلار شده ۲۷٠ تومن؟
+
+یه خانم تو تجمعات: اره ولی ما بخاطر وطنمون اومدیم، اگه ما نبودیم دلار حتی گرون ترم میشد
+
+⚡ @Tasiyanc
+</div>
 
 ## tasiyanc — post 10719
 
@@ -314,21 +328,6 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🚨ابوالفضل بازرگان ، کارشناس صداوسیما: در صورت حمله اتمی به تهران سه‌میلیون نفر کشته خواهند شد!
-
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10696
-
-<div align="center"><video src="files/post_10696_tasiyanc_10696.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10696_tasiyanc_10696.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 امروز October 5، روز جهانی فَحشاس.
-
-امروز باید تعارف بزارید کنار و غرق شهوت ، خوشی و هوس باشید
 
 
 ⚡ @Tasiyanc

@@ -1,8 +1,21 @@
 # آرشیو کانال tasiyanc - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/10/06 02:38
+📅 آخرین بروزرسانی: 1405/10/06 12:22
 
 ---
+
+## tasiyanc — post 11834
+
+<div align="center"><video src="files/post_11834_tasiyanc_11834.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11834_tasiyanc_11834.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻به تازگی یه چالش راه افتاده که پسرا برای اولین بار، دوس دخترشون رو «همسرم» صدا میزنن و اما جوری که دخترا ذوق میکنن جالبه.
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11833
 
@@ -270,20 +283,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 تلویزیون هند بدون اینکه فکر ایست قلبی مخاطباش باشه این شعبده بازی عجیب و شاهکارو پخش کرد و باعث ریختن پشماشون شد
 
 اصنم نخ بهش وصل نیست 😐😂
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11814
-
-<div align="center"><video src="files/post_11814_tasiyanc_11814.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11814_tasiyanc_11814.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻یه شهروند ایرانی خطاب به ترامپ و نتانیاهو:
-شما میخواستین مارو بکشین ولی ما از گرسنگی میمیریم اینجا از سرما میمیریم
-نیازی نکرده شما مارو بکشین مسئولین ما خودشون قاتلن
 
 💋 @Tasiyanc
 </div>
