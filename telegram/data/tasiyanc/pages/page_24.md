@@ -1,8 +1,45 @@
 # آرشیو کانال tasiyanc - صفحه 24
 
-📅 آخرین بروزرسانی: 1405/10/06 19:24
+📅 آخرین بروزرسانی: 1405/10/06 23:51
 
 ---
+
+## tasiyanc — post 11522
+
+<div align="center"><img src="files/post_11522_tasiyanc_11522.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅میکس VIP امشب بصورت رایگان‼️
+        
+     
+باضریب⬅️2.46📊 گذاشتماینجا حتما استفاده کنید💎
+
+💵خودم 500دلار زدم که میشه 1323دلار🔥
+                                 ⬇️👇⬇️
+            🚫فرم VIP رایگان شرطبندی↙️
+
+◀️رفقا اینجا(آرون تیپ) عضو گیری محدوده 👇🅰r3
+
+@ARON_TIP @ARON_TIP  @ARON_TIP
+            💎💯   100درصد وینه💯💎
+</div>
+
+## tasiyanc — post 11521
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵مجموعه ۹ سرور اختصاصی روسیه 🇷🇺 پرسرعت برای اندروید و آیفون برنامه NPV Tunnel 🌟
+
+تست شده با تمام اوپراتورها و وای‌فای 🛜🛜🛜🛜
+با وارد کردن این فایل داخل نپستر ۹ کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید
+آموزش اتصال ⚡
+
+برنامه اندروید🕹
+
+دانلود برنامه آیفون 📱
+
+
+⚡ @Tasiyanc
+</div>
 
 ## tasiyanc — post 11520
 
@@ -246,17 +283,5 @@ https://t.me/+gagcxCKK4QQzNGI8
 https://t.me/+gagcxCKK4QQzNGI8
 
 🎯نمونه سود 5 ملیونی ما از فوتبال اروپا💵
-</div>
-
-## tasiyanc — post 11502
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ترامپ ک*ص ننت
-</div>
-
-## tasiyanc — post 11501
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-قطعی بشه مام میشیم عزیز دل خیلیا مثل جنگ ۴۰ روزه!
 </div>
 

@@ -1,8 +1,20 @@
 # آرشیو کانال tasiyanc - صفحه 25
 
-📅 آخرین بروزرسانی: 1405/10/06 19:24
+📅 آخرین بروزرسانی: 1405/10/06 23:51
 
 ---
+
+## tasiyanc — post 11502
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ترامپ ک*ص ننت
+</div>
+
+## tasiyanc — post 11501
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+قطعی بشه مام میشیم عزیز دل خیلیا مثل جنگ ۴۰ روزه!
+</div>
 
 ## tasiyanc — post 11500
 
@@ -249,24 +261,5 @@ https://t.me/+4iOoNe8EvMNkY2Vk
 نمایندگان مجلس طرح دوفوریتی‌ای را مطرح کرده‌اند که بر اساس آن، حداقل مجازات قتل فرزند توسط پدر از ۳ تا ۱۰ سال حبس به ۲۵ سال زندان افزایش پیدا می‌کند و محکومان مشمول هیچ‌گونه بخششی نخواهند شد.
 حالا باید دید این طرح به تصویب می‌رسد یا نه...
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11481
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰g30 https://t.me/+yuNWNQ9zSYFhMWJk https://t.me/+yuNWNQ9zSYFhMWJk
-</div>
-
-## tasiyanc — post 11480
-
-<div align="center"><img src="files/post_11480_tasiyanc_11480.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷
-
-🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
-5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰g30
-https://t.me/+yuNWNQ9zSYFhMWJk
-https://t.me/+yuNWNQ9zSYFhMWJk
 </div>
 

@@ -1,8 +1,26 @@
 # آرشیو کانال tasiyanc - صفحه 11
 
-📅 آخرین بروزرسانی: 1405/10/06 19:24
+📅 آخرین بروزرسانی: 1405/10/06 23:51
 
 ---
+
+## tasiyanc — post 11804
+
+<div align="center"><img src="files/post_11804_tasiyanc_11804.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻بعد از انتخاب نازنین شریفیان به عنوان یک ایرانی‌تبار دیگر در کابینه جدید اسرائیل🇮🇱؛ وزیر گردشگری شد!
+
+«مئیرَو بن‌آری» با ریشه خانوادگی ایرانی، به‌عنوان وزیر گردشگری در دولت جدید گادی آیزنکوت منصوب شده است. پدر او ایرانی‌تبار است و خانواده‌اش از ایران به اسرائیل مهاجرت کرده‌اند.
+تصور کنید در جمهوری اسلامی، فردی با ریشه اسرائیلی به یکی از جایگاه‌های مهم کابینه منصوب می‌شد؛ واکنش جریان‌های تندرو چه بود؟
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11803
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰21 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
 
 ## tasiyanc — post 11802
 
@@ -250,30 +268,5 @@ https://jhet0n.online/fa/?btag=2786270
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11783
-
-<div align="center"><video src="files/post_11783_tasiyanc_11783.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11783_tasiyanc_11783.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 این برج در خیابان فرشته تهران متری ۱۰ هزار دلار قیمت دارد
-یعنی یک واحد ۴۰۰ متری، ۴ میلیون دلار
-
-با ۴ میلیون دلار تو آمریکا میشه جزیره خرید.
-
-‌
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11782
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-اپلیکیشن اختصاصی آمیتیس‌بت📱
-سریع، آسان و آنی👑
-https://AmitisBet.com/
 </div>
 

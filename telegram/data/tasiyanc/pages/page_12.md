@@ -1,8 +1,33 @@
 # آرشیو کانال tasiyanc - صفحه 12
 
-📅 آخرین بروزرسانی: 1405/10/06 19:24
+📅 آخرین بروزرسانی: 1405/10/06 23:51
 
 ---
+
+## tasiyanc — post 11783
+
+<div align="center"><video src="files/post_11783_tasiyanc_11783.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11783_tasiyanc_11783.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 این برج در خیابان فرشته تهران متری ۱۰ هزار دلار قیمت دارد
+یعنی یک واحد ۴۰۰ متری، ۴ میلیون دلار
+
+با ۴ میلیون دلار تو آمریکا میشه جزیره خرید.
+
+‌
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11782
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+اپلیکیشن اختصاصی آمیتیس‌بت📱
+سریع، آسان و آنی👑
+https://AmitisBet.com/
+</div>
 
 ## tasiyanc — post 11781
 
@@ -305,45 +330,5 @@ R20🅰
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11762
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
-</div>
-
-## tasiyanc — post 11761
-
-<div align="center"><img src="files/post_11761_tasiyanc_11761.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡️ ریتزوبت  ⚙️ آنلاین، آسان، مطمئن
-
-‌‌‌‌‌ 🔥آث میلان _ یاندرلند🔥
-⚽️🔥کسب‌درآمد با پیشبینی فوتبال 🔥⚽️
-
-🔹در سایت معتبر ریتزوبت🔹
-
-💎امنیت مالی شما 0️⃣0️⃣1️⃣🔤تضمینی
-💎ضرایب رقابتی با سایت های جهانی
-💎داشتن گواهی نامه های معتبر اروپایی ریتزوبت
-💎 0️⃣0️⃣1️⃣🔤 بونوس اولین واریز
-💎 هدیه پروموکد هفتگی
-💎انواع روش‌های شارژ با درگاه امن🗝
-💳  درگاه کارت فعال برای کاربران ایرانی
-
-👾اپلیکیشن موبایل برای اندروید👾
-
-💎ثبتنام کن، سرمایتو چندبرابر کن👇
-🌐 https://RitzoBet.com
-R19🅰
-🌐پشتیبان فارسی سایت ریتزوبت 👇
-🟢@RitzoBetsupports
 </div>
 

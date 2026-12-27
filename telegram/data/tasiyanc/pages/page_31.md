@@ -1,8 +1,48 @@
 # آرشیو کانال tasiyanc - صفحه 31
 
-📅 آخرین بروزرسانی: 1405/10/06 19:24
+📅 آخرین بروزرسانی: 1405/10/06 23:51
 
 ---
+
+## tasiyanc — post 11377
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👼15 کانفیگ نامحدود و پرسرعت اختصاصی « وایرگارد» 👼
+
+مناسب دانلود ⬇️ گیم 🎮 اینستاگرام 📸
+
+حجم و کاربر نامحدود 🟢
+
+تست شده با تمام اپراتورها
+
+دانلود 📱Android🕹  iOS
+
+آموزش اتصال با WgTunnel ⛓
+
+آموزش اتصال با فیلترشکن Windscribe ⛓
+
+
+فایل ZIP را در برنامه WG TUNNEL باز کنید
+
+اتصال امن برای همه 🇮🇷
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11376
+
+<div align="center"><video src="files/post_11376_tasiyanc_11376.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11376_tasiyanc_11376.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵اگه عقلتونو بدید دست دودولتون، آخرش همچین فاجعه‌ای بزرگ به بار میاد!
+
+شاهکاری که جنسن هوانگ « مدیرعامل انویدیا» رقم زده، رسماً در حد یک بگایی تاریخی بوده؛ نه‌تنها زندگی شخصی خودش رو به فنا داده، بلکه ماجرا به ضرر و زیان 200.000.000.000 میلیارد دلاری و ضربه‌ای سنگین به انویدیا هم کشید و این شرکت نزدیک بگایی رفته !
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11375
 
@@ -284,31 +324,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 حتی وقتی تو خسته‌ای و انگیزه‌ای برای ادامه دادن نداری، توی بدنت میلیون‌ها اتفاق شگفت‌انگیز در جریانه! ❤️
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11356
-
-<div align="center"><video src="files/post_11356_tasiyanc_11356.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11356_tasiyanc_11356.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵یه توریست خانم هلندی اومده شیراز، صبح زود با صحنه‌ای روبه‌رو شده که اصلاً انتظارشو نداشته!
-
-چند تا از هموطنا مشغول کفتر‌بازی بودن😂 و حسابی پشمای بانو ریخته !
-ویدیوش رو تو پیجش منتشر کرده و تا الان بیشتر از ۵ میلیون بازدید گرفته!
-فقط کامنت هموطنان:|
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11355
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکیشن اندروید سایت ریتزوبت 🔥
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 🤑
-#شرطبندی
-♦️ آموزش شارژ حساب با کریپتو
-♦️ آموزش شارژ حساب ریالی در ریتزوبت
 </div>
 

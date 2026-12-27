@@ -1,8 +1,36 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/10/06 19:24
+📅 آخرین بروزرسانی: 1405/10/06 23:51
 
 ---
+
+## tasiyanc — post 11952
+
+<div align="center"><img src="files/post_11952_tasiyanc_11952.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 فوری، رسانه صابرین نیوز وابسته به سپاه🇮🇷:
+تا ساعاتی دیگر عملیات انتقام ترور «شهید مجید یوسف پرسه» انجام می‌شود.
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11951
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب وبگردی و جمنای ✅
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11950
 
@@ -254,20 +282,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11932
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکسمون عالی برد شد ❤️✅🅰r30 ✈️@Tabanii_Mafia
-</div>
-
-## tasiyanc — post 11931
-
-<div align="center"><img src="files/post_11931_tasiyanc_11931.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکسمون عالی برد شد ❤️✅🅰r30
-✈️@Tabanii_Mafia
 </div>
 

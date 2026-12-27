@@ -1,8 +1,35 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/10/06 19:24
+📅 آخرین بروزرسانی: 1405/10/06 23:51
 
 ---
+
+## tasiyanc — post 11885
+
+<div align="center"><video src="files/post_11885_tasiyanc_11885.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11885_tasiyanc_11885.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+« ویدیو وایرال شده » چندتا تیک تاکر ایرانی🇮🇷 که دارن مواد می‌زنن و مشروب میخورن توی تیک تاک پست کردن و حسابی سروصدا کرده!
+
+وضعیت خیلی خرابه
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11884
+
+<div align="center"><video src="files/post_11884_tasiyanc_11884.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11884_tasiyanc_11884.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یه زوج ایـرانـی به مناسبت ازدواجشون، این کلیپ خیره کننده رو منتشر کردن که حسابی سروصدا کرده :
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11883
 
@@ -295,32 +322,5 @@ T.ME/IRANOFF_1XBET
 میکس عالی برد شد❤️
 ☑️🅰r26 
 ✔️@Tipster_Mafiaa
-</div>
-
-## tasiyanc — post 11865
-
-<div align="center"><img src="files/post_11865_tasiyanc_11865.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️
-☑️🅰r26
-
-✔️@Tipster_Mafiaa
-</div>
-
-## tasiyanc — post 11864
-
-<div align="center"><video src="files/post_11864_tasiyanc_11864.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11864_tasiyanc_11864.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴جادوگر غنایی
-🇬🇭 معروف به پیشگو :
-
-هفته ی دیگه جنگ «ایران و آمریکا» مجددا آغاز میشه.
-
-
-💋 @Tasiyanc
 </div>
 

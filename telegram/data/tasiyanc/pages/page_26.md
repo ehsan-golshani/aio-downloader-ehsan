@@ -1,8 +1,27 @@
 # آرشیو کانال tasiyanc - صفحه 26
 
-📅 آخرین بروزرسانی: 1405/10/06 19:24
+📅 آخرین بروزرسانی: 1405/10/06 23:51
 
 ---
+
+## tasiyanc — post 11481
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰g30 https://t.me/+yuNWNQ9zSYFhMWJk https://t.me/+yuNWNQ9zSYFhMWJk
+</div>
+
+## tasiyanc — post 11480
+
+<div align="center"><img src="files/post_11480_tasiyanc_11480.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷
+
+🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
+5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰g30
+https://t.me/+yuNWNQ9zSYFhMWJk
+https://t.me/+yuNWNQ9zSYFhMWJk
+</div>
 
 ## tasiyanc — post 11479
 
@@ -261,44 +280,5 @@ https://t.me/+gYDRnUG5OX03MWJk
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11461
-
-<div align="center"><img src="files/post_11461_tasiyanc_11461.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 معرفی «Defyx VPN 📱» یه فیلترشکن جدید برای تست بنر پست حتما باز کنید
-(برای دوستانی که نتونستن با سایفون وصل شن)
-
-اگه دنبال یه VPN جدید هستید، Defyx رو هم امتحان کنید.
-پایبند به حریم خصوصی و No-Logs
-متن‌باز با مجوز MIT
-از روش‌های اتصال مختلف پشتیبانی می‌کنه اگه تیک های زده شده در بنر براتون کار نکرد از پروتکل های دیگر استفاده کنید مثل WARP - MITM
-🔴تنظیمات پیشنهادی و راهنمای اتصال رو قدم به قدم داخل بنر گذاشتم؛ قبل از اتصال حتماً عکس رو ببینید.
-
-دانلود نسخه اندروید 🕹
-دانلود نسخه آیفون 📱
-
-اطلاعات تکمیلی درباره پروژه Defyx 📱
-
-توسعه‌دهنده: UnboundTech UG (haftungsbeschränkt)
-برلین، آلمان
-نظراتتون از طریق دایرکت کانال یا گروه به اشتراک بزارید
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11460
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکشن رسمی سایت دربی بت
-
-🌐 DerbyBet.com
-
-💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
-
-🆔 @DerbyBet
 </div>
 

@@ -1,8 +1,36 @@
 # آرشیو کانال tasiyanc - صفحه 28
 
-📅 آخرین بروزرسانی: 1405/10/06 19:24
+📅 آخرین بروزرسانی: 1405/10/06 23:51
 
 ---
+
+## tasiyanc — post 11441
+
+<div align="center"><video src="files/post_11441_tasiyanc_11441.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11441_tasiyanc_11441.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 نجات معجزه‌آسای یک دانشجو از حادثه ریزش کمددیواری!
+
+ویدیویی از خوابگاهی در شهر «کوتا» هند وایرال شده که لحظه سقوط ناگهانی یک کمد دیواری رو درست کنار یک دانشجو نشون می‌ده. کمد در آستانه سقوط روی سرش بود، اما دانشجو با خوش‌شانسی از این حادثه جون سالم به در برد!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11440
+
+<div align="center"><img src="files/post_11440_tasiyanc_11440.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 ۱۴۶ سال زندان برای زنی که خودش را دختر ۱۳ ساله جا زده بود و با پسرای کم سن سال سکس میکرد!
+
+آلیسا زینگر، زن ۲۲ ساله آمریکایی در فلوریدا، به اتهام سوءاستفاده جنسی (سکس) از چندین پسر ۱۳ و ۱۴ ساله به ۱۴۶ سال زندان محکوم شده.
+این زن با جا زدن خودش به‌عنوان یک نوجوان ۱۳ ساله، اعتماد قربانی‌ها رو جلب می‌کرد، از اون‌ها سوءاستفاده می‌کرد و از روابطشون فیلم می‌گرفت.
+ماجرا وقتی لو رفت که یکی از قربانی‌ها بیمار شد و خانواده‌اش پیگیر ماجرا شدن.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11439
 
@@ -268,27 +296,5 @@ g26🅰
 🔵« فیلم وایرال شده » از یه دختر تهرانی که بعد از خوردن چند پیک مشروب، سر از جوی آب درآورده و دیگه توان بیرون اومدن ازش رو نداره!
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11421
-
-<div align="center"><video src="files/post_11421_tasiyanc_11421.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11421_tasiyanc_11421.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵خبر تکمیلی از دختر کرمانشاهی که پدرش بی‌رحمانه بقتلش رساند آگهی ترحیم سوگند صیادی نکته جالب داره که اسم پدرش (قاتلش) هم روی اعلامیه هست!! همسایه خونه سوگند: تا یک ساعت بعد از اینکه بابای سوگند اونو از طبقه پنجم ساختمون پرت کرده بود پایین، اصلاً نرفت ببینه…
-</div>
-
-## tasiyanc — post 11420
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکشن رسمی سایت دربی بت
-
-🌐 DerbyBet.com
-
-💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
-
-🆔 @DerbyBet
 </div>
 
