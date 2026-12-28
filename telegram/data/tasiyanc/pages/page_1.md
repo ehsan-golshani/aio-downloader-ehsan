@@ -1,8 +1,100 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/07 03:41
+📅 آخرین بروزرسانی: 1405/10/07 20:06
 
 ---
+
+## tasiyanc — post 12030
+
+<div align="center"><video src="files/post_12030_tasiyanc_12030.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12030_tasiyanc_12030.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴دلیل غرق شدن و مرگ حتمی موقع شنا در آب‌های دریای کاسپین ( خزر ) از زبان غریق نجات !
+
+این پست رو به همه نزدیکانتون بفرستید تا احتیاط کنن ، شنا کردن به این دلیل در دریا خطرناک است!
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12029
+
+<div align="center"><video src="files/post_12029_tasiyanc_12029.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12029_tasiyanc_12029.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴فیلمی وایرال شده از یه یوتوبر روسی🇷🇺 که به صورت رندوم تو خیابونای مسکو دو تا دختر ایرانی رو میبینه و باهاشون مصاحبه میکنه که ویدیوش بین روس‌ها وایرال شده بخاطر پوشش جالب دخترا :
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12021
+
+<div align="center"><a href="files/post_12021_🇳🇴 @Tasiyanc .ovpn" target="_blank" class="file-link" style="color:#2ea4d9;">📎 🇳🇴 @Tasiyanc .ovpn</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید نامحدود پرسرعت OpenVPN 🌟
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android🕹 |   iOS 📱
+
+آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب دانلود ، وبگردی و جمنای ✅
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 12020
+
+<div align="center"><a href="files/post_12020_derbybet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 derbybet.apk</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
+
+## tasiyanc — post 12019
+
+<div align="center"><img src="files/post_12019_tasiyanc_12019.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
+✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
+
+✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
+
+⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
+⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
+⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
+⬅️ برداشت‌های آنی و بدون معطلی
+⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r7
+✅ https://DerbyBet.com
+📩 @Derbybet
+</div>
+
+## tasiyanc — post 12018
+
+<div align="center"><video src="files/post_12018_tasiyanc_12018.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12018_tasiyanc_12018.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴اینجا یه باشگاه دخترونه تو الهیه تهرانه که این ویدیو و عکس‌هاش خیلی وایرال شده
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 12017
 
@@ -194,98 +286,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 👑سایت بین المللی ژتون بت👑 🎖️معتبرترین سایت روسی فعال در ایران🎖️ 💎اسپانسر لیگ روسیه💎 ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15% …
-</div>
-
-## tasiyanc — post 12003
-
-<div align="center"><img src="files/post_12003_tasiyanc_12003.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-👑سایت بین المللی ژتون بت👑
-
-🎖️معتبرترین سایت روسی فعال در ایران🎖️
-
-💎اسپانسر لیگ روسیه💎
-
-⛔شارژ از طریق کارت بانکی،ارز،ووچر
-⛔تسویه حساب سریع و امن بدون احرازهویت
-
-💎هدایا سایت جهانی ژتون بت:
-➕واریز اول 100% بونوس😍
-➕15% فری بت هدیه برای شارژ بانکی
-➕15%  شارژ اضافی برای شارژ ارزی
-
-🎯ادرس ورود به سایت:
-https://jhet0n.online/fa/?btag=2786270
-💜فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،سنگاپور،فنلاند و..
-💖کانال اطلاع رسانی ما:👇🅰5
-🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 12002
-
-<div align="center"><video src="files/post_12002_tasiyanc_12002.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12002_tasiyanc_12002.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو وایرال شده از یه جوان ۲۴ ساله اردنی🇯🇴 که از طریق تیندر با یه قورمه‌سبزی ۴۶ ساله آمریکایی🇺🇸 آشنا شده، حالا زن به اردن اومده و قصد ازدواج و مهاجرت به آمریکا رو دارن.
-
-این ماجرا با واکنش منفی اردنی‌ها روبه‌رو شده که معتقدن پای عشق در میان نیست و آقای جوان بیشتر از دلِ خانم، دل به گرین‌کارت بسته.
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12001
-
-<div align="center"><video src="files/post_12001_tasiyanc_12001.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12001_tasiyanc_12001.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴این ویدیو ایرانی تو توییتر غیر ایرانیا شدیدا وایرال شده که دقیقا فرهنگ ایرانیارو رو نشون میده که الکی پشت یکی حرف درمیارن😂
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12000
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚽️ نتیجه دقیق بازی هال سیتی 🏴󠁧󠁢󠁥󠁮󠁧󠁿 و لیورپول 🏴󠁧󠁢󠁥󠁮󠁧󠁿 را حدس بزن و برنده پریمیوم ووچر شو! 🎁 برای شرکت در مسابقه: 1️⃣ وارد حساب خود در TipRadar شو. 2️⃣ نتیجه دقیق بازی را پیش‌بینی کن. 3️⃣ پیش‌بینی خود را قبل از شروع مسابقه ثبت کن. 🎁 15.000.000 تومان پریمیوم…
-</div>
-
-## tasiyanc — post 11999
-
-<div align="center"><img src="files/post_11999_tasiyanc_11999.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚽️ نتیجه دقیق بازی هال سیتی 🏴󠁧󠁢󠁥󠁮󠁧󠁿 و لیورپول 🏴󠁧󠁢󠁥󠁮󠁧󠁿 را حدس بزن و برنده پریمیوم ووچر شو! 🎁
-
-برای شرکت در مسابقه:
-
-1️⃣ وارد حساب خود در TipRadar شو.
-2️⃣ نتیجه دقیق بازی را پیش‌بینی کن.
-3️⃣ پیش‌بینی خود را قبل از شروع مسابقه ثبت کن.
-
-🎁 15.000.000 تومان پریمیوم ووچر برای 10 نفر ، نتیجه رو حدس بزن و شانست رو امتحان کن 🔥
-🅰g5
-🌐️ https://tipradar.ai/fa/weekly-prediction
-</div>
-
-## tasiyanc — post 11998
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید نامحدود پرسرعت OpenVPN 🌟
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android🕹 |   iOS 📱
-
-آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-مناسب دانلود ، وبگردی و جمنای ✅
-
-💋 @Tasiyanc
 </div>
 
