@@ -1,8 +1,44 @@
 # آرشیو کانال ProxyMTProto - صفحه 31
 
-📅 آخرین بروزرسانی: 1405/10/07 03:39
+📅 آخرین بروزرسانی: 1405/10/07 09:42
 
 ---
+
+## ProxyMTProto — post 53879
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 443
+Secret: eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53878
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 8443
+Secret: eeNEgYdJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53877
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: gram.blog
+Port: 443
+Secret: ee695c0e4188358e4ebb6d7a489185f6a9636f7665722e73616665686973746f72792e636c6f7564
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53876
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: www.artzxcb1000.info.
+Port: 7443
+Secret: eeNEgYdJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 53875
 
@@ -150,41 +186,5 @@ Secret: your spot ↓
 👆 Get your proxy into the feed — two ways:
 ⭐ Priority (paid) — a dedicated post at the exact time you pick. 🎁 First slot 50% off.
 📤 Free — got a working proxy? Submit it and it posts when a free slot opens.
-</div>
-
-## ProxyMTProto — post 53856
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 8443
-Secret: EERighJJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53855
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 8443
-Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53854
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: matrixxx.wtf
-Port: 443
-Secret: ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53853
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: 85.133.219.30
-Port: 8443
-Secret: EERighJJvXrFGRMCIMJdCQ
-@ProxyMTProto
 </div>
 
