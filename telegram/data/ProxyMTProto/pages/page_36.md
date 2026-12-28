@@ -1,8 +1,17 @@
 # آرشیو کانال ProxyMTProto - صفحه 36
 
-📅 آخرین بروزرسانی: 1405/10/06 23:49
+📅 آخرین بروزرسانی: 1405/10/07 03:39
 
 ---
+
+## ProxyMTProto — post 53770
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: 65.109.248.130
+Port: 7980
+Secret: 8O6wvZrcT9SpOZTuOyohaw
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 53769
 
@@ -176,15 +185,6 @@ Secret: dd104462821249bd7ac519130220c25d09
 Server: Unknown
 Port: 443
 Secret: eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53750
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: speed.runserver.co.uk.
-Port: 8443
-Secret: eeNEgYdJvXrFGRMCIMJdCQ
 @ProxyMTProto
 </div>
 

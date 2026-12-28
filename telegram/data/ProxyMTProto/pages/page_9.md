@@ -1,8 +1,17 @@
 # آرشیو کانال ProxyMTProto - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/10/06 23:49
+📅 آخرین بروزرسانی: 1405/10/07 03:39
 
 ---
+
+## ProxyMTProto — post 54356
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: kite.brenktech.com
+Port: 8443
+Secret: ee69aa841f73ba7e3785a2a37d26b65c3a6b6974652e6272656e6b746563682e636f6d
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54355
 
@@ -172,15 +181,6 @@ Secret: ddf0eeb0bd9adc4fd4a93994ee3b2a216b
 Server: Unknown
 Port: 443
 Secret: eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54336
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: 65.109.106.179
-Port: 443
-Secret: 3XnnAQIAAQAH8AMDhuJMOt0
 @ProxyMTProto
 </div>
 

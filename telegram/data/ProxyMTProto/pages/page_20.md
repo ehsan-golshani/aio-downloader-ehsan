@@ -1,8 +1,17 @@
 # آرشیو کانال ProxyMTProto - صفحه 20
 
-📅 آخرین بروزرسانی: 1405/10/06 23:49
+📅 آخرین بروزرسانی: 1405/10/07 03:39
 
 ---
+
+## ProxyMTProto — post 54134
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: robin.valencaroast.com
+Port: 8443
+Secret: ee375ea1c51c7006b9c3276f31e9f792b2726f62696e2e76616c656e6361726f6173742e636f6d
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54133
 
@@ -176,15 +185,6 @@ Secret: EERighJJvXrFGRMCIMJdCQ
 Server: max.fastprx.top
 Port: 443
 Secret: eecfa453767a4b15622b61914eced57051706574726f766963682e7275
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54113
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 8443
-Secret: eeNEgYdJvXrFGRMCIMJdCQ
 @ProxyMTProto
 </div>
 

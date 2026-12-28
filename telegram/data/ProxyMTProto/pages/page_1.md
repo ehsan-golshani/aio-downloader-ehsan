@@ -1,8 +1,17 @@
 # آرشیو کانال ProxyMTProto - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/06 23:49
+📅 آخرین بروزرسانی: 1405/10/07 03:39
 
 ---
+
+## ProxyMTProto — post 54516
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: k7.prxtg.top
+Port: 8443
+Secret: eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54515
 
@@ -172,15 +181,6 @@ Secret: ee66d1339c057c608b2af321daef9ce6596d69737472696467652e76616c656e6361726f
 Server: web.my-miner.info.
 Port: 8443
 Secret: EERighJJvXrFGRMCIMjdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54496
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: tvoi.click
-Port: 443
-Secret: eea83df4f3734cf67efb5ede2d0810360274766f692e636c69636b
 @ProxyMTProto
 </div>
 

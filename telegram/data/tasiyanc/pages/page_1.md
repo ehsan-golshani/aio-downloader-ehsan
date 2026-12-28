@@ -1,8 +1,31 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/06 23:51
+📅 آخرین بروزرسانی: 1405/10/07 03:41
 
 ---
+
+## tasiyanc — post 12017
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸 🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵 💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵 دریافت بصورت رایگان…
+</div>
+
+## tasiyanc — post 12016
+
+<div align="center"><img src="files/post_12016_tasiyanc_12016.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸
+
+🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵
+
+
+💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵
+
+دریافت بصورت رایگان از کانال زیر 👇🅰6
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
 
 ## tasiyanc — post 12015
 
@@ -21,8 +44,6 @@
 <div align="center"><video src="files/post_12014_tasiyanc_12014.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
 
 <div align="center"><a href="files/post_12014_tasiyanc_12014.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div align="center"><a href="files/post_12014_@Tasiyanc Vip🇧🇻.ovpn" target="_blank" class="file-link" style="color:#2ea4d9;">📎 @Tasiyanc Vip🇧🇻.ovpn</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 کانفیگ جدید نامحدود پرسرعت OpenVPN 
@@ -266,36 +287,5 @@ https://jhet0n.online/fa/?btag=2786270
 مناسب دانلود ، وبگردی و جمنای ✅
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11997
-
-<div align="center"><video src="files/post_11997_tasiyanc_11997.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11997_tasiyanc_11997.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴خبر امیدوارکننده درمان سرطان🎗 از زبان یکی از افراد و مدیرانی که از نزدیک شاهد پیشرفت هوش مصنوعی بوده است؛
-
-مجری:
-به نظرتون چقدر مونده تا هوش مصنوعی بتونه اولین نوع سرطان رو درمان کنه؟ ۵ سال؟ ۱ سال؟
-🌐لوگان کیلپاتریک، مدیر محصول Google DeepMind:
-سال ۲۰۲۷؛ خیلی خوش‌بینم و اطمینان زیادی بهش دارم، من جزو تیم ارشدم.
-🌐ملوین جانسون، معاون Google DeepMind:
-شنیدین بعضی گروه‌ها تو سان‌فرانسیسکو دوباره شروع به سیگار کشیدن کردن چون معتقدن هوش مصنوعی سرطان رو درمان می‌کنه؟ به نظرم حدود ۳ سال دیگه به درمان می‌رسیم.
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11996
-
-<div align="center"><video src="files/post_11996_tasiyanc_11996.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11996_tasiyanc_11996.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴اگه میخواید بدونید تو آینده صاحب فرزند « دختر یا پسر » میشید این فیلمو ببینید و به صحبت‌های خانم دکتر گوش بدید :
-
-
-@Tasiyanc
 </div>
 

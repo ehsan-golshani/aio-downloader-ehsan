@@ -1,8 +1,17 @@
 # آرشیو کانال ProxyMTProto - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/10/06 23:49
+📅 آخرین بروزرسانی: 1405/10/07 03:39
 
 ---
+
+## ProxyMTProto — post 54496
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: tvoi.click
+Port: 443
+Secret: eea83df4f3734cf67efb5ede2d0810360274766f692e636c69636b
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54495
 
@@ -172,15 +181,6 @@ Secret: EERighJJvXrFGRMCIMJdCQ
 Server: jaMS.quincebarn.com
 Port: 8443
 Secret: eebeffee0a0a710b522f3c2ed78712d4c372697665722e6b657374726f627974652e636f6d
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54476
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: 85.133.196.150
-Port: 8443
-Secret: EERighJJvXrFGRMCIMJdCQ
 @ProxyMTProto
 </div>
 

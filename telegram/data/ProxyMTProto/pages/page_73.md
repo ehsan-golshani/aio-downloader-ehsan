@@ -1,8 +1,17 @@
 # آرشیو کانال ProxyMTProto - صفحه 73
 
-📅 آخرین بروزرسانی: 1405/10/06 23:49
+📅 آخرین بروزرسانی: 1405/10/07 03:39
 
 ---
+
+## ProxyMTProto — post 52990
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: mikaga72.larchmere.xyz
+Port: 443
+Secret: eee2bb975ea85e1dc2466cf7f309ce6b95706574726f766963682e7275
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 52989
 
@@ -175,15 +184,6 @@ Secret: EERighJJvXrFGRMCIMjdCQ
 Server: Unknown
 Port: 443
 Secret: dda54f85428501976e84ab065a9a580541
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 52970
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 443
-Secret: ddf0eeb0bd9adc4fd4a93994ee3b2a216b
 @ProxyMTProto
 </div>
 

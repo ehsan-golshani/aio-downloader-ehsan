@@ -1,8 +1,17 @@
 # آرشیو کانال ProxyMTProto - صفحه 19
 
-📅 آخرین بروزرسانی: 1405/10/06 23:49
+📅 آخرین بروزرسانی: 1405/10/07 03:39
 
 ---
+
+## ProxyMTProto — post 54154
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: bloomlake.dornavolt.com
+Port: 8443
+Secret: ee3594e6131ded81a08d2db4656f796555626c6f6f6d6c616b652e646f726e61766f6c742e636f6d
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54153
 
@@ -172,15 +181,6 @@ Secret: ee375ea1c51c7006b9c3276f31e9f792b2706574726f766963682e7275
 Server: e3fand.fesgheli.co.uk.
 Port: 8443
 Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54134
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: robin.valencaroast.com
-Port: 8443
-Secret: ee375ea1c51c7006b9c3276f31e9f792b2726f62696e2e76616c656e6361726f6173742e636f6d
 @ProxyMTProto
 </div>
 

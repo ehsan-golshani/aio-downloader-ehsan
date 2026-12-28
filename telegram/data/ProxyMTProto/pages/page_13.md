@@ -1,8 +1,17 @@
 # آرشیو کانال ProxyMTProto - صفحه 13
 
-📅 آخرین بروزرسانی: 1405/10/06 23:49
+📅 آخرین بروزرسانی: 1405/10/07 03:39
 
 ---
+
+## ProxyMTProto — post 54276
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 443
+Secret: ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54275
 
@@ -172,15 +181,6 @@ Secret: ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974
 Server: Strait-of-Hormuz.ir.bcsadwtgd.info.
 Port: 7443
 Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54256
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: media.rabotaet.online
-Port: 443
-Secret: ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65
 @ProxyMTProto
 </div>
 

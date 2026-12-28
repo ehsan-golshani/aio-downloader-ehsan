@@ -1,8 +1,39 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/10/06 23:51
+📅 آخرین بروزرسانی: 1405/10/07 03:41
 
 ---
+
+## tasiyanc — post 11997
+
+<div align="center"><video src="files/post_11997_tasiyanc_11997.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11997_tasiyanc_11997.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴خبر امیدوارکننده درمان سرطان🎗 از زبان یکی از افراد و مدیرانی که از نزدیک شاهد پیشرفت هوش مصنوعی بوده است؛
+
+مجری:
+به نظرتون چقدر مونده تا هوش مصنوعی بتونه اولین نوع سرطان رو درمان کنه؟ ۵ سال؟ ۱ سال؟
+🌐لوگان کیلپاتریک، مدیر محصول Google DeepMind:
+سال ۲۰۲۷؛ خیلی خوش‌بینم و اطمینان زیادی بهش دارم، من جزو تیم ارشدم.
+🌐ملوین جانسون، معاون Google DeepMind:
+شنیدین بعضی گروه‌ها تو سان‌فرانسیسکو دوباره شروع به سیگار کشیدن کردن چون معتقدن هوش مصنوعی سرطان رو درمان می‌کنه؟ به نظرم حدود ۳ سال دیگه به درمان می‌رسیم.
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11996
+
+<div align="center"><video src="files/post_11996_tasiyanc_11996.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11996_tasiyanc_11996.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴اگه میخواید بدونید تو آینده صاحب فرزند « دختر یا پسر » میشید این فیلمو ببینید و به صحبت‌های خانم دکتر گوش بدید :
+
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 11995
 
@@ -262,35 +293,5 @@ https://jhet0n.online/fa/?btag=2786270
 💜فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،سنگاپور،فنلاند و..
 💖کانال اطلاع رسانی ما:👇🅰3
 🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 11976
-
-<div align="center"><video src="files/post_11976_tasiyanc_11976.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11976_tasiyanc_11976.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴شاهکاری دیگر با هوش مصنوعی ، الان دیگه میتونید به راحتی برید تایلند🇹🇭 و کون مبارکتون در امان باشه 😂
-
-تو عجیب‌ترین تست از مدل جدید هوش‌مصنوعی GPT 6.3 Astra که جواب داده ؛ یه برنامه‌نویس حرفه ای یه اسکنر ساخته که بهتون میگه که طرف ترنسه یا زن !
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11975
-
-<div align="center"><video src="files/post_11975_tasiyanc_11975.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11975_tasiyanc_11975.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 اینجا تنگه ای در سوئیس نیست!!
-
-اینجا تنگه «رغز» که به عروس تنگه های ایران معروفه و توی استان فارس ، شهرستان داراب هست این روزا گردشگرا حسابی جذابش کردن
-
-
-@Tasiyanc
 </div>
 
