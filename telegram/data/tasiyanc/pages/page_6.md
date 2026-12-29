@@ -1,8 +1,48 @@
 # آرشیو کانال tasiyanc - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/10/08 19:47
+📅 آخرین بروزرسانی: 1405/10/09 01:54
 
 ---
+
+## tasiyanc — post 11940
+
+<div align="center"><video src="files/post_11940_tasiyanc_11940.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11940_tasiyanc_11940.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨خبرگزاری الحدث : ترور دو سردار سپاه در عراق به سبک ترور سردار سلیمانی با پهپاد آمریکایی 
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11939
+
+<div align="center"><video src="files/post_11939_tasiyanc_11939.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11939_tasiyanc_11939.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨خبرگزاری الحدث :
+
+ترور دو سردار سپاه در عراق به سبک ترور سردار سلیمانی با پهپادی آمریکایی
+
+
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11938
+
+<div align="center"><video src="files/post_11938_tasiyanc_11938.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11938_tasiyanc_11938.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 هوش‌ مصنوعی GPT6.3 Astar 🤖 داره آبروی همه رو میبره و تشخیص میده مردا تو مصاحبه با زنا کجای زنارو نگاه میکنن حالا تشخیصی داده رونالدو و مسی تو مصاحبه با مجری خانم همش داشتن ممه های مجریو دید میزدن :
+
+
+آپدیت جدید Open Ai واقعا ترکونده فعلا ده صفر از رقیباش زده جلو
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11937
 
@@ -235,40 +275,5 @@ https://jhet0n.online/fa/?btag=2786270
 
 📲 @BimeLoss
 🌐 https://Bimeloss.com
-</div>
-
-## tasiyanc — post 11918
-
-<div align="center"><video src="files/post_11918_tasiyanc_11918.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11918_tasiyanc_11918.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴تو تهران چندتا پسر دو پیک عرق خوردن مست شدن دعواشون میشه و اینجوری وسط خیابون دارن همدیگه رو میزنن،که آخرش چند نفر با شوکر میریزن سرشون اینا هم میرینن تو شلوارشون و الفرار!
-
-دو پیک کمتر زندگی بهتر
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11915
-
-<div align="center"><video src="files/post_11915_tasiyanc_11915.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11915_tasiyanc_11915.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴دو روز پیش یه دختر و پسر توی مشهد، موقع پخش سرود جمهوری اسلامی در نزدیکی تجمعات، به شهدا و سرود ملی توهین کرده بودن.
-
-در کمتر از ۲۴ساعت، جفتشون بازداشت شدن و دختره اومد جلوی دوربین و گفت:
-من طرفدار جمهوری اسلامیم و امنیت ما بخاطر شهداست.
-پسرم اعلام کرد دیگه هیچ ارتباطی با دختره نداره
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11914
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️☑️🅰r29 ✔️@Tipster_Mafiaa
 </div>
 

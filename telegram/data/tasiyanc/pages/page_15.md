@@ -1,8 +1,63 @@
 # آرشیو کانال tasiyanc - صفحه 15
 
-📅 آخرین بروزرسانی: 1405/10/08 19:47
+📅 آخرین بروزرسانی: 1405/10/09 01:54
 
 ---
+
+## tasiyanc — post 11746
+
+<div align="center"><video src="files/post_11746_tasiyanc_11746.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11746_tasiyanc_11746.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴تو عراق🇮🇶 یه رستوران به اسم «کص ام‌کلثوم» باز شده و از دیروز تا حالا هموطنان پیجش رو ترکوندن😂
+
+در اصلش کَص هست یعنی ساندویچ
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11745
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
+#شرطبندی
+📰 آموزش شارژ حساب با کریپتو
+📰 آموزش شارژ حساب ریالی در ریتزوبت
+</div>
+
+## tasiyanc — post 11744
+
+<div align="center"><img src="files/post_11744_tasiyanc_11744.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️⭕️. ⭕️⭕️. ⭕️⭕️
+
+میدونستی یک بار شارژ کنی
+،دوبار شارژ میشی⁉️😎
+
+🪐اولین پلتفرم جهانی و اسپانسر لیگ هلند
+🪐واریز آنی با کریپتو
+🪐 تسویه‌حساب سریع و مطمئن
+🪐 دسترسی آسان و بدون دردسر
+🪐 محیط حرفه‌ای برای شرط‌بندی و کازینو
+
+⚡️ بونوس 0️⃣0️⃣1️⃣🔤بونوس اولین واریز
+⚡️ بونوس 0️⃣0️⃣1️⃣🔤 ورزشی یکشنبه‌ ها
+⚡️ آپشن های متنوع با ضریب بالا
+
+🚀 همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
+
+👾 اپلیکیشن موبایل برای اندروید 👾
+
+🌐 https://RitzoBet.com
+🅰r18
+🛩پشتیبان فارسی سایت ریتزوبت 👇
+📱 @RitzoBetsupports
+</div>
 
 ## tasiyanc — post 11743
 
@@ -277,43 +332,5 @@
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰16 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11724
-
-<div align="center"><img src="files/post_11724_tasiyanc_11724.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷
-
-🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
-5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰16
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11723
-
-<div align="center"><img src="files/post_11723_tasiyanc_11723.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-پشماتون بریزه / یه دختر چینی🇨🇳 با درد وحشتناک شکم به اورژانس مراجعه کرد و به دکترا گفت چند روزه نتونسته مدفوع کنه و احساس می‌کنه شکمش داره می‌ترکه!
-
-دکترا اول فکر کردن با یه یبوست شدید طرفن، اما وقتی ازش عکس رادیولوژی گرفتن، از چیزی که دیدن شاخ درآوردن ، دختره یه شیشه نوشابه کوکاکولا رو تو خودش فرو کرده بوده و تحت عمل جراحی قرار گرفت
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11721
-
-<div align="center"><video src="files/post_11721_tasiyanc_11721.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11721_tasiyanc_11721.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو های عجیب نیلی افشار اکس پویان مختاری که جدیدا تو اون*لی فنز مشغول بکار جنـ*دگی شده
-
-مشاهده رسانه ها
 </div>
 

@@ -1,8 +1,52 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/08 19:47
+📅 آخرین بروزرسانی: 1405/10/09 01:54
 
 ---
+
+## tasiyanc — post 12050
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑سایت بین المللی ژتون بت👑 🎖️معتبرترین سایت روسی فعال در ایران🎖️ 💎اسپانسر لیگ روسیه💎 ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15% …
+</div>
+
+## tasiyanc — post 12049
+
+<div align="center"><img src="files/post_12049_tasiyanc_12049.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑سایت بین المللی ژتون بت👑
+
+🎖️معتبرترین سایت روسی فعال در ایران🎖️
+
+💎اسپانسر لیگ روسیه💎
+
+⛔شارژ از طریق کارت بانکی،ارز،ووچر
+⛔تسویه حساب سریع و امن بدون احرازهویت
+
+💎هدایا سایت جهانی ژتون بت:
+➕واریز اول 100% بونوس😍
+➕15% فری بت هدیه برای شارژ بانکی
+➕15%  شارژ اضافی برای شارژ ارزی
+
+🎯ادرس ورود به سایت:
+https://jhet0n.online/fa/?btag=2786270
+💜فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،سنگاپور،فنلاند و..
+💖کانال اطلاع رسانی ما:👇🅰8
+🔔https://t.me/+wZXhBXGTHmsxMTk0
+</div>
+
+## tasiyanc — post 12048
+
+<div align="center"><video src="files/post_12048_tasiyanc_12048.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12048_tasiyanc_12048.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیو وایرال شده از عروسی «آرین سلیمی ۲۳ ساله و قهرمان المپیک تکواندو » و بانو کوثر اساسه تکواندو کار ۲۵ ساله کشورمون:
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 12047
 
@@ -97,8 +141,6 @@ https://t.me/+PTaxqSvYQ_A0MTc8
 </div>
 
 ## tasiyanc — post 12040
-
-<div align="center"><a href="files/post_12040_derbybet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 derbybet.apk</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 📲 اپلیکشن رسمی سایت دربی بت
@@ -245,48 +287,5 @@ https://t.me/+tRN5PSCR5uQ4YmE0
 📎 https://tipradar.ai/fa/weekly-prediction
 
 🆔 @TipRadarAi
-</div>
-
-## tasiyanc — post 12030
-
-<div align="center"><video src="files/post_12030_tasiyanc_12030.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12030_tasiyanc_12030.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴دلیل غرق شدن و مرگ حتمی موقع شنا در آب‌های دریای کاسپین ( خزر ) از زبان غریق نجات !
-
-این پست رو به همه نزدیکانتون بفرستید تا احتیاط کنن ، شنا کردن به این دلیل در دریا خطرناک است!
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12029
-
-<div align="center"><video src="files/post_12029_tasiyanc_12029.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12029_tasiyanc_12029.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴فیلمی وایرال شده از یه یوتوبر روسی🇷🇺 که به صورت رندوم تو خیابونای مسکو دو تا دختر ایرانی رو میبینه و باهاشون مصاحبه میکنه که ویدیوش بین روس‌ها وایرال شده بخاطر پوشش جالب دخترا :
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12021
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید نامحدود پرسرعت OpenVPN 🌟
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android🕹 |   iOS 📱
-
-آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-مناسب دانلود ، وبگردی و جمنای ✅
-
-💋 @Tasiyanc
 </div>
 

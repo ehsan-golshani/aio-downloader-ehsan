@@ -1,8 +1,52 @@
 # آرشیو کانال tasiyanc - صفحه 18
 
-📅 آخرین بروزرسانی: 1405/10/08 19:47
+📅 آخرین بروزرسانی: 1405/10/09 01:54
 
 ---
+
+## tasiyanc — post 11681
+
+<div align="center"><video src="files/post_11681_tasiyanc_11681.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11681_tasiyanc_11681.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیو‌ جدید از لحظه‌ ای که پدافند ایران جنگنده F-16 آمریکا رو تو تنگه هرمز رهگیری می‌کنه، منتشر شد:
+
+کله زرد املاکی توییت بزن حالا 🤣
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11680
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن 13🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/?…
+</div>
+
+## tasiyanc — post 11679
+
+<div align="center"><img src="files/post_11679_tasiyanc_11679.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
+
+💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
+
+✅ شرط رایگان دریافت کن
+
+💯 کد طرح تشویقی: 888
+
+💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
+
+🕔 همین حالا ثبت‌نام کن
+13🅰
+🛒 ورود به سایت 👇
+✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
+
+⚡️ کانال رسمی ما در تلگرام 👇
+✅ https://t.me/BerryBetOfficial
+</div>
 
 ## tasiyanc — post 11677
 
@@ -243,40 +287,5 @@
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11658
-
-<div align="center"><img src="files/post_11658_tasiyanc_11658.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 آزار جنسی کودکان در محیط خانواده را جدی بگیرید!
-
-به گفته یک پرستار، شب گذشته دختری که بر اثر تجاوز دایی خود باردار شده بود، تحت عمل جراحی قرار گرفته است؛ خبری تلخ و تکان‌دهنده که بار دیگر اهمیت مراقبت از کودکان را یادآوری می‌کند.
-متأسفانه گاهی خطر از سوی کسانی است که به‌دلیل نسبت فامیلی به آن‌ها اعتماد داریم.
-فرزندانتان را با هیچ‌کس، حتی نزدیک‌ترین اعضای فامیل، بدون نظارت تنها نگذارید. به کودکان خود درباره حریم خصوصی بدن آموزش دهید و به آن‌ها اطمینان بدهید که می‌توانند هر اتفاقی را بدون ترس و خجالت با شما در میان بگذارند.
-نسبت خانوادگی، تضمین‌کننده امنیت نیست؛ مراقبت از کودکان مسئولیت ماست.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11657
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🟡🚨  اینجا فوتبال از اون چیزی که فکر می‌کنی جذاب‌تره! 
-
-🚨✅سوژه‌های فوتبالی، حواشی داغ و محتواهایی که نمی‌ذارن از فوتبال عقب بمونی !!
-⚽️ اخبار دسته اول بقیه از این کانال بر میدارن.
-یه سر بزن، خودت می‌فهمی 🔽
-
-📣@SikimFootClub
-📣@SikimFootClub
-📣@SikimFootClub
-</div>
-
-## tasiyanc — post 11656
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G12🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/…
 </div>
 
