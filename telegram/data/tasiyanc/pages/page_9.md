@@ -1,8 +1,156 @@
 # آرشیو کانال tasiyanc - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/10/08 11:31
+📅 آخرین بروزرسانی: 1405/10/08 19:47
 
 ---
+
+## tasiyanc — post 11870
+
+<div align="center"><img src="files/post_11870_tasiyanc_11870.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅ ترون،تتر و گرام نقد کن ، فوری پول بگیر
+
+💸 خرید و فروش آسان ارز با پلتفرم ارزینکس
+
+✅ بدون نیاز به احراز هویت
+✅ تسویه ریالی اتوماتیک
+✅ واریز و برداشت آنی
+
+⛔ همچنین به‌ازای دعوت دوستانتون به ربات جایزه نقدی بگیرید!
+
+🤖 @arrzinexbot
+✅ arzinex.net
+📞 @Arzinexsup
+🚀 @Arrzinex
+</div>
+
+## tasiyanc — post 11869
+
+<div align="center"><video src="files/post_11869_tasiyanc_11869.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11869_tasiyanc_11869.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴به تازگی یه چالش راه افتاده که دخترا، ساعت ۳ صبح شوهرشون رو بیدار میکنن و میگن گشنمه!
+
+و اما واکنش شوهراشون خیلی جالبه:
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11868
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 
+📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+در صورت ارور چند بار بزنید
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11867
+
+<div align="center"><video src="files/post_11867_tasiyanc_11867.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11867_tasiyanc_11867.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⏺طبق برآوردها؛ ایران
+🇮🇷 با ۲.۴ میلیون نفر همجـنسگرا
+🌈 در رتبه ۱۳ کشورهای دارای بیشترین همجـنسگرا قرار گرفته.
+
+1. 🇮🇳 هند — 38.6 میلیون نفر.
+2. 🇨🇳 چین — 37.4 میلیون نفر.
+3. 🇺🇸 آمریکا — 9.2 میلیون نفر.
+4. 🇮🇩 اندونزی — 7.5 میلیون نفر.
+5. 🇵🇰 پاکستان — 6.7 میلیون نفر.
+6. 🇳🇬 نیجریه — 6.3 میلیون نفر.
+7. 🇧🇷 برزیل — 5.6 میلیون نفر.
+8. 🇲🇽 مکزیک — 3.5 میلیون نفر.
+9. 🇯🇵 ژاپن — 3.2 میلیون نفر.
+10. 🇪🇬 مصر — 3.1 میلیون نفر.
+11. 🇨🇩 کنگو — 3.0 میلیون نفر.
+12. 🇻🇳 ویتنام — 2.7 میلیون نفر.
+13. 🇮🇷 ایران — 2.4 میلیون نفر.
+14. 🇩🇪 آلمان — 2.2 میلیون نفر.
+15. 🇹🇭 تایلند — 1.9 میلیون نفر.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11866
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️
+☑️🅰r26 
+✔️@Tipster_Mafiaa
+</div>
+
+## tasiyanc — post 11865
+
+<div align="center"><img src="files/post_11865_tasiyanc_11865.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️
+☑️🅰r26
+
+✔️@Tipster_Mafiaa
+</div>
+
+## tasiyanc — post 11864
+
+<div align="center"><video src="files/post_11864_tasiyanc_11864.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11864_tasiyanc_11864.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴جادوگر غنایی
+🇬🇭 معروف به پیشگو :
+
+هفته ی دیگه جنگ «ایران و آمریکا» مجددا آغاز میشه.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11862
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 
+📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11861
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
+</div>
 
 ## tasiyanc — post 11860
 
@@ -168,107 +316,5 @@ https://jhet0n.online/fa/?btag=2786270
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11849
-
-<div align="center"><video src="files/post_11849_tasiyanc_11849.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11849_tasiyanc_11849.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-امروز روز خوبیه برات، مطمئن باش...
-
-صبحتون سرشار از اتفاقهای خوب 💚
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11848
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇24🅰 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11847
-
-<div align="center"><img src="files/post_11847_tasiyanc_11847.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷
-
-🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
-5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇24🅰
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11846
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻«ویدیو وایرال شده» مرد لندنی در تظاهرات حامیان فلسطین🇵🇸 وقتی از کنارشون عبور می‌کرد این دکلمه عجیب را خواند:
-
-نام او نتانیاهوست، کلاه جادویی دارد
-وقتی یک بمب برسرش بریزید؛
-او با هزاران بمب پاسخ می‌دهد؛
-از چپ می زند، از راست می زند
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11845
-
-<div align="center"><video src="files/post_11845_tasiyanc_11845.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11845_tasiyanc_11845.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻«ویدیو وایرال شده» از رژه موتوری باشکوه دختران و سیلی محکم به گوش کوچک‌زاده (نماینده مجلس) که به دختران موتور سوار توهین کرده بود
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11844
-
-<div align="center"><video src="files/post_11844_tasiyanc_11844.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11844_tasiyanc_11844.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻 این کصخل روانی رو که میبینید اسمش آناهیتاس کلیه‌شو دراورده رفته کمرشو باریک کرده
-
-این هیولا تا امروز 400 عمل زیبایی داشته و با افتخار میگه می‌خوام دنده‌هامو هم می‌خوام دربیارم ، یه جا درشون بیارم مشکل ساز میشه ؛ تا عمل کنم
-
-جذابیت کون مرغ 🐓 برا پسرا از این مدل دخترا زیادتره
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11843
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💵خرید و فروش آسان ترون ، تتر و گرام ✔️بدون نیاز به احراز هویت و با خیال راحت درآمدتو نقد کن ✅ arzinex.net 🤖 @arrzinexbot 📞 @Arzinexsup 🚀 @Arrzinex
-</div>
-
-## tasiyanc — post 11842
-
-<div align="center"><img src="files/post_11842_tasiyanc_11842.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💵خرید و فروش آسان ترون ، تتر و گرام
-✔️بدون نیاز به احراز هویت و با خیال راحت درآمدتو نقد کن
-
-✅ arzinex.net
-🤖 @arrzinexbot
-📞 @Arzinexsup
-🚀 @Arrzinex
-</div>
-
-## tasiyanc — post 11841
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥🏆 یک گل جلو بیفت، برنده شو! ☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی! 🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده…
 </div>
 

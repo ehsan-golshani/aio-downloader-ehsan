@@ -1,8 +1,135 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/08 11:31
+📅 آخرین بروزرسانی: 1405/10/08 19:47
 
 ---
+
+## tasiyanc — post 12047
+
+<div align="center"><img src="files/post_12047_tasiyanc_12047.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴کارشناس صدا و سیما ممه‌لکت توی شبکه خبر بدون اینکه خندش بگیره :
+
+اگه کوبا🇨🇺 «تنگه فلوریدا» رو ببنده مثل ما که تنگه هرمز رو بستیم ۱۰۰٪ پیروز این جنگ میشن کنار هم این پیروزی بزرگ رو جشن میگیریم
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12046
+
+<div align="center"><video src="files/post_12046_tasiyanc_12046.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12046_tasiyanc_12046.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴چینی‌ها🇨🇳 برای رقابت در اقتصاد دیجیتال، استودیوهای بزرگ و بلاگرهای پرمخاطب را دور زده‌ و از طریق تیک‌تاک، محصولاتشان را مستقیم به میلیون‌ها نفر در سراسر جهان می‌فروشن.
+
+در اقتصاد دیجیتال، برنده بلندگو و مخاطب بیشتری نداره بلکه راه کوتاه‌تری به مشتری پیدا کرده.
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12045
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 برندگان مسابقه حدس نتایج هفتگی تیپ‌رادار ⚽️ هال سیتی 🔢 - 🔢 لیورپول در مسابقه این هفته، ۳۳۱ نفر شرکت کردند که از بین آن‌ها ۲۲ نفر موفق شدند نتیجه دقیق بازی را پیش‌بینی کنند. 👏 💙 طبق قوانین مسابقه، قرار بود به ۱۰ نفر جایزه اهدا کنیم، اما این هفته استثنائاً…
+</div>
+
+## tasiyanc — post 12044
+
+<div align="center"><img src="files/post_12044_tasiyanc_12044.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 برندگان مسابقه حدس نتایج هفتگی تیپ‌رادار
+
+⚽️ هال سیتی 🔢 - 🔢 لیورپول
+
+در مسابقه این هفته، ۳۳۱ نفر شرکت کردند که از بین آن‌ها ۲۲ نفر موفق شدند نتیجه دقیق بازی را پیش‌بینی کنند. 👏
+
+💙 طبق قوانین مسابقه، قرار بود به ۱۰ نفر جایزه اهدا کنیم، اما این هفته استثنائاً تصمیم گرفتیم بدون قرعه‌کشی، به هر ۲۲ برنده جایزه کامل بدهیم!
+
+🎁 جایزه نفری : ۱,۵۰۰,۰۰۰ تومان ووچر
+💰 مجموع جوایز: ۳۳,۰۰۰,۰۰۰ تومان
+
+📩 کد ووچر تمامی برندگان به آدرس ایمیلی که با آن در تیپ‌رادار ثبت‌نام کرده‌اند، ارسال شده است. ✅
+
+🔥 شاید برنده هفته آینده شما باشید!
+
+همین حالا به‌صورت کاملاً رایگان در مسابقه بعدی شرکت کنید. 👇🅰8g
+
+📎 https://tipradar.ai/fa/weekly-prediction
+
+🆔 @TipRadarAi
+</div>
+
+## tasiyanc — post 12043
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+https://t.me/+PTaxqSvYQ_A0MTc8
+گروه بازه بیاید دور هم باشیم.
+</div>
+
+## tasiyanc — post 12042
+
+<div align="center"><video src="files/post_12042_tasiyanc_12042.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12042_tasiyanc_12042.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 ایلان ماسک تست هوش‌مصنوعی GPT 6.3 ASTR رو پاس کرد!
+
+او در مصاحبه با بانو « سیدنی سویینی » با تمرکز کامل فقط به چشمهای بانو خیره شد و اصلا به ممه های بانو نگاهی نکرد که جای تحسین داره 👌🏻
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12041
+
+<div align="center"><video src="files/post_12041_tasiyanc_12041.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12041_tasiyanc_12041.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴مدیر خوابگاه دخترونه شک میکنه ک دخترا پسر میارن تو خوابگاه و عشق بازی میکنن که میرن خفت‌شون میکنن و همچنین شاهکاری خلق میشه:
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12040
+
+<div align="center"><a href="files/post_12040_derbybet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 derbybet.apk</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
+
+## tasiyanc — post 12039
+
+<div align="center"><img src="files/post_12039_tasiyanc_12039.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
+✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
+
+✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
+
+⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
+⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
+⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
+⬅️ برداشت‌های آنی و بدون معطلی
+⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r8
+✅ https://DerbyBet.com
+📩 @Derbybet
+</div>
 
 ## tasiyanc — post 12038
 
@@ -161,130 +288,5 @@ https://t.me/+tRN5PSCR5uQ4YmE0
 مناسب دانلود ، وبگردی و جمنای ✅
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 12020
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکشن رسمی سایت دربی بت
-
-🌐 DerbyBet.com
-
-💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
-
-🆔 @DerbyBet
-</div>
-
-## tasiyanc — post 12019
-
-<div align="center"><img src="files/post_12019_tasiyanc_12019.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
-✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
-
-✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
-
-⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
-⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
-⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
-⬅️ برداشت‌های آنی و بدون معطلی
-⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r7
-✅ https://DerbyBet.com
-📩 @Derbybet
-</div>
-
-## tasiyanc — post 12018
-
-<div align="center"><video src="files/post_12018_tasiyanc_12018.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12018_tasiyanc_12018.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴اینجا یه باشگاه دخترونه تو الهیه تهرانه که این ویدیو و عکس‌هاش خیلی وایرال شده
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12017
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸 🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵 💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵 دریافت بصورت رایگان…
-</div>
-
-## tasiyanc — post 12016
-
-<div align="center"><img src="files/post_12016_tasiyanc_12016.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸
-
-🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵
-
-
-💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵
-
-دریافت بصورت رایگان از کانال زیر 👇🅰6
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 12015
-
-<div align="center"><video src="files/post_12015_tasiyanc_12015.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12015_tasiyanc_12015.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ویدیو وایرال شده از اسکی بازی دختر رهبر کره شمالی🇰🇵 « کیم جو آئه » رو میبینید که در آینده دیکتاتور بعدی کره شمالیه :
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12014
-
-<div align="center"><video src="files/post_12014_tasiyanc_12014.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12014_tasiyanc_12014.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید نامحدود پرسرعت OpenVPN 
-🌟
-
-تست شده با تمام اپراتورها🛜🛜🛜🛜🛜
-
-لینک دانلود برنامه:
-  Android
-🕹 |   iOS 
-📱
-
-آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-مناسب دانلود ، وبگردی و جمنای 
-✅
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 12013
-
-<div align="center"><video src="files/post_12013_tasiyanc_12013.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12013_tasiyanc_12013.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴دو تا دختر دانشجوی پزشکی سوار اسنپ میشن با راننده راجب شغل و آیندشون گپ میزدن که یهو راننده این شاهکارو خلق میکنه :
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12012
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🎯 استیک چیست؟ عددی از ۱ تا ۱۰ که کنار هر تیپ می‌بینی و میگه چقدر از بودجه‌ات رو روی اون شرط بذاری. 📚مدیریت سرمایه چیست؟ یعنی بودجه‌ات رو طوری تقسیم کنی که با چند تا باخت، کل سرمایه‌ات از دست نره. 🤔 حالا روی هر شرط چقدر بذاریم؟ جواب این سؤال رو با مثال…
 </div>
 
