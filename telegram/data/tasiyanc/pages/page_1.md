@@ -1,8 +1,36 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/08 04:33
+📅 آخرین بروزرسانی: 1405/10/08 11:31
 
 ---
+
+## tasiyanc — post 12038
+
+<div align="center"><video src="files/post_12038_tasiyanc_12038.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12038_tasiyanc_12038.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴« حامد فرد » ویدیو کلیپ و آهنگ جدیدشو برای جانباختگان (جاویدنام‌ها) دی ماه منتشر کرد :
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12037
+
+<div align="center"><video src="files/post_12037_tasiyanc_12037.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12037_tasiyanc_12037.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴معجزه ای به نام هوش مصنوعی!
+
+مدل جدید هوش مصنوعی Claude 🤖 زبون بچه ها رو هم میفهمه؛ تو جدیدترین تست از Opus5.6، ازش خواستن که گریه‌های یه نوزاد رو ترجمه کنه که باتوجه به صدای نوزاد گرسنه بودن و بغل خواستن و ... رو فهمیده
+
+بعیید نیست تو آینده ای نه چندان دور زبون حیوانات رو هم بفهمیم
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 12036
 
@@ -258,39 +286,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🎯 استیک چیست؟ عددی از ۱ تا ۱۰ که کنار هر تیپ می‌بینی و میگه چقدر از بودجه‌ات رو روی اون شرط بذاری. 📚مدیریت سرمایه چیست؟ یعنی بودجه‌ات رو طوری تقسیم کنی که با چند تا باخت، کل سرمایه‌ات از دست نره. 🤔 حالا روی هر شرط چقدر بذاریم؟ جواب این سؤال رو با مثال…
-</div>
-
-## tasiyanc — post 12011
-
-<div align="center"><img src="files/post_12011_tasiyanc_12011.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🎯 استیک چیست؟
-
-عددی از ۱ تا ۱۰ که کنار هر تیپ می‌بینی و میگه چقدر از بودجه‌ات رو روی اون شرط بذاری.
-
-📚مدیریت سرمایه چیست؟
-
-یعنی بودجه‌ات رو طوری تقسیم کنی که با چند تا باخت، کل سرمایه‌ات از دست نره.
-
-🤔 حالا روی هر شرط چقدر بذاریم؟
-
-جواب این سؤال رو با مثال ساده و جدول، توی مقاله زیر بخونید 👇🅰g6
-
-📎 https://tipradar.ai/fa/news/what-is-stake-in-betting
-</div>
-
-## tasiyanc — post 12010
-
-<div align="center"><video src="files/post_12010_tasiyanc_12010.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12010_tasiyanc_12010.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو وایرال شده از صحبت های طوفانی سرهنگ خلبان محمود اسکندری؛ که بعد از انقلاب از ارتش 🇮🇷 استعفا داده بود و وقتی جنگ شد برای کمک اومد !
-
-از خلبانان دوران ارتش شاهنشاهی بود که در جنگ ایران و عراق علی‌رغم استعفایش برای کمک به ارتش بازگشت او با عملیات‌های جسورانه‌اش نام خود را در تاریخ نیروی هوایی جاودانه کرد. از عملیات H3 تا پرواز تاریخی و بمباران پایتخت عراق و ضرباتی که به قلب عراق وارد کرد!
-اما تلخ‌تر از تمام مأموریت‌های جنگی‌اش، سرنوشت او پس از جنگ بود؛ مردی که برای ایران جنگید، بخاطر ارتباط با عناصر شاه در خارج از کشور از ارتش اخراج شد و سال ۱۳۸۰ در کرج درگذشت !
-@Tasiyanc
 </div>
 
