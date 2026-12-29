@@ -1,8 +1,90 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/10/07 20:06
+📅 آخرین بروزرسانی: 1405/10/08 04:33
 
 ---
+
+## tasiyanc — post 11946
+
+<div align="center"><video src="files/post_11946_tasiyanc_11946.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11946_tasiyanc_11946.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 دیشب توی لرستان کل شهر غرق دود شده بود! همه فکر میکردن حمله شده تا اینکه مشخص میشه لرهای غیور انقد توی شب یلدا کباب سیخ کردن که کل شهرو غرق در دود کردن :))
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11945
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
+
+## tasiyanc — post 11944
+
+<div align="center"><img src="files/post_11944_tasiyanc_11944.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
+✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
+
+✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
+
+⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
+⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
+⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
+⬅️ برداشت‌های آنی و بدون معطلی
+⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r1
+✅ https://DerbyBet.com
+📩 @Derbybet
+</div>
+
+## tasiyanc — post 11943
+
+<div align="center"><img src="files/post_11943_tasiyanc_11943.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴در ایران باستان فردای "شب یلدا"، روز برابری بود و همه از جمله پادشاه لباس ساده اى میپوشیدند تا یکسان باشند و کسی حق دستور دادن به دیگری را نداشت و کارها داوطلبانه انجام میگرفت!
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11942
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️‍🔥 به دلیل برد سنگین $4000 دلاری دیشب - به 100 نفر اولی که جوین بدن 50دلار هدیه تعلق میگیره - عجله کن پس‼️
+اینجا هم پول درمیاری هم هدیه میگیری🚀
+https://t.me/+RwLfYa9xoVE4ZGVk
+</div>
+
+## tasiyanc — post 11941
+
+<div align="center"><img src="files/post_11941_tasiyanc_11941.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸
+
+🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵
+
+
+💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵
+
+دریافت بصورت رایگان از کانال زیر 👇🅰30
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
 
 ## tasiyanc — post 11940
 
@@ -196,84 +278,5 @@ https://jhet0n.online/fa/?btag=2786270
 💜فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،سنگاپور،فنلاند و..
 💖کانال اطلاع رسانی ما:👇🅰29
 🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 11924
-
-<div align="center"><img src="files/post_11924_tasiyanc_11924.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-سریال پایتخت ۸، نوروز سال ۱۴۰۷ پخش خواهد شد.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11923
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴رسمی : سه‌شنبه؛ یک دی کل کشور تعطیل شد
-
-+سه‌شنبه اول دیماه، تمامی مدارس (بدون آموزش مجازی) ادارات و مراکز دولتی کشور تعطیل شد.
-
-شعب کشیک بانک‌ها، مراکز خدمات‌رسانی و انتظامی به فعالیت خودشون ادامه میدن
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11922
-
-<div align="center"><video src="files/post_11922_tasiyanc_11922.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11922_tasiyanc_11922.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیویی پربازدید از مزاحمت پسران «دهه ۴۰» جلوی مدارس دخترونه 😂
-
-من فکر میکردم فقط دهه شصتیا و هفتادیا از این کارا میکردن .
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11921
-
-<div align="center"><video src="files/post_11921_tasiyanc_11921.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11921_tasiyanc_11921.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴بالاخره علم انقد پیشرفت کرد که ایرانی جماعت بتونه با خیالت راحت، کف خیابون کاندوم خودش رو بخره و به خوبی و خوشی استفاده کنه :
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11920
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️ توی شرط‌بندی باختی؟ تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅ بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه. 📌 شرایط اولیه دریافت بیمه:…
-</div>
-
-## tasiyanc — post 11919
-
-<div align="center"><img src="files/post_11919_tasiyanc_11919.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️ توی شرط‌بندی باختی؟
-
-تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅
-
-بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه.
-
-📌 شرایط اولیه دریافت بیمه:
-
-🎯 حداقل 0️⃣0️⃣1️⃣ دلار واریز
-🎯 حداقل 5️⃣2️⃣ دلار باخت
-
-اگر شرایط بالا رو داری، همین حالا وارد وب‌سایت شو، ثبت‌نام کن و برای بررسی درخواستت تیکت بزن. 👇
-#بیمه
-🛡 بیمه‌ی باخت؛ سبک جدید کش‌بک در دنیای شرط‌بندی🅰g29
-
-📲 @BimeLoss
-🌐 https://Bimeloss.com
 </div>
 
