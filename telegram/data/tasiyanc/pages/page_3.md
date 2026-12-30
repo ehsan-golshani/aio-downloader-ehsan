@@ -1,8 +1,27 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/10/09 21:23
+📅 آخرین بروزرسانی: 1405/10/10 02:43
 
 ---
+
+## tasiyanc — post 12013
+
+<div align="center"><video src="files/post_12013_tasiyanc_12013.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12013_tasiyanc_12013.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴دو تا دختر دانشجوی پزشکی سوار اسنپ میشن با راننده راجب شغل و آیندشون گپ میزدن که یهو راننده این شاهکارو خلق میکنه :
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12012
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🎯 استیک چیست؟ عددی از ۱ تا ۱۰ که کنار هر تیپ می‌بینی و میگه چقدر از بودجه‌ات رو روی اون شرط بذاری. 📚مدیریت سرمایه چیست؟ یعنی بودجه‌ات رو طوری تقسیم کنی که با چند تا باخت، کل سرمایه‌ات از دست نره. 🤔 حالا روی هر شرط چقدر بذاریم؟ جواب این سؤال رو با مثال…
+</div>
 
 ## tasiyanc — post 12011
 
@@ -271,32 +290,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 ✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r5
 ✅ https://DerbyBet.com
 📩 @Derbybet
-</div>
-
-## tasiyanc — post 11993
-
-<div align="center"><img src="files/post_11993_tasiyanc_11993.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-پلی‌استیشن ۵ پرو🎮 نیم میلیارد تومان!
-
-قیمتی معادل حدود ۳۰ ماه حداقل دستمزد پایه یک کارگر ایرانی؛ آن هم به شرطی که در تمام این ۳۰ ماه، نه غذا بخورد، نه اجاره‌خانه بدهد و نه اصلاً زندگی کند!
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11992
-
-<div align="center"><video src="files/post_11992_tasiyanc_11992.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11992_tasiyanc_11992.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-مردم استرالیا
-🇦🇺 «کریسمس» رو به این شکل ریختن خیابونا عشق حال کردن
-
-
-@Tasiyanc
 </div>
 

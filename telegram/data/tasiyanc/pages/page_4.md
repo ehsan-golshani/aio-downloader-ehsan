@@ -1,8 +1,35 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/10/09 21:23
+📅 آخرین بروزرسانی: 1405/10/10 02:43
 
 ---
+
+## tasiyanc — post 11993
+
+<div align="center"><img src="files/post_11993_tasiyanc_11993.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+پلی‌استیشن ۵ پرو🎮 نیم میلیارد تومان!
+
+قیمتی معادل حدود ۳۰ ماه حداقل دستمزد پایه یک کارگر ایرانی؛ آن هم به شرطی که در تمام این ۳۰ ماه، نه غذا بخورد، نه اجاره‌خانه بدهد و نه اصلاً زندگی کند!
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11992
+
+<div align="center"><video src="files/post_11992_tasiyanc_11992.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11992_tasiyanc_11992.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+مردم استرالیا
+🇦🇺 «کریسمس» رو به این شکل ریختن خیابونا عشق حال کردن
+
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 11991
 
@@ -260,36 +287,5 @@ https://jhet0n.online/fa/?btag=2786270
 🔒 همین حالا در مسابقه حدس نتایج هفته آینده شرکت کن:🅰g3
 
 🌐 https://tipradar.ai/fa/weekly-prediction
-</div>
-
-## tasiyanc — post 11972
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-مناسب وبگردی و جمنای ✅
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11971
-
-<div align="center"><video src="files/post_11971_tasiyanc_11971.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11971_tasiyanc_11971.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 سری جدید 😺 GBT3 ASTRA تشخیص داد که حتی آنا د آرماس هم نتونست جلوی خودشو بگیره و تو مصاحبه با سیدنی سوئینی همش به ممه های سیدنی خیره شده بود :
-
-
-
-@Tasiyanc
 </div>
 

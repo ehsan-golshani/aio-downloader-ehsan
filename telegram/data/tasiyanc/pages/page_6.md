@@ -1,8 +1,28 @@
 # آرشیو کانال tasiyanc - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/10/09 21:23
+📅 آخرین بروزرسانی: 1405/10/10 02:43
 
 ---
+
+## tasiyanc — post 11950
+
+<div align="center"><video src="files/post_11950_tasiyanc_11950.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11950_tasiyanc_11950.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ویدیو وایرال شده از خلاقیت اصفهانیا از درست کردن آدم برفی🍪 :
+
+
+بنظر میاد بارش برف ادامه پیدا کنه از سوژه های جالبی دیدن کنیم تو اصفهان .
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11949
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند! 🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند. 🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅ ⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی…
+</div>
 
 ## tasiyanc — post 11948
 
@@ -249,37 +269,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 میکسمون عالی برد شد ❤️✅🅰r30
 ✈️@Tabanii_Mafia
-</div>
-
-## tasiyanc — post 11930
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-مناسب وبگردی و جمنای ✅
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11929
-
-<div align="center"><video src="files/post_11929_tasiyanc_11929.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11929_tasiyanc_11929.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴اظهارات‌ اخوند یونس ترابی راجب شب چله :
-شب یلدا منفورترین شب سال هست و مردم قبلا حالشون از این شب بهم میخورد. برای همین از روی عصبانیت میوه تابستونی رو توی زمستون میخوردن.
-
-
-💋 @Tasiyanc
 </div>
 
