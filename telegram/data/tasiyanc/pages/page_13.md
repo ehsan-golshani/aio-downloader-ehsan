@@ -1,8 +1,116 @@
 # آرشیو کانال tasiyanc - صفحه 13
 
-📅 آخرین بروزرسانی: 1405/10/09 13:44
+📅 آخرین بروزرسانی: 1405/10/09 21:23
 
 ---
+
+## tasiyanc — post 11800
+
+<div align="center"><video src="files/post_11800_tasiyanc_11800.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11800_tasiyanc_11800.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻«ویدیو وایرال شده» این بانوی ۸۵ ساله برای تولدش رفته میکاب کرده و این شاهکار خلق شد :
+
+۵۰ ساله شد رسما!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11799
+
+<div align="center"><img src="files/post_11799_tasiyanc_11799.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻 صنعت پـ‌*ورن در سوگ یکی دیگر از ستاره‌هاش!
+
+«شانتال دنیل» در ۳۱ سالگی بطور ناگهانی درگذشت
+
+درگذشت ناگهانی بانو بازتاب گسترده‌ای در فضای مجازی داشته و باعث ناراحتی طرفداران ایشون شده.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11798
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکیشن اندروید سایت ریتزوبت 🔥
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 🤑
+#شرطبندی
+♦️ آموزش شارژ حساب با کریپتو
+♦️ آموزش شارژ حساب ریالی در ریتزوبت
+</div>
+
+## tasiyanc — post 11797
+
+<div align="center"><video src="files/post_11797_tasiyanc_11797.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11797_tasiyanc_11797.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡️ هیجان فوتبال رو با پیش‌بینی در یک پلتفرم حرفه ای جهانی چند برابر کن
+
+1️⃣ضرایب رقابتی با سایت های جهانی
+2️⃣داشتن گواهی نامه های معتبر اروپایی ریتزوبت
+3️⃣ 100% بونوس اولین واریز
+4️⃣ هدیه پروموکد هفتگی
+
+💳 درگاه کارت فعال برای کاربران ایرانی
+
+🚀همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
+
+📲اپلیکیشن موبایل برای اندروید
+
+🌐 https://RitzoBet.com
+
+پشتیبان فارسی سایت ریتزوبت 👇🅰g21
+⚡️@RitzoBetsupports
+</div>
+
+## tasiyanc — post 11796
+
+<div align="center"><video src="files/post_11796_tasiyanc_11796.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11796_tasiyanc_11796.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻تو کرج یه مغازه دار با مشتریش دعواش میشه و طرف میزنه شیشه ماشین مشتری رو می شکنه؛ اونم کم نمیاره با ماشین میره تو بساط طرف و طرفو زیر میگیره
+
+اینجا GTA رو بازی نمیکنن؛ زندگیش میکنن.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11795
+
+<div align="center"><img src="files/post_11795_tasiyanc_11795.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻امروز ۲۱ آذر؛ سالروز نجات آذربایجان در دوران محمدرضا شاه پهلوی از دست فرقه های تجزیه طلب
+
+۲۱ آذر ۱۳۲۵، روزی ماندگار در تاریخ معاصر ایران؛ روزی که پس از پایان حکومت یک‌ساله فرقه دموکرات آذربایجان، نیروهای ارتش ایران وارد تبریز شدند و حاکمیت دولت مرکزی بار دیگر برقرار شد.
+این رویداد تاریخی در دوران سلطنت محمدرضا پهلوی رقم خورد؛ فصلی مهم در تاریخ معاصر کشور که با بازگشت حاکمیت دولت مرکزی به آذربایجان همراه شد.
+۲۱ آذر، یادآور پیوند دیرینه آذربایجان با ایران، یکپارچگی ملی و تمامیت ارضی کشور است.
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11794
+
+<div align="center"><img src="files/post_11794_tasiyanc_11794.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻دختر ۱۳ سالیه ای که باباشو با گنج ساسانی لو داد!
+
+ماجرای عجیب توی شیراز؛ دختر ۱۳ ساله جای گنج مخفی‌شده‌ی باباش رو به مأمورا لو میده!
+این گنج شامل ۳۷۱ سکه، ۶۶ شیء تزئینی و آثار ارزشمند مربوط به دوره ساسانی بوده
+مأمورا خونه رو می‌گردن و چیزی پیدا نمی‌کنن، اما دختره جای دقیق گنج رو لو میده: «زیر سرامیک آشپزخونه‌ست!»
+خلاصه هم گنج کشف و ضبط می‌شه، هم بابای طرف به جرم قاچاق آثارباستانی دستگیر می‌شه که جرم خیلی سنگینه
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11793
 
@@ -175,118 +283,5 @@ https://AmitisBet.com/
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11779
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی OpenVPN 📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11778
-
-<div align="center"><video src="files/post_11778_tasiyanc_11778.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11778_tasiyanc_11778.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-پارت سوم مهدکودک بزرگسالان
-
-🔹توی تهران جدیدا ترند شده و دهه شصت و هفتادیا میشینن کنار هم درس میخونن و نقاشی میکشن :
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11777
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
-</div>
-
-## tasiyanc — post 11776
-
-<div align="center"><img src="files/post_11776_tasiyanc_11776.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡️ ریتزوبت  ⚙️ آنلاین، آسان، مطمئن
-
-‌‌‌‌‌ 🔥هامبورگ _ شالکه🔥
-⚽️🔥کسب‌درآمد با پیشبینی فوتبال 🔥⚽️
-
-🔹در سایت معتبر ریتزوبت🔹
-
-💎امنیت مالی شما 0️⃣0️⃣1️⃣🔤تضمینی
-💎ضرایب رقابتی با سایت های جهانی
-💎داشتن گواهی نامه های معتبر اروپایی ریتزوبت
-💎 0️⃣0️⃣1️⃣🔤 بونوس اولین واریز
-💎 هدیه پروموکد هفتگی
-💎انواع روش‌های شارژ با درگاه امن🗝
-💳  درگاه کارت فعال برای کاربران ایرانی
-
-👾اپلیکیشن موبایل برای اندروید👾
-
-💎ثبتنام کن، سرمایتو چندبرابر کن👇
-🌐 https://RitzoBet.com
-R20🅰
-🌐پشتیبان فارسی سایت ریتزوبت 👇
-🟢@RitzoBetsupports
-</div>
-
-## tasiyanc — post 11775
-
-<div align="center"><video src="files/post_11775_tasiyanc_11775.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11775_tasiyanc_11775.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴اگه ننوشته بود این ترند با مادرم، محال بود فکرکنم مامانشه. از دخترش حتی خوشگل تره
-
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11774
-
-<div align="center"><video src="files/post_11774_tasiyanc_11774.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11774_tasiyanc_11774.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔹یه موضوع پر بحثی جدیدا توی اینستاگرام راه افتاده، یه دختره با انتشار این ویدیو گفت: «فکر میکردم با یه پسر 10/10 آشنا شدم تا اینکه بعد از دیت این پیام رو بهم داد...
-
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11773
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
-
-🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی
-📰 آموزش شارژ حساب با کریپتو
-📰 آموزش شارژ حساب ریالی در ریتزوبت
 </div>
 

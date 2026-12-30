@@ -1,8 +1,114 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/10/09 13:44
+📅 آخرین بروزرسانی: 1405/10/09 21:23
 
 ---
+
+## tasiyanc — post 12011
+
+<div align="center"><img src="files/post_12011_tasiyanc_12011.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🎯 استیک چیست؟
+
+عددی از ۱ تا ۱۰ که کنار هر تیپ می‌بینی و میگه چقدر از بودجه‌ات رو روی اون شرط بذاری.
+
+📚مدیریت سرمایه چیست؟
+
+یعنی بودجه‌ات رو طوری تقسیم کنی که با چند تا باخت، کل سرمایه‌ات از دست نره.
+
+🤔 حالا روی هر شرط چقدر بذاریم؟
+
+جواب این سؤال رو با مثال ساده و جدول، توی مقاله زیر بخونید 👇🅰g6
+
+📎 https://tipradar.ai/fa/news/what-is-stake-in-betting
+</div>
+
+## tasiyanc — post 12010
+
+<div align="center"><video src="files/post_12010_tasiyanc_12010.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12010_tasiyanc_12010.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیو وایرال شده از صحبت های طوفانی سرهنگ خلبان محمود اسکندری؛ که بعد از انقلاب از ارتش 🇮🇷 استعفا داده بود و وقتی جنگ شد برای کمک اومد !
+
+از خلبانان دوران ارتش شاهنشاهی بود که در جنگ ایران و عراق علی‌رغم استعفایش برای کمک به ارتش بازگشت او با عملیات‌های جسورانه‌اش نام خود را در تاریخ نیروی هوایی جاودانه کرد. از عملیات H3 تا پرواز تاریخی و بمباران پایتخت عراق و ضرباتی که به قلب عراق وارد کرد!
+اما تلخ‌تر از تمام مأموریت‌های جنگی‌اش، سرنوشت او پس از جنگ بود؛ مردی که برای ایران جنگید، بخاطر ارتباط با عناصر شاه در خارج از کشور از ارتش اخراج شد و سال ۱۳۸۰ در کرج درگذشت !
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12009
+
+<div align="center"><video src="files/post_12009_tasiyanc_12009.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12009_tasiyanc_12009.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴این ویدئو تام و جری ساخته شده با Ai در کمتر از 24 ساعت بیش از 40 میلیون ویو داشته.
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12008
+
+<div align="center"><video src="files/post_12008_tasiyanc_12008.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12008_tasiyanc_12008.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴صادرات ده ها تریلی حامل «گوجه🍅» به کشور عراق در روز هایی که مردم ایران گوجه رو کیلویی میخرن ۵۰۰ هزار تومان !!!
+
+زبان قاصره از این همه بیشرفی
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12007
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
+
+## tasiyanc — post 12006
+
+<div align="center"><img src="files/post_12006_tasiyanc_12006.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
+✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
+
+✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
+
+⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
+⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
+⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
+⬅️ برداشت‌های آنی و بدون معطلی
+⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r6
+✅ https://DerbyBet.com
+📩 @Derbybet
+</div>
+
+## tasiyanc — post 12005
+
+<div align="center"><video src="files/post_12005_tasiyanc_12005.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12005_tasiyanc_12005.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴یه دختر جانفدا: بچه‌هاتون بفرستید ماست و نوشابه بخرن چون اگه ۱۸ام بیان بیرون و بکشیمشون تقصیر خودشونه
+
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 12004
 
@@ -189,93 +295,6 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 مردم استرالیا
 🇦🇺 «کریسمس» رو به این شکل ریختن خیابونا عشق حال کردن
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11991
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸 🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵 💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵 دریافت بصورت رایگان…
-</div>
-
-## tasiyanc — post 11990
-
-<div align="center"><img src="files/post_11990_tasiyanc_11990.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸
-
-🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵
-
-
-💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵
-
-دریافت بصورت رایگان از کانال زیر 👇🅰4
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11989
-
-<div align="center"><video src="files/post_11989_tasiyanc_11989.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11989_tasiyanc_11989.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴این پسر اهل کردستان عراق🇮🇶 همزمان با دوتا داف خوشگل ازدواج کرده و جشن عروسی مجللی برای خودش میگیره؛
-
-+ ولی خوشی ایشون چندان دوام نمیاره و پس از ده روز از ازدواجش تصادف می‌کنه و میمیره
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11988
-
-<div align="center"><video src="files/post_11988_tasiyanc_11988.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11988_tasiyanc_11988.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴زنی چند بار به صورت مرد سیلی زد، اما مرد هیچ واکنشی نشون نمیده؛ زن وقتی خواست خودرو طرفو داغون کنه، یه اتفاق غیر منتظره براش افتاد :
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11987
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند! 🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند. 🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅ ⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی…
-</div>
-
-## tasiyanc — post 11986
-
-<div align="center"><img src="files/post_11986_tasiyanc_11986.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند!
-
-🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند.
-
-🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅
-
-⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی به پرداخت هیچ هزینه‌ای ندارد.
-
-🔒 همین حالا در مسابقه حدس نتایج هفته آینده شرکت کن:🅰g4
-
-🌐 https://tipradar.ai/fa/weekly-prediction
-</div>
-
-## tasiyanc — post 11985
-
-<div align="center"><video src="files/post_11985_tasiyanc_11985.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11985_tasiyanc_11985.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴این شاهکار جدید در یکی از مساجد اصفهان اتفاق افتاده که با نوای «زینب،زینب» حاضرین دارن بالشت هاشونو رو میکوبن زمین یا به اصطلاح «بالشت بازی» میکنن :
 
 
 @Tasiyanc
