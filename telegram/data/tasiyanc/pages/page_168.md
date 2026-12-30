@@ -1,8 +1,14 @@
 # آرشیو کانال tasiyanc - صفحه 168
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 7752
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+فووووووری فرودگاه بندرعباس زدن
+</div>
 
 ## tasiyanc — post 7751
 
@@ -152,11 +158,5 @@ Egypt 🇪🇬 🇦🇷 Argentina
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 VIP 🎯 @Tasiyanc.nm
-</div>
-
-## tasiyanc — post 7716
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-چه وضع ریکشن زدنه
 </div>
 

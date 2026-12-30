@@ -1,8 +1,34 @@
 # آرشیو کانال tasiyanc - صفحه 52
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 10907
+
+<div align="center"><video src="files/post_10907_tasiyanc_10907.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10907_tasiyanc_10907.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️
+⭕️
+⭕️
+⭕️
+اینم شیرینی ادمین به شما عزیزان  به مناسبت تولد مدیر کانال
+👤
+
+از امشب به مناسبت تولد مدیر آتنا خانوم کانال از الان تا صبح لینک کانال vip طلا و ارز  را #رایگان کردیم برای 100 نفر اول 👇
+
+https://t.me/+HsrP_lU8O081ZWFk
+https://t.me/+HsrP_lU8O081ZWFk
+
+
+💯ولی اینو بگم شرعا راضی نیستم جایی بفرستید
+لطفا رعایت کنید تا حق خودتون ضایع نشه🙏
+چون عضویت فقط برای 100 نفر بازه شانس با دوستانی که این پست مبینن
+💰 🅰g27
+</div>
 
 ## tasiyanc — post 10906
 
@@ -278,11 +304,5 @@
 
 
 ⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10886
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📍🏢باشگاه کاربران رویال📍🏢 🦁به جمع کاربران لوکس ما بپیوندید🦁 ❤️‍🔥بری‌بت❤️‍🔥 😌از انواع امکانات باشگاه رویال بهره‌مند شوید.😌 🌟خدمات پشتیبانی اختصاصی دریافت نمایید.🌟 💡به بونوس‌های فوری دسترسی پیدا کنید.🚩 🔔درصد بیشتری بازگشت نقدی بگیرید.🍸 💻 ورود به سایت 👇 ⚫️ …
 </div>
 

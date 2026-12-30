@@ -1,8 +1,26 @@
 # آرشیو کانال tasiyanc - صفحه 8
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 11896
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android  |  ios 
+
+⛓آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+لوکیشن Bucharest 🇷🇴
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11895
 
@@ -332,21 +350,6 @@ T.ME/IRANOFF_1XBET
 🚨 دانشگاه‌های سراسر کشور تا پایان ترم مجازی شدن!
  ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠
 طبق اعلام وزارت علوم، برای مدیریت مصرف انرژی، همه کلاس‌های دانشگاهی تا پایان ترم آنلاین برگزار می‌شن و امتحانات هم از ۳ بهمن شروع می‌شن.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11874
-
-<div align="center"><video src="files/post_11874_tasiyanc_11874.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11874_tasiyanc_11874.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو پربازدید از یه خانم که هربار همسرش از کار به خونه میاد با روشی خلاقانه و تازه به استقبالش میره
-
-فقط واکنش مرد رو ببینید:
-
 
 💋 @Tasiyanc
 </div>

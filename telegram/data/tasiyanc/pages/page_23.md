@@ -1,8 +1,24 @@
 # آرشیو کانال tasiyanc - صفحه 23
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 11572
+
+<div align="center"><video src="files/post_11572_tasiyanc_11572.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11572_tasiyanc_11572.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵اسم این پروژه عادی سازی نیست شهر بشدت طبقاتی شده !!
++ «ویدیو های وایرال شده از تهران»
+
+فقط کافیه به همین مناطق سر بزنید تا متوجه بشید یک ایران دیگه ای هم در کاره
+از همت به بالا تهران یه شهر دیگه است، حتی یه کشور دیگه است
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11571
 
@@ -255,11 +271,5 @@ https://jhet0n.online/fa/?btag=2786270
 
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11552
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅میکس VIP امشب به صورت رایگان‼️                باضریب⬅️1.98📊 گذاشتماینجا حتما استفاده کنید💎 💵خودم 500دلار زدم که میشه 990دلار🔥                                  ⬇️👇⬇️             🚫فرم VIP رایگان شرطبندی↙️ ◀️رفقا اینجا(آرون تیپ) عضو گیری محدوده 👇🅰r5 @ARON_TIP…
 </div>
 

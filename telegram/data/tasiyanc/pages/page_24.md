@@ -1,8 +1,14 @@
 # آرشیو کانال tasiyanc - صفحه 24
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 11552
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅میکس VIP امشب به صورت رایگان‼️                باضریب⬅️1.98📊 گذاشتماینجا حتما استفاده کنید💎 💵خودم 500دلار زدم که میشه 990دلار🔥                                  ⬇️👇⬇️             🚫فرم VIP رایگان شرطبندی↙️ ◀️رفقا اینجا(آرون تیپ) عضو گیری محدوده 👇🅰r5 @ARON_TIP…
+</div>
 
 ## tasiyanc — post 11551
 
@@ -259,20 +265,5 @@ https://t.me/+Qej4hrwIZsU0NmQ0
 https://t.me/+Qej4hrwIZsU0NmQ0
 
 🎯نمونه سود 5 ملیونی ما از میکس فوتبال اروپا💵🅰3
-</div>
-
-## tasiyanc — post 11532
-
-<div align="center"><video src="files/post_11532_tasiyanc_11532.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11532_tasiyanc_11532.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 آدم‌ربایی وحشتناک در شیراز؛ دزدیدن آرتین ۹ ساله و درخواست ۲۰ میلیارد باج!
-
-چند فرد مسلح در روز روشن و جلوی چشم مادرش، آرتین کامکار ۹ ساله رو ربودن و حالا برای آزاد کردن این بچه، از خانواده‌اش ۲۰ میلیارد تومان پول می‌خوان!
-آدم چقدر باید بی‌شرف و سنگدل باشه ؟
-
-💋 @Tasiyanc
 </div>
 

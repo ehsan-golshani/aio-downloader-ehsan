@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 18
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 11682
+
+<div align="center"><img src="files/post_11682_tasiyanc_11682.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+#آشنایی‌با‌_سیاستمداران
+
+بانو «سعیده میرضیایِوا» ۴۲ ساله ؛ دختر رییس جمهور ازبکستان 🇺🇿 هستن و خودشونم سمت معاون ریاست جمهوری این کشورُ به عهده دارن
+
+
+عکس رو کامل باز کنید
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11681
 
@@ -271,20 +286,6 @@
 این دختر چند وقت پیش مادرش رو از دست داده... اما یه اتفاق احساسی براش میوفته؛ یه پروانه🦋 میاد پیشش و لحظه‌ای خاص رو رقم می‌زنه...
 
 ادامه‌ش رو خودتون ببینید...
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11659
-
-<div align="center"><video src="files/post_11659_tasiyanc_11659.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11659_tasiyanc_11659.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-وضعیت اینستاگرام :
-فقط برام جای سوال شد ، اون تتوی وسط می‌می دختره براتون آشنا نیست؟؟ قطعا تو فیلمای وطنی دیدیمش 😐
-
 
 💋 @Tasiyanc
 </div>

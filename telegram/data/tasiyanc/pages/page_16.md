@@ -1,8 +1,14 @@
 # آرشیو کانال tasiyanc - صفحه 16
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 11725
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰16 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
 
 ## tasiyanc — post 11724
 
@@ -318,21 +324,5 @@ Https://1XBET.COM
 ✅ کانال رسمی و تاییدشده در تلگرام:
 👉 T.ME/IRANOFF_1XBET
 👉 T.ME/IRANOFF_1XBET
-</div>
-
-## tasiyanc — post 11704
-
-<div align="center"><video src="files/post_11704_tasiyanc_11704.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11704_tasiyanc_11704.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵سردار حسینی:
-
-از امروز ۱۵ اذر ماه همه بانوان کشور میتونند به صورت قانونی گواهینامه موتور سیکلت رو دریافت کنند.
-
-تبریک به دختران سرزمینم / مراقب باشین فقط ❤️
-
-💋 @Tasiyanc
 </div>
 

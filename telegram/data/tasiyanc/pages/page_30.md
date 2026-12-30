@@ -1,8 +1,24 @@
 # آرشیو کانال tasiyanc - صفحه 30
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 11430
+
+<div align="center"><video src="files/post_11430_tasiyanc_11430.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11430_tasiyanc_11430.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 مردی به نام White Mask 2055 ادعا می‌کنه در سال ۲۰۵۵ زندگی می‌کنه و آخرین انسان زنده روی زمینه!
+
+اون هر روز ویدیوهای جدیدی از نقاط مختلف شهر منتشر می‌کنه؛ خیابون‌های کاملاً خالی، ساختمان‌هایی که هنوز پابرجان و هیچ اثری از انسان‌های دیگه دیده نمی‌شه!
+ویدیوهاش با این سناریوی عجیب حسابی در فضای مجازی وایرال شده؛
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11429
 
@@ -269,17 +285,5 @@ https://t.me/+yVBxmxCAtms5ZjBk
 https://t.me/+yVBxmxCAtms5ZjBk
 🅰g25
 🎯نمونه سود 5 ملیونی ما از فوتبال اروپا💵
-</div>
-
-## tasiyanc — post 11408
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 از هوش مصنوعی خواستم با توجه به چیزایی که ازم می‌دونه، زندگیم رو به یه سریال نتفلیکس تبدیل کنه؛ نتیجه جالب‌تر از چیزی شد که فکر می‌کردم!
-
-عکس خودتون رو آپلود کنید این پرامپت رو به ChatGPT 😺 بدید 👇
-از هرچی ازم میدونی داستان زندگیمو به یه سریال کامل نتفلیکس تبدیل کن با پوستر و خلاصه داستانمو ارسال کن
-
-
-💋 @Tasiyanc
 </div>
 

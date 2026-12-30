@@ -1,8 +1,14 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 12004
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑سایت بین المللی ژتون بت👑 🎖️معتبرترین سایت روسی فعال در ایران🎖️ 💎اسپانسر لیگ روسیه💎 ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15% …
+</div>
 
 ## tasiyanc — post 12003
 
@@ -271,20 +277,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔴این شاهکار جدید در یکی از مساجد اصفهان اتفاق افتاده که با نوای «زینب،زینب» حاضرین دارن بالشت هاشونو رو میکوبن زمین یا به اصطلاح «بالشت بازی» میکنن :
 
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11984
-
-<div align="center"><video src="files/post_11984_tasiyanc_11984.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11984_tasiyanc_11984.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 کارمند یک شرکت خصوصی:
-
-تو یه شرکت خصوصی ۵ سال دارم کار میکنم، اخرش هم مدیر عامل اون شرکت مرد متاهلی بهم پیشنهاد دوستی و رابطه جنسی داد که قبول نکردم و فرم تسویه اورد پر کردم منم اومدم بیرون..
 
 @Tasiyanc
 </div>

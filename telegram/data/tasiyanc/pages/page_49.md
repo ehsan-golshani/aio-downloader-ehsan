@@ -1,8 +1,26 @@
 # آرشیو کانال tasiyanc - صفحه 49
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 10969
+
+<div align="center"><video src="files/post_10969_tasiyanc_10969.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10969_tasiyanc_10969.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 خبر امیدوارکننده از یوزپلنگ‌های ایرانی! 🐆
+
+یه خانواده جدید از یوزپلنگ‌های ایرانی در پارک ملی توران مشاهده شدن؛ خبری امیدبخش برای یکی از در معرض انقراض‌ترین گونه‌های حیات‌وحش ایران.
+
+گزارش‌ها می‌گن برای اولین‌بار، طی یک سال چهار مورد زادآوری موفق یوز ایرانی ثبت شده؛ اتفاقی مهم برای امید به بقای این گونه ارزشمند. 🌱
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 10968
 
@@ -271,23 +289,5 @@ https://t.me/+J5uvqzBai5A2MmI0
 بنظرتون ایران بمب اتم داره؟
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 10949
-
-<div align="center"><video src="files/post_10949_tasiyanc_10949.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10949_tasiyanc_10949.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ایلان ماسک: احتمال دارد هوش مصنوعی به یک تهدید وجودی برای بشر تبدیل شود!
-
-اما در توان من نیست که بتوانم جلوی آن را بگیرم.
-
-بنابراین، من به این نتیجه رسیدم که دو گزینه پیش رو دارم: یا در این عرصه شرکت کنم یا فقط تماشا کنم.
-
-شرکت کردن در این عرصه جذاب‌تر از تماشا کردن است
-
-⚡ @Tasiyanc
 </div>
 

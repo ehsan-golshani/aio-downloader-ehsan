@@ -1,8 +1,28 @@
 # آرشیو کانال tasiyanc - صفحه 56
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 10825
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 مجموعه 30 سرور اختصاصی پرسرعت برای اندروید و آیفون برنامه NPV Tunnel 🌟
+
+تست شده با تمام اوپراتورها 🛜🛜🛜🛜
+
+با وارد کردن این فایل داخل نپستر 30 کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید
+
+آموزش اتصال :
+https://t.me/TasiyanVpn/24
+برنامه اندروید:
+https://play.google.com/store/apps/details?id=com.napsternetlabs.napsternetv
+برنامه آیفون :
+https://apps.apple.com/us/app/npv-tunnel/id162946547
+
+
+⚡ @Tasiyanc
+</div>
 
 ## tasiyanc — post 10824
 
@@ -251,20 +271,5 @@ https://t.me/+A6R70wBCKApkYTRk
 🔗https://t.me/+fgkgTXJ8tCU5MGQ0
 
 🔗https://t.me/+fgkgTXJ8tCU5MGQ0
-</div>
-
-## tasiyanc — post 10805
-
-<div align="center"><video src="files/post_10805_tasiyanc_10805.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10805_tasiyanc_10805.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵فیلم پشم افکن از برخورد سوپر نفتکش با مین دریایی سپاه در تنگه هرمز امروز
-
-سپاه اعلام کرده این سومین ابرنفتکش در دو روزه گذشته هست که به مین دریایی برخورد کرده
-
-
-💋 @Tasiyanc
 </div>
 

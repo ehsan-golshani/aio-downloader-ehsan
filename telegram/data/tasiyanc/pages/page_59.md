@@ -1,8 +1,14 @@
 # آرشیو کانال tasiyanc - صفحه 59
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 10760
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💠برد وستهام یونایتد 💠ضریب 1.49 ⚽️🔥تخصصی‌ترین کانال آنالیز فرم های فوتبال 💪فقط ادعا نمی‌کنم که جز بهترینا هستم، بهتون ثابت میکنیم. کافیه چند روز فرم های تماما رایگان کانال رو دنبال کنید تا متوجه بشید😍✅ 🅰r17 🆔@Aron_tip 🆔 @Aron_tip 🆔@Aron_tip 🆔 @Aron_tip
+</div>
 
 ## tasiyanc — post 10759
 
@@ -274,18 +280,5 @@ https://t.me/+wLFODtl1yCEwYzFk
 👇
 https://t.me/+tRN5PSCR5uQ4YmE0
 https://t.me/+tRN5PSCR5uQ4YmE0
-</div>
-
-## tasiyanc — post 10740
-
-<div align="center"><video src="files/post_10740_tasiyanc_10740.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10740_tasiyanc_10740.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨🚨🚨 فوری،بی‌بی نتانیاهو توی مصاحبه جدیدش: حتی میتونم تاریخ دقیق سقوط جمهوری اسلامی رو بگم، ولی یه سری چیزا باید محرمانه باقی بمونه!
-
-وقتش که برسه، مردم ایران قیام میکنن و این خودِ مردم هستن که باعث سقوط جمهوری اسلامی میشن.
-⚡ @Tasiyanc
 </div>
 

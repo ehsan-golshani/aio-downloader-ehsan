@@ -1,8 +1,19 @@
 # آرشیو کانال tasiyanc - صفحه 170
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 7688
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ های وایرگارد آپدیت شد ، با سرعت مناسب گیم و اینستاگرام 🔥🚀
+
+فول سرعتی مناسب تمام اپراتورها
+
+
+👇 دریافت کانفیگ های وایرگارد 🔥
+</div>
 
 ## tasiyanc — post 7686
 
@@ -174,13 +185,5 @@ Fast ⚡ Unlimited.npvt
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ☕⚡Mocha Fast.npvt
-</div>
-
-## tasiyanc — post 7651
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Canada 🇨🇦 & Morocco 🇲🇦 🏆
-
-کی میبره
 </div>
 

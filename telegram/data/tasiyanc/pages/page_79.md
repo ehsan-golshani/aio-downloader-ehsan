@@ -1,8 +1,20 @@
 # آرشیو کانال tasiyanc - صفحه 79
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 10308
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🟠 OpenVPN - کانفیگ نامحدود
+
+🇦🇪
+🇩🇪
+🇳🇱
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 10306
 
@@ -335,11 +347,5 @@ Location
 
 
 🩸 @Tasiyanc
-</div>
-
-## tasiyanc — post 10280
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅ با گزارش وسیع مردمی و ارائه مدارک آران توسط پلیس بازداشت شد
 </div>
 

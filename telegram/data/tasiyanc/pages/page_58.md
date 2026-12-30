@@ -1,8 +1,22 @@
 # آرشیو کانال tasiyanc - صفحه 58
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 10782
+
+<div align="center"><video src="files/post_10782_tasiyanc_10782.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10782_tasiyanc_10782.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💖عن بازی جدید ملت ؛ جدیدا زوج‌های ایرانی، دستشون رو بهم گره میزنن و روش نوشیدنی داغ می‌ریزن!
+
+برای اینکه نشون بدن واقعا عاشق همدیگن، نباید دستای همدیگرو ول کنن.
+
+⚡ @Tasiyanc
+</div>
 
 ## tasiyanc — post 10781
 
@@ -339,11 +353,5 @@ https://t.me/+ramzL0orpc5hMTBk
 محسن زنگنه: قرار شده ۱۱۰ هکتار از چابهار رو بدیم به مردم افغانستان تا بتونن یه سرزمین متعلق به خودشون داشته باشن.
 البته قرار بود سهم بیشتری بهشون بدیم اما یه سری محدودیت هست و اینکار مشکله، ولی حتما پیگیری میکنیم که حلش کنیم!
 ⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10760
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💠برد وستهام یونایتد 💠ضریب 1.49 ⚽️🔥تخصصی‌ترین کانال آنالیز فرم های فوتبال 💪فقط ادعا نمی‌کنم که جز بهترینا هستم، بهتون ثابت میکنیم. کافیه چند روز فرم های تماما رایگان کانال رو دنبال کنید تا متوجه بشید😍✅ 🅰r17 🆔@Aron_tip 🆔 @Aron_tip 🆔@Aron_tip 🆔 @Aron_tip
 </div>
 

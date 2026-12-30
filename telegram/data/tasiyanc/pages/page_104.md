@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 104
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 9628
+
+<div align="center"><img src="files/post_9628_tasiyanc_9628.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📹20 تا فیلم برتر سینمایی پیشنهادی که میتونید ببینید !
+در دو ژانر متفاوت « عاشقانه و اکشن »
+
+سایت پیشنهادی دانلود و پخش بدون سانسور
+https://www.novigrad.top
+
+
+🩸 @TASIYANC
+</div>
 
 ## tasiyanc — post 9627
 
@@ -308,11 +323,5 @@ til.ac/0L4vyJf
 
 
 🩸 @Tasiyanc
-</div>
-
-## tasiyanc — post 9606
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-@Tasiyanc ⚡ 05.ovpn
 </div>
 

@@ -1,8 +1,14 @@
 # آرشیو کانال tasiyanc - صفحه 55
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 10845
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+. به باخت تو دنیای بزرگ شرط‌بندی پایان بده 🇪🇺👇 https://t.me/+EADakrBU74wyOGVk https://t.me/+EADakrBU74wyOGVk تیم سیاوش رسماً 5 هزار نفری شد ...😲🅰g22
+</div>
 
 ## tasiyanc — post 10844
 
@@ -271,25 +277,5 @@ https://t.me/+zhWRXOtmyEE5ZjVk
 برای ورود به سایت فیلترشکن خود را خاموش کنید!
 ‌✅ Link 🔜 MelBet1.net
 ✅‌ Link 🔜 MelBet1.net
-</div>
-
-## tasiyanc — post 10825
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 مجموعه 30 سرور اختصاصی پرسرعت برای اندروید و آیفون برنامه NPV Tunnel 🌟
-
-تست شده با تمام اوپراتورها 🛜🛜🛜🛜
-
-با وارد کردن این فایل داخل نپستر 30 کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید
-
-آموزش اتصال :
-https://t.me/TasiyanVpn/24
-برنامه اندروید:
-https://play.google.com/store/apps/details?id=com.napsternetlabs.napsternetv
-برنامه آیفون :
-https://apps.apple.com/us/app/npv-tunnel/id162946547
-
-
-⚡ @Tasiyanc
 </div>
 

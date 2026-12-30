@@ -1,8 +1,18 @@
 # آرشیو کانال tasiyanc - صفحه 153
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 8302
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+فاطمه مهاجرانی، سخنگوی دولت:
+
+دولت پزشکیان تا پای جان کنار مردم خونگرم جنوبه و از صبر و ایستادگیشون تو دوران متشنج جنگی تشکر میکنه
+
+@Tasiyanc ⭐️
+</div>
 
 ## tasiyanc — post 8301
 
@@ -146,16 +156,5 @@ JAVID SHAH 👑
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 جنگل داشت نابود میشد ، ولی درختان هنوز به تبر رای میدادن چون اون قانعشون کرده بود دستش چوبیه پس از خودشونه :) @Tasiyanc ✅
-</div>
-
-## tasiyanc — post 8279
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-جنگل داشت نابود میشد ،
-ولی درختان هنوز به تبر رای میدادن
-چون اون قانعشون کرده بود
-دستش چوبیه پس از خودشونه :)
-
-@Tasiyanc ✅
 </div>
 

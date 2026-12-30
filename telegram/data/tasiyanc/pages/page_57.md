@@ -1,8 +1,23 @@
 # آرشیو کانال tasiyanc - صفحه 57
 
-📅 آخرین بروزرسانی: 1405/10/09 01:54
+📅 آخرین بروزرسانی: 1405/10/09 13:44
 
 ---
+
+## tasiyanc — post 10805
+
+<div align="center"><video src="files/post_10805_tasiyanc_10805.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10805_tasiyanc_10805.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵فیلم پشم افکن از برخورد سوپر نفتکش با مین دریایی سپاه در تنگه هرمز امروز
+
+سپاه اعلام کرده این سومین ابرنفتکش در دو روزه گذشته هست که به مین دریایی برخورد کرده
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 10802
 
@@ -263,20 +278,6 @@ https://t.me/+uA90XBGKpBRmM2Q0
 تولد 42 سالگی «پاول دورف» بنیانگذار و مالک تلگرام هستش💖
 
 + ممنون بابت ساختن یکی از امن‌ترین و بهترین پیام‌رسان‌های دنیا؛ تلگرام
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10782
-
-<div align="center"><video src="files/post_10782_tasiyanc_10782.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10782_tasiyanc_10782.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖عن بازی جدید ملت ؛ جدیدا زوج‌های ایرانی، دستشون رو بهم گره میزنن و روش نوشیدنی داغ می‌ریزن!
-
-برای اینکه نشون بدن واقعا عاشق همدیگن، نباید دستای همدیگرو ول کنن.
 
 ⚡ @Tasiyanc
 </div>
