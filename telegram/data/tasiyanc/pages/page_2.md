@@ -1,8 +1,75 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/10/10 02:43
+📅 آخرین بروزرسانی: 1405/10/10 15:25
 
 ---
+
+## tasiyanc — post 12045
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 برندگان مسابقه حدس نتایج هفتگی تیپ‌رادار ⚽️ هال سیتی 🔢 - 🔢 لیورپول در مسابقه این هفته، ۳۳۱ نفر شرکت کردند که از بین آن‌ها ۲۲ نفر موفق شدند نتیجه دقیق بازی را پیش‌بینی کنند. 👏 💙 طبق قوانین مسابقه، قرار بود به ۱۰ نفر جایزه اهدا کنیم، اما این هفته استثنائاً…
+</div>
+
+## tasiyanc — post 12044
+
+<div align="center"><img src="files/post_12044_tasiyanc_12044.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 برندگان مسابقه حدس نتایج هفتگی تیپ‌رادار
+
+⚽️ هال سیتی 🔢 - 🔢 لیورپول
+
+در مسابقه این هفته، ۳۳۱ نفر شرکت کردند که از بین آن‌ها ۲۲ نفر موفق شدند نتیجه دقیق بازی را پیش‌بینی کنند. 👏
+
+💙 طبق قوانین مسابقه، قرار بود به ۱۰ نفر جایزه اهدا کنیم، اما این هفته استثنائاً تصمیم گرفتیم بدون قرعه‌کشی، به هر ۲۲ برنده جایزه کامل بدهیم!
+
+🎁 جایزه نفری : ۱,۵۰۰,۰۰۰ تومان ووچر
+💰 مجموع جوایز: ۳۳,۰۰۰,۰۰۰ تومان
+
+📩 کد ووچر تمامی برندگان به آدرس ایمیلی که با آن در تیپ‌رادار ثبت‌نام کرده‌اند، ارسال شده است. ✅
+
+🔥 شاید برنده هفته آینده شما باشید!
+
+همین حالا به‌صورت کاملاً رایگان در مسابقه بعدی شرکت کنید. 👇🅰8g
+
+📎 https://tipradar.ai/fa/weekly-prediction
+
+🆔 @TipRadarAi
+</div>
+
+## tasiyanc — post 12043
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+https://t.me/+PTaxqSvYQ_A0MTc8
+گروه بازه بیاید دور هم باشیم.
+</div>
+
+## tasiyanc — post 12042
+
+<div align="center"><video src="files/post_12042_tasiyanc_12042.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12042_tasiyanc_12042.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 ایلان ماسک تست هوش‌مصنوعی GPT 6.3 ASTR رو پاس کرد!
+
+او در مصاحبه با بانو « سیدنی سویینی » با تمرکز کامل فقط به چشمهای بانو خیره شد و اصلا به ممه های بانو نگاهی نکرد که جای تحسین داره 👌🏻
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12041
+
+<div align="center"><video src="files/post_12041_tasiyanc_12041.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12041_tasiyanc_12041.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴مدیر خوابگاه دخترونه شک میکنه ک دخترا پسر میارن تو خوابگاه و عشق بازی میکنن که میرن خفت‌شون میکنن و همچنین شاهکاری خلق میشه:
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 12040
 
@@ -227,78 +294,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 ✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r7
 ✅ https://DerbyBet.com
 📩 @Derbybet
-</div>
-
-## tasiyanc — post 12018
-
-<div align="center"><video src="files/post_12018_tasiyanc_12018.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12018_tasiyanc_12018.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴اینجا یه باشگاه دخترونه تو الهیه تهرانه که این ویدیو و عکس‌هاش خیلی وایرال شده
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12017
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸 🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵 💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵 دریافت بصورت رایگان…
-</div>
-
-## tasiyanc — post 12016
-
-<div align="center"><img src="files/post_12016_tasiyanc_12016.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸
-
-🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵
-
-
-💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵
-
-دریافت بصورت رایگان از کانال زیر 👇🅰6
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 12015
-
-<div align="center"><video src="files/post_12015_tasiyanc_12015.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12015_tasiyanc_12015.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ویدیو وایرال شده از اسکی بازی دختر رهبر کره شمالی🇰🇵 « کیم جو آئه » رو میبینید که در آینده دیکتاتور بعدی کره شمالیه :
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12014
-
-<div align="center"><video src="files/post_12014_tasiyanc_12014.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12014_tasiyanc_12014.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید نامحدود پرسرعت OpenVPN 
-🌟
-
-تست شده با تمام اپراتورها🛜🛜🛜🛜🛜
-
-لینک دانلود برنامه:
-  Android
-🕹 |   iOS 
-📱
-
-آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-مناسب دانلود ، وبگردی و جمنای 
-✅
-
-
-💋 @Tasiyanc
 </div>
 

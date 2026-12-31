@@ -1,8 +1,86 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/10 02:43
+📅 آخرین بروزرسانی: 1405/10/10 15:25
 
 ---
+
+## tasiyanc — post 12077
+
+<div align="center"><video src="files/post_12077_tasiyanc_12077.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12077_tasiyanc_12077.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴با توجه به شایعات قطعی اینترنت برای اینکه کنارتون باشیم دوباره چنل روبیکا ➿ استارت خورد چنلای قبلی همشون پاک کردم چون تو فاز برنامه های ایرانی نیستم اینم بخاطر احتمالات زدم فعالیت در صورتی انجام میشه که قطعی باشه ما نه فروش داریم نه چیزی و جز این کانال…
+</div>
+
+## tasiyanc — post 12072
+
+<div align="center"><a href="files/post_12072_🇬🇧 Vip @Tasiyanc.ovpn" target="_blank" class="file-link" style="color:#2ea4d9;">📎 🇬🇧 Vip @Tasiyanc.ovpn</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید نامحدود پرسرعت OpenVPN 🌟
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android🕹 |   iOS 📱
+
+آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+
+مناسب دانلود ، وبگردی و جمنای ✅
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 12071
+
+<div align="center"><a href="files/post_12071_derbybet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 derbybet.apk</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
+
+## tasiyanc — post 12070
+
+<div align="center"><img src="files/post_12070_tasiyanc_12070.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
+✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
+
+✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
+
+⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
+⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
+⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
+⬅️ برداشت‌های آنی و بدون معطلی
+⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r10
+✅ https://DerbyBet.com
+📩 @Derbybet
+</div>
+
+## tasiyanc — post 12064
+
+<div align="center"><video src="files/post_12064_tasiyanc_12064.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12064_tasiyanc_12064.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴این بادکنک عجیب مثانه‌ی خوکه، و یه مرغ کامل داخلش پخته شده
+تو فرانسه🇫🇷 این یکی از لوکس‌ترین غذاهاست.
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 12063
 
@@ -211,73 +289,6 @@ https://jhet0n.online/fa/?btag=2786270
 🔴چینی‌ها🇨🇳 برای رقابت در اقتصاد دیجیتال، استودیوهای بزرگ و بلاگرهای پرمخاطب را دور زده‌ و از طریق تیک‌تاک، محصولاتشان را مستقیم به میلیون‌ها نفر در سراسر جهان می‌فروشن.
 
 در اقتصاد دیجیتال، برنده بلندگو و مخاطب بیشتری نداره بلکه راه کوتاه‌تری به مشتری پیدا کرده.
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12045
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏆 برندگان مسابقه حدس نتایج هفتگی تیپ‌رادار ⚽️ هال سیتی 🔢 - 🔢 لیورپول در مسابقه این هفته، ۳۳۱ نفر شرکت کردند که از بین آن‌ها ۲۲ نفر موفق شدند نتیجه دقیق بازی را پیش‌بینی کنند. 👏 💙 طبق قوانین مسابقه، قرار بود به ۱۰ نفر جایزه اهدا کنیم، اما این هفته استثنائاً…
-</div>
-
-## tasiyanc — post 12044
-
-<div align="center"><img src="files/post_12044_tasiyanc_12044.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏆 برندگان مسابقه حدس نتایج هفتگی تیپ‌رادار
-
-⚽️ هال سیتی 🔢 - 🔢 لیورپول
-
-در مسابقه این هفته، ۳۳۱ نفر شرکت کردند که از بین آن‌ها ۲۲ نفر موفق شدند نتیجه دقیق بازی را پیش‌بینی کنند. 👏
-
-💙 طبق قوانین مسابقه، قرار بود به ۱۰ نفر جایزه اهدا کنیم، اما این هفته استثنائاً تصمیم گرفتیم بدون قرعه‌کشی، به هر ۲۲ برنده جایزه کامل بدهیم!
-
-🎁 جایزه نفری : ۱,۵۰۰,۰۰۰ تومان ووچر
-💰 مجموع جوایز: ۳۳,۰۰۰,۰۰۰ تومان
-
-📩 کد ووچر تمامی برندگان به آدرس ایمیلی که با آن در تیپ‌رادار ثبت‌نام کرده‌اند، ارسال شده است. ✅
-
-🔥 شاید برنده هفته آینده شما باشید!
-
-همین حالا به‌صورت کاملاً رایگان در مسابقه بعدی شرکت کنید. 👇🅰8g
-
-📎 https://tipradar.ai/fa/weekly-prediction
-
-🆔 @TipRadarAi
-</div>
-
-## tasiyanc — post 12043
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-https://t.me/+PTaxqSvYQ_A0MTc8
-گروه بازه بیاید دور هم باشیم.
-</div>
-
-## tasiyanc — post 12042
-
-<div align="center"><video src="files/post_12042_tasiyanc_12042.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12042_tasiyanc_12042.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 ایلان ماسک تست هوش‌مصنوعی GPT 6.3 ASTR رو پاس کرد!
-
-او در مصاحبه با بانو « سیدنی سویینی » با تمرکز کامل فقط به چشمهای بانو خیره شد و اصلا به ممه های بانو نگاهی نکرد که جای تحسین داره 👌🏻
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12041
-
-<div align="center"><video src="files/post_12041_tasiyanc_12041.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12041_tasiyanc_12041.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴مدیر خوابگاه دخترونه شک میکنه ک دخترا پسر میارن تو خوابگاه و عشق بازی میکنن که میرن خفت‌شون میکنن و همچنین شاهکاری خلق میشه:
-
 @Tasiyanc
 </div>
 
