@@ -1,8 +1,140 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/10/10 15:25
+📅 آخرین بروزرسانی: 1405/10/10 22:49
 
 ---
+
+## tasiyanc — post 11944
+
+<div align="center"><img src="files/post_11944_tasiyanc_11944.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
+✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
+
+✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
+
+⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
+⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
+⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
+⬅️ برداشت‌های آنی و بدون معطلی
+⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r1
+✅ https://DerbyBet.com
+📩 @Derbybet
+</div>
+
+## tasiyanc — post 11943
+
+<div align="center"><img src="files/post_11943_tasiyanc_11943.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴در ایران باستان فردای "شب یلدا"، روز برابری بود و همه از جمله پادشاه لباس ساده اى میپوشیدند تا یکسان باشند و کسی حق دستور دادن به دیگری را نداشت و کارها داوطلبانه انجام میگرفت!
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11942
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️‍🔥 به دلیل برد سنگین $4000 دلاری دیشب - به 100 نفر اولی که جوین بدن 50دلار هدیه تعلق میگیره - عجله کن پس‼️
+اینجا هم پول درمیاری هم هدیه میگیری🚀
+https://t.me/+RwLfYa9xoVE4ZGVk
+</div>
+
+## tasiyanc — post 11941
+
+<div align="center"><img src="files/post_11941_tasiyanc_11941.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸
+
+🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵
+
+
+💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵
+
+دریافت بصورت رایگان از کانال زیر 👇🅰30
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11940
+
+<div align="center"><video src="files/post_11940_tasiyanc_11940.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11940_tasiyanc_11940.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨خبرگزاری الحدث : ترور دو سردار سپاه در عراق به سبک ترور سردار سلیمانی با پهپاد آمریکایی 
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11939
+
+<div align="center"><video src="files/post_11939_tasiyanc_11939.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11939_tasiyanc_11939.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨خبرگزاری الحدث :
+
+ترور دو سردار سپاه در عراق به سبک ترور سردار سلیمانی با پهپادی آمریکایی
+
+
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11938
+
+<div align="center"><video src="files/post_11938_tasiyanc_11938.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11938_tasiyanc_11938.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 هوش‌ مصنوعی GPT6.3 Astar 🤖 داره آبروی همه رو میبره و تشخیص میده مردا تو مصاحبه با زنا کجای زنارو نگاه میکنن حالا تشخیصی داده رونالدو و مسی تو مصاحبه با مجری خانم همش داشتن ممه های مجریو دید میزدن :
+
+
+آپدیت جدید Open Ai واقعا ترکونده فعلا ده صفر از رقیباش زده جلو
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11937
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔥 می‌دونستید تیپیسترهای برتر تیپ رادار در هفته گذشته چند فرم وین ثبت کردند؟ 🥇 Rezake 📝 تعداد فرم‌های ثبت‌شده: ۱۰ ☑ تعداد فرم‌های وین: ۸ 📊 درصد موفقیت: ۸۰٪ 🥈 Alitipster 📝 تعداد فرم‌های ثبت‌شده: ۱۵ ☑ تعداد فرم‌های وین: ۱۲ 📊 درصد موفقیت: ۸۰٪ 🥉 Tipster1one…
+</div>
+
+## tasiyanc — post 11936
+
+<div align="center"><img src="files/post_11936_tasiyanc_11936.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔥 می‌دونستید تیپیسترهای برتر تیپ رادار در هفته گذشته چند فرم وین ثبت کردند؟
+
+🥇 Rezake
+📝 تعداد فرم‌های ثبت‌شده: ۱۰
+☑ تعداد فرم‌های وین: ۸
+📊 درصد موفقیت: ۸۰٪
+
+🥈 Alitipster
+📝 تعداد فرم‌های ثبت‌شده: ۱۵
+☑ تعداد فرم‌های وین: ۱۲
+📊 درصد موفقیت: ۸۰٪
+
+🥉 Tipster1one
+📝 تعداد فرم‌های ثبت‌شده: ۲۹
+☑ تعداد فرم‌های وین: ۲۰
+📊 درصد موفقیت: ۶۹٪
+
+🚀 مجموعاً ۴۰ فرم وین از ۵۴ فرم ثبت‌شده توسط سه تیپیستر برتر هفته!
+🆔 @TipradarAi
+
+🎯 همین حالا وارد تیپ رادار شوید، و آخرین تیپ های امروز رو ببینید 👇🅰g30
+🌐 https://tipradar.ai/fa/football/tips
+</div>
 
 ## tasiyanc — post 11935
 
@@ -141,126 +273,6 @@ https://jhet0n.online/fa/?btag=2786270
 +سه‌شنبه اول دیماه، تمامی مدارس (بدون آموزش مجازی) ادارات و مراکز دولتی کشور تعطیل شد.
 
 شعب کشیک بانک‌ها، مراکز خدمات‌رسانی و انتظامی به فعالیت خودشون ادامه میدن
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11922
-
-<div align="center"><video src="files/post_11922_tasiyanc_11922.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11922_tasiyanc_11922.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیویی پربازدید از مزاحمت پسران «دهه ۴۰» جلوی مدارس دخترونه 😂
-
-من فکر میکردم فقط دهه شصتیا و هفتادیا از این کارا میکردن .
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11921
-
-<div align="center"><video src="files/post_11921_tasiyanc_11921.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11921_tasiyanc_11921.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴بالاخره علم انقد پیشرفت کرد که ایرانی جماعت بتونه با خیالت راحت، کف خیابون کاندوم خودش رو بخره و به خوبی و خوشی استفاده کنه :
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11920
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️ توی شرط‌بندی باختی؟ تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅ بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه. 📌 شرایط اولیه دریافت بیمه:…
-</div>
-
-## tasiyanc — post 11919
-
-<div align="center"><img src="files/post_11919_tasiyanc_11919.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️ توی شرط‌بندی باختی؟
-
-تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅
-
-بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه.
-
-📌 شرایط اولیه دریافت بیمه:
-
-🎯 حداقل 0️⃣0️⃣1️⃣ دلار واریز
-🎯 حداقل 5️⃣2️⃣ دلار باخت
-
-اگر شرایط بالا رو داری، همین حالا وارد وب‌سایت شو، ثبت‌نام کن و برای بررسی درخواستت تیکت بزن. 👇
-#بیمه
-🛡 بیمه‌ی باخت؛ سبک جدید کش‌بک در دنیای شرط‌بندی🅰g29
-
-📲 @BimeLoss
-🌐 https://Bimeloss.com
-</div>
-
-## tasiyanc — post 11918
-
-<div align="center"><video src="files/post_11918_tasiyanc_11918.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11918_tasiyanc_11918.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴تو تهران چندتا پسر دو پیک عرق خوردن مست شدن دعواشون میشه و اینجوری وسط خیابون دارن همدیگه رو میزنن،که آخرش چند نفر با شوکر میریزن سرشون اینا هم میرینن تو شلوارشون و الفرار!
-
-دو پیک کمتر زندگی بهتر
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11915
-
-<div align="center"><video src="files/post_11915_tasiyanc_11915.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11915_tasiyanc_11915.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴دو روز پیش یه دختر و پسر توی مشهد، موقع پخش سرود جمهوری اسلامی در نزدیکی تجمعات، به شهدا و سرود ملی توهین کرده بودن.
-
-در کمتر از ۲۴ساعت، جفتشون بازداشت شدن و دختره اومد جلوی دوربین و گفت:
-من طرفدار جمهوری اسلامیم و امنیت ما بخاطر شهداست.
-پسرم اعلام کرد دیگه هیچ ارتباطی با دختره نداره
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11914
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️☑️🅰r29 ✔️@Tipster_Mafiaa
-</div>
-
-## tasiyanc — post 11913
-
-<div align="center"><img src="files/post_11913_tasiyanc_11913.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️☑️🅰r29
-✔️@Tipster_Mafiaa
-</div>
-
-## tasiyanc — post 11912
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-مناسب وبگردی و جمنای ✅
-
-
 💋 @Tasiyanc
 </div>
 
