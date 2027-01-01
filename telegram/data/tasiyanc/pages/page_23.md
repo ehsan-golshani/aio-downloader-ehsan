@@ -1,8 +1,63 @@
 # آرشیو کانال tasiyanc - صفحه 23
 
-📅 آخرین بروزرسانی: 1405/10/11 11:27
+📅 آخرین بروزرسانی: 1405/10/11 19:54
 
 ---
+
+## tasiyanc — post 11612
+
+<div align="center"><img src="files/post_11612_tasiyanc_11612.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
+
+💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
+
+✅ شرط رایگان دریافت کن
+
+💯 کد طرح تشویقی: 888
+
+💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
+
+🕔 همین حالا ثبت‌نام کن
+R9🅰
+🛒 ورود به سایت 👇
+✅ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
+
+⚡️ کانال رسمی ما در تلگرام 👇
+✅ https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11611
+
+<div align="center"><img src="files/post_11611_tasiyanc_11611.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵شات های جدید بانو دوالیپا بعد اینکه تصمیم گرفته اسکینی نباشه 🤌🏻
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11610
+
+<div align="center"><video src="files/post_11610_tasiyanc_11610.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11610_tasiyanc_11610.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵خلوت مادر و پسری و یک چرت بعد از شکار لذیذ « نــور » ماده پـلنـگ ایرانی و توله اش در یک روز آفتابی
+جنگلهای هیرکانی مازندران
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11608
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂 📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن! 🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد…
+</div>
 
 ## tasiyanc — post 11607
 
@@ -234,66 +289,5 @@ G8🅰
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔥🏆 یک گل جلو بیفت، برنده شو! ☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی! 🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده…
-</div>
-
-## tasiyanc — post 11591
-
-<div align="center"><img src="files/post_11591_tasiyanc_11591.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥🏆 یک گل جلو بیفت، برنده شو!
-
-☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی!
-
-🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده می‌شه! 🔝
-
-👍🔥 از لیگ برتر انگلیس تا لالیگا، سری آ و لیگ قهرمانان اروپا؛ هیجان برد زودهنگام رو تجربه کن!
-
-🎁 بری بت؛ یک گل تا برد فاصله داری!
-
-🌐 ورود به سایت 👇
-⭐️ https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106
-
-🌐 کانال رسمی ما در تلگرام 👇🅰7
-⭐️ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11590
-
-<div align="center"><img src="files/post_11590_tasiyanc_11590.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-قیمت هر دلار 🇺🇸 302000 تومان
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11589
-
-<div align="center"><video src="files/post_11589_tasiyanc_11589.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11589_tasiyanc_11589.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵اینجا زندانِ جزیره «فوکوک» در ویتنامه؛ جایی که اسرای جنگی فقط با یه قاشق و قوطی حلبی تونستن زیرِ زمین تونل بزنن و از این جهنم فرار کنن.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11588
-
-<div align="center"><video src="files/post_11588_tasiyanc_11588.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11588_tasiyanc_11588.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵یکی از عجیب‌ترین و ترسناکترین چیزی که انسان جدیدا ساخته این دستگاهه به راحتی فلز ، آلومینیوم رو ذوب می‌کنه فک کن چه بلایی سر گوشت انسان میاره!!
-
-عجیب‌تر اینجاست که خیل راحت توی مارکتی مثل علی‌بابا هم فروخته می‌شه ...
-
-💋 @Tasiyanc
 </div>
 

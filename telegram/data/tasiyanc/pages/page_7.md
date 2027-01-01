@@ -1,8 +1,56 @@
 # آرشیو کانال tasiyanc - صفحه 7
 
-📅 آخرین بروزرسانی: 1405/10/11 11:27
+📅 آخرین بروزرسانی: 1405/10/11 19:54
 
 ---
+
+## tasiyanc — post 11957
+
+<div align="center"><video src="files/post_11957_tasiyanc_11957.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11957_tasiyanc_11957.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 تو ملاقات دیشب آیزنکوت با ترامپ،؛
+
+آیزنکوت در جواب دادن به خبرنگارهای امریکایی هنگ کرد جوابشونو نتونست بده چون انگلیسی رو در حد شیرفرهاد هم بلد نیست ، ترامپ هم به خبرنگارها گفت فقط از من سوال بپرسید این کسخلو ولش کنین:
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11956
+
+<div align="center"><video src="files/post_11956_tasiyanc_11956.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11956_tasiyanc_11956.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴وقتی یکی یهو بهت میگه « چه مامان خوبی داری 😂 » مصداق بارز این فیلمه
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11955
+
+<div align="center"><video src="files/post_11955_tasiyanc_11955.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11955_tasiyanc_11955.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیو وایرال شده دو بلاگر برای ضبط دوربین مخفی به سراغ یک دستفروش رفتند، اما از معرفت و انسانیت او شگفت‌زده شدند.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11954
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑سایت بین المللی ژتون بت👑 🎖️معتبرترین سایت روسی فعال در ایران🎖️ 💎اسپانسر لیگ روسیه💎 ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15% …
+</div>
 
 ## tasiyanc — post 11953
 
@@ -232,68 +280,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 
 
 آپدیت جدید Open Ai واقعا ترکونده فعلا ده صفر از رقیباش زده جلو
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11937
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥 می‌دونستید تیپیسترهای برتر تیپ رادار در هفته گذشته چند فرم وین ثبت کردند؟ 🥇 Rezake 📝 تعداد فرم‌های ثبت‌شده: ۱۰ ☑ تعداد فرم‌های وین: ۸ 📊 درصد موفقیت: ۸۰٪ 🥈 Alitipster 📝 تعداد فرم‌های ثبت‌شده: ۱۵ ☑ تعداد فرم‌های وین: ۱۲ 📊 درصد موفقیت: ۸۰٪ 🥉 Tipster1one…
-</div>
-
-## tasiyanc — post 11936
-
-<div align="center"><img src="files/post_11936_tasiyanc_11936.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥 می‌دونستید تیپیسترهای برتر تیپ رادار در هفته گذشته چند فرم وین ثبت کردند؟
-
-🥇 Rezake
-📝 تعداد فرم‌های ثبت‌شده: ۱۰
-☑ تعداد فرم‌های وین: ۸
-📊 درصد موفقیت: ۸۰٪
-
-🥈 Alitipster
-📝 تعداد فرم‌های ثبت‌شده: ۱۵
-☑ تعداد فرم‌های وین: ۱۲
-📊 درصد موفقیت: ۸۰٪
-
-🥉 Tipster1one
-📝 تعداد فرم‌های ثبت‌شده: ۲۹
-☑ تعداد فرم‌های وین: ۲۰
-📊 درصد موفقیت: ۶۹٪
-
-🚀 مجموعاً ۴۰ فرم وین از ۵۴ فرم ثبت‌شده توسط سه تیپیستر برتر هفته!
-🆔 @TipradarAi
-
-🎯 همین حالا وارد تیپ رادار شوید، و آخرین تیپ های امروز رو ببینید 👇🅰g30
-🌐 https://tipradar.ai/fa/football/tips
-</div>
-
-## tasiyanc — post 11935
-
-<div align="center"><img src="files/post_11935_tasiyanc_11935.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨فوری؛ نتانیاهو: قرار بود امروز 21 دسامبر حمله‌ای گسترده به ایران انجام داده باشیم.
-
-نخستین تصمیمی که آیزنکوت و لیبرمن اتخاذ کردن، لغو حمله به ایران بود.
-۱۲ روز پیش دستور آماده‌سازی برای حمله‌ای گسترده به ایران رو صادر کردم.
-فرصت طلایی برای ضربه زدن به توانمندی‌های ایران رو از دست دادیم.
-ادامه محاصره دریایی در تنگه هرمز، مانع از توسعه توانمندی‌های نظامی ایران نخواهد شد.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11934
-
-<div align="center"><img src="files/post_11934_tasiyanc_11934.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-هه‌نگاو:
-طلبه «حسین تحریری» ۲۹ ساله اهل قم و ساکن مشهد به جرم کمک به مجروحان اعتراضات دی ماه در دادگاه ویژه روحانیت به اعـدام محکوم شد.
-
-
 💋 @Tasiyanc
 </div>
 

@@ -1,8 +1,72 @@
 # آرشیو کانال tasiyanc - صفحه 6
 
-📅 آخرین بروزرسانی: 1405/10/11 11:27
+📅 آخرین بروزرسانی: 1405/10/11 19:54
 
 ---
+
+## tasiyanc — post 11979
+
+<div align="center"><img src="files/post_11979_tasiyanc_11979.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴امروز تولد عیـسی مسـیح و روز کریسمسه 🎄
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11978
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+رفقا سایت ژتون بت از دست ندین چون به شدت معتبر و سایت بروز و خفنی 🚩
+
+⭐️پر اپشن
+⭐️هدایا بی نظیری داره
+⭐️محیط سایتش خیلی خفن
+⭐️پولتونم بی دردسر میده
+https://t.me/+wZXhBXGTHmsxMTk0
+</div>
+
+## tasiyanc — post 11977
+
+<div align="center"><img src="files/post_11977_tasiyanc_11977.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑سایت بین المللی ژتون بت👑
+
+🎖️معتبرترین سایت روسی فعال در ایران🎖️
+
+💎اسپانسر لیگ روسیه💎
+
+⛔شارژ از طریق کارت بانکی،ارز،ووچر
+⛔تسویه حساب سریع و امن بدون احرازهویت
+
+💎هدایا سایت جهانی ژتون بت:
+➕واریز اول 100% بونوس😍
+➕15% فری بت هدیه برای شارژ بانکی
+➕15%  شارژ اضافی برای شارژ ارزی
+
+🎯ادرس ورود به سایت:
+https://jhet0n.online/fa/?btag=2786270
+💜فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،سنگاپور،فنلاند و..
+💖کانال اطلاع رسانی ما:👇🅰3
+🔔https://t.me/+wZXhBXGTHmsxMTk0
+</div>
+
+## tasiyanc — post 11976
+
+<div align="center"><video src="files/post_11976_tasiyanc_11976.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11976_tasiyanc_11976.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴شاهکاری دیگر با هوش مصنوعی ، الان دیگه میتونید به راحتی برید تایلند🇹🇭 و کون مبارکتون در امان باشه 😂
+
+تو عجیب‌ترین تست از مدل جدید هوش‌مصنوعی GPT 6.3 Astra که جواب داده ؛ یه برنامه‌نویس حرفه ای یه اسکنر ساخته که بهتون میگه که طرف ترنسه یا زن !
+
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 11975
 
@@ -224,53 +288,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 🔒 همین حالا در مسابقه حدس نتایج هفته آینده شرکت کن:🅰g2
 
 🌐 https://tipradar.ai/fa/weekly-prediction
-</div>
-
-## tasiyanc — post 11957
-
-<div align="center"><video src="files/post_11957_tasiyanc_11957.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11957_tasiyanc_11957.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 تو ملاقات دیشب آیزنکوت با ترامپ،؛
-
-آیزنکوت در جواب دادن به خبرنگارهای امریکایی هنگ کرد جوابشونو نتونست بده چون انگلیسی رو در حد شیرفرهاد هم بلد نیست ، ترامپ هم به خبرنگارها گفت فقط از من سوال بپرسید این کسخلو ولش کنین:
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11956
-
-<div align="center"><video src="files/post_11956_tasiyanc_11956.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11956_tasiyanc_11956.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴وقتی یکی یهو بهت میگه « چه مامان خوبی داری 😂 » مصداق بارز این فیلمه
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11955
-
-<div align="center"><video src="files/post_11955_tasiyanc_11955.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11955_tasiyanc_11955.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو وایرال شده دو بلاگر برای ضبط دوربین مخفی به سراغ یک دستفروش رفتند، اما از معرفت و انسانیت او شگفت‌زده شدند.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11954
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-👑سایت بین المللی ژتون بت👑 🎖️معتبرترین سایت روسی فعال در ایران🎖️ 💎اسپانسر لیگ روسیه💎 ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15% …
 </div>
 

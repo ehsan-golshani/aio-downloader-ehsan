@@ -1,12 +1,78 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/11 11:27
+📅 آخرین بروزرسانی: 1405/10/11 19:54
 
 ---
 
-## tasiyanc — post 12099
+## tasiyanc — post 12103
 
-<div align="center"><a href="files/post_12099_🇮🇹 Vip @Tasiyanc.ehi.dat" target="_blank" class="file-link" style="color:#2ea4d9;">📎 🇮🇹 Vip @Tasiyanc.ehi</a></div>
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ اختصاصی اسلیپ نت 🕊
+سرور هلند 🇳🇱 ( مخصوص دوستانی که اختلال دارن )
+
+
+slipnet-enc://AfpzSV7uQQnHR7rtZAXr4AnxgyMPaEdAh6CMWq0wv/blS2hYxUIZkWhkgG6tE0c/hQXQ3amQIxbkC+lvHqMXRjtuqyiXUcQLaKdtDIXVIXza0ogXkXX1iiVIx7h4C3tC+JdG+xfZ0GcIkjqrVk0OcRpV8mQ4z1fub5rAxxwaEw4SQkIoSX288ZCuIrBl41JjS0ElE1tYJwM1aQOJvGXb2u1T/iuTpGJ6qJnBxJ3zN1ndJkG29y9VpS8ja098+9zukc75TZfggbBYn7jkUnfo0q/KKF3ExlA8dUt5syDB/GDfu45uhBKGRzXfIh1LLL+e27oupZwGvhyso9ZyZPb6bzCxfz74l2mZGDgPLZ+qKLKn+UcVi09WWRDK/bUsEg+VoDq4Zu6FA8tsN3/Hu1FrLyxLLUXMcrF/FTaZx0aZru7b62TBAqRqX0JEJEOFViimVpjWcs/0Jqy1bZlrXRHkgVbcZXiuEYZdADdeM6nvFoAQ6J25mNGU/USRRtGrYWdu8zBNN3cd1JsVec4fDTBPgGZg5pK026o0YgeOtUNPjDacJyjSSwqG4IzaX5apTWT/De9hNT1ktxMxlSXQwZXqO+BK6xNvPoYNz5t7ED8QkuPpZ2S8ngtiwC1x/GEVblPr6HcjkosEa2p/54AA8XdFFe2favkgBnXK1SuaXbs8oy3u26eeCPg7s8/kSXQ2fa/2sb6FhSMkK1tSmgo1FKoTonUjHy3Yl1+9C8naPyXxGJ7fsyX/MCfKmbN+vVI4UffAHw==
+}
+
+
+Tested by all Operators 🛜🛜
+🛜
+Tor Protocol
+دانلود آخرین نسخه اسلیپ‌نت اندروید
+آموزش اتصال
+</div>
+
+## tasiyanc — post 12102
+
+<div align="center"><video src="files/post_12102_tasiyanc_12102.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12102_tasiyanc_12102.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴از آسایش و امنیتی که اسلام برای اروپا آورده براتون بگم:
+
+امروز یک نفر وسط کلیسای جامع «نتردام استراسبورگ» عربده ی «الله اکبر» زده و این شاهکار رو رقم زده همه ریدن تو خودشون . تا چند خیابان اون‌طرف‌‌تر هم تخلیه شده منتظرن یه جایی بترکه 😂
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12101
+
+<div align="center"><a href="files/post_12101_derbybet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 derbybet.apk</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
+
+## tasiyanc — post 12100
+
+<div align="center"><img src="files/post_12100_tasiyanc_12100.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
+✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
+
+✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
+
+⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
+⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
+⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
+⬅️ برداشت‌های آنی و بدون معطلی
+⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r11
+✅ https://DerbyBet.com
+📩 @Derbybet
+</div>
+
+## tasiyanc — post 12099
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 کانفیگ اختصاصی نامحدود اینجکتور 📶
@@ -34,8 +100,6 @@
 </div>
 
 ## tasiyanc — post 12096
-
-<div align="center"><a href="files/post_12096_🇨🇦 @Tasiyanc.ovpn" target="_blank" class="file-link" style="color:#2ea4d9;">📎 🇨🇦 @Tasiyanc.ovpn</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 کانفیگ جدید نامحدود پرسرعت OpenVPN 🌟
@@ -207,68 +271,5 @@ https://t.me/+tRN5PSCR5uQ4YmE0
 🎁 بونوس هفتگی
 🅰g10
 📲 @tipradar_ai
-</div>
-
-## tasiyanc — post 12079
-
-<div align="center"><video src="files/post_12079_tasiyanc_12079.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12079_tasiyanc_12079.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴صحبت‌های پشم‌ریزان رییس تیم وکلای صدام حسین رییس جمهور اعدام شده عراق 🇮🇶 درباره اعدامش
-
-رئیس تیم وکلای صدام: هنگام بالا رفتن صدام از پله ها برای اعدام، افسران اطلاعاتی ایرانی🇮🇷 مدام فارسی صحبت می‌کردند تا اثبات کنند ما ایرانی‌ها تو را محاکمه می‌کردیم نه آمریکایی‌ها و این مجازات جنگ هشت ساله است که باید بهایش را همین الان بپردازی و مثل سگ بری تو قعر جهنم !
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12078
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵مجموعه 6 کانفیگ وایرگارد «مخصوص گیم ، هوش مصنوعی و دانلود » اختصاصی پرسرعت برای اندروید و آیفون برنامه WG TUNNEL & Windscribe
-
-تست شده با تمام اپراتورها و وای‌فای 
-🛜🛜🛜🛜
-ببزنید روی فایل با WG tunnel باز کنید با وارد کردن  فایل zip داخل برنامه ۶ کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید .
-حجم و کاربر نامحدود 🟢
-
-تست شده با تمام اپراتورها
-
-دانلود 🍏Android 🏳️iOS
-
-آموزش اتصال با WgTunnel
-
-آموزش اتصال با فیلترشکن Windscribe
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 12077
-
-<div align="center"><video src="files/post_12077_tasiyanc_12077.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12077_tasiyanc_12077.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴با توجه به شایعات قطعی اینترنت برای اینکه کنارتون باشیم دوباره چنل روبیکا ➿ استارت خورد چنلای قبلی همشون پاک کردم چون تو فاز برنامه های ایرانی نیستم اینم بخاطر احتمالات زدم فعالیت در صورتی انجام میشه که قطعی باشه ما نه فروش داریم نه چیزی و جز این کانال…
-</div>
-
-## tasiyanc — post 12072
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید نامحدود پرسرعت OpenVPN 🌟
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android🕹 |   iOS 📱
-
-آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-
-مناسب دانلود ، وبگردی و جمنای ✅
-
-💋 @Tasiyanc
 </div>
 

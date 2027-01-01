@@ -1,8 +1,54 @@
 # آرشیو کانال tasiyanc - صفحه 14
 
-📅 آخرین بروزرسانی: 1405/10/11 11:27
+📅 آخرین بروزرسانی: 1405/10/11 19:54
 
 ---
+
+## tasiyanc — post 11809
+
+<div align="center"><video src="files/post_11809_tasiyanc_11809.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11809_tasiyanc_11809.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻میلاد خواه بلاگر معروف اینستاگرام که الان نزدیک به 8 میلیون فالوور داره، به جرم « معاونت تو سرقت مسلحانه » دستگیر شد!
+
+اظهارات میلاد خواه :
+فهمیدم یکی از کسایی که تو تبریز تبلیغ برند پوشاکش رو کردم، کلی ارز دیجیتال داره.
+دوتا از رفیقام رو فرستادم برن سر وقتش که موفق نشدن.
+نهایتا یه کیف آوردن که داخلش 31 بسته و نیم دلار + 2 کیلو شمش طلا بود.
+از روی نداری این نقشه رو کشیدم...
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11808
+
+<div align="center"><video src="files/post_11808_tasiyanc_11808.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11808_tasiyanc_11808.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تو مسابقه «زیباترین دختر ایتالیا»، شرکت‌کننده‌هارو مجبور کردن بیکینی بپوشن و جلوی یه مشت پیرمرد که سیخ کردن نشستن پشت میز داوری، بدنشون رو به نمایش بذارن تا آقایون درباره خوشگلی و اندامشون تصمیم بگیرن!
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11807
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r22 ✈️@Tabanii_Mafia
+</div>
+
+## tasiyanc — post 11806
+
+<div align="center"><img src="files/post_11806_tasiyanc_11806.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکسمون عالی برد شد ❤️✅🅰r22
+✈️@Tabanii_Mafia
+</div>
 
 ## tasiyanc — post 11805
 
@@ -213,66 +259,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 در صورت ارور چند بار بزنید « سرور شلوغه »
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11789
-
-<div align="center"><video src="files/post_11789_tasiyanc_11789.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11789_tasiyanc_11789.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻 «پانچ» بچه میمون دوست داشتنی و محبوب در فضای مجازی در شانزده ماهگی جان باخت
-پانچ، بچه‌میمون ژاپنی که پس از طرد شدن از سوی مادرش با در آغوش گرفتن عروسک یک اورانگوتان به شهرت جهانی رسید، در باغ‌وحشی در نزدیکی توکیو جان باخت. مسئولان باغ‌وحش در حال بررسی علت دقیق مرگ او هستند.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11788
-
-<div align="center"><video src="files/post_11788_tasiyanc_11788.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11788_tasiyanc_11788.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻یه پسر ۲۳ ساله که از عشقش جدا شده، تو بیمارستان روان بستریش کردن و جوری میخونه، انگار خوده شادمهر اومده کنسرت زنده گذاشته.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11787
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
-</div>
-
-## tasiyanc — post 11786
-
-<div align="center"><img src="files/post_11786_tasiyanc_11786.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💎سایت بین المللی ژتون بت💎
-
-🆗معتبرترین سایت روسی فعال در ایران🆗
-
-⭐️شارژ از طریق کارت بانکی،ارز،ووچر
-⭐️تسویه حساب سریع و امن بدون احرازهویت
-
-➡️هدایا سایت جهانی ژتون بت:
-واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍
-5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی
-5️⃣1️⃣🔣  شارژ اضافی برای شارژ ارزی
-0️⃣0️⃣1️⃣ اسپین رایگان هفتگی
-0️⃣2️⃣🔣 برگشت باخت روزانه برای بازی های کازینویی
-0️⃣2️⃣🔣برگشت باخت هفتگی برای شرط بندی ورزشی
-
-🤩دنیای هدایا بینظیر در ژتون بت🙂
-
-🖥️ادرس ورود به سایت:
-https://jhet0n.online/fa/?btag=2786270
-🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
-💖کانال اطلاع رسانی:👇🅰20
-🔔https://t.me/+wZXhBXGTHmsxMTk0
 </div>
 

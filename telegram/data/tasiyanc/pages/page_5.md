@@ -1,8 +1,67 @@
 # آرشیو کانال tasiyanc - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/10/11 11:27
+📅 آخرین بروزرسانی: 1405/10/11 19:54
 
 ---
+
+## tasiyanc — post 12000
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚽️ نتیجه دقیق بازی هال سیتی 🏴󠁧󠁢󠁥󠁮󠁧󠁿 و لیورپول 🏴󠁧󠁢󠁥󠁮󠁧󠁿 را حدس بزن و برنده پریمیوم ووچر شو! 🎁 برای شرکت در مسابقه: 1️⃣ وارد حساب خود در TipRadar شو. 2️⃣ نتیجه دقیق بازی را پیش‌بینی کن. 3️⃣ پیش‌بینی خود را قبل از شروع مسابقه ثبت کن. 🎁 15.000.000 تومان پریمیوم…
+</div>
+
+## tasiyanc — post 11999
+
+<div align="center"><img src="files/post_11999_tasiyanc_11999.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚽️ نتیجه دقیق بازی هال سیتی 🏴󠁧󠁢󠁥󠁮󠁧󠁿 و لیورپول 🏴󠁧󠁢󠁥󠁮󠁧󠁿 را حدس بزن و برنده پریمیوم ووچر شو! 🎁
+
+برای شرکت در مسابقه:
+
+1️⃣ وارد حساب خود در TipRadar شو.
+2️⃣ نتیجه دقیق بازی را پیش‌بینی کن.
+3️⃣ پیش‌بینی خود را قبل از شروع مسابقه ثبت کن.
+
+🎁 15.000.000 تومان پریمیوم ووچر برای 10 نفر ، نتیجه رو حدس بزن و شانست رو امتحان کن 🔥
+🅰g5
+🌐️ https://tipradar.ai/fa/weekly-prediction
+</div>
+
+## tasiyanc — post 11998
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید نامحدود پرسرعت OpenVPN 🌟
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android🕹 |   iOS 📱
+
+آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب دانلود ، وبگردی و جمنای ✅
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11997
+
+<div align="center"><video src="files/post_11997_tasiyanc_11997.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11997_tasiyanc_11997.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴خبر امیدوارکننده درمان سرطان🎗 از زبان یکی از افراد و مدیرانی که از نزدیک شاهد پیشرفت هوش مصنوعی بوده است؛
+
+مجری:
+به نظرتون چقدر مونده تا هوش مصنوعی بتونه اولین نوع سرطان رو درمان کنه؟ ۵ سال؟ ۱ سال؟
+🌐لوگان کیلپاتریک، مدیر محصول Google DeepMind:
+سال ۲۰۲۷؛ خیلی خوش‌بینم و اطمینان زیادی بهش دارم، من جزو تیم ارشدم.
+🌐ملوین جانسون، معاون Google DeepMind:
+شنیدین بعضی گروه‌ها تو سان‌فرانسیسکو دوباره شروع به سیگار کشیدن کردن چون معتقدن هوش مصنوعی سرطان رو درمان می‌کنه؟ به نظرم حدود ۳ سال دیگه به درمان می‌رسیم.
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 11996
 
@@ -226,69 +285,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 مناسب دانلود ، وبگردی و جمنای ✅
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11979
-
-<div align="center"><img src="files/post_11979_tasiyanc_11979.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴امروز تولد عیـسی مسـیح و روز کریسمسه 🎄
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11978
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-رفقا سایت ژتون بت از دست ندین چون به شدت معتبر و سایت بروز و خفنی 🚩
-
-⭐️پر اپشن
-⭐️هدایا بی نظیری داره
-⭐️محیط سایتش خیلی خفن
-⭐️پولتونم بی دردسر میده
-https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 11977
-
-<div align="center"><img src="files/post_11977_tasiyanc_11977.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-👑سایت بین المللی ژتون بت👑
-
-🎖️معتبرترین سایت روسی فعال در ایران🎖️
-
-💎اسپانسر لیگ روسیه💎
-
-⛔شارژ از طریق کارت بانکی،ارز،ووچر
-⛔تسویه حساب سریع و امن بدون احرازهویت
-
-💎هدایا سایت جهانی ژتون بت:
-➕واریز اول 100% بونوس😍
-➕15% فری بت هدیه برای شارژ بانکی
-➕15%  شارژ اضافی برای شارژ ارزی
-
-🎯ادرس ورود به سایت:
-https://jhet0n.online/fa/?btag=2786270
-💜فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،سنگاپور،فنلاند و..
-💖کانال اطلاع رسانی ما:👇🅰3
-🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 11976
-
-<div align="center"><video src="files/post_11976_tasiyanc_11976.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11976_tasiyanc_11976.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴شاهکاری دیگر با هوش مصنوعی ، الان دیگه میتونید به راحتی برید تایلند🇹🇭 و کون مبارکتون در امان باشه 😂
-
-تو عجیب‌ترین تست از مدل جدید هوش‌مصنوعی GPT 6.3 Astra که جواب داده ؛ یه برنامه‌نویس حرفه ای یه اسکنر ساخته که بهتون میگه که طرف ترنسه یا زن !
-
-
-@Tasiyanc
 </div>
 

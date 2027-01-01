@@ -1,8 +1,75 @@
 # آرشیو کانال tasiyanc - صفحه 18
 
-📅 آخرین بروزرسانی: 1405/10/11 11:27
+📅 آخرین بروزرسانی: 1405/10/11 19:54
 
 ---
+
+## tasiyanc — post 11720
+
+<div align="center"><video src="files/post_11720_tasiyanc_11720.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11720_tasiyanc_11720.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+قسمتی از وضعیت اسفبار جامعه...
+
+مرد بعد از ۲۰ سال فهمیده عقیم بوده و از همون اول امکان بچه‌دار شدن نداشته؛ اما زنی که باهاش زندگی می‌کرده، با یکی از آشنایان رابطه داشته و سه بچه رو به اسم اون مرد جا زده!
+۲۰ سال طرف پدری کرده، زحمت کشیده و عشق ورزیده، در حالی که این زن جنده، تمام این سال‌ها با دروغ و خیانت زندگی‌ش رو به بازی گرفته!
+
+
+💋 ﻿@Tasiyanc
+</div>
+
+## tasiyanc — post 11719
+
+<div align="center"><img src="files/post_11719_tasiyanc_11719.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚽️ دنیای گسترده رقابت‌های ورزشی در بت‌فوروارد! ⚽️
+
+⏩ با پوشش بیش از ۳۵ هزار رقابت ورزشی در هفته و پشتیبانی از بیش از ۱۲۰ نوع رویداد ورزشی، بت‌فوروارد مجموعه‌ای گسترده از مسابقات داخلی و بین‌المللی را در دسترس کاربران قرار داده است.
+
+🔥 پوشش لحظه‌ای مسابقات، تنوع چشمگیر بازارهای پیش‌بینی، ضرایب متنوع و شگفت‌انگیز، در کنار ابزارهای پیشرفته تحلیل فوتبال، تجربه‌ای جامع و حرفه‌ای در بخش ورزشی بت‌فوروارد برای شما فراهم می‌کنند.
+
+👍 همین حالا وارد بت‌فوروارد شوید و با گستردگی رقابت‌های ورزشی و امکانات حرفه‌ای این بخش بیشتر آشنا شوید!
+
+👍 ورود به سایت با فیلترشکن
+
+کلیک کنید BetForward.com
+کلیک کنید BetForward.com
+
+🟢 دریافت سرورفیلترشکن رایگان
+📹 دانلود مستقیم اپلیکیشن بت‌فوروارد
+🅰g16
+💻 @BetForward
+</div>
+
+## tasiyanc — post 11718
+
+<div align="center"><img src="files/post_11718_tasiyanc_11718.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 آقامیری رئیس مرکز ملی فضای مجازی:
+
+قراره بزودی «اینترنت اسلامی» راه اندازی کنیم، طوری که فضای مجازی رنگ و بوی اسلام بگیره!
+مثلا تصویر حاج قاسم توی خیلی از پلتفرمای خارجی سانسور میشه که اصلا درست نیست.
+یا جوونا روزانه بین ۵-۸ ساعت توی فضای مجازی میچرخن که غیر قابل قبوله. بزودی با طرح «اینترنت اسلامی» ، یه سری محدودیت اعمال میکنیم!
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 11717
+
+<div align="center"><video src="files/post_11717_tasiyanc_11717.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11717_tasiyanc_11717.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یه دختر توی قزاقستان🇰🇿 داشت توی خیابون راه می‌رفت که اتفاقی به یه پسر برخورد کرد و همین برخورد ساده تبدیل به دعوا شد! اما چیزی که ماجرا رو جالب‌تر کرد، واکنش رفیق بدلکارش بود که این شاهکار رو خلق کرد :
+
+
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11716
 
@@ -260,66 +327,5 @@ Https://1XBET.COM
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 میکس عالی برد شد❤️☑️
 ✔️@Tipster_Mafiaa
-</div>
-
-## tasiyanc — post 11700
-
-<div align="center"><video src="files/post_11700_tasiyanc_11700.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11700_tasiyanc_11700.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-وسط درس و توضیحات معلم، یکی از دانش‌آموزها تصمیم می‌گیره یه حرکت کاملاً غیرمنتظره بزنه که این شاهکار خلق بشه 😂
-
-
-پشمای معلم ریخت :)
-
-
-💋 @Tasiyanc | Funny ✍
-</div>
-
-## tasiyanc — post 11699
-
-<div align="center"><video src="files/post_11699_tasiyanc_11699.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11699_tasiyanc_11699.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵خونواده‌ یه دندون‌ پزشک، وسط درمان یکی از مراجعه‌ کننده‌هاش تصمیم گرفتن با جشن تولد سورپرایزش کنن؛ که واکنش مراجعه‌ کننده‌اش، این صحنه‌ شاهکار رو خلق کرد!
-
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11698
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن 14🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/?…
-</div>
-
-## tasiyanc — post 11697
-
-<div align="center"><img src="files/post_11697_tasiyanc_11697.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-14🅰
-🛒 ورود به سایت 👇
-✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
 </div>
 

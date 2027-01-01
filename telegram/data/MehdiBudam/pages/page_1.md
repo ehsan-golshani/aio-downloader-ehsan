@@ -1,8 +1,36 @@
 # آرشیو کانال MehdiBudam - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/10 15:24
+📅 آخرین بروزرسانی: 1405/10/11 19:53
 
 ---
+
+## MehdiBudam — post 8593
+
+<div align="center"><a href="files/post_8593_part_1.txt" target="_blank" class="file-link" style="color:#2ea4d9;">📎 part_1.txt</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📂 مجموعهٔ یکپارچهٔ ریزالورهای منتشرشده در کانال
+
+فهرست‌های متنی و فایل‌های ریزالوری که قبلاً در کانال منتشر کرده بودیم را در یک فایل جمع کردیم و آدرس‌های تکراری را حذف کردیم.
+
+📌 تعداد نهایی: ۷٬۶۲۹ آدرس یکتا
+📄 فرمت فایل: متن ساده، هر آدرس در یک خط
+
+دیگر لازم نیست فهرست‌های قدیمی را جداگانه پیدا و با هم ترکیب کنید؛ مجموعهٔ ادغام‌شده را از فایل همین پست دریافت کنید.
+
+@dns_resolvers_bot
+----------
+#اسکن #DNS #Resolvers
+
+کانال: @WhiteDNS
+وب‌سایت WhiteDNS
+</div>
+
+## MehdiBudam — post 8592
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Tor451 slipnet-enc://AVox5V75mXH+yDTw08vsEB4WAEwHYOCa2YqYuYq2hPYprU6daAymabxUDib0SLvxQPIzqSAqaWk1VdluCJ4M+Eyc+iGlSECe6FOXoSwHtDMI5s8EJXai2yID+7cRDeTJHZBH+lcVNBXhHzPrJ0MfC2qljXhFY7511DIXKjhiyWhvukeTLtYJSon+W7vwzBtItMiW9GqcWZG/BInkXclOIAATlnw/oCOA5qRltci67…
+</div>
 
 ## MehdiBudam — post 8591
 
@@ -215,30 +243,6 @@ Tor436
 
 
 slipnet-enc://ASVcrQ9naQkBxR8LgIaBzdiYGnSZHxi9PSACj9abjmlbZNL3JwUloxRaJINxvguty99MKBFX4WnuFpcSiIMaiZSl8ZfKMT2YU+JMuXVzPqoMCh1E81P5MmViTxL1wYk3EsXDqHNQyd8LeYvJReAXU2R7H/+epgI6wg7xXo1rl8IkTOfnulaIjY6xpMqkQhU24UL6kZvPoUsRw0RaB//ugESP/wrCYozcE1y6nw2SIIObuQqd2uVYAniO/SKfzlr/QMAIOp7HZpqj2b7QzUVpvGf5/PoY0vW+oKXtnjJv5Uxrv/lOMfswJcg3QXDuVDacHwSfGnbgk/ON2ol39w0xeSl+Ec0euX9ZY/1Yh/zbtwIzgCXMhuHhhB7UkhPwyHiHXRfutGWg288m/JGEdhbLIHISlHyOdyGu7OepcJXM4/ovLMVx3iEyUpwgtXCwEsVyW0orT6rMJDKzDBWmEG+1PY1drBxmZ/XHgLzMAaKyisMVrcPJ3V96HKafDxTQ5ZLSDkJdwTa87czHMuIsCYPWp4OceShUP1OM/2eqzLTOErSYso9ExA7agxcorh7+c9K+tP3n8ul5A+iVtSXevM5vcLU0XTfqZ7JKwT0NbnRMoxOQE9jX35n08hmz/eH7MIrOsNKCBd2vOxvRw4IrSaBOIck143B/aWluXgTAwLoueS83XSW+aYKKxgduEsAbur4h4kaeMt5pouBMPe2bdeGg2ngNxgjt8YRm8vu3dLhZu0V9IlP6MXYLFCn9JRDM
-
-
-@MehdiBudam
-</div>
-
-## MehdiBudam — post 8573
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Tor435
-
-
-slipnet-enc://Afrk0VXRlIDeAT8vjLtoLwvLOHNRn7Jfg/+Ynd92eVuJ7zpS3ip9hzELdpPTd4hc7t6B35RFPSV7sB0Z/KrED1Og2X7FxVr26ZvfWGioiyOMuuCe1rW4UrIOtf1uyhTCpAQIpZACaAdNBm9TL8PbNFQrbObnPIH460VJ7gLl+6gcJVexMzS+GP9nR2F2teyQ7+t9/OQLjW0xgvWUK0oJ1tAxdYdkX7XeoimGWBBMy5E1m9byBvmJaD5JklKEOSmHxe31LhahXjs4nHAza5t0yhDuZcATyKWEABRzXaI/cOk10ODnFsiirDRB03/PVihWD2UEXZCnrH1sTD9/QBI9+8oo++v1lK0WQAtwxeJ8NLNCoUIhj/GzxnTVEPWEPq+8HNbpxUKhW9QctbaZvmnfnHQBR+/HiURfpKWYXlCxrI48QfDwGZNwEmP43HYkcLwpxMb4p/yLORBER6BWjOqMXLJMsZ3iEXm30Rbk4eh3O0Uf41drJfCrkR3+Q1hJXpNw2S/8zmjMuX+Qmm2fdDsvoaACAYtaMjAS5JDxqAclD7vCht3ePu8b7IPlnZn+1504DFtTwwJaOnU4tXwMl+gtgMZVwaNkxfE96UAjubWuraaSo9MUG6WYBvD1Lql5l8/YLwXV94ObHu4LUFvpff/QBRHrlZj4T4gEXJvEyzZm+OLkT14b+wz0Omn3WtkHK66i/93oqVM4s0qf51bwW4lZuvVKg4OjdE4TKcHdPzg8sonskp+SG5DcD0xruhIf
-
-
-@MehdiBudam
-</div>
-
-## MehdiBudam — post 8572
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Tor434
-
-
-slipnet-enc://AWMkwXRSD89pQ3ItO6wJq+pq0X2cpXz6OviGIGBzJD/KVd/h3utAwgSxZAHExulk3r0RlD58lW6uHbkdW0tvC/87vE/oj1yKAZxqM0OtAEGLZgrOZdsEisLGd4x/YLBP/T3JXLJzKPAxQufOoGu7ej5Rze+epFXnXQokdJKXlM5vTEUG48QL6NHhmxDSoCjcTWUT4wYirQq1vsZyA60BavXO5uU5Q+/MpOwIH/ZAXooGcu+HhahyoYH4T5UG5aDpIbhGHd3+dgXORTbQLzSZySvqt3hOzTCiI0+SG7KvTWfC0wu5E12tbMHGeBFWAeFdxTCDqfYdZ4C12gHn0zhnAJMRts//e0eAdSRHDoz/krp9cx7/DlUVUgyjbC6XEWsnHeLxi54d4mxDS4e9IixNN79hchndpYs9X23ITU+oN+fwDIOA28edBOZalmLpC9b8HJbOu1T6QC34dtDK70tarfuFmJoYn8bznJGkSMoP7lVKVeeZzB3dlNImrwRzardM3yJOB5tdZ5fO7aI/AGI7gT6rRYX6yyP1u7d1fosbtZXJ06O91sa5PdELj0QNjZedKqFEKYiESywr8qtNP61j8mwTYiG2bjGtsovw5OwtJoPRdKww+GlbRBtBN88DvIBcco518ol2p62K0NaYIMrGCOOe1IdH08HI6H138aLyEvM9plpEFoV9WYfNLRCX80ry8p9GMAAnkXDhGfwOIWCw+p0lJYiWGd12wK04gTQUr5aH7/7btlN5Ck4=
 
 
 @MehdiBudam
