@@ -1,8 +1,20 @@
 # آرشیو کانال FVpnProxy - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/08/06 02:28
+📅 آخرین بروزرسانی: 1405/10/12 02:06
 
 ---
+
+## FVpnProxy — post 583
+
+<div align="center"><video src="files/post_583_FVpnProxy_583.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_583_FVpnProxy_583.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+حمله به مشهد امشب
+
+دوستانی که مشهد هستن بگن درسته یا نه
+</div>
 
 ## FVpnProxy — post 581
 
@@ -148,14 +160,5 @@
 سرور اختصاصی 2
 
 سرور اختصاصی 3 🆕
-</div>
-
-## FVpnProxy — post 558
-
-<div align="center"><img src="files/post_558_FVpnProxy_558.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-موقت:
-اینو میذارم اینجا اونی که باید دلیل گذاشتن این عکس متوجه میشه. ابتدا یا انتها؟!
 </div>
 

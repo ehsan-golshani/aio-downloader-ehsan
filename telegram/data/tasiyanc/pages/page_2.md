@@ -1,8 +1,145 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/10/11 19:54
+📅 آخرین بروزرسانی: 1405/10/12 02:06
 
 ---
+
+## tasiyanc — post 12093
+
+<div align="center"><video src="files/post_12093_tasiyanc_12093.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12093_tasiyanc_12093.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+بچه ها اسم این بازی عبور مرغ از خیابون  هست ویدئو نگاه کنید خیلی راحت 8 میلیون ازش سود گرفتیم😍
+💵تبدیل 2میلیون به 10میلیون💵
+
+😤اگ توم دوس داری خیلی راحت از بازی های کازینویی پول در بیاری حتما عضو کازینو شبانه شو✅
+
+👑توی کازینو شبانه بهت اموزش میدیم از بازی های انلاین پول دربیاری راحت👌
+
+کازینو شبانه راهی برای چند برابر کردن سرمایت 📊
+
+🔔کسب درامد انلاین با یه ادم حرفه ای یاد بگیر و‌ پول دربیار 💵
+
+🎯همین حالا عضو شو و شروع کن👇🅰10
+https://t.me/+tRN5PSCR5uQ4YmE0
+https://t.me/+tRN5PSCR5uQ4YmE0
+</div>
+
+## tasiyanc — post 12092
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+سال 💘💘💘💘 مبارک !
+
+
+امیدوارم سال جدید براتون پر از آرامش، لبخندهای از ته دل، اتفاق‌های شیرین و آرزوهای برآورده‌شده باشه.
+به امید روزهایی روشن‌تر و دل‌هایی خوشحال‌تر...
+
+به قشنگیِ تمام شروع‌های تازه؛ ۲۰۲۷ مبارک! 🥂
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12090
+
+<div align="center"><img src="files/post_12090_tasiyanc_12090.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+هم اکنون توییت وزارت جنگ آمریکا 🌟🇺🇸 :
+
+شما هنوز خیلی چیزها رو ندیدین. سال 2027 داره میاد.
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12089
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کلاینت های شیروخورشید & اسلیپ نت & سایفون & Orbot رو حتما نصب و داشته باشید
+</div>
+
+## tasiyanc — post 12088
+
+<div align="center"><video src="files/post_12088_tasiyanc_12088.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12088_tasiyanc_12088.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴هم‌اکنون بارش برف شدید در زنجان
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12087
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+اوضاع خرابه میرم یه باک بنزین بزنم من ، فعلا
+</div>
+
+## tasiyanc — post 12086
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+گزارش وضعیت اینترنت شهرتون برخی از دوستان میگن ضعیف حتی قطع شده
+
+توی کامنت بگید
+</div>
+
+## tasiyanc — post 12085
+
+<div align="center"><video src="files/post_12085_tasiyanc_12085.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12085_tasiyanc_12085.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 پسرای ایرانی تو رتبه بندی جذاب ترین پسرای دنیا بعد برزیل و ایتالیا تو رتبه‌ی سوم جهان قرار گرفتن.
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12082
+
+<div align="center"><img src="files/post_12082_tasiyanc_12082.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴فووووری ادعای صداوسیما:
+
+ربات «برخیز ایران» که رضا پهلوی ساخته بود رو هک کردیم و اطلاعات همه افرادی که بهش پیام دادن رو به دست آوردیم. به زودی برای همشون پرونده تشکیل میدیم.
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12081
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡️ دنبال یه جای مطمئن برای تحلیل بازی‌ها می‌گردی؟ 📊 تو Tipradar تیپ‌های فوتبال، رتبه‌بندی واقعی تیپیسترها، ضرایب و ابزارهای حرفه‌ای همه یه‌جا جمع شدن، رایگان و به فارسی 🎁 هر هفته هم با حدس نتیجهٔ بازی منتخب، شانس بردن ووچر پریمیوم رو داری 👇 از همین‌جا…
+</div>
+
+## tasiyanc — post 12080
+
+<div align="center"><img src="files/post_12080_tasiyanc_12080.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡️ دنبال یه جای مطمئن برای تحلیل بازی‌ها می‌گردی؟
+
+
+📊 تو Tipradar تیپ‌های فوتبال، رتبه‌بندی واقعی تیپیسترها، ضرایب و ابزارهای حرفه‌ای همه یه‌جا جمع شدن، رایگان و به فارسی
+
+🎁 هر هفته هم با حدس نتیجهٔ بازی منتخب، شانس بردن ووچر پریمیوم رو داری
+
+👇 از همین‌جا شروع کن:
+
+🏆 مسابقه حدس نتایج هفتگی
+⚽ تیپ‌های فوتبال
+📊 رتبه‌بندی تیپیسترها
+🥇 مسابقات ماهانه
+✅ سایت‌های شرط‌بندی معتبر
+🎁 بونوس هفتگی
+🅰g10
+📲 @tipradar_ai
+</div>
 
 ## tasiyanc — post 12079
 
@@ -134,167 +271,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 دریافت بصورت رایگان از کانال زیر 👇🅰9
 https://t.me/+Kj9X7ZcvJe02NTVk
 https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 12061
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵مجموعه سرور اختصاصی پرسرعت برای اندروید و آیفون برنامه NPV Tunnel 🌟
-
-تست شده با تمام اپراتورها و وای‌فای 🛜🛜🛜🛜
-با وارد کردن این فایل داخل نپستر کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید
-آموزش اتصال
-
-برنامه اندروید🕹
-
-دانلود برنامه آیفون 📱
-
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 12059
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴با توجه به شایعات قطعی اینترنت برای اینکه کنارتون باشیم دوباره چنل روبیکا ➿ استارت خورد
-
-چنلای قبلی همشون پاک کردم چون تو فاز برنامه های ایرانی نیستم
-اینم بخاطر احتمالات زدم
-فعالیت در صورتی انجام میشه که قطعی باشه
-ما نه فروش داریم نه چیزی و جز این کانال ، کانال دیگری در روبیکا و سایر برنامه های ایرانی نداریم مثل سری قبل نباشه مراقب باشید کلاهبرداری نشه ازتون
-سریع عضو بشید خصوصی میکنم ( آدرس قبلی تصحیح شد)
-Link : Rubika.ir/TasiyanOfficial
-</div>
-
-## tasiyanc — post 12056
-
-<div align="center"><video src="files/post_12056_tasiyanc_12056.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12056_tasiyanc_12056.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیویی شگفت انگیز از فوران آتش‌فشان در هاوایی 🇺🇸
-
-بسیار زیبا اما خطرناک !
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12055
-
-<div align="center"><video src="files/post_12055_tasiyanc_12055.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12055_tasiyanc_12055.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴یه سری از دخترای دهه نودی ریختن سر یه دختر تا میتونستن زدنش
-
-سر اینکه به دوست پسر اون یکی مزاحم شده!
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12054
-
-<div align="center"><video src="files/post_12054_tasiyanc_12054.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12054_tasiyanc_12054.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 دختره دوس پسرش اومده خواستگاری بعد وسط خواستگاری میره برای پسره چایی بیاره اما چایی پسره رو با عرق سگی قاطی میکنه :
-
-+فقط قیافه پسره بعد از خوردنش :)
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12053
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکشن رسمی سایت دربی بت
-
-🌐 DerbyBet.com
-
-💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
-
-🆔 @DerbyBet
-</div>
-
-## tasiyanc — post 12052
-
-<div align="center"><img src="files/post_12052_tasiyanc_12052.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
-✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
-
-✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
-
-⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
-⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
-⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
-⬅️ برداشت‌های آنی و بدون معطلی
-⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r9
-✅ https://DerbyBet.com
-📩 @Derbybet
-</div>
-
-## tasiyanc — post 12051
-
-<div align="center"><img src="files/post_12051_tasiyanc_12051.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴جدیدا یه پیج اومده پزشک‌هایی که با سهمیه ایثارگری و ... قبول شدن رو معرفی میکنه!🤣🤣🤣🤣
-
-
-آیدیشو دارید دایرکت کانال بزارید
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12050
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-👑سایت بین المللی ژتون بت👑 🎖️معتبرترین سایت روسی فعال در ایران🎖️ 💎اسپانسر لیگ روسیه💎 ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15% …
-</div>
-
-## tasiyanc — post 12049
-
-<div align="center"><img src="files/post_12049_tasiyanc_12049.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-👑سایت بین المللی ژتون بت👑
-
-🎖️معتبرترین سایت روسی فعال در ایران🎖️
-
-💎اسپانسر لیگ روسیه💎
-
-⛔شارژ از طریق کارت بانکی،ارز،ووچر
-⛔تسویه حساب سریع و امن بدون احرازهویت
-
-💎هدایا سایت جهانی ژتون بت:
-➕واریز اول 100% بونوس😍
-➕15% فری بت هدیه برای شارژ بانکی
-➕15%  شارژ اضافی برای شارژ ارزی
-
-🎯ادرس ورود به سایت:
-https://jhet0n.online/fa/?btag=2786270
-💜فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،سنگاپور،فنلاند و..
-💖کانال اطلاع رسانی ما:👇🅰8
-🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 12048
-
-<div align="center"><video src="files/post_12048_tasiyanc_12048.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12048_tasiyanc_12048.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو وایرال شده از عروسی «آرین سلیمی ۲۳ ساله و قهرمان المپیک تکواندو » و بانو کوثر اساسه تکواندو کار ۲۵ ساله کشورمون:
-
-@Tasiyanc
 </div>
 

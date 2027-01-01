@@ -1,8 +1,154 @@
 # آرشیو کانال tasiyanc - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/10/11 19:54
+📅 آخرین بروزرسانی: 1405/10/12 02:06
 
 ---
+
+## tasiyanc — post 11928
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑سایت بین المللی ژتون بت👑 🎖️معتبرترین سایت روسی فعال در ایران🎖️ 💎اسپانسر لیگ روسیه💎 ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15% …
+</div>
+
+## tasiyanc — post 11927
+
+<div align="center"><img src="files/post_11927_tasiyanc_11927.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑سایت بین المللی ژتون بت👑
+
+🎖️معتبرترین سایت روسی فعال در ایران🎖️
+
+💎اسپانسر لیگ روسیه💎
+
+⛔شارژ از طریق کارت بانکی،ارز،ووچر
+⛔تسویه حساب سریع و امن بدون احرازهویت
+
+💎هدایا سایت جهانی ژتون بت:
+➕واریز اول 100% بونوس😍
+➕15% فری بت هدیه برای شارژ بانکی
+➕15%  شارژ اضافی برای شارژ ارزی
+
+🎯ادرس ورود به سایت:
+https://jhet0n.online/fa/?btag=2786270
+💜فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،سنگاپور،فنلاند و..
+💖کانال اطلاع رسانی ما:👇🅰29
+🔔https://t.me/+wZXhBXGTHmsxMTk0
+</div>
+
+## tasiyanc — post 11924
+
+<div align="center"><img src="files/post_11924_tasiyanc_11924.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+سریال پایتخت ۸، نوروز سال ۱۴۰۷ پخش خواهد شد.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11923
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴رسمی : سه‌شنبه؛ یک دی کل کشور تعطیل شد
+
++سه‌شنبه اول دیماه، تمامی مدارس (بدون آموزش مجازی) ادارات و مراکز دولتی کشور تعطیل شد.
+
+شعب کشیک بانک‌ها، مراکز خدمات‌رسانی و انتظامی به فعالیت خودشون ادامه میدن
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11922
+
+<div align="center"><video src="files/post_11922_tasiyanc_11922.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11922_tasiyanc_11922.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیویی پربازدید از مزاحمت پسران «دهه ۴۰» جلوی مدارس دخترونه 😂
+
+من فکر میکردم فقط دهه شصتیا و هفتادیا از این کارا میکردن .
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11921
+
+<div align="center"><video src="files/post_11921_tasiyanc_11921.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11921_tasiyanc_11921.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴بالاخره علم انقد پیشرفت کرد که ایرانی جماعت بتونه با خیالت راحت، کف خیابون کاندوم خودش رو بخره و به خوبی و خوشی استفاده کنه :
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11920
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️ توی شرط‌بندی باختی؟ تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅ بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه. 📌 شرایط اولیه دریافت بیمه:…
+</div>
+
+## tasiyanc — post 11919
+
+<div align="center"><img src="files/post_11919_tasiyanc_11919.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️ توی شرط‌بندی باختی؟
+
+تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅
+
+بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه.
+
+📌 شرایط اولیه دریافت بیمه:
+
+🎯 حداقل 0️⃣0️⃣1️⃣ دلار واریز
+🎯 حداقل 5️⃣2️⃣ دلار باخت
+
+اگر شرایط بالا رو داری، همین حالا وارد وب‌سایت شو، ثبت‌نام کن و برای بررسی درخواستت تیکت بزن. 👇
+#بیمه
+🛡 بیمه‌ی باخت؛ سبک جدید کش‌بک در دنیای شرط‌بندی🅰g29
+
+📲 @BimeLoss
+🌐 https://Bimeloss.com
+</div>
+
+## tasiyanc — post 11918
+
+<div align="center"><video src="files/post_11918_tasiyanc_11918.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11918_tasiyanc_11918.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴تو تهران چندتا پسر دو پیک عرق خوردن مست شدن دعواشون میشه و اینجوری وسط خیابون دارن همدیگه رو میزنن،که آخرش چند نفر با شوکر میریزن سرشون اینا هم میرینن تو شلوارشون و الفرار!
+
+دو پیک کمتر زندگی بهتر
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11915
+
+<div align="center"><video src="files/post_11915_tasiyanc_11915.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11915_tasiyanc_11915.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴دو روز پیش یه دختر و پسر توی مشهد، موقع پخش سرود جمهوری اسلامی در نزدیکی تجمعات، به شهدا و سرود ملی توهین کرده بودن.
+
+در کمتر از ۲۴ساعت، جفتشون بازداشت شدن و دختره اومد جلوی دوربین و گفت:
+من طرفدار جمهوری اسلامیم و امنیت ما بخاطر شهداست.
+پسرم اعلام کرد دیگه هیچ ارتباطی با دختره نداره
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11914
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+میکس عالی برد شد❤️☑️🅰r29 ✔️@Tipster_Mafiaa
+</div>
 
 ## tasiyanc — post 11913
 
@@ -129,210 +275,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 نکته عجیب ماجرا اینه وقتی رفتن به پلیس گزارش دادن ، کسی که فیلم گرفته متهم شده و به زن هندی چیزی نگفتن
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11903
-
-<div align="center"><video src="files/post_11903_tasiyanc_11903.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11903_tasiyanc_11903.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴این شما و این جدیدترین دعوای دخترای «دهه نودی» که اگه فیلم نبود و صداشون پخش می‌شد فکر می‌کردم چندتا سیبیل یا اوباش دارن همو تهدید می‌کنن تا پاره کنن همو !
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11902
-
-<div align="center"><video src="files/post_11902_tasiyanc_11902.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11902_tasiyanc_11902.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️ توی شرط‌بندی باختی؟ تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 
-💸
-✅ بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه. 📌 شرایط اولیه دریافت بیمه:…
-</div>
-
-## tasiyanc — post 11901
-
-<div align="center"><video src="files/post_11901_tasiyanc_11901.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11901_tasiyanc_11901.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️ توی شرط‌بندی باختی؟
-
-تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 
-💸
-✅
-
-بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه.
-
-📌 شرایط اولیه دریافت بیمه:
-
-
-🎯 حداقل 
-0️⃣
-0️⃣1️⃣ دلار واریز
-
-🎯 حداقل 
-5️⃣2️⃣ دلار باخت
-
-اگر شرایط بالا رو داری، همین حالا وارد وب‌سایت شو، ثبت‌نام کن و برای بررسی درخواستت تیکت بزن. 
-👇
-#بیمه
-🛡 بیمه‌ی باخت؛ سبک جدید کش‌بک در دنیای شرط‌بندی🅰28g
-
-📲 @BimeLoss
-🌐 https://Bimeloss.com
-</div>
-
-## tasiyanc — post 11900
-
-<div align="center"><video src="files/post_11900_tasiyanc_11900.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11900_tasiyanc_11900.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ترند جدید و سسشر تیک تاک🎵، دخترا سوار گردن دوست پسرشون میشن و اینجوری آشپزی میکنن.
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11899
-
-<div align="center"><video src="files/post_11899_tasiyanc_11899.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11899_tasiyanc_11899.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴طناز «عشق ابدی» به یک تار مو بنده٬ یکم دیگه ویوش بیاد پایین کامل لخت میشه
-
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11898
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس سیف ضریب 1.80 وین شد.🅰r28 ✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️ @Bet_Giant
-</div>
-
-## tasiyanc — post 11897
-
-<div align="center"><img src="files/post_11897_tasiyanc_11897.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس سیف ضریب 1.80 وین شد.🅰r28
-✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️✅️
-@Bet_Giant
-</div>
-
-## tasiyanc — post 11896
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-لوکیشن Bucharest 🇷🇴
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11895
-
-<div align="center"><video src="files/post_11895_tasiyanc_11895.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11895_tasiyanc_11895.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴الهی غصه‌هاتون کم و خوشحالیتون بی‌نهایت باشه « صبحتون بخیر 🤩 »
-
-📍بلوار ساحلی، جزیره هرمز
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11893
-
-<div align="center"><video src="files/post_11893_tasiyanc_11893.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11893_tasiyanc_11893.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💙با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید✅️
-✅️
-✅️
-✅️
-
-1️⃣
-2️⃣
-1️⃣
-2️⃣
-1️⃣
-2️⃣
-1️⃣
-2️⃣
-1️⃣
-2️⃣
-
-🔔سایت رسمی وانیکس بت
-🔔
-
-8️⃣ کد هدیه بونوس 200% برای اولین واریز 
-💰
-💰
-💰
-👇
-
-1️⃣با زدن کد هدیه هرچقدر شارژ کنید دوبرابر شارژ میشید ( کد هدیه موقع ثبت نام وارد شود)
-🪙
-IRANOFF
-
-1️⃣کانال فارسی 1Xbet
-👇
-
-📱
-https://t.me/IRANOFF_1XBET
-</div>
-
-## tasiyanc — post 11892
-
-<div align="center"><video src="files/post_11892_tasiyanc_11892.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11892_tasiyanc_11892.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 
-1️⃣
-
-
-🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!)
-
-1️⃣ کد هدیه (لمس برای کپی):
-IRANOFF
-
-🅰27
-
-🤩 دانلود اپلیکیشن بدون فیلتر + لینک ثبت‌نام 👇
-
-🚀
-T.ME/IRANOFF_1XBET
-
-🚀
 </div>
 

@@ -1,8 +1,166 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/11 19:54
+📅 آخرین بروزرسانی: 1405/10/12 02:06
 
 ---
+
+## tasiyanc — post 12116
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑سایت بین المللی ژتون بت
+👑 
+🎖️معتبرترین سایت روسی فعال در ایران
+🎖️ 
+💎اسپانسر لیگ روسیه
+💎 ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 
+💎هدایا سایت جهانی ژتون بت: 
+➕واریز اول 100% بونوس
+😍 
+➕15% فری بت هدیه برای شارژ بانکی 
+➕15% …
+</div>
+
+## tasiyanc — post 12115
+
+<div align="center"><img src="files/post_12115_tasiyanc_12115.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑سایت بین المللی ژتون بت
+👑
+
+
+🎖️معتبرترین سایت روسی فعال در ایران
+🎖️
+
+
+💎اسپانسر لیگ روسیه
+💎
+
+⛔شارژ از طریق کارت بانکی،ارز،ووچر
+⛔تسویه حساب سریع و امن بدون احرازهویت
+
+
+💎هدایا سایت جهانی ژتون بت:
+
+➕واریز اول 100% بونوس
+😍
+
+➕15% فری بت هدیه برای شارژ بانکی
+
+➕15%  شارژ اضافی برای شارژ ارزی
+
+🎯ادرس ورود به سایت:
+https://jhet0n.online/fa/?btag=2786270
+
+💜فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،سنگاپور،فنلاند و..
+
+💖کانال اطلاع رسانی ما:👇🅰11
+
+🔔https://t.me/+wZXhBXGTHmsxMTk0
+</div>
+
+## tasiyanc — post 12114
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ننت کیر کم آورده ری اکت خنده زدی؟
+</div>
+
+## tasiyanc — post 12113
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یه یاد تمام جاویدنامان دی ماه ایران عزیز
+
+به یاد مادران غم دیده
+پدران کمر شکسته
+خواهر و برادران عزادار 🖤
+</div>
+
+## tasiyanc — post 12112
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کصمادر اونی که فاک گذاشته و کصمادر مرسلی خایمال زاده
+</div>
+
+## tasiyanc — post 12111
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+خار اونایی که ایموجی فاک گذاشتن و گاییدم
+</div>
+
+## tasiyanc — post 12110
+
+<div align="center"><img src="files/post_12110_tasiyanc_12110.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دختر عزیزمون جاویدنام « نیکـا شاکـرمی» اگه زنده بود الان ۲۰ سالش بود , نیکا در سن ۱۶ سالگی بخاطر شرکت در اعتراضات «زن زندگی آزادی» توسط نیروهای حکومتی جان سپرد
+
+روحت شاد دختر عزیز ایران 🖤
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12108
+
+<div align="center"><video src="files/post_12108_tasiyanc_12108.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12108_tasiyanc_12108.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴مرسلی بلاگر معروف اینستاگرام و رل نیکا فلاحی با موتور تصادف کرد و فوت شد.
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12107
+
+<div align="center"><video src="files/post_12107_tasiyanc_12107.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12107_tasiyanc_12107.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 منصور المالک، تحلیلگر مشهور عربستانی:
+
+جنگ علیه ایران از بامداد شنبه آغاز میشه.
+جنگ چند روز طول می‌کشه و اکثر رهبران ایران کشته و ناپدید خواهند شد.
+یه رهبر جدید و مخالف جمهوری اسلامی قدرت رو به دست خواهد گرفت.
+حوثی‌های یمن و حزب‌الله سقوط خواهند کرد. دوران جدیدی از شکوفایی در عراق، یمن و لبنان آغاز خواهد شد.
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12106
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡️ دنبال یه جای مطمئن برای تحلیل بازی‌ها می‌گردی؟ 
+📊 تو Tipradar تیپ‌های فوتبال، رتبه‌بندی واقعی تیپیسترها، ضرایب و ابزارهای حرفه‌ای همه یه‌جا جمع شدن، رایگان و به فارسی 
+🎁 هر هفته هم با حدس نتیجهٔ بازی منتخب، شانس بردن ووچر پریمیوم رو داری 👇 از همین‌جا…
+</div>
+
+## tasiyanc — post 12105
+
+<div align="center"><img src="files/post_12105_tasiyanc_12105.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡️ دنبال یه جای مطمئن برای تحلیل بازی‌ها می‌گردی؟
+
+
+
+📊 تو Tipradar تیپ‌های فوتبال، رتبه‌بندی واقعی تیپیسترها، ضرایب و ابزارهای حرفه‌ای همه یه‌جا جمع شدن، رایگان و به فارسی
+
+
+🎁 هر هفته هم با حدس نتیجهٔ بازی منتخب، شانس بردن ووچر پریمیوم رو داری
+
+👇 از همین‌جا شروع کن:
+
+🏆 مسابقه حدس نتایج هفتگی
+⚽ تیپ‌های فوتبال
+📊 رتبه‌بندی تیپیسترها
+🥇 مسابقات ماهانه
+✅ سایت‌های شرط‌بندی معتبر
+🎁 بونوس هفتگی
+🅰g11
+📲 @tipradar_ai
+</div>
 
 ## tasiyanc — post 12103
 
@@ -38,8 +196,6 @@ Tor Protocol
 </div>
 
 ## tasiyanc — post 12101
-
-<div align="center"><a href="files/post_12101_derbybet.apk" target="_blank" class="file-link" style="color:#2ea4d9;">📎 derbybet.apk</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 📲 اپلیکشن رسمی سایت دربی بت
@@ -134,142 +290,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 بچه ها اسم این بازی عبور مرغ از خیابون  هست ویدئو نگاه کنید خیلی راحت 8 میلیون ازش سود گرفتیم😍 💵تبدیل 2میلیون به 10میلیون💵 😤اگ توم دوس داری خیلی راحت از بازی های کازینویی پول در بیاری حتما عضو کازینو شبانه شو✅ 👑توی کازینو شبانه بهت اموزش میدیم از بازی های…
-</div>
-
-## tasiyanc — post 12093
-
-<div align="center"><video src="files/post_12093_tasiyanc_12093.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12093_tasiyanc_12093.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-بچه ها اسم این بازی عبور مرغ از خیابون  هست ویدئو نگاه کنید خیلی راحت 8 میلیون ازش سود گرفتیم😍
-💵تبدیل 2میلیون به 10میلیون💵
-
-😤اگ توم دوس داری خیلی راحت از بازی های کازینویی پول در بیاری حتما عضو کازینو شبانه شو✅
-
-👑توی کازینو شبانه بهت اموزش میدیم از بازی های انلاین پول دربیاری راحت👌
-
-کازینو شبانه راهی برای چند برابر کردن سرمایت 📊
-
-🔔کسب درامد انلاین با یه ادم حرفه ای یاد بگیر و‌ پول دربیار 💵
-
-🎯همین حالا عضو شو و شروع کن👇🅰10
-https://t.me/+tRN5PSCR5uQ4YmE0
-https://t.me/+tRN5PSCR5uQ4YmE0
-</div>
-
-## tasiyanc — post 12092
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-سال 💘💘💘💘 مبارک !
-
-
-امیدوارم سال جدید براتون پر از آرامش، لبخندهای از ته دل، اتفاق‌های شیرین و آرزوهای برآورده‌شده باشه.
-به امید روزهایی روشن‌تر و دل‌هایی خوشحال‌تر...
-
-به قشنگیِ تمام شروع‌های تازه؛ ۲۰۲۷ مبارک! 🥂
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12090
-
-<div align="center"><img src="files/post_12090_tasiyanc_12090.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-هم اکنون توییت وزارت جنگ آمریکا 🌟🇺🇸 :
-
-شما هنوز خیلی چیزها رو ندیدین. سال 2027 داره میاد.
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12089
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کلاینت های شیروخورشید & اسلیپ نت & سایفون & Orbot رو حتما نصب و داشته باشید
-</div>
-
-## tasiyanc — post 12088
-
-<div align="center"><video src="files/post_12088_tasiyanc_12088.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12088_tasiyanc_12088.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴هم‌اکنون بارش برف شدید در زنجان
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12087
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-اوضاع خرابه میرم یه باک بنزین بزنم من ، فعلا
-</div>
-
-## tasiyanc — post 12086
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-گزارش وضعیت اینترنت شهرتون برخی از دوستان میگن ضعیف حتی قطع شده
-
-توی کامنت بگید
-</div>
-
-## tasiyanc — post 12085
-
-<div align="center"><video src="files/post_12085_tasiyanc_12085.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12085_tasiyanc_12085.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 پسرای ایرانی تو رتبه بندی جذاب ترین پسرای دنیا بعد برزیل و ایتالیا تو رتبه‌ی سوم جهان قرار گرفتن.
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12082
-
-<div align="center"><img src="files/post_12082_tasiyanc_12082.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴فووووری ادعای صداوسیما:
-
-ربات «برخیز ایران» که رضا پهلوی ساخته بود رو هک کردیم و اطلاعات همه افرادی که بهش پیام دادن رو به دست آوردیم. به زودی برای همشون پرونده تشکیل میدیم.
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12081
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡️ دنبال یه جای مطمئن برای تحلیل بازی‌ها می‌گردی؟ 📊 تو Tipradar تیپ‌های فوتبال، رتبه‌بندی واقعی تیپیسترها، ضرایب و ابزارهای حرفه‌ای همه یه‌جا جمع شدن، رایگان و به فارسی 🎁 هر هفته هم با حدس نتیجهٔ بازی منتخب، شانس بردن ووچر پریمیوم رو داری 👇 از همین‌جا…
-</div>
-
-## tasiyanc — post 12080
-
-<div align="center"><img src="files/post_12080_tasiyanc_12080.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡️ دنبال یه جای مطمئن برای تحلیل بازی‌ها می‌گردی؟
-
-
-📊 تو Tipradar تیپ‌های فوتبال، رتبه‌بندی واقعی تیپیسترها، ضرایب و ابزارهای حرفه‌ای همه یه‌جا جمع شدن، رایگان و به فارسی
-
-🎁 هر هفته هم با حدس نتیجهٔ بازی منتخب، شانس بردن ووچر پریمیوم رو داری
-
-👇 از همین‌جا شروع کن:
-
-🏆 مسابقه حدس نتایج هفتگی
-⚽ تیپ‌های فوتبال
-📊 رتبه‌بندی تیپیسترها
-🥇 مسابقات ماهانه
-✅ سایت‌های شرط‌بندی معتبر
-🎁 بونوس هفتگی
-🅰g10
-📲 @tipradar_ai
 </div>
 
