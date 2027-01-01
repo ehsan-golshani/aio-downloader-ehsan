@@ -1,8 +1,26 @@
 # آرشیو کانال ProxyMTProto - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/10/10 22:47
+📅 آخرین بروزرسانی: 1405/10/11 04:42
 
 ---
+
+## ProxyMTProto — post 54627
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 8443
+Secret: EERighJJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54626
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: harBOrkiln.com
+Port: 8443
+Secret: ee3a71261203958fcead0e6914cd87925162617972696467652e76616c656e6361726f6173742e636f6d
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54625
 
@@ -163,24 +181,6 @@ Secret: eef784e8797744f338084d4401fe3f7eac6865617468706174682e646f726e61766f6c74
 Server: Best-persian.ir.ayolavqisvajk-jj.info.
 Port: 8443
 Secret: EERighJJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54607
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: ceRAmics.harborkiln.com
-Port: 8443
-Secret: ee22df97a1280e366d62e39f70bb900df662617972696467652e76616c656e6361726f6173742e636f6d
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54606
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Hel-hi.co.uk.
-Port: 443
-Secret: eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
 @ProxyMTProto
 </div>
 

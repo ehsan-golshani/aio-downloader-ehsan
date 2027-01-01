@@ -1,8 +1,91 @@
 # آرشیو کانال tasiyanc - صفحه 11
 
-📅 آخرین بروزرسانی: 1405/10/10 22:49
+📅 آخرین بروزرسانی: 1405/10/11 04:44
 
 ---
+
+## tasiyanc — post 11861
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
+</div>
+
+## tasiyanc — post 11860
+
+<div align="center"><img src="files/post_11860_tasiyanc_11860.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💎سایت بین المللی ژتون بت💎
+
+🆗معتبرترین سایت روسی فعال در ایران🆗
+
+⭐️شارژ از طریق کارت بانکی،ارز،ووچر
+⭐️تسویه حساب سریع و امن بدون احرازهویت
+
+➡️هدایا سایت جهانی ژتون بت:
+واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍
+5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی
+5️⃣1️⃣🔣  شارژ اضافی برای شارژ ارزی
+0️⃣0️⃣1️⃣ اسپین رایگان هفتگی
+0️⃣2️⃣🔣 برگشت باخت روزانه برای بازی های کازینویی
+0️⃣2️⃣🔣برگشت باخت هفتگی برای شرط بندی ورزشی
+
+🤩دنیای هدایا بینظیر در ژتون بت🙂
+
+🖥️ادرس ورود به سایت:
+https://jhet0n.online/fa/?btag=2786270
+🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
+💖کانال اطلاع رسانی:👇🅰25
+🔔https://t.me/+wZXhBXGTHmsxMTk0
+</div>
+
+## tasiyanc — post 11859
+
+<div align="center"><video src="files/post_11859_tasiyanc_11859.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11859_tasiyanc_11859.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴فوری، وزیر علوم:
+
+امتحانات پایان ترم همه دانشگاه‌های کشور بصورت حضوری برگذار میشه.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11858
+
+<div align="center"><video src="files/post_11858_tasiyanc_11858.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11858_tasiyanc_11858.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻ویدیویی وایرال شده از لحظه بمباران هولناک میدان فردوسی تهران در جنگ ۴۰ روزه
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11857
+
+<div align="center"><video src="files/post_11857_tasiyanc_11857.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11857_tasiyanc_11857.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵چند نکته مهم درباره اجلاس G20 آمریکا🔝 در میامی که ۲۰ کشور مختلف میزبان دونالد ترامپ بودن
+
+ترامپ اجلاس G20 رو برده تو هتل و زمین گلف خودش تو فلوریدا
+رهبرهای دنیا از فرودگاه «دونالد جی. ترامپ» میان پایین، تو بزرگراه «ترامپ» راه می‌رن
+با مجسمه طلایی مشت‌برافراشته «ترامپ» روبه‌رو می‌شن
+برگر «ترامپ» ۳۲ دلاری می‌خورن
+تو تخت و ملحفه «ترامپ» می‌خوابن
+با شامپو و حمام‌پوش ترامپ به حالی به خودشون میدن…
+یعنی همه چیز با برند اختصاصی خودش انجام شده ، هم پول درآورده، هم بهشون نشون داده کت تن کیه.
+
+💋 @Tasiyanc
+</div>
 
 ## tasiyanc — post 11856
 
@@ -187,87 +270,5 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 🤖 @arrzinexbot
 📞 @Arzinexsup
 🚀 @Arrzinex
-</div>
-
-## tasiyanc — post 11841
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥🏆 یک گل جلو بیفت، برنده شو! ☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی! 🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده…
-</div>
-
-## tasiyanc — post 11840
-
-<div align="center"><img src="files/post_11840_tasiyanc_11840.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔥🏆 یک گل جلو بیفت، برنده شو!
-
-☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی!
-
-🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده می‌شه! 🔝
-
-👍🔥 از لیگ برتر انگلیس تا لالیگا، سری آ و لیگ قهرمانان اروپا؛ هیجان برد زودهنگام رو تجربه کن!
-
-🎁 بری بت؛ یک گل تا برد فاصله داری!
-
-🌐 ورود به سایت 👇
-⭐️ https://vnjdifkoxksa.shop/fa/affiliates/?btag=914641_l303106
-
-🌐 کانال رسمی ما در تلگرام 👇🅰g24
-⭐️ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11839
-
-<div align="center"><video src="files/post_11839_tasiyanc_11839.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11839_tasiyanc_11839.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻عجیب اما واقعی دو سارق «مرد و زن» وارد حیاط خونه‌ای میشن غافل از دوربین مداربسته و می‌خوان موتور رو سرقت کنن
-
-هموطن عزیز حواستون باشه دیگه وضع انقد خرابه باید تو حیاط خونه هم موتور وماشین خودتون روقفل کنید
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11838
-
-<div align="center"><video src="files/post_11838_tasiyanc_11838.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11838_tasiyanc_11838.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻تو ترکیه مراکزی برای آموزش تیراندازی با تفنگ واقعی وجود داره که مردم عادی با رفتن به اونجا می‌تونن آموزش ببینن
-
-یه مربی تیراندازی این ویدیو رو منتشر کرده که آدمای مبتدی چطوری با تفنگ کار می‌کنن.
-قسمت عجیب ماجرا این که بعضیا به قصد خودکشی یا کشتن همراهمون میان که مربی فورا می‌فهمه از از عملی شدن نقششون جلوگیری می‌کنه.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11837
-
-<div align="center"><img src="files/post_11837_tasiyanc_11837.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-❤️‍🔥 با هر شارژ، بیشتر دریافت کن! 💰
-
-⚡️ در فارس بت با هر بار شارژ حساب، اعتبار اضافه دریافت کن و موجودی خودت رو افزایش بده!
-
-💳 شارژ بانکی: 🟥🟥 اعتبار اضافه
-₿ شارژ ارز دیجیتال: 🟥🟥🟥 اعتبار اضافه
-🎟 شارژ با ووچر: 🟥🟥 اعتبار اضافه
-
-💎 حداقل شارژ: 🟥 میلیون تومان
-💎 حداکثر شارژ: 🟥🟥🟥 میلیون تومان
-
-🚀 همین حالا شارژ کن و با اعتبار بیشتر وارد بازی شو!
-
-📱 ورود به سایت 👇
-✅ https://www.farsbet.com/fa/
-
-⭐️ کانال رسمی ما در تلگرام 👇🅰r24
-🌐 https://t.me/FarsBetIr
 </div>
 

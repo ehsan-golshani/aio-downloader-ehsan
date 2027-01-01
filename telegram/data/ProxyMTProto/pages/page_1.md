@@ -1,8 +1,26 @@
 # آرشیو کانال ProxyMTProto - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/10 22:47
+📅 آخرین بروزرسانی: 1405/10/11 04:42
 
 ---
+
+## ProxyMTProto — post 54647
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: xxxxxxxxxxxxxx.top
+Port: 443
+Secret: ee7878787878787878b66e57cc03438ef678787878787878787878787878782e746f70
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54646
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 8080
+Secret: EERighJJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54645
 
@@ -163,24 +181,6 @@ Secret: eeNEgYdJvXrFGRMCIMJdCQ
 Server: CruSt.lanternloaf.com
 Port: 8443
 Secret: eeda473c0df5294ffaddcf4b67b44900dd6865617468706174682e646f726e61766f6c742e636f6d
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54627
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 8443
-Secret: EERighJJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54626
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: harBOrkiln.com
-Port: 8443
-Secret: ee3a71261203958fcead0e6914cd87925162617972696467652e76616c656e6361726f6173742e636f6d
 @ProxyMTProto
 </div>
 

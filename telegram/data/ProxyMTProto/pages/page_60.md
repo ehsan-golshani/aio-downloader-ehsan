@@ -1,8 +1,29 @@
 # آرشیو کانال ProxyMTProto - صفحه 60
 
-📅 آخرین بروزرسانی: 1405/10/10 22:47
+📅 آخرین بروزرسانی: 1405/10/11 04:42
 
 ---
+
+## ProxyMTProto — post 53388
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: deny72.ashwren.xyz
+Port: 443
+Secret: eea642c4bcbaceb5aa415464da57a03a37706574726f766963682e7275
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53387
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: — YOUR PROXY HERE —
+Port: 443
+Secret: reserve your spot ↓
+@ProxyMTProto
+
+👆 This is where your proxy could sit — a dedicated post at the time you pick.
+🎁 First slot 50% off.
+</div>
 
 ## ProxyMTProto — post 53386
 
@@ -163,24 +184,6 @@ Secret: eed09fb30e9ba945e3eb272875413c8c94686172626f7277696e7465722e76656c766574
 Server: ving.mozitop.co.uk
 Port: 8443
 Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53368
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: irl.firemedia.digital
-Port: 443
-Secret: eeadd144b0531c1a9f5947e3cb29dc4fd569726c2e666972656d656469612e6469676974616c
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53367
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: ir-ir-ir.grumpyoldmen.info
-Port: 8443
-Secret: EERighJJvXrFGRMCIMjdCQ
 @ProxyMTProto
 </div>
 

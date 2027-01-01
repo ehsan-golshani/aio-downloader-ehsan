@@ -1,8 +1,26 @@
 # آرشیو کانال ProxyMTProto - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/10/10 22:47
+📅 آخرین بروزرسانی: 1405/10/11 04:42
 
 ---
+
+## ProxyMTProto — post 54567
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Harry-Butter.my-miner.info.
+Port: 8443
+Secret: EERighJJvXrFGRMCIMjdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54566
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: harbOrkiln.com
+Port: 8443
+Secret: ee74eefd56f4ac25e1cf08cc7c9fff2c1e62617972696467652e76616c656e6361726f6173742e636f6d
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54565
 
@@ -161,24 +179,6 @@ Secret: ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 Server: 85.133.196.65
-Port: 8443
-Secret: EERighJJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54547
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: gaLlery.harborkiln.com
-Port: 8443
-Secret: eec2dfc4ef6b76197ee6b0cbe801a024f162617972696467652e76616c656e6361726f6173742e636f6d
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54546
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: 85.133.219.133
 Port: 8443
 Secret: EERighJJvXrFGRMCIMJdCQ
 @ProxyMTProto

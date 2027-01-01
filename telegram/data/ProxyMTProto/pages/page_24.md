@@ -1,8 +1,26 @@
 # آرشیو کانال ProxyMTProto - صفحه 24
 
-📅 آخرین بروزرسانی: 1405/10/10 22:47
+📅 آخرین بروزرسانی: 1405/10/11 04:42
 
 ---
+
+## ProxyMTProto — post 54184
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: amber.dornavolt.com
+Port: 8443
+Secret: eeacef3237ee0e341cde2b41542daced31616d6265722e646f726e61766f6c742e636f6d
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54183
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: 65.109.147.39
+Port: 443
+Secret: 3XnnAQIAAQAH8AMDhuJMOt0
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54182
 
@@ -163,24 +181,6 @@ Secret: ee18d6f7408c9eaba7ad56afaa88c4de0c686172766573746c756e61722e76616c656e63
 Server: Unknown
 Port: 8443
 Secret: EERighJJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54164
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Fable.paperteapot.com
-Port: 443
-Secret: ee1450a7ccbe93c8527fda1cb3541f129b6661626c652e7061706572746561706f742e636f6d
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54163
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: e3fand.fesgheli.co.uk.
-Port: 8443
-Secret: eeNEgYdJvXrFGRMCIMJdCQ
 @ProxyMTProto
 </div>
 

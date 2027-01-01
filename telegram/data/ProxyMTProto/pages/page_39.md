@@ -1,8 +1,26 @@
 # آرشیو کانال ProxyMTProto - صفحه 39
 
-📅 آخرین بروزرسانی: 1405/10/10 22:47
+📅 آخرین بروزرسانی: 1405/10/11 04:42
 
 ---
+
+## ProxyMTProto — post 53842
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: mt.wexproxy.com
+Port: 8443
+Secret: 7kJv1rlqqtc0CbrNK0ZTvkdjbG91ZGZsYXJlLmNvbQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53841
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: ir-ir.nis3.ro
+Port: 443
+Secret: ddbc7a4294965352b317357f5858fbd760
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 53840
 
@@ -167,24 +185,6 @@ Secret: dd104462821249bd7ac519130220c25d09
 Server: matrixxx.vip
 Port: 443
 Secret: eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53820
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: 5.222.73.79
-Port: 7443
-Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53819
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 443
-Secret: ee91c2a0aabb2de7154e28b743607b92b074672e64616e766f726b2e7375
 @ProxyMTProto
 </div>
 

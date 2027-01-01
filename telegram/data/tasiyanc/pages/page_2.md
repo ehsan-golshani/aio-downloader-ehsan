@@ -1,8 +1,82 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/10/10 22:49
+📅 آخرین بروزرسانی: 1405/10/11 04:44
 
 ---
+
+## tasiyanc — post 12062
+
+<div align="center"><img src="files/post_12062_tasiyanc_12062.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸
+
+🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵
+
+
+💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵
+
+دریافت بصورت رایگان از کانال زیر 👇🅰9
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 12061
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵مجموعه سرور اختصاصی پرسرعت برای اندروید و آیفون برنامه NPV Tunnel 🌟
+
+تست شده با تمام اپراتورها و وای‌فای 🛜🛜🛜🛜
+با وارد کردن این فایل داخل نپستر کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید
+آموزش اتصال
+
+برنامه اندروید🕹
+
+دانلود برنامه آیفون 📱
+
+
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 12059
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴با توجه به شایعات قطعی اینترنت برای اینکه کنارتون باشیم دوباره چنل روبیکا ➿ استارت خورد
+
+چنلای قبلی همشون پاک کردم چون تو فاز برنامه های ایرانی نیستم
+اینم بخاطر احتمالات زدم
+فعالیت در صورتی انجام میشه که قطعی باشه
+ما نه فروش داریم نه چیزی و جز این کانال ، کانال دیگری در روبیکا و سایر برنامه های ایرانی نداریم مثل سری قبل نباشه مراقب باشید کلاهبرداری نشه ازتون
+سریع عضو بشید خصوصی میکنم ( آدرس قبلی تصحیح شد)
+Link : Rubika.ir/TasiyanOfficial
+</div>
+
+## tasiyanc — post 12056
+
+<div align="center"><video src="files/post_12056_tasiyanc_12056.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12056_tasiyanc_12056.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴ویدیویی شگفت انگیز از فوران آتش‌فشان در هاوایی 🇺🇸
+
+بسیار زیبا اما خطرناک !
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12055
+
+<div align="center"><video src="files/post_12055_tasiyanc_12055.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12055_tasiyanc_12055.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴یه سری از دخترای دهه نودی ریختن سر یه دختر تا میتونستن زدنش
+
+سر اینکه به دوست پسر اون یکی مزاحم شده!
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 12054
 
@@ -211,83 +285,5 @@ https://t.me/+PTaxqSvYQ_A0MTc8
 💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
 
 🆔 @DerbyBet
-</div>
-
-## tasiyanc — post 12039
-
-<div align="center"><img src="files/post_12039_tasiyanc_12039.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
-✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
-
-✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
-
-⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
-⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
-⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
-⬅️ برداشت‌های آنی و بدون معطلی
-⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r8
-✅ https://DerbyBet.com
-📩 @Derbybet
-</div>
-
-## tasiyanc — post 12038
-
-<div align="center"><video src="files/post_12038_tasiyanc_12038.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12038_tasiyanc_12038.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴« حامد فرد » ویدیو کلیپ و آهنگ جدیدشو برای جانباختگان (جاویدنام‌ها) دی ماه منتشر کرد :
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12037
-
-<div align="center"><video src="files/post_12037_tasiyanc_12037.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12037_tasiyanc_12037.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴معجزه ای به نام هوش مصنوعی!
-
-مدل جدید هوش مصنوعی Claude 🤖 زبون بچه ها رو هم میفهمه؛ تو جدیدترین تست از Opus5.6، ازش خواستن که گریه‌های یه نوزاد رو ترجمه کنه که باتوجه به صدای نوزاد گرسنه بودن و بغل خواستن و ... رو فهمیده
-
-بعیید نیست تو آینده ای نه چندان دور زبون حیوانات رو هم بفهمیم
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12036
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-بچه ها اسم این بازی عبور مرغ از خیابون  هست ویدئو نگاه کنید خیلی راحت 8 میلیون ازش سود گرفتیم😍 💵تبدیل 2میلیون به 10میلیون💵 😤اگ توم دوس داری خیلی راحت از بازی های کازینویی پول در بیاری حتما عضو کازینو شبانه شو✅ 👑توی کازینو شبانه بهت اموزش میدیم از بازی های…
-</div>
-
-## tasiyanc — post 12035
-
-<div align="center"><video src="files/post_12035_tasiyanc_12035.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12035_tasiyanc_12035.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-بچه ها اسم این بازی عبور مرغ از خیابون  هست ویدئو نگاه کنید خیلی راحت 8 میلیون ازش سود گرفتیم😍
-💵تبدیل 2میلیون به 10میلیون💵
-
-😤اگ توم دوس داری خیلی راحت از بازی های کازینویی پول در بیاری حتما عضو کازینو شبانه شو✅
-
-👑توی کازینو شبانه بهت اموزش میدیم از بازی های انلاین پول دربیاری راحت👌
-
-کازینو شبانه راهی برای چند برابر کردن سرمایت 📊
-
-🔔کسب درامد انلاین با یه ادم حرفه ای یاد بگیر و‌ پول دربیار 💵
-
-🎯همین حالا عضو شو و شروع کن👇🅰7
-https://t.me/+tRN5PSCR5uQ4YmE0
-https://t.me/+tRN5PSCR5uQ4YmE0
 </div>
 

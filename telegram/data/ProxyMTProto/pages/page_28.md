@@ -1,8 +1,26 @@
 # آرشیو کانال ProxyMTProto - صفحه 28
 
-📅 آخرین بروزرسانی: 1405/10/10 22:47
+📅 آخرین بروزرسانی: 1405/10/11 04:42
 
 ---
+
+## ProxyMTProto — post 54101
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: sunprism.valencaroast.com
+Port: 8443
+Secret: ee388a089dcaef06f7985e090437486c4f73756e707269736d2e76616c656e6361726f6173742e636f6d
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 54100
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 443
+Secret: 15b83ef5e77d275f178d060abf6abeca
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 54099
 
@@ -167,24 +185,6 @@ Secret: 3XnnAQIAAQAH8AMDhuJMOt0
 Server: cherry.brenktech.com
 Port: 8443
 Secret: eea0ab0c4fecabe69d1f332d42db7ebcdf6368657272792e6272656e6b746563682e636f6d
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54075
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 443
-Secret: 15b83ef5e77d275f178d060abf6abeca
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 54074
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 443
-Secret: eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 @ProxyMTProto
 </div>
 

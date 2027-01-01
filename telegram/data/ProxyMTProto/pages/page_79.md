@@ -1,8 +1,26 @@
 # آرشیو کانال ProxyMTProto - صفحه 79
 
-📅 آخرین بروزرسانی: 1405/10/10 22:47
+📅 آخرین بروزرسانی: 1405/10/11 04:42
 
 ---
+
+## ProxyMTProto — post 53007
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: Unknown
+Port: 8443
+Secret: eeNEgYdJvXrFGRMCIMJdCQ
+@ProxyMTProto
+</div>
+
+## ProxyMTProto — post 53006
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: rade61.quillmarsh.xyz
+Port: 443
+Secret: eef24fdea024acae793e6ce811aae865a5786170692e6f7a6f6e2e7275
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 53005
 
@@ -166,24 +184,6 @@ Secret: eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
 Server: vimika15.tidelark.cc
 Port: 443
 Secret: ee4abe44348ba405ac59448f7f9fe6353c706574726f766963682e7275
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 52980
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: Unknown
-Port: 4455
-Secret: dd104462821249bd7ac519130220c25d09
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 52979
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: neka92.larchmere.xyz
-Port: 8443
-Secret: eeb26dd44a039e6125d490c0aeaa262559786170692e6f7a6f6e2e7275
 @ProxyMTProto
 </div>
 

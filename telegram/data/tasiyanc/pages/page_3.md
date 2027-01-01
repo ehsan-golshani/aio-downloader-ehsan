@@ -1,8 +1,86 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/10/10 22:49
+📅 آخرین بروزرسانی: 1405/10/11 04:44
 
 ---
+
+## tasiyanc — post 12039
+
+<div align="center"><img src="files/post_12039_tasiyanc_12039.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
+✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
+
+✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
+
+⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
+⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
+⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
+⬅️ برداشت‌های آنی و بدون معطلی
+⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r8
+✅ https://DerbyBet.com
+📩 @Derbybet
+</div>
+
+## tasiyanc — post 12038
+
+<div align="center"><video src="files/post_12038_tasiyanc_12038.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12038_tasiyanc_12038.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴« حامد فرد » ویدیو کلیپ و آهنگ جدیدشو برای جانباختگان (جاویدنام‌ها) دی ماه منتشر کرد :
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12037
+
+<div align="center"><video src="files/post_12037_tasiyanc_12037.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12037_tasiyanc_12037.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴معجزه ای به نام هوش مصنوعی!
+
+مدل جدید هوش مصنوعی Claude 🤖 زبون بچه ها رو هم میفهمه؛ تو جدیدترین تست از Opus5.6، ازش خواستن که گریه‌های یه نوزاد رو ترجمه کنه که باتوجه به صدای نوزاد گرسنه بودن و بغل خواستن و ... رو فهمیده
+
+بعیید نیست تو آینده ای نه چندان دور زبون حیوانات رو هم بفهمیم
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12036
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+بچه ها اسم این بازی عبور مرغ از خیابون  هست ویدئو نگاه کنید خیلی راحت 8 میلیون ازش سود گرفتیم😍 💵تبدیل 2میلیون به 10میلیون💵 😤اگ توم دوس داری خیلی راحت از بازی های کازینویی پول در بیاری حتما عضو کازینو شبانه شو✅ 👑توی کازینو شبانه بهت اموزش میدیم از بازی های…
+</div>
+
+## tasiyanc — post 12035
+
+<div align="center"><video src="files/post_12035_tasiyanc_12035.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12035_tasiyanc_12035.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+بچه ها اسم این بازی عبور مرغ از خیابون  هست ویدئو نگاه کنید خیلی راحت 8 میلیون ازش سود گرفتیم😍
+💵تبدیل 2میلیون به 10میلیون💵
+
+😤اگ توم دوس داری خیلی راحت از بازی های کازینویی پول در بیاری حتما عضو کازینو شبانه شو✅
+
+👑توی کازینو شبانه بهت اموزش میدیم از بازی های انلاین پول دربیاری راحت👌
+
+کازینو شبانه راهی برای چند برابر کردن سرمایت 📊
+
+🔔کسب درامد انلاین با یه ادم حرفه ای یاد بگیر و‌ پول دربیار 💵
+
+🎯همین حالا عضو شو و شروع کن👇🅰7
+https://t.me/+tRN5PSCR5uQ4YmE0
+https://t.me/+tRN5PSCR5uQ4YmE0
+</div>
 
 ## tasiyanc — post 12034
 
@@ -222,72 +300,6 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 🔴دو تا دختر دانشجوی پزشکی سوار اسنپ میشن با راننده راجب شغل و آیندشون گپ میزدن که یهو راننده این شاهکارو خلق میکنه :
 
 
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12012
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🎯 استیک چیست؟ عددی از ۱ تا ۱۰ که کنار هر تیپ می‌بینی و میگه چقدر از بودجه‌ات رو روی اون شرط بذاری. 📚مدیریت سرمایه چیست؟ یعنی بودجه‌ات رو طوری تقسیم کنی که با چند تا باخت، کل سرمایه‌ات از دست نره. 🤔 حالا روی هر شرط چقدر بذاریم؟ جواب این سؤال رو با مثال…
-</div>
-
-## tasiyanc — post 12011
-
-<div align="center"><img src="files/post_12011_tasiyanc_12011.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🎯 استیک چیست؟
-
-عددی از ۱ تا ۱۰ که کنار هر تیپ می‌بینی و میگه چقدر از بودجه‌ات رو روی اون شرط بذاری.
-
-📚مدیریت سرمایه چیست؟
-
-یعنی بودجه‌ات رو طوری تقسیم کنی که با چند تا باخت، کل سرمایه‌ات از دست نره.
-
-🤔 حالا روی هر شرط چقدر بذاریم؟
-
-جواب این سؤال رو با مثال ساده و جدول، توی مقاله زیر بخونید 👇🅰g6
-
-📎 https://tipradar.ai/fa/news/what-is-stake-in-betting
-</div>
-
-## tasiyanc — post 12010
-
-<div align="center"><video src="files/post_12010_tasiyanc_12010.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12010_tasiyanc_12010.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو وایرال شده از صحبت های طوفانی سرهنگ خلبان محمود اسکندری؛ که بعد از انقلاب از ارتش 🇮🇷 استعفا داده بود و وقتی جنگ شد برای کمک اومد !
-
-از خلبانان دوران ارتش شاهنشاهی بود که در جنگ ایران و عراق علی‌رغم استعفایش برای کمک به ارتش بازگشت او با عملیات‌های جسورانه‌اش نام خود را در تاریخ نیروی هوایی جاودانه کرد. از عملیات H3 تا پرواز تاریخی و بمباران پایتخت عراق و ضرباتی که به قلب عراق وارد کرد!
-اما تلخ‌تر از تمام مأموریت‌های جنگی‌اش، سرنوشت او پس از جنگ بود؛ مردی که برای ایران جنگید، بخاطر ارتباط با عناصر شاه در خارج از کشور از ارتش اخراج شد و سال ۱۳۸۰ در کرج درگذشت !
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12009
-
-<div align="center"><video src="files/post_12009_tasiyanc_12009.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12009_tasiyanc_12009.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴این ویدئو تام و جری ساخته شده با Ai در کمتر از 24 ساعت بیش از 40 میلیون ویو داشته.
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12008
-
-<div align="center"><video src="files/post_12008_tasiyanc_12008.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12008_tasiyanc_12008.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴صادرات ده ها تریلی حامل «گوجه🍅» به کشور عراق در روز هایی که مردم ایران گوجه رو کیلویی میخرن ۵۰۰ هزار تومان !!!
-
-زبان قاصره از این همه بیشرفی
 @Tasiyanc
 </div>
 

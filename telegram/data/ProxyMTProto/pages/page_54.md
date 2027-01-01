@@ -1,8 +1,30 @@
 # آرشیو کانال ProxyMTProto - صفحه 54
 
-📅 آخرین بروزرسانی: 1405/10/10 22:47
+📅 آخرین بروزرسانی: 1405/10/11 04:42
 
 ---
+
+## ProxyMTProto — post 53511
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😁 Бесплатные прокси опять отвалились?
+
+Они живут сутки и ими пользуются тысячи людей. Свой MTProto-прокси — только ваш ключ, подключение в одно нажатие.
+
+💥 Чёрная пятница: −30% на 3 месяца — от 85⭐
+⚡ −15% на месяц · проба 6 часов — 5⭐
+
+⏳ Скидка скоро закончится.
+</div>
+
+## ProxyMTProto — post 53510
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+Server: 135.181.74.183
+Port: 443
+Secret: 3XnnAQIAAQAH8AMDhuJMOt0
+@ProxyMTProto
+</div>
 
 ## ProxyMTProto — post 53509
 
@@ -161,24 +183,6 @@ Secret: eed09fb30e9ba945e3eb272875413c8c9462697263682e76656c76657477696e646f772e
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 Server: dns.speed-benz.co.uk
-Port: 8443
-Secret: eeNEgYdJvXrFGRMCIMJdCQ
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53491
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: ultraproxy.shop
-Port: 443
-Secret: eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-@ProxyMTProto
-</div>
-
-## ProxyMTProto — post 53490
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Server: e3fand.fesgheli.co.uk.
 Port: 8443
 Secret: eeNEgYdJvXrFGRMCIMJdCQ
 @ProxyMTProto

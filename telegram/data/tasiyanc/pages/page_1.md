@@ -1,8 +1,69 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/10 22:49
+📅 آخرین بروزرسانی: 1405/10/11 04:44
 
 ---
+
+## tasiyanc — post 12094
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+بچه ها اسم این بازی عبور مرغ از خیابون  هست ویدئو نگاه کنید خیلی راحت 8 میلیون ازش سود گرفتیم😍 💵تبدیل 2میلیون به 10میلیون💵 😤اگ توم دوس داری خیلی راحت از بازی های کازینویی پول در بیاری حتما عضو کازینو شبانه شو✅ 👑توی کازینو شبانه بهت اموزش میدیم از بازی های…
+</div>
+
+## tasiyanc — post 12093
+
+<div align="center"><video src="files/post_12093_tasiyanc_12093.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12093_tasiyanc_12093.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+بچه ها اسم این بازی عبور مرغ از خیابون  هست ویدئو نگاه کنید خیلی راحت 8 میلیون ازش سود گرفتیم😍
+💵تبدیل 2میلیون به 10میلیون💵
+
+😤اگ توم دوس داری خیلی راحت از بازی های کازینویی پول در بیاری حتما عضو کازینو شبانه شو✅
+
+👑توی کازینو شبانه بهت اموزش میدیم از بازی های انلاین پول دربیاری راحت👌
+
+کازینو شبانه راهی برای چند برابر کردن سرمایت 📊
+
+🔔کسب درامد انلاین با یه ادم حرفه ای یاد بگیر و‌ پول دربیار 💵
+
+🎯همین حالا عضو شو و شروع کن👇🅰10
+https://t.me/+tRN5PSCR5uQ4YmE0
+https://t.me/+tRN5PSCR5uQ4YmE0
+</div>
+
+## tasiyanc — post 12092
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+سال 💘💘💘💘 مبارک !
+
+
+امیدوارم سال جدید براتون پر از آرامش، لبخندهای از ته دل، اتفاق‌های شیرین و آرزوهای برآورده‌شده باشه.
+به امید روزهایی روشن‌تر و دل‌هایی خوشحال‌تر...
+
+به قشنگیِ تمام شروع‌های تازه؛ ۲۰۲۷ مبارک! 🥂
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12090
+
+<div align="center"><img src="files/post_12090_tasiyanc_12090.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+هم اکنون توییت وزارت جنگ آمریکا 🌟🇺🇸 :
+
+شما هنوز خیلی چیزها رو ندیدین. سال 2027 داره میاد.
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12089
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کلاینت های شیروخورشید & اسلیپ نت & سایفون & Orbot رو حتما نصب و داشته باشید
+</div>
 
 ## tasiyanc — post 12088
 
@@ -102,8 +163,6 @@
 
 ## tasiyanc — post 12078
 
-<div align="center"><a href="files/post_12078_🇺🇦🇺🇸🇵🇹🇷🇸🇧🇪🇩🇪.zip" target="_blank" class="file-link" style="color:#2ea4d9;">📎 🇺🇦🇺🇸🇵🇹🇷🇸🇧🇪🇩🇪.zip</a></div>
-
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔵مجموعه 6 کانفیگ وایرگارد «مخصوص گیم ، هوش مصنوعی و دانلود » اختصاصی پرسرعت برای اندروید و آیفون برنامه WG TUNNEL & Windscribe
 
@@ -201,79 +260,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸 🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵 💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵 دریافت بصورت رایگان…
-</div>
-
-## tasiyanc — post 12062
-
-<div align="center"><img src="files/post_12062_tasiyanc_12062.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸
-
-🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵
-
-
-💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵
-
-دریافت بصورت رایگان از کانال زیر 👇🅰9
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 12061
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵مجموعه سرور اختصاصی پرسرعت برای اندروید و آیفون برنامه NPV Tunnel 🌟
-
-تست شده با تمام اپراتورها و وای‌فای 🛜🛜🛜🛜
-با وارد کردن این فایل داخل نپستر کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید
-آموزش اتصال
-
-برنامه اندروید🕹
-
-دانلود برنامه آیفون 📱
-
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 12059
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴با توجه به شایعات قطعی اینترنت برای اینکه کنارتون باشیم دوباره چنل روبیکا ➿ استارت خورد
-
-چنلای قبلی همشون پاک کردم چون تو فاز برنامه های ایرانی نیستم
-اینم بخاطر احتمالات زدم
-فعالیت در صورتی انجام میشه که قطعی باشه
-ما نه فروش داریم نه چیزی و جز این کانال ، کانال دیگری در روبیکا و سایر برنامه های ایرانی نداریم مثل سری قبل نباشه مراقب باشید کلاهبرداری نشه ازتون
-سریع عضو بشید خصوصی میکنم ( آدرس قبلی تصحیح شد)
-Link : Rubika.ir/TasiyanOfficial
-</div>
-
-## tasiyanc — post 12056
-
-<div align="center"><video src="files/post_12056_tasiyanc_12056.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12056_tasiyanc_12056.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیویی شگفت انگیز از فوران آتش‌فشان در هاوایی 🇺🇸
-
-بسیار زیبا اما خطرناک !
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12055
-
-<div align="center"><video src="files/post_12055_tasiyanc_12055.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12055_tasiyanc_12055.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴یه سری از دخترای دهه نودی ریختن سر یه دختر تا میتونستن زدنش
-
-سر اینکه به دوست پسر اون یکی مزاحم شده!
-@Tasiyanc
 </div>
 
