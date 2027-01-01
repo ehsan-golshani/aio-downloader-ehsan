@@ -1,8 +1,60 @@
 # آرشیو کانال tasiyanc - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/10/11 04:44
+📅 آخرین بروزرسانی: 1405/10/11 11:27
 
 ---
+
+## tasiyanc — post 12071
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
+
+## tasiyanc — post 12070
+
+<div align="center"><img src="files/post_12070_tasiyanc_12070.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
+✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
+
+✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
+
+⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
+⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
+⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
+⬅️ برداشت‌های آنی و بدون معطلی
+⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r10
+✅ https://DerbyBet.com
+📩 @Derbybet
+</div>
+
+## tasiyanc — post 12064
+
+<div align="center"><video src="files/post_12064_tasiyanc_12064.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12064_tasiyanc_12064.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴این بادکنک عجیب مثانه‌ی خوکه، و یه مرغ کامل داخلش پخته شده
+تو فرانسه🇫🇷 این یکی از لوکس‌ترین غذاهاست.
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12063
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸 🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵 💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵 دریافت بصورت رایگان…
+</div>
 
 ## tasiyanc — post 12062
 
@@ -239,51 +291,5 @@ https://jhet0n.online/fa/?btag=2786270
 📎 https://tipradar.ai/fa/weekly-prediction
 
 🆔 @TipRadarAi
-</div>
-
-## tasiyanc — post 12043
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-https://t.me/+PTaxqSvYQ_A0MTc8
-گروه بازه بیاید دور هم باشیم.
-</div>
-
-## tasiyanc — post 12042
-
-<div align="center"><video src="files/post_12042_tasiyanc_12042.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12042_tasiyanc_12042.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 ایلان ماسک تست هوش‌مصنوعی GPT 6.3 ASTR رو پاس کرد!
-
-او در مصاحبه با بانو « سیدنی سویینی » با تمرکز کامل فقط به چشمهای بانو خیره شد و اصلا به ممه های بانو نگاهی نکرد که جای تحسین داره 👌🏻
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12041
-
-<div align="center"><video src="files/post_12041_tasiyanc_12041.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12041_tasiyanc_12041.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴مدیر خوابگاه دخترونه شک میکنه ک دخترا پسر میارن تو خوابگاه و عشق بازی میکنن که میرن خفت‌شون میکنن و همچنین شاهکاری خلق میشه:
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12040
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکشن رسمی سایت دربی بت
-
-🌐 DerbyBet.com
-
-💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
-
-🆔 @DerbyBet
 </div>
 

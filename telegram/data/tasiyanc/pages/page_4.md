@@ -1,8 +1,76 @@
 # آرشیو کانال tasiyanc - صفحه 4
 
-📅 آخرین بروزرسانی: 1405/10/11 04:44
+📅 آخرین بروزرسانی: 1405/10/11 11:27
 
 ---
+
+## tasiyanc — post 12016
+
+<div align="center"><img src="files/post_12016_tasiyanc_12016.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸
+
+🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵
+
+
+💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵
+
+دریافت بصورت رایگان از کانال زیر 👇🅰6
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 12015
+
+<div align="center"><video src="files/post_12015_tasiyanc_12015.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12015_tasiyanc_12015.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ویدیو وایرال شده از اسکی بازی دختر رهبر کره شمالی🇰🇵 « کیم جو آئه » رو میبینید که در آینده دیکتاتور بعدی کره شمالیه :
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12014
+
+<div align="center"><video src="files/post_12014_tasiyanc_12014.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12014_tasiyanc_12014.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید نامحدود پرسرعت OpenVPN 
+🌟
+
+تست شده با تمام اپراتورها🛜🛜🛜🛜🛜
+
+لینک دانلود برنامه:
+  Android
+🕹 |   iOS 
+📱
+
+آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب دانلود ، وبگردی و جمنای 
+✅
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 12013
+
+<div align="center"><video src="files/post_12013_tasiyanc_12013.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12013_tasiyanc_12013.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴دو تا دختر دانشجوی پزشکی سوار اسنپ میشن با راننده راجب شغل و آیندشون گپ میزدن که یهو راننده این شاهکارو خلق میکنه :
+
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 12012
 
@@ -230,65 +298,6 @@ https://jhet0n.online/fa/?btag=2786270
 سال ۲۰۲۷؛ خیلی خوش‌بینم و اطمینان زیادی بهش دارم، من جزو تیم ارشدم.
 🌐ملوین جانسون، معاون Google DeepMind:
 شنیدین بعضی گروه‌ها تو سان‌فرانسیسکو دوباره شروع به سیگار کشیدن کردن چون معتقدن هوش مصنوعی سرطان رو درمان می‌کنه؟ به نظرم حدود ۳ سال دیگه به درمان می‌رسیم.
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11996
-
-<div align="center"><video src="files/post_11996_tasiyanc_11996.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11996_tasiyanc_11996.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴اگه میخواید بدونید تو آینده صاحب فرزند « دختر یا پسر » میشید این فیلمو ببینید و به صحبت‌های خانم دکتر گوش بدید :
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11995
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکشن رسمی سایت دربی بت
-
-🌐 DerbyBet.com
-
-💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
-
-🆔 @DerbyBet
-</div>
-
-## tasiyanc — post 11994
-
-<div align="center"><img src="files/post_11994_tasiyanc_11994.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
-✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
-
-✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
-
-⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
-⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
-⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
-⬅️ برداشت‌های آنی و بدون معطلی
-⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r5
-✅ https://DerbyBet.com
-📩 @Derbybet
-</div>
-
-## tasiyanc — post 11993
-
-<div align="center"><img src="files/post_11993_tasiyanc_11993.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-پلی‌استیشن ۵ پرو🎮 نیم میلیارد تومان!
-
-قیمتی معادل حدود ۳۰ ماه حداقل دستمزد پایه یک کارگر ایرانی؛ آن هم به شرطی که در تمام این ۳۰ ماه، نه غذا بخورد، نه اجاره‌خانه بدهد و نه اصلاً زندگی کند!
-
-
 @Tasiyanc
 </div>
 

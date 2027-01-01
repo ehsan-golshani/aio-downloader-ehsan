@@ -1,8 +1,70 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/11 04:44
+📅 آخرین بروزرسانی: 1405/10/11 11:27
 
 ---
+
+## tasiyanc — post 12099
+
+<div align="center"><a href="files/post_12099_🇮🇹 Vip @Tasiyanc.ehi.dat" target="_blank" class="file-link" style="color:#2ea4d9;">📎 🇮🇹 Vip @Tasiyanc.ehi</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ اختصاصی نامحدود اینجکتور 📶
+
+تست شده با تمام اپراتورها و وای‌فای 🛜🛜🛜🛜
+
+با وارد کردن  فایل  داخل برنامه کانفیگ جدید داخل برنامه اضافه میشود , دکمه Start در برنامه را بزنید و وصل شید
+حجم و کاربر نامحدود 🟢
+سرور سرعتی‌ لوکیشن 🇮🇹
+
+دانلود برای اندروید 🕹
+دانلود برای آیفون  📱
+آموزش اتصال
+
+
+📱 @Tasiyanc
+</div>
+
+## tasiyanc — post 12098
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ های نت مود میخواید بزارم یا اینجکتور ؟
+
+از امروز برمیگردیم به روال قبل کانفیگ زیاد میزاریم
+</div>
+
+## tasiyanc — post 12096
+
+<div align="center"><a href="files/post_12096_🇨🇦 @Tasiyanc.ovpn" target="_blank" class="file-link" style="color:#2ea4d9;">📎 🇨🇦 @Tasiyanc.ovpn</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ جدید نامحدود پرسرعت OpenVPN 🌟
+
+تست شده با تمام اپراتورها
+
+لینک دانلود برنامه:
+  Android🕹 |   iOS 📱
+
+آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب دانلود ، وبگردی و جمنای ✅
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 12095
+
+<div align="center"><video src="files/post_12095_tasiyanc_12095.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12095_tasiyanc_12095.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴جشن کریسمس ۲۰۲۷ در هنگ کنگ، یه شاهکار بود
+
+احتمالا رتبه اول رو بیاره امسال
+
+@Tasiyanc
+</div>
 
 ## tasiyanc — post 12094
 
@@ -208,57 +270,5 @@ https://t.me/+tRN5PSCR5uQ4YmE0
 مناسب دانلود ، وبگردی و جمنای ✅
 
 💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 12071
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکشن رسمی سایت دربی بت
-
-🌐 DerbyBet.com
-
-💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
-
-🆔 @DerbyBet
-</div>
-
-## tasiyanc — post 12070
-
-<div align="center"><img src="files/post_12070_tasiyanc_12070.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
-✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
-
-✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
-
-⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
-⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
-⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
-⬅️ برداشت‌های آنی و بدون معطلی
-⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r10
-✅ https://DerbyBet.com
-📩 @Derbybet
-</div>
-
-## tasiyanc — post 12064
-
-<div align="center"><video src="files/post_12064_tasiyanc_12064.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12064_tasiyanc_12064.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴این بادکنک عجیب مثانه‌ی خوکه، و یه مرغ کامل داخلش پخته شده
-تو فرانسه🇫🇷 این یکی از لوکس‌ترین غذاهاست.
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12063
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸 🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵 💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵 دریافت بصورت رایگان…
 </div>
 

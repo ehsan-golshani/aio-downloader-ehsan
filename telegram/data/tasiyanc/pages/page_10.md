@@ -1,8 +1,78 @@
 # آرشیو کانال tasiyanc - صفحه 10
 
-📅 آخرین بروزرسانی: 1405/10/11 04:44
+📅 آخرین بروزرسانی: 1405/10/11 11:27
 
 ---
+
+## tasiyanc — post 11886
+
+<div align="center"><img src="files/post_11886_tasiyanc_11886.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+1️⃣ نسخه رسمی 1XBET — کاملاً بدون فیلترشکن 1️⃣
+
+🎁 بونوس ۲۰۰٪ اولین واریز (۳ برابر شارژ شو!)
+1️⃣ کد هدیه (لمس برای کپی):
+IRANOFF
+
+🅰g27
+🤩 دانلود اپلیکیشن بدون فیلتر + لینک ثبت‌نام 👇
+🚀
+T.ME/IRANOFF_1XBET
+🚀
+</div>
+
+## tasiyanc — post 11885
+
+<div align="center"><video src="files/post_11885_tasiyanc_11885.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11885_tasiyanc_11885.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+« ویدیو وایرال شده » چندتا تیک تاکر ایرانی🇮🇷 که دارن مواد می‌زنن و مشروب میخورن توی تیک تاک پست کردن و حسابی سروصدا کرده!
+
+وضعیت خیلی خرابه
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11884
+
+<div align="center"><video src="files/post_11884_tasiyanc_11884.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11884_tasiyanc_11884.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یه زوج ایـرانـی به مناسبت ازدواجشون، این کلیپ خیره کننده رو منتشر کردن که حسابی سروصدا کرده :
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11883
+
+<div align="center"><img src="files/post_11883_tasiyanc_11883.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️‍🔥 با هر شارژ، بیشتر دریافت کن! 💰
+
+⚡️ در فارس بت با هر بار شارژ حساب، اعتبار اضافه دریافت کن و موجودی خودت رو افزایش بده!
+
+💳 شارژ بانکی: 🟥🟥 اعتبار اضافه
+₿ شارژ ارز دیجیتال: 🟥🟥🟥 اعتبار اضافه
+🎟 شارژ با ووچر: 🟥🟥 اعتبار اضافه
+
+💎 حداقل شارژ: 🟥 میلیون تومان
+💎 حداکثر شارژ: 🟥🟥🟥 میلیون تومان
+
+🚀 همین حالا شارژ کن و با اعتبار بیشتر وارد بازی شو!
+
+📱 ورود به سایت 👇
+✅ https://www.farsbet.com/fa/
+
+⭐️ کانال رسمی ما در تلگرام 👇🅰r27
+🌐 https://t.me/FarsBetIr
+</div>
 
 ## tasiyanc — post 11882
 
@@ -260,61 +330,6 @@ T.ME/IRANOFF_1XBET
 13. 🇮🇷 ایران — 2.4 میلیون نفر.
 14. 🇩🇪 آلمان — 2.2 میلیون نفر.
 15. 🇹🇭 تایلند — 1.9 میلیون نفر.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11866
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️
-☑️🅰r26 
-✔️@Tipster_Mafiaa
-</div>
-
-## tasiyanc — post 11865
-
-<div align="center"><img src="files/post_11865_tasiyanc_11865.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️
-☑️🅰r26
-
-✔️@Tipster_Mafiaa
-</div>
-
-## tasiyanc — post 11864
-
-<div align="center"><video src="files/post_11864_tasiyanc_11864.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11864_tasiyanc_11864.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴جادوگر غنایی
-🇬🇭 معروف به پیشگو :
-
-هفته ی دیگه جنگ «ایران و آمریکا» مجددا آغاز میشه.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11862
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید اختصاصی پرسرعت OpenVPN 
-📱
-
-تست شده با تمام اپراتورها
-
-لینک دانلود برنامه:
-  Android  |  ios 
-
-
-⛓آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-
-
 
 💋 @Tasiyanc
 </div>

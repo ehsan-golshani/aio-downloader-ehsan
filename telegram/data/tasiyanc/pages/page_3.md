@@ -1,8 +1,54 @@
 # آرشیو کانال tasiyanc - صفحه 3
 
-📅 آخرین بروزرسانی: 1405/10/11 04:44
+📅 آخرین بروزرسانی: 1405/10/11 11:27
 
 ---
+
+## tasiyanc — post 12043
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+https://t.me/+PTaxqSvYQ_A0MTc8
+گروه بازه بیاید دور هم باشیم.
+</div>
+
+## tasiyanc — post 12042
+
+<div align="center"><video src="files/post_12042_tasiyanc_12042.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12042_tasiyanc_12042.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 ایلان ماسک تست هوش‌مصنوعی GPT 6.3 ASTR رو پاس کرد!
+
+او در مصاحبه با بانو « سیدنی سویینی » با تمرکز کامل فقط به چشمهای بانو خیره شد و اصلا به ممه های بانو نگاهی نکرد که جای تحسین داره 👌🏻
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12041
+
+<div align="center"><video src="files/post_12041_tasiyanc_12041.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12041_tasiyanc_12041.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴مدیر خوابگاه دخترونه شک میکنه ک دخترا پسر میارن تو خوابگاه و عشق بازی میکنن که میرن خفت‌شون میکنن و همچنین شاهکاری خلق میشه:
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12040
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
 
 ## tasiyanc — post 12039
 
@@ -233,73 +279,5 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸 🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵 💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵 دریافت بصورت رایگان…
-</div>
-
-## tasiyanc — post 12016
-
-<div align="center"><img src="files/post_12016_tasiyanc_12016.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸
-
-🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵
-
-
-💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵
-
-دریافت بصورت رایگان از کانال زیر 👇🅰6
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 12015
-
-<div align="center"><video src="files/post_12015_tasiyanc_12015.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12015_tasiyanc_12015.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ویدیو وایرال شده از اسکی بازی دختر رهبر کره شمالی🇰🇵 « کیم جو آئه » رو میبینید که در آینده دیکتاتور بعدی کره شمالیه :
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12014
-
-<div align="center"><video src="files/post_12014_tasiyanc_12014.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12014_tasiyanc_12014.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ جدید نامحدود پرسرعت OpenVPN 
-🌟
-
-تست شده با تمام اپراتورها🛜🛜🛜🛜🛜
-
-لینک دانلود برنامه:
-  Android
-🕹 |   iOS 
-📱
-
-آموزش اتصال تصویری
-برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
-مناسب دانلود ، وبگردی و جمنای 
-✅
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 12013
-
-<div align="center"><video src="files/post_12013_tasiyanc_12013.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_12013_tasiyanc_12013.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴دو تا دختر دانشجوی پزشکی سوار اسنپ میشن با راننده راجب شغل و آیندشون گپ میزدن که یهو راننده این شاهکارو خلق میکنه :
-
-
-@Tasiyanc
 </div>
 
