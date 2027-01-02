@@ -1,100 +1,138 @@
 # آرشیو کانال tasiyanc - صفحه 35
 
-📅 آخرین بروزرسانی: 1405/10/12 06:42
+📅 آخرین بروزرسانی: 1405/10/12 13:52
 
 ---
 
-## tasiyanc — post 11393
+## tasiyanc — post 11415
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-چشمم زدید؟!🧿🤬
-
-منکه با لایو جبران کردم ، ولی تنگ نظر نباشید 😕
-
-https://t.me/+hyp2m5whNPg2Y2I8
-https://t.me/+hyp2m5whNPg2Y2I8
-
-بعد از پنج شب برد متوالی ، دیشب 5 میلیون باختم 😕
+فرصت محدود رفقا زود عضو شین 🆗
+اینجا خاص ترین و کم ریسک ترین اپشنا قرار میدن راحت سود میکنی🚀
+https://t.me/+gYDRnUG5OX03MWJk
 </div>
 
-## tasiyanc — post 11392
+## tasiyanc — post 11414
 
-<div align="center"><img src="files/post_11392_tasiyanc_11392.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_11414_tasiyanc_11414.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-.
-دیشب باختیم ، اونم سر تیمی که فقد بازیکناش ادعا بودن!!
+سود 19 میلیونی ما از میکس شب گذشته😍💵
 
-تقصیر پرتغال بود یا اشتباه خودم؟👇😞
+🔥توم میخوای هر شب سود کنی؟
+همین حالا بیا توی کانال انتن بت
 
-https://t.me/+hyp2m5whNPg2Y2I8
-https://t.me/+hyp2m5whNPg2Y2I8
+💵اگ هر شب با 500هزارتومن بیای کانال ما حداقل با 5 میلیون برمیگردی 😍
 
-این همه گفتید سیاوش فقد میبری ، بلاخره باختم 🤦❌🅰g24
+🔥عضو کانال شو و ببین چطور همه دارن سود میکنن👌
+
+ادرس عضویت کانال👇🅰25
+https://t.me/+gYDRnUG5OX03MWJk
+https://t.me/+gYDRnUG5OX03MWJk
 </div>
 
-## tasiyanc — post 11391
+## tasiyanc — post 11413
 
-<div align="center"><video src="files/post_11391_tasiyanc_11391.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11391_tasiyanc_11391.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><img src="files/post_11413_tasiyanc_11413.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵امروز پرواز باشکوه پرنده «همای سعادت» در طالقان !
-
-امروز تصاویری از پرواز این پرنده زیبا در ارتفاعات طالقان ثبت شده که مورد توجه قرار گرفته.
-در باورهای ایران باستان، همای سعادت نماد خوش‌یمنی، بخت بلند و آمدن روزهای روشن بوده؛ پرنده‌ای افسانه‌ای که دیدنش را به فال نیک می‌گرفتند.
-این پرنده کلا سه بار دیده شده در ایران که :
-قبل جنگ ۱۲ روزه
-قبل اعتراضات دی ماه
-قبل از جنگ ۴۰ روز
-
-💋 @Tasiyanc
+🔵 «سوگند صیادی» دختر 16 ساله اهل کرمانشاه، به دست پدرش به قتل رسید! سوگند لزبین بود و با یک دختر رابطه عاطفی داشت. همکلاسی‌هایی که باهاش مشکل داشتن، موضوع رو به مدیر مدرسه اطلاع می‌دن و سوگند رو لو می‌دن. سوگند در دفتر مدیر بهش التماس می‌کنه که به پدرش چیزی…
 </div>
 
-## tasiyanc — post 11390
+## tasiyanc — post 11412
 
-<div align="center"><video src="files/post_11390_tasiyanc_11390.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11390_tasiyanc_11390.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><img src="files/post_11412_tasiyanc_11412.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 اگه با دخترای ۱۸ تا ۲۵ سال در رابطه‌ای یا قصد آشنایی باهاشون رو داری، یه‌سری نکته مهم هست که بهتره حتماً قبلش بدونی ؛
-ویدیو رو کامل ببینید !
+وضعیت خیابونا روز به روز داره ترسناک میشه با خانواده نمیشه رد شد :|
+
 
 
 💋@Tasiyanc
 </div>
 
-## tasiyanc — post 11389
+## tasiyanc — post 11411
 
-<div align="center"><video src="files/post_11389_tasiyanc_11389.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+<div align="center"><video src="files/post_11411_tasiyanc_11411.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-<div align="center"><a href="files/post_11389_tasiyanc_11389.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><a href="files/post_11411_tasiyanc_11411.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵گاهی واقعاً لازمه از شلوغی و دغدغه‌های زندگی فاصله بگیری، با رفیقات بزنی به دل طبیعت مثل این اکیب، بخندی و خوش بگذرونی.
+🔵ویدیویی وایرال شده از کوچ میلیونی خرچنگ‌های قرمز در استرالیا آغاز شد! 🦀
 
-از لحاظ روحی دوست داشتم منم بین اینا باشم 😒 کامنتارو نگاه😂
+ده‌ها میلیون خرچنگ قرمز در جزیره کریسمس استرالیا، مهاجرت سالانه خودشون رو به سمت ساحل آغاز کردن؛ پدیده‌ای تماشایی که هر سال مسیرهای جزیره رو به دریایی از خرچنگ‌های قرمز تبدیل می‌کنه!
+
+
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11410
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+. ⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐 اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦 📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇 https://t.me/+yVBxmxCAtms5ZjBk https://t.me/+yVBxmxCAtms5ZjBk 🅰g25 🎯نمونه…
+</div>
+
+## tasiyanc — post 11409
+
+<div align="center"><img src="files/post_11409_tasiyanc_11409.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+.
+⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐
+
+اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦
+
+📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇
+
+https://t.me/+yVBxmxCAtms5ZjBk
+https://t.me/+yVBxmxCAtms5ZjBk
+🅰g25
+🎯نمونه سود 5 ملیونی ما از فوتبال اروپا💵
+</div>
+
+## tasiyanc — post 11408
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 از هوش مصنوعی خواستم با توجه به چیزایی که ازم می‌دونه، زندگیم رو به یه سریال نتفلیکس تبدیل کنه؛ نتیجه جالب‌تر از چیزی شد که فکر می‌کردم!
+
+عکس خودتون رو آپلود کنید این پرامپت رو به ChatGPT 😺 بدید 👇
+از هرچی ازم میدونی داستان زندگیمو به یه سریال کامل نتفلیکس تبدیل کن با پوستر و خلاصه داستانمو ارسال کن
 
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11388
+## tasiyanc — post 11407
 
-<div align="center"><video src="files/post_11388_tasiyanc_11388.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+<div align="center"><video src="files/post_11407_tasiyanc_11407.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-<div align="center"><a href="files/post_11388_tasiyanc_11388.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><a href="files/post_11407_tasiyanc_11407.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 این بلاگر که هر روز از روزمرگی‌های زندگیش استوری می‌ذاشت، حالا بعد از خیانت شوهرش با چشمای گریان اومده و خطاب به دخترا میگه:
-«توروخدا وارد زندگی مرد متأهل نشید...»
+🔵 حادثه تلخ در ژاپن؛ مرگ دختر ۱۴ ساله هنگام لایو تیک‌تاک!
 
-⚡ @Tasiyanc
+یک دختر نوجوان ژاپنی که در حال برگزاری لایو در تیک‌تاک بوده، در اتفاقی تلخ از بالکن طبقه چهلم سقوط کرده و جانش رو از دست داده.
+﻿
+
+💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11387
+## tasiyanc — post 11406
+
+<div align="center"><video src="files/post_11406_tasiyanc_11406.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11406_tasiyanc_11406.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵پسره وسط خواستگاری، خیلی جدی به دوست‌دخترش پیام داده:
+«یه دونه بگوزم جو متشنج بشه؟»
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11405
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 📲 اپلیکشن رسمی سایت دربی بت
@@ -106,9 +144,9 @@ https://t.me/+hyp2m5whNPg2Y2I8
 🆔 @DerbyBet
 </div>
 
-## tasiyanc — post 11386
+## tasiyanc — post 11404
 
-<div align="center"><img src="files/post_11386_tasiyanc_11386.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_11404_tasiyanc_11404.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
@@ -122,166 +160,127 @@ https://t.me/+hyp2m5whNPg2Y2I8
 ⬅️ برداشت‌های آنی و بدون معطلی
 ⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r24
+✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r25
 ✅ https://DerbyBet.com
 📩 @Derbybet
 </div>
 
-## tasiyanc — post 11385
+## tasiyanc — post 11403
 
-<div align="center"><img src="files/post_11385_tasiyanc_11385.jpg" alt="Photo"></div>
+<div align="center"><video src="files/post_11403_tasiyanc_11403.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11403_tasiyanc_11403.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 10 سایت پربازدید جهان در سال 2026
+🔵افتتاحیه‌ای که به ورشکستگی ختم شد؛ فلافلی آبادان زیر هجوم وحمله مردم به سلف سرویس دوام نیاورد!
 
-
-گوگل با ماهانه 109.9 میلیارد بازدید رتبه اول رو داره و پورن‌هاب هم با 3.4 میلیارد بازدید ماهانه در رتبه دهم قرار گرفته!
+یه فلافلی تو آبادان به مناسبت افتتاح شعبه جدیدش، سلف‌سرویس رایگان راه انداخته بود؛ اما هجوم مردم به سلف سرویس و ساندویچ‌هایی که انگار با بیل پر شده بودن، کار رو به جایی رسوند که صاحب مغازه مجبور شد کل شعبه رو تعطیل کنه و اعلام ورشکستگی کنه!
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11384
+## tasiyanc — post 11402
+
+<div align="center"><video src="files/post_11402_tasiyanc_11402.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11402_tasiyanc_11402.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-فرصت محدود رفقا زود عضو شین 🆗
-اینجا خاص ترین و کم ریسک ترین اپشنا قرار میدن راحت سود میکنی🚀
-https://t.me/+gYDRnUG5OX03MWJk
+🔵ویدیویی از یه زوج ایرانی وایرال شده که سال ۲۰۲۳ ازدواج کردن، سال ۲۰۲۴ صاحب اولین دخترشون شدن، سال ۲۰۲۶ هم دختر دومشون به دنیا اومده و حالا سومی‌ام تو راهه!
+
+💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11383
-
-<div align="center"><img src="files/post_11383_tasiyanc_11383.jpg" alt="Photo"></div>
+## tasiyanc — post 11401
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-سود 19 میلیونی ما از میکس شب گذشته😍💵
-
-🔥توم میخوای هر شب سود کنی؟
-همین حالا بیا توی کانال انتن بت
-
-💵اگ هر شب با 500هزارتومن بیای کانال ما حداقل با 5 میلیون برمیگردی 😍
-
-🔥عضو کانال شو و ببین چطور همه دارن سود میکنن👌
-
-ادرس عضویت کانال👇🅰23
-https://t.me/+gYDRnUG5OX03MWJk
-https://t.me/+gYDRnUG5OX03MWJk
+💖سایت بین المللی ژتون بت💖 🎖️معتبرترین سایت روسی فعال در ایران🎖️ ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15%  شارژ اضافی برای شارژ ارزی ➕100…
 </div>
 
-## tasiyanc — post 11382
+## tasiyanc — post 11400
 
-<div align="center"><img src="files/post_11382_tasiyanc_11382.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_11400_tasiyanc_11400.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨پیتر جرمانوس تحلیلگر مشهور لبنانی:
+💖سایت بین المللی ژتون بت💖
 
-تا ۷۲ ساعت دیگه اتفاق بزرگی رخ میده که جهان رو تکون خواهد داد.
+🎖️معتبرترین سایت روسی فعال در ایران🎖️
 
-جنگ جهانی!
+⛔شارژ از طریق کارت بانکی،ارز،ووچر
+⛔تسویه حساب سریع و امن بدون احرازهویت
 
-@Tasiyanc
+💎هدایا سایت جهانی ژتون بت:
+➕واریز اول 100% بونوس😍
+➕15% فری بت هدیه برای شارژ بانکی
+➕15%  شارژ اضافی برای شارژ ارزی
+➕100 اسپین رایگان هفتگی
+➕20% برگشت باخت روزانه برای بازی های کازینویی
+➕20% برگشت باخت هفتگی برای شرط بندی ورزشی
+
+🤩دنیای هدایا بی نظیر در ژتون بت
+
+🖥️ادرس ورود به سایت:24🅰
+https://jhet0n.online/fa/?btag=2786270
+🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
+💖کانال اطلاع رسانی:👇
+🔔https://t.me/+wZXhBXGTHmsxMTk0
 </div>
 
-## tasiyanc — post 11381
+## tasiyanc — post 11398
 
-<div align="center"><video src="files/post_11381_tasiyanc_11381.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11381_tasiyanc_11381.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><img src="files/post_11398_tasiyanc_11398.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دیت عاشقانه دو تا گربه و میک‌لاوشون انقدر دلبر و بامزه از آب دراومده که این کلیپ به پربازدیدترین ویدیوی ۲۴ ساعت اخیر تبدیل شده! 😂💘
+🔵 «سوگند صیادی» دختر 16 ساله اهل کرمانشاه، به دست پدرش به قتل رسید!
 
-عشق گربه ای دیده بودید؟ همینه
+سوگند لزبین بود و با یک دختر رابطه عاطفی داشت. همکلاسی‌هایی که باهاش مشکل داشتن، موضوع رو به مدیر مدرسه اطلاع می‌دن و سوگند رو لو می‌دن.
+سوگند در دفتر مدیر بهش التماس می‌کنه که به پدرش چیزی نگه، چون می‌ترسیده پدرش جونش رو بگیره؛ اما مدیر با پدرش تماس می‌گیره و ماجرا رو کامل تعریف می‌کنه.
+پدر سوگند به مدرسه میاد و دخترش رو به خونه می‌بره، بعد از کتک زدن و شکنجه سوگند، اون رو از طبقه پنجم به پایین پرت می‌کنه و این دختر ۱۶ ساله جانش رو از دست می‌ده.
+تلخ‌تر اینکه ، پدرش گفته: «این دختر من نیست، شهرداری بیاد ببرتش و خاکش کنه!»
+فقط سه روز به تولد سوگند مونده بود...🖤
+
 💋@Tasiyanc
 </div>
 
-## tasiyanc — post 11380
+## tasiyanc — post 11397
 
-<div align="center"><img src="files/post_11380_tasiyanc_11380.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_11397_tasiyanc_11397.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⏺بابک زنجانی یه ویدیو از خودشو گربش گذاشت و اما کامنتای مردم دیدنیه:
+🔵مدال افتخار دولت لهستان🇵🇱 به زوج‌هایی که ۵۰ سال عاشق هم موندن!
 
-
-
-💋 @Tasiyanc
+در لهستان، زوج‌هایی که بیش از ۵۰ سال زندگی مشترک داشته باشن، از طرف دولت با مدالی ویژه مورد تقدیر قرار می‌گیرن.
+این سنت از سال ۱۹۶۰ آغاز شده و تا امروز ادامه داره؛ نوعی قدردانی از زوج‌هایی که بیش از نیم‌قرن در کنار هم موندن و زندگی مشترکشون رو حفظ کردن.
+💋@Tasiyanc
 </div>
 
-## tasiyanc — post 11379
+## tasiyanc — post 11396
+
+<div align="center"><video src="files/post_11396_tasiyanc_11396.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11396_tasiyanc_11396.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-شما هم ویروسی گرفتید خوب نمیشید؟ 😐 ۷ روزه درگیرم
+ویدیو وایرال شده از پیتزا با چاشنی مورچه؛ جدیدترین غذای عجیب برزیلی‌ها! 🐜🍕
+
+یه رستوران تو برزیل با ریختن مورچه‌های برگ‌بُر روی پیتزا، ترکیب غذایی عجیبی ساخته که برخلاف انتظار، حسابی طرفدار پیدا کرده!
+ظاهراً مردم برای خوردن این پیتزای متفاوت حاضرن ساعت‌ها تپ صف منتظر بمونن😐
+
+💋@Tasiyanc
 </div>
 
-## tasiyanc — post 11378
+## tasiyanc — post 11394
+
+<div align="center"><video src="files/post_11394_tasiyanc_11394.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11394_tasiyanc_11394.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-𝐓.𝐦𝐞__𝐓𝐚𝐬𝐢𝐲𝐚𝐧𝐜 🔥.zip
-</div>
+🔵 ماجرای تکان‌دهنده خودکشی یک پسر ۱۳ ساله در تهران؛ دست‌نوشته‌ای که راز عجیب زندگی پدر و مادرش رو فاش کرد!
 
-## tasiyanc — post 11377
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-👼15 کانفیگ نامحدود و پرسرعت اختصاصی « وایرگارد» 👼
-
-مناسب دانلود ⬇️ گیم 🎮 اینستاگرام 📸
-
-حجم و کاربر نامحدود 🟢
-
-تست شده با تمام اپراتورها
-
-دانلود 📱Android🕹  iOS
-
-آموزش اتصال با WgTunnel ⛓
-
-آموزش اتصال با فیلترشکن Windscribe ⛓
-
-
-فایل ZIP را در برنامه WG TUNNEL باز کنید
-
-اتصال امن برای همه 🇮🇷
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11376
-
-<div align="center"><video src="files/post_11376_tasiyanc_11376.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11376_tasiyanc_11376.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵اگه عقلتونو بدید دست دودولتون، آخرش همچین فاجعه‌ای بزرگ به بار میاد!
-
-شاهکاری که جنسن هوانگ « مدیرعامل انویدیا» رقم زده، رسماً در حد یک بگایی تاریخی بوده؛ نه‌تنها زندگی شخصی خودش رو به فنا داده، بلکه ماجرا به ضرر و زیان 200.000.000.000 میلیارد دلاری و ضربه‌ای سنگین به انویدیا هم کشید و این شرکت نزدیک بگایی رفته !
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11375
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-عضو کانال سیاوش شید ، تیپ هاش حرف نداره 💵
-
-https://t.me/+OwxQ7mRMaxpjOTQ8
-
-ده دقیقه دیگ پاک میکنم لینکو
-</div>
-
-## tasiyanc — post 11374
-
-<div align="center"><img src="files/post_11374_tasiyanc_11374.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-.
-❌ اگه هر هفته می‌بازی، شاید وقتشه قبول کنی روش قبلیت جواب نمی‌ده.😐
-
-⚽️ بازی‌های ملی دوبارع شروع شده و بازار پیش‌بینی و شرطبندی دوباره داغ شده 🔥
-
-
-https://t.me/+OwxQ7mRMaxpjOTQ8
-https://t.me/+OwxQ7mRMaxpjOTQ8
-
-⚡️ قبل از پیش‌بینی بعدیت، یه سر به داش سیاوش بزن 🐍🅰g23
+طبق روایت منتشرشده، پدر و مادر این نوجوان با یک زوج آشنا رابطه جنسی گروهی داشتن و پسر بعداً از این ماجرا باخبر می‌شه!
+شوک بزرگ‌تر زمانی بوده که متوجه شباهت‌های ظاهری خودش به دوست پدرش می‌شه و به این احتمال شک می‌کنه که شاید پدر واقعی‌اش شخص دیگه‌ای باشه!
+این نوجوان تمام ماجرا رو در دست‌نوشته‌ای خطاب به معلم پرورشی‌اش روایت کرده؛ اتفاقی تلخ که با خودکشی او همراه شده.
+💋@Tasiyanc
 </div>
 

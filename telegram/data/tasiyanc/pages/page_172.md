@@ -1,31 +1,29 @@
 # آرشیو کانال tasiyanc - صفحه 172
 
-📅 آخرین بروزرسانی: 1405/10/12 06:42
+📅 آخرین بروزرسانی: 1405/10/12 13:52
 
 ---
 
-## tasiyanc — post 7729
+## tasiyanc — post 7777
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-مسییییییییی
+خبر هارو تو چنل پروکسی دنبال کنین
+@TasiyanProxy
 </div>
 
-## tasiyanc — post 7722
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-مصر گل دوم رو زد
-</div>
-
-## tasiyanc — post 7721
+## tasiyanc — post 7764
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 کانفیگ حجم نامحدود نپسترنت 🔐
 
-7 سرور سرعتی پرمیوم متد جدید سرور ایتالیا ⚡️
+2سرور سرعتی پرمیوم متد جدید سرور ⚡️
 
-تست شده روی همه نت ها 🛜🛜🛜🛜
+تست شده روی همه نت ها 🛜
+🛜🛜
+🛜
 
-آموزش اتصال ⛓
+آموزش اتصال 
+⛓
 
 دانلود اندروید 🕹
 
@@ -39,134 +37,128 @@
 ✔️ T.me/Tasiyanc
 </div>
 
-## tasiyanc — post 7720
+## tasiyanc — post 7757
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دروازه بان مصرو 😐😂
+⭕️ انفجار مهیب و آتش سوزی بسیار بزرگ در اسکله مرکزی بندرعباس
 </div>
 
-## tasiyanc — post 7719
+## tasiyanc — post 7756
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-مصر یک صفر جلوئه
+⭕️⭕️ آکسیوس : حملات آمریکا ممکنه چند ساعت یا چند روز ادامه پیدا کنه
 </div>
 
-## tasiyanc — post 7718
+## tasiyanc — post 7755
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دقایقی بعد آغاز بازی , چند چند میشه؟
-
-Egypt 🇪🇬 🇦🇷 Argentina
+فووووووری حملات آمریکا به اسکله حقانی در سیریك
 </div>
 
-## tasiyanc — post 7717
+## tasiyanc — post 7754
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-VIP 🎯 @Tasiyanc.nm
+واکنش اسرائیل به جنگ فعلی : خوابیما قطعش کنین
 </div>
 
-## tasiyanc — post 7716
+## tasiyanc — post 7753
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-چه وضع ریکشن زدنه
+تنگه هرمز بسته شد💪
 </div>
 
-## tasiyanc — post 7713
+## tasiyanc — post 7752
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ   OpenVpn   📶
-
-تست شده تمام نتها 🛜🛜🛜
-
-دانلود 📱 Android  🕹  iOS
-
-آموزش اتصال  ⛓
+فووووووری فرودگاه بندرعباس زدن
 </div>
 
-## tasiyanc — post 7712
+## tasiyanc — post 7751
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-امروز July 7، روز جهانی شکلاته 🍫 🍫
+بنظرتون جنگ تمام عیار میشه اسراییل ورود می‌کنه؟ یا آتش بس میشه تا صبح
 </div>
 
-## tasiyanc — post 7709
+## tasiyanc — post 7750
+
+<div align="center"><img src="files/post_7750_tasiyanc_7750.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ظهرتون بخیر 🦦
+وضعیت کارمندای نت‌بلاکس الان:
 </div>
 
-## tasiyanc — post 7708
+## tasiyanc — post 7749
 
-<div align="center"><video src="files/post_7708_tasiyanc_7708.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_7708_tasiyanc_7708.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><img src="files/post_7749_tasiyanc_7749.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-5 کانفیگ وایرگارد مخصوص گیم و وبگردی در ربات آپلود شد سریع بردارید ظرفیت محدوده - تبلیغ نیست ربات اختصاصی تاسیان هست
+ارسالی از ممبرا
 
-
-👈 دریافت کانفیگ ها 
-👉
-</div>
-
-## tasiyanc — post 7707
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-فارغ از هر بحثی دوس داشتیم فینال دو اسطوره رو ببینیم ک نشد
-</div>
-
-## tasiyanc — post 7706
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🐐 بعضی‌ها جام می‌برند، بعضی‌ها رکورد می‌شکنند؛
-اما فقط یک نفر معنای «GOAT» را تغییر داد...
-کریستیانو رونالدو؛
-نامی که از تاریخ فوتبال پاک نخواهد شد.
-پایان یک جام جهانی، اما نه پایان یک افسانه.
-CR7 GOAT Forever 🇵🇹❤️‍🔥
-
-@Tasiyanc ⭐️
-</div>
-
-## tasiyanc — post 7705
-
-<div align="center"><img src="files/post_7705_tasiyanc_7705.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-پایان یک اسطوره CR7 💔🤔
+بندر عباس هم اکنون
 @Tasiyanc
 </div>
 
-## tasiyanc — post 7704
+## tasiyanc — post 7748
+
+<div align="center"><video src="files/post_7748_tasiyanc_7748.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_7748_tasiyanc_7748.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-رونالدو پر افتخارترین بازیکن جهان
-تا ابد در قلب ما خواهی بود
+همین الان ، حمله وحشتناک آمریکا به بندرعباس
 </div>
 
-## tasiyanc — post 7702
+## tasiyanc — post 7746
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-اسپانیا زد 💔
+یک نفتکش متعلق به امارات هم اکنون مورد اثابت قرار گرفت
 </div>
 
-## tasiyanc — post 7701
+## tasiyanc — post 7745
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-اسطوره بچگی هامون امشب بازی حساسی داره و این آخرین جام جهانی Goat هست
+فووووووری تحریم های فروش نفت ایران دوباره برگشت
 </div>
 
-## tasiyanc — post 7700
+## tasiyanc — post 7744
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-لبیك یا رونالدو ، امیدوارم امشب خوشحال باشی ❤️ 7
+فوریییییی آکسیوس
+آمریکا امشب حملات گسترده ای به ایران خواهد داشت در جواب حملات به کشتی های تجاری در تنگه هرمز
 </div>
 
-## tasiyanc — post 7699
+## tasiyanc — post 7742
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-امشب بازی حساس ساعت 22:30 🏆
+چند تا کانفیگ نت مود & وایرگارد مخصوص گیم & اینجکتور داخل ربات گذاشتم بردارید ❤️
 
-🔵 Spain 🇪🇸 Portugal 🇵🇹 🐯
+👈دریافت کانفیگ ها 💘
+
+دوستانی ک از گروه بن شدن با پشتیبانی در ارتباط باشن
+@StarTasiyan
+</div>
+
+## tasiyanc — post 7733
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+حرومزاده ها
+</div>
+
+## tasiyanc — post 7732
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یه پاس به رونالدو ندادید دیشب
+</div>
+
+## tasiyanc — post 7731
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+بورنو فرناندز ، ویتینیا ناموستون گاییدم
+</div>
+
+## tasiyanc — post 7730
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+سوپرررررر گللللللل زد
 </div>
 

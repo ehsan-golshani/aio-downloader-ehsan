@@ -1,27 +1,81 @@
 # آرشیو کانال tasiyanc - صفحه 22
 
-📅 آخرین بروزرسانی: 1405/10/12 06:42
+📅 آخرین بروزرسانی: 1405/10/12 13:52
 
 ---
 
-## tasiyanc — post 11668
+## tasiyanc — post 11689
+
+<div align="center"><video src="files/post_11689_tasiyanc_11689.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11689_tasiyanc_11689.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ پرسپولیس - سپاهان 🌎 ساعت ۱۶:۱۵ ⚽️ تولوز - پاری سن ژرمن 🌎 ساعت ۲۳:۱۵ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
+🔵«بنجامین دی» پسر ۲۰ ساله اهل بریتانیا که به‌شدت به سریال جنایی «دکستر» علاقه داشت، با فریب زنی (سک‌/س ورکر) به نام ماریا ساچیانو ۲۴ ساله اهل رومانی که بریتانیا کار میکرد، او را به محل اقامت خود در Airbnb کشاند و به طرز فجیخ قتل رساند.
+
+او طبق اعترافاتش، ماه‌ها برای اجرای این جنایت برنامه‌ریزی کرده و حتی بخشی از محل اقامتش را از قبل برای عملی کردن نقشه خود آماده کرده بود.
+در نهایت بنجامین‌دی به ۲۵ سال حبس محکوم شد
+
+💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11667
+## tasiyanc — post 11688
 
-<div align="center"><img src="files/post_11667_tasiyanc_11667.jpg" alt="Photo"></div>
+<div align="center"><video src="files/post_11688_tasiyanc_11688.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11688_tasiyanc_11688.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 این خانم بلاگر داشت فالوراشو نصیحت میکرد که یهو شوهرش با یه حرکت شاهکار، رید تو کل محتوای خانوم !
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11687
+
+<div align="center"><img src="files/post_11687_tasiyanc_11687.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+«ویکتور چیپولا»، همسر «دنی دیلز»، پو*رن‌استار معروف، مدتی از شغل همسرش ناراضی بوده و بارها از او خواسته بوده این حرفه رو کنار بذاره؛ اما وقتی دنی به خواسته‌اش توجهی نکرده، ویکتور خودکشی کرد و به زندگیش پایان داد!
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11686
+
+<div align="center"><video src="files/post_11686_tasiyanc_11686.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11686_tasiyanc_11686.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵راننده تاکسی کرجی وسط یه روز کاری معمولی تصمیم گرفت استعدادهای پنهانش رو به مسافر نشون بده؛ و این شاهکار رو خلق کرد روی درخت :)))))
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11685
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ چلسی - لیورپول 🌎 ساعت ۱۶:۰۰ ⚽️ برنتفورد - منچسترسیتی 🌎 ساعت ۲۳:۳۰ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
+</div>
+
+## tasiyanc — post 11684
+
+<div align="center"><img src="files/post_11684_tasiyanc_11684.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ⚡ بری بت | BerryBet
 
 🔥 مسابقات امروز 👍
-⚽️ پرسپولیس - سپاهان
-🌎 ساعت ۱۶:۱۵
-⚽️ تولوز - پاری سن ژرمن
-🌎 ساعت ۲۳:۱۵
+⚽️ چلسی - لیورپول
+🌎 ساعت ۱۶:۰۰
+⚽️ برنتفورد - منچسترسیتی
+🌎 ساعت ۲۳:۳۰
+
 💸 ضرایب ویژه و رقابتی
 ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
 
@@ -32,137 +86,63 @@
 
 کانال سایت:
 ✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r13
+آدرس سایت:🅰r14
 🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
 </div>
 
-## tasiyanc — post 11666
+## tasiyanc — post 11683
 
-<div align="center"><video src="files/post_11666_tasiyanc_11666.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11666_tasiyanc_11666.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><img src="files/post_11683_tasiyanc_11683.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵مقایسه یک ماه حقوق ثابت در ترکیه🇹🇷 و ایران🇮🇷
+🔵 حمله مرگبار سه سگ خانگی تربیت شده به صاحبشان در آمریکا؛ زن ۴۲ ساله مصری جان باخت
 
-این دو بلاگر با یه مقایسه واقعی، هزینه‌های زندگی در ایران و ترکیه رو کنار هم گذاشتن؛ از خورد و خوراک و خرید خونه گرفته تا رفاه و قدرت خرید، اون هم با معیار یک ماه حقوق ثابت در هر کشور!
-تقدیم به اون دسته از دوستانی که مدام می‌گن اقتصاد ترکیه از ایران بدتره
+مریم فهمی، زن ۴۲ ساله مصری، در خانه خود در آمریکا هدف حمله سه سگ خانگی‌اش قرار گرفت و در جریان این حادثه با اورژانس تماس گرفت و درخواست کمک کرد؛ اما با وجود حضور نیروهای پلیس در محل، جان خود را از دست داد.
+نکته قابل‌توجه اینکه پلیس اعلام کرده هیچ نشانه‌ای از بدرفتاری با سگ‌ها پیدا نکرده و علت حمله همچنان نامشخص است.
+همسر مریم هنگام وقوع حادثه در خانه حضور نداشت و پسر خردسال او پس از بازگشت از مدرسه با حضور پلیس در خانه مواجه شد.
+مدافع حقوق حیوانات کجایید 😂
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11664
+## tasiyanc — post 11682
 
-<div align="center"><video src="files/post_11664_tasiyanc_11664.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11664_tasiyanc_11664.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><img src="files/post_11682_tasiyanc_11682.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-امروز، ۱۳ آذرماه، زادروز جاویدنام دیانا بهادر، ملقب به «بیبی رایدر» است؛ دختری شجاع که نام و یادش برای همیشه در قلب‌مون زنده خواهد ماند.
+#آشنایی‌با‌_سیاستمداران
 
-تولدت در آسمان‌ها مبارک، دختر قهرمان. 🖤
+بانو «سعیده میرضیایِوا» ۴۲ ساله ؛ دختر رییس جمهور ازبکستان 🇺🇿 هستن و خودشونم سمت معاون ریاست جمهوری این کشورُ به عهده دارن
 
+
+عکس رو کامل باز کنید
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11663
+## tasiyanc — post 11681
+
+<div align="center"><video src="files/post_11681_tasiyanc_11681.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11681_tasiyanc_11681.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂 📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن! 🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد…
-</div>
+🔵ویدیو‌ جدید از لحظه‌ ای که پدافند ایران جنگنده F-16 آمریکا رو تو تنگه هرمز رهگیری می‌کنه، منتشر شد:
 
-## tasiyanc — post 11662
-
-<div align="center"><img src="files/post_11662_tasiyanc_11662.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏆 هر بازی، هر شرط و هر امتیاز؛ یه قدم نزدیک‌تر به جایزه‌های بزرگ‌تر!🙂
-
-📈 با گنجینه بری بت امتیاز وفاداری جمع کن، سطح خودتو ارتقا بده و از رزبری تا رویال بری، مسیر پیشرفت رو طی کن!
-
-🎁 از چرخش رایگان و شرط رایگان گرفته تا بونوس‌های ویژه و جایزه نقدی ۱ میلیارد تومانی در سطح ۲۵!
-
-☀️ ۸ سطح اصلی، ۲۵ زیرسطح و کلی جایزه برای بازیکنان وفادار!
-
-⚒️💡 امتیاز جمع کن، ارتقا بگیر و به قله گنجینه بری بت برس!
-
-✅ گنجینه بری بت؛ وفاداری تو، پاداش‌های بزرگ‌تر!
-📈 بالاترین حد مبلغ شرط📈
-
-📱 ورود به سایت 👇
-🆗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-
-🌐 کانال رسمی ما در تلگرام 👇🅰12
-🆗 https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 11660
-
-<div align="center"><video src="files/post_11660_tasiyanc_11660.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11660_tasiyanc_11660.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-این دختر چند وقت پیش مادرش رو از دست داده... اما یه اتفاق احساسی براش میوفته؛ یه پروانه🦋 میاد پیشش و لحظه‌ای خاص رو رقم می‌زنه...
-
-ادامه‌ش رو خودتون ببینید...
+کله زرد املاکی توییت بزن حالا 🤣
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11659
-
-<div align="center"><video src="files/post_11659_tasiyanc_11659.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11659_tasiyanc_11659.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+## tasiyanc — post 11680
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-وضعیت اینستاگرام :
-فقط برام جای سوال شد ، اون تتوی وسط می‌می دختره براتون آشنا نیست؟؟ قطعا تو فیلمای وطنی دیدیمش 😐
-
-
-💋 @Tasiyanc
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن 13🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/?…
 </div>
 
-## tasiyanc — post 11658
+## tasiyanc — post 11679
 
-<div align="center"><img src="files/post_11658_tasiyanc_11658.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 آزار جنسی کودکان در محیط خانواده را جدی بگیرید!
-
-به گفته یک پرستار، شب گذشته دختری که بر اثر تجاوز دایی خود باردار شده بود، تحت عمل جراحی قرار گرفته است؛ خبری تلخ و تکان‌دهنده که بار دیگر اهمیت مراقبت از کودکان را یادآوری می‌کند.
-متأسفانه گاهی خطر از سوی کسانی است که به‌دلیل نسبت فامیلی به آن‌ها اعتماد داریم.
-فرزندانتان را با هیچ‌کس، حتی نزدیک‌ترین اعضای فامیل، بدون نظارت تنها نگذارید. به کودکان خود درباره حریم خصوصی بدن آموزش دهید و به آن‌ها اطمینان بدهید که می‌توانند هر اتفاقی را بدون ترس و خجالت با شما در میان بگذارند.
-نسبت خانوادگی، تضمین‌کننده امنیت نیست؛ مراقبت از کودکان مسئولیت ماست.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11657
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🟡🚨  اینجا فوتبال از اون چیزی که فکر می‌کنی جذاب‌تره! 
-
-🚨✅سوژه‌های فوتبالی، حواشی داغ و محتواهایی که نمی‌ذارن از فوتبال عقب بمونی !!
-⚽️ اخبار دسته اول بقیه از این کانال بر میدارن.
-یه سر بزن، خودت می‌فهمی 🔽
-
-📣@SikimFootClub
-📣@SikimFootClub
-📣@SikimFootClub
-</div>
-
-## tasiyanc — post 11656
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G12🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/…
-</div>
-
-## tasiyanc — post 11655
-
-<div align="center"><img src="files/post_11655_tasiyanc_11655.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_11679_tasiyanc_11679.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
@@ -176,7 +156,7 @@
 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
 
 🕔 همین حالا ثبت‌نام کن
-G12🅰
+13🅰
 🛒 ورود به سایت 👇
 ✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
 
@@ -184,122 +164,122 @@ G12🅰
 ✅ https://t.me/BerryBetOfficial
 </div>
 
-## tasiyanc — post 11654
+## tasiyanc — post 11677
 
-<div align="center"><img src="files/post_11654_tasiyanc_11654.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_11677_tasiyanc_11677.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵اوه اوه ، ریزش شدید بازار ارز های دیجیتال
+هشدار سرمای شدید در راه ایران❄️!
 
-قیمت هر بیت کوین🤑 به 52000 هزار دلار رسیده
-از دیدگاه من حمایت مهم 58000 هزار دلار رو از دست داده و می‌تونه الان تا 49000 دلار بیاد پایین
-
-قیمت هر اتریوم🤑 هم 1500 دلار رسیده
+هواشناسی : توده هوای بسیار سرد سیبری در مسیر ورود به فلات ایران قرار گرفته و احتمال شکل‌گیری یک موج سرمای قطبی در کشور وجود دارد.
+بر اساس پیش‌بینی‌ها، از اواسط هفته آینده بسیاری از مناطق ایران می‌توانند شاهد افت محسوس دما، بارش برف و یخبندان باشند.
+ از اواسط هفته آینده، زمستان تماشایی‌تر از همیشه خواهد شد!
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11653
+## tasiyanc — post 11676
 
-<div align="center"><img src="files/post_11653_tasiyanc_11653.jpg" alt="Photo"></div>
+<div align="center"><video src="files/post_11676_tasiyanc_11676.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11676_tasiyanc_11676.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵پشماتون بریزه قتل هولناک هتل‌دار معروف تهران به دست همسر و دوس‌پسر همسرش!!!
+عجیب اما واقعی !!!
 
-طبق اعلام پلیس، این زن و دوست‌پسرش برای تصاحب اموال، دو مرد قاتل افغان رو اجیر کردن.
-زن با ریختن داروی خواب‌آور داخل غذای شوهرش، زمینه قتل رو فراهم کرد.
-بعد از بیهوش شدن همسرش اورا خفه کردند و کشتند
-+جسد رو به ویلایی در شمال بردن و داخل بشکه اسید قرار دادن تا آثار قتل رو از بین ببرن! و جسد مرد کاملا از بین رفت !
-اما نقشه‌شون لو رفت و چهار متهم بازداشت شدن!
+🔵 تو‌ برخی کشتی های کروز برای اینکه به هم علامت بدن که برای رابطه سویینگ (عوض کردن پارتنر) آمادگی دارن، پشت در استیکر آناناس برعکس‌ میچسبونن و طرف اوکی باشه می‌ره اتاق طرف باهم سک‌*س میکنن
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11652
-
-<div align="center"><video src="files/post_11652_tasiyanc_11652.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11652_tasiyanc_11652.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+## tasiyanc — post 11675
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵محتوای پیج کلینیک‌های زیبایی روز به روز داره جالب‌تر و عجیب‌تر میشه کم مونده طرف کامل لخت شه فیلمشو آپلود کنن !
+🚨هم اکنون اختلال جهانی در سرورهای تلگرام
 
-+بیشتر دنبال کننده های این پیج‌ها پسر ها هستن 😂
+اگه مشکل Updating دارید صبر کنید درست میشه .
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11651
+## tasiyanc — post 11674
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ ذوب آهن - استقلال 🌎 ساعت ۱۶:۱۵ ⚽️ تاتنهام - فولام 🌎 ساعت ۲۳:۳۰ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ…
-</div>
-
-## tasiyanc — post 11650
-
-<div align="center"><img src="files/post_11650_tasiyanc_11650.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-⚽️ ذوب آهن - استقلال
-🌎 ساعت ۱۶:۱۵
-⚽️ تاتنهام - فولام
-🌎 ساعت ۲۳:۳۰
-
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r12
-🔗 https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
-</div>
-
-## tasiyanc — post 11649
-
-<div align="center"><img src="files/post_11649_tasiyanc_11649.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-اضافه شدن اکسپلور به تلگرام 📱
-
-🔵تلگرام با آپدیت خفنی که داد رسما از اکسپلور رونمایی کرد
-
-« این قابلیت فعلا برای کابران پرمیوم هست بزودی برای تمام کاربران اجرایی خواهد شد »
+🚨 فعالیت آموزشی تمامی مدارس دوره ابتدایی استان تهران در روزهای شنبه و یکشنبه، ۱۴ و ۱۵ آذرماه، به‌صورت غیرحضوری میباشد
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11646
+## tasiyanc — post 11673
 
-<div align="center"><img src="files/post_11646_tasiyanc_11646.jpg" alt="Photo"></div>
+<div align="center"><video src="files/post_11673_tasiyanc_11673.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11673_tasiyanc_11673.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴دنیا جهان‌بخت جدیدا داره علیه یه دختری به اسم سوزان که نامزد مهراد جم هستش پست می‌زاره ( کون لق هر سه تاشون ) طرف کسی نیستیم
+🔵ویدیویی بامزه و وایرال از نوزادی که درست در لحظه تولد، هم اشک می‌ریزه و هم لبخند می‌زنه!
 
-جا داره از فیلم کمیاب بانو دنیا رونمایی کنیم !!!
-
-« مشاهده فیلم ساک زدنش برا تتلو »
-
++ وقتی با تصور تولد در ایران چشماتو باز می‌کنی، ولی یهو پرچم نروژ🇳🇴 رو روی دیوار می‌بینی!
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11645
-
-<div align="center"><video src="files/post_11645_tasiyanc_11645.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11645_tasiyanc_11645.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+## tasiyanc — post 11672
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 ساسی دوست دختر دریکو آورده واسه موزیک ویدیوش ایرانی برقصه که اینم بلد نیست کسخل میزنه😂😂
+🔥🏆 یک گل جلو بیفت، برنده شو! ☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی! 🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده…
+</div>
 
+## tasiyanc — post 11671
+
+<div align="center"><img src="files/post_11671_tasiyanc_11671.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔥🏆 یک گل جلو بیفت، برنده شو!
+
+☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی!
+
+🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده می‌شه! 🔝
+
+👍🔥 از لیگ برتر انگلیس تا لالیگا، سری آ و لیگ قهرمانان اروپا؛ هیجان برد زودهنگام رو تجربه کن!
+
+🎁 بری بت؛ یک گل تا برد فاصله داری!
+
+🌐 ورود به سایت 👇
+⭐️ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106
+
+🌐 کانال رسمی ما در تلگرام 👇🅰g13
+⭐️ https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 11670
+
+<div align="center"><img src="files/post_11670_tasiyanc_11670.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+بانو ال فانینگ بازیگر ۲۸ ساله آمریکایی🔝 و کراش ۹۹٪ پسرا، ازدواج کرد!
+
+گاس، رئیس هیئت‌مدیره مجله معروف رولینگ استون و فرزند یکی از بنیان‌گذاران این مجله‌ست.
+اما نکته‌ای جالب اینکه، قد نامزدش از خودش کمتره!
+• قد ال فانینگ : حدود 175
+•قد گاس ونر : حدود 168
+با احترام ریدم تو سلیقت بانو 🤌🏻
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11669
+
+<div align="center"><video src="files/post_11669_tasiyanc_11669.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11669_tasiyanc_11669.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💫ناسا از دقیق‌ترین تصاویر ثبت‌شده از ماه🌚 رونمایی کرد
+
+تصاویری خیره‌کننده که رنگ‌های
+طبیعی و واقعی سطح ماه را با جزئیاتی بی‌نظیر به نمایش می‌گذارند.
+این تصاویر نگاهی متفاوت به نزدیک‌ترین همسایه زمین دارند و زیبایی‌های پنهان سطح ماه را آشکار می‌کنند.
 
 💋 @Tasiyanc
 </div>

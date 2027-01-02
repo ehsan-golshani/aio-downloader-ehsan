@@ -1,8 +1,112 @@
 # آرشیو کانال FVpnProxy - صفحه 2
 
-📅 آخرین بروزرسانی: 1405/10/12 06:41
+📅 آخرین بروزرسانی: 1405/10/12 13:51
 
 ---
+
+## FVpnProxy — post 593
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+موج موشک به سمت ایران
+</div>
+
+## FVpnProxy — post 592
+
+## FVpnProxy — post 591
+
+<div align="center"><img src="files/post_591_FVpnProxy_591.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+اگر این میبینید جز 8 درصد هستید
+</div>
+
+## FVpnProxy — post 590
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+خب قطعی شروع شد
+
+از همینجا میگم
+به هیچ عنوان چیزی نخرید اجازه ندید سرتون کلاه بزارن
+</div>
+
+## FVpnProxy — post 589
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+مثل اینکه ایرانسل قطع شده یه سری جاها
+</div>
+
+## FVpnProxy — post 588
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دوستان من الان چیزی ندارم تا قطع نشه چطور وصل بدونم میشه وصل کرد یا نه
+
+در ضمن تو هیچ پیام رسانی داخلی نیستم
+فقط و فقط همین کانال
+</div>
+
+## FVpnProxy — post 587
+
+<div align="center"><img src="files/post_587_FVpnProxy_587.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+خب داره عکس ترورها میاد بیرون، ببینیم اسم هم میاد
+</div>
+
+## FVpnProxy — post 586
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یه سری شیاد باز دارن شروع میکنن فرو کردن vpn تو این اوضاع نه بخرید نه دنبال کانفینگ باشید
+صبر کنید تا اینترنت قطع کنن ، اون وقت مشخص میشه کی وصله کی وصل نیست
+
+از ما گفتن نخرید هیچی
+</div>
+
+## FVpnProxy — post 585
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+خب اکثر شهرها دارن خبر انفجار میدن
+مواظبت کنین
+جدی جدی شروع شد
+</div>
+
+## FVpnProxy — post 584
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+خب خبر درسته
+فعلا ببینیم خبر ترور تایید میشه یا نه
+</div>
+
+## FVpnProxy — post 583
+
+<div align="center"><video src="files/post_583_FVpnProxy_583.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_583_FVpnProxy_583.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+حمله به مشهد امشب
+
+دوستانی که مشهد هستن بگن درسته یا نه
+</div>
+
+## FVpnProxy — post 581
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ممنونم از اونایی که این مدت هر از گاهی یهویی می اومدن حالم میپرسیدن، بدون اینکه همدیگرو بشناسیم، نگرانم بودن
+
+بوس به همه اونایی که مرام و معرفت داشتن و نداشتن ❤️😘
+
+امیدوارم حال دل همتون خوب باشه
+
+تو روز های آینده هوای دل همدیگرو داشته باشید ، اجازه ندید حال دل کسی خراب بشه خواسته یا ناخواسته، شما خوب بمونید تو این دنیای نامردی و بی معرفتی، شاید فردایی نبود
+
+مواظب خودتون باشید 🫡🌹
+</div>
+
+## FVpnProxy — post 580
+
+<div align="center"><video src="files/post_580_FVpnProxy_580.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_580_FVpnProxy_580.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 ## FVpnProxy — post 579
 
@@ -53,103 +157,5 @@
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 عزیز من اینا نصب داشته باشید ، سرور الان که نیست قطعی بشه سرور پیدا میشه. الان فقط نصب داشته باشید
-</div>
-
-## FVpnProxy — post 572
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-این دوتا اگه ندارید نصب کنید حتما
-آماده قطعی باشید
-</div>
-
-## FVpnProxy — post 571
-
-## FVpnProxy — post 570
-
-## FVpnProxy — post 569
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-با شلیک موج دوم موشک از ایران دیگه قطعی جنگ شد...
-
-مواظب خودتون باشید❤️💋😞
-</div>
-
-## FVpnProxy — post 568
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-خب انگار جنگ شد
-تا اینترنت قطع نشده حتما برنامه های بر پایه DNS اگر حذف کردید نصب کنید
-</div>
-
-## FVpnProxy — post 566
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-صبح بخیر
-سرور ها مجددا آنلاین شدن. امیدوارم دیگه crash نکنن
-
-سرور 1
-
-سرور 2
-
-سرور 3
-
-سرور 4
-</div>
-
-## FVpnProxy — post 565
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-بروز رسانی سرورها سرور1 سرور 2 سرور 3 سرور 4 🆕
-</div>
-
-## FVpnProxy — post 563
-
-## FVpnProxy — post 561
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-بروز رسانی سرورها
-
-سرور1
-
-سرور 2
-
-سرور 3
-
-سرور 4 🆕
-</div>
-
-## FVpnProxy — post 559
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-سرور پروکسی جدید داریم 🤭
-
-سرور اختصاصی 1
-
-سرور اختصاصی 2
-
-سرور اختصاصی 3 🆕
-</div>
-
-## FVpnProxy — post 558
-
-<div align="center"><img src="files/post_558_FVpnProxy_558.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-موقت:
-اینو میذارم اینجا اونی که باید دلیل گذاشتن این عکس متوجه میشه. ابتدا یا انتها؟!
-</div>
-
-## FVpnProxy — post 555
-
-## FVpnProxy — post 553
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-اینم از پروکسی اختصاصی تازه نفس امشب، برای اتصال روی نوشته زیر بزنید.
-
-سرور اختصاصی 1
-
-سرور اختصاصی 2
-
-😘🤭
 </div>
 

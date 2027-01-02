@@ -1,10 +1,111 @@
 # آرشیو کانال tasiyanc - صفحه 8
 
-📅 آخرین بروزرسانی: 1405/10/12 06:42
+📅 آخرین بروزرسانی: 1405/10/12 13:52
 
 ---
 
-## tasiyanc — post 11970
+## tasiyanc — post 11991
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸 🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵 💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵 دریافت بصورت رایگان…
+</div>
+
+## tasiyanc — post 11990
+
+<div align="center"><img src="files/post_11990_tasiyanc_11990.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸
+
+🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵
+
+
+💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵
+
+دریافت بصورت رایگان از کانال زیر 👇🅰4
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11989
+
+<div align="center"><video src="files/post_11989_tasiyanc_11989.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11989_tasiyanc_11989.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴این پسر اهل کردستان عراق🇮🇶 همزمان با دوتا داف خوشگل ازدواج کرده و جشن عروسی مجللی برای خودش میگیره؛
+
++ ولی خوشی ایشون چندان دوام نمیاره و پس از ده روز از ازدواجش تصادف می‌کنه و میمیره
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11988
+
+<div align="center"><video src="files/post_11988_tasiyanc_11988.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11988_tasiyanc_11988.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴زنی چند بار به صورت مرد سیلی زد، اما مرد هیچ واکنشی نشون نمیده؛ زن وقتی خواست خودرو طرفو داغون کنه، یه اتفاق غیر منتظره براش افتاد :
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11987
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند! 🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند. 🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅ ⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی…
+</div>
+
+## tasiyanc — post 11986
+
+<div align="center"><img src="files/post_11986_tasiyanc_11986.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند!
+
+🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند.
+
+🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅
+
+⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی به پرداخت هیچ هزینه‌ای ندارد.
+
+🔒 همین حالا در مسابقه حدس نتایج هفته آینده شرکت کن:🅰g4
+
+🌐 https://tipradar.ai/fa/weekly-prediction
+</div>
+
+## tasiyanc — post 11985
+
+<div align="center"><video src="files/post_11985_tasiyanc_11985.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11985_tasiyanc_11985.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴این شاهکار جدید در یکی از مساجد اصفهان اتفاق افتاده که با نوای «زینب،زینب» حاضرین دارن بالشت هاشونو رو میکوبن زمین یا به اصطلاح «بالشت بازی» میکنن :
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11984
+
+<div align="center"><video src="files/post_11984_tasiyanc_11984.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11984_tasiyanc_11984.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 کارمند یک شرکت خصوصی:
+
+تو یه شرکت خصوصی ۵ سال دارم کار میکنم، اخرش هم مدیر عامل اون شرکت مرد متاهلی بهم پیشنهاد دوستی و رابطه جنسی داد که قبول نکردم و فرم تسویه اورد پر کردم منم اومدم بیرون..
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11983
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 📲 اپلیکشن رسمی سایت دربی بت
@@ -16,9 +117,9 @@
 🆔 @DerbyBet
 </div>
 
-## tasiyanc — post 11969
+## tasiyanc — post 11982
 
-<div align="center"><img src="files/post_11969_tasiyanc_11969.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_11982_tasiyanc_11982.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
@@ -32,177 +133,54 @@
 ⬅️ برداشت‌های آنی و بدون معطلی
 ⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r3
+✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r4
 ✅ https://DerbyBet.com
 📩 @Derbybet
 </div>
 
-## tasiyanc — post 11968
-
-<div align="center"><video src="files/post_11968_tasiyanc_11968.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11968_tasiyanc_11968.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+## tasiyanc — post 11980
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴فیلمی وایرال شده از یه بلاگر و یوتوبر معروف هندی 🇮🇳 که هندیارو دعوت میکرد بیاید روسیه عشق و حال کنین ، بلاخره چند تا روس میرن بالا سرش انقد میزنن صدا سگ میده :
+کانفیگ جدید نامحدود پرسرعت OpenVPN 🌟
 
-@Tasiyanc
-</div>
+تست شده با تمام اپراتورها
 
-## tasiyanc — post 11967
+لینک دانلود برنامه:
+  Android 🕹 | iOS 📱
 
-<div align="center"><video src="files/post_11967_tasiyanc_11967.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11967_tasiyanc_11967.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴توی مشهد دو تا عراقی‌🇮🇶 داشتن به یه دختر ایرانی مزاحمت ایجاد میکردن که یه پسر از راه رسید و این شکلی از خجالت‌شون در اومد.
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11966
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸 🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵 
-💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵 دریافت بصورت رایگان…
-</div>
-
-## tasiyanc — post 11965
-
-<div align="center"><img src="files/post_11965_tasiyanc_11965.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸
-
-🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵
-
-
-
-💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵
-
-دریافت بصورت رایگان از کانال زیر 👇🅰2
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11962
-
-<div align="center"><video src="files/post_11962_tasiyanc_11962.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11962_tasiyanc_11962.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 آنلاین شاپ های ایرانی از هر راهی که به ذهنشون برسه برای جذب مشتری دریغ نمیکنن :
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11961
-
-<div align="center"><video src="files/post_11961_tasiyanc_11961.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11961_tasiyanc_11961.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴پشماتون بریزه با GPT6.3 ASTRA 😺 دیگه میوه‌های به دردنخور و نرسیده نخرید!
-
-این هوش‌‌مصنوعی روی عینک یه نفر که رفته میوه بخره اجرا شده و درجا بعد از تحلیل میوه‌ها، میزان رسیده بودن و کیفیت‌شون رو بهش اعلام میکنه.
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11960
-
-<div align="center"><video src="files/post_11960_tasiyanc_11960.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11960_tasiyanc_11960.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴هوش مصنوعی قراره چند تا شغل رو تو آینده بگا بده و رسما طرف بیکار بشه :
-
-
-@Tasiyanc
-</div>
-
-## tasiyanc — post 11959
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند! 🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند. 🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅ ⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی…
-</div>
-
-## tasiyanc — post 11958
-
-<div align="center"><img src="files/post_11958_tasiyanc_11958.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند!
-
-🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند.
-
-🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅
-
-⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی به پرداخت هیچ هزینه‌ای ندارد.
-
-🔒 همین حالا در مسابقه حدس نتایج هفته آینده شرکت کن:🅰g2
-
-🌐 https://tipradar.ai/fa/weekly-prediction
-</div>
-
-## tasiyanc — post 11957
-
-<div align="center"><video src="files/post_11957_tasiyanc_11957.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11957_tasiyanc_11957.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 تو ملاقات دیشب آیزنکوت با ترامپ،؛
-
-آیزنکوت در جواب دادن به خبرنگارهای امریکایی هنگ کرد جوابشونو نتونست بده چون انگلیسی رو در حد شیرفرهاد هم بلد نیست ، ترامپ هم به خبرنگارها گفت فقط از من سوال بپرسید این کسخلو ولش کنین:
-
-
+آموزش اتصال تصویری
+برای اتصال کافیه روی کانفیگ بزنید و برنامه OpenVPN را انتخاب کنید و متصل شوید یا کانفیگ را سیو کنید و از داخل برنامه ایمپورت کنید.
+مناسب دانلود ، وبگردی و جمنای ✅
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11956
+## tasiyanc — post 11979
 
-<div align="center"><video src="files/post_11956_tasiyanc_11956.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11956_tasiyanc_11956.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><img src="files/post_11979_tasiyanc_11979.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴وقتی یکی یهو بهت میگه « چه مامان خوبی داری 😂 » مصداق بارز این فیلمه
+🔴امروز تولد عیـسی مسـیح و روز کریسمسه 🎄
 
 
 @Tasiyanc
 </div>
 
-## tasiyanc — post 11955
-
-<div align="center"><video src="files/post_11955_tasiyanc_11955.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11955_tasiyanc_11955.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+## tasiyanc — post 11978
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو وایرال شده دو بلاگر برای ضبط دوربین مخفی به سراغ یک دستفروش رفتند، اما از معرفت و انسانیت او شگفت‌زده شدند.
+رفقا سایت ژتون بت از دست ندین چون به شدت معتبر و سایت بروز و خفنی 🚩
 
-
-💋 @Tasiyanc
+⭐️پر اپشن
+⭐️هدایا بی نظیری داره
+⭐️محیط سایتش خیلی خفن
+⭐️پولتونم بی دردسر میده
+https://t.me/+wZXhBXGTHmsxMTk0
 </div>
 
-## tasiyanc — post 11954
+## tasiyanc — post 11977
 
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-👑سایت بین المللی ژتون بت👑 🎖️معتبرترین سایت روسی فعال در ایران🎖️ 💎اسپانسر لیگ روسیه💎 ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15% …
-</div>
-
-## tasiyanc — post 11953
-
-<div align="center"><img src="files/post_11953_tasiyanc_11953.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_11977_tasiyanc_11977.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 👑سایت بین المللی ژتون بت👑
@@ -222,22 +200,69 @@ https://t.me/+Kj9X7ZcvJe02NTVk
 🎯ادرس ورود به سایت:
 https://jhet0n.online/fa/?btag=2786270
 💜فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،سنگاپور،فنلاند و..
-💖کانال اطلاع رسانی ما:👇🅰1
+💖کانال اطلاع رسانی ما:👇🅰3
 🔔https://t.me/+wZXhBXGTHmsxMTk0
 </div>
 
-## tasiyanc — post 11952
+## tasiyanc — post 11976
 
-<div align="center"><img src="files/post_11952_tasiyanc_11952.jpg" alt="Photo"></div>
+<div align="center"><video src="files/post_11976_tasiyanc_11976.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11976_tasiyanc_11976.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 فوری، رسانه صابرین نیوز وابسته به سپاه🇮🇷:
-تا ساعاتی دیگر عملیات انتقام ترور «شهید مجید یوسف پرسه» انجام می‌شود.
+🔴شاهکاری دیگر با هوش مصنوعی ، الان دیگه میتونید به راحتی برید تایلند🇹🇭 و کون مبارکتون در امان باشه 😂
+
+تو عجیب‌ترین تست از مدل جدید هوش‌مصنوعی GPT 6.3 Astra که جواب داده ؛ یه برنامه‌نویس حرفه ای یه اسکنر ساخته که بهتون میگه که طرف ترنسه یا زن !
+
 
 @Tasiyanc
 </div>
 
-## tasiyanc — post 11951
+## tasiyanc — post 11975
+
+<div align="center"><video src="files/post_11975_tasiyanc_11975.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11975_tasiyanc_11975.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 اینجا تنگه ای در سوئیس نیست!!
+
+اینجا تنگه «رغز» که به عروس تنگه های ایران معروفه و توی استان فارس ، شهرستان داراب هست این روزا گردشگرا حسابی جذابش کردن
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11974
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند! 🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند. 
+🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅ 
+⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی…
+</div>
+
+## tasiyanc — post 11973
+
+<div align="center"><img src="files/post_11973_tasiyanc_11973.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند!
+
+🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند.
+
+
+🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅
+
+
+⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی به پرداخت هیچ هزینه‌ای ندارد.
+
+🔒 همین حالا در مسابقه حدس نتایج هفته آینده شرکت کن:🅰g3
+
+🌐 https://tipradar.ai/fa/weekly-prediction
+</div>
+
+## tasiyanc — post 11972
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
@@ -254,23 +279,17 @@ https://jhet0n.online/fa/?btag=2786270
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11950
+## tasiyanc — post 11971
 
-<div align="center"><video src="files/post_11950_tasiyanc_11950.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+<div align="center"><video src="files/post_11971_tasiyanc_11971.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-<div align="center"><a href="files/post_11950_tasiyanc_11950.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><a href="files/post_11971_tasiyanc_11971.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ویدیو وایرال شده از خلاقیت اصفهانیا از درست کردن آدم برفی🍪 :
+🔴 سری جدید 😺 GBT3 ASTRA تشخیص داد که حتی آنا د آرماس هم نتونست جلوی خودشو بگیره و تو مصاحبه با سیدنی سوئینی همش به ممه های سیدنی خیره شده بود :
 
 
-بنظر میاد بارش برف ادامه پیدا کنه از سوژه های جالبی دیدن کنیم تو اصفهان .
+
 @Tasiyanc
-</div>
-
-## tasiyanc — post 11949
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند! 🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند. 🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅ ⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی…
 </div>
 

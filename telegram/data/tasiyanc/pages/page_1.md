@@ -1,153 +1,193 @@
 # آرشیو کانال tasiyanc - صفحه 1
 
-📅 آخرین بروزرسانی: 1405/10/12 06:42
+📅 آخرین بروزرسانی: 1405/10/12 13:52
 
 ---
 
-## tasiyanc — post 12247
+## tasiyanc — post 12276
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-https://t.me/proxy?server=62.60.184.238&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.190.253&port=8443&secret=1603010200010001fc030386e24c3add @Tasiyanc
+</div>
+
+## tasiyanc — post 12275
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+روبیکا بگا رفت؟
+</div>
+
+## tasiyanc — post 12274
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+https://t.me/proxy?server=62.60.190.253&port=8443&secret=1603010200010001fc030386e24c3add
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12273
+
+<div align="center"><video src="files/post_12273_tasiyanc_12273.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_12273_tasiyanc_12273.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🇮🇱 سخنگوی ارتش اسرائیل:
+
+رسماً تأیید می‌کنم که در جریان حملات گسترده‌مون به ایران، "مجتبی خامنه‌ای" رو تو شهر مشهد هدف قرار دادیم!
+اقدامات رهبر ایران تهدیدی برای موجودیت اسرائیل بود. در حال بررسی نتیجه این حمله هستیم و به‌زودی اطلاعات بیشتری منتشر می‌کنیم.
+در جبهه شمالی، هم برای دفاع و هم برای حمله آماده‌ایم. اگه حزب‌الله مرتکب اشتباه بشه، بهای سنگینی می‌پردازه و خودش هم اینو خوب می‌دونه.
+اهداف زیادی در ایران داریم و این عملیات در چند مرحله برنامه‌ریزی شده. هرچی زمان بگذره، ضربات سنگین‌تری به حکومت ایران وارد می‌کنیم.
+فعلاً قصد نداریم اهداف بعدی‌مون رو فاش کنیم، اما به وارد کردن خسارت‌های بیشتر ادامه می‌دیم.
+هیچ محدودیت زمانی برای خودمون تعیین نکردیم؛ این عملیات تا هر زمانی که برای اجرای کامل برنامه‌مون لازم باشه، ادامه پیدا می‌کنه.
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12272
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+tg://proxy?server=5.222.245.207&port=8443&secret=dd104462821249bd7ac519130220c25d09
+</div>
+
+## tasiyanc — post 12271
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+آیپی شیرخورشید
+104.64.211.51
+104.64.127.245
+104.64.216.243
+104.64.216.192
+104.64.211.53
+104.64.209.176
+104.64.221.107
+104.64.216.230
+104.64.159.39
+104.64.211.214
+104.64.211.8
+104.64.223.79
+
+دانلود و آموزش اتصال
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12270
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تست
+
+tg://proxy?server=65.21.111.251&port=8443&secret=dd104462821249bd7ac519130220c25d09
+</div>
+
+## tasiyanc — post 12269
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تست کنید
+
+
+https://t.me/proxy?server=62.60.184.143&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.190.104&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+
+https://t.me/proxy?server=62.60.190.103&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+
+https://t.me/proxy?server=62.60.190.105&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+
+https://t.me/proxy?server=62.60.190.102&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+</div>
+
+## tasiyanc — post 12268
+
+<div align="center"><img src="files/post_12268_tasiyanc_12268.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+فقط ۲٪ وصلن!
+</div>
+
+## tasiyanc — post 12267
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+فعلا هیچی مشخص نیست نت کامل ملی نشده کانفیگ از هیچ کسی نخرید
+</div>
+
+## tasiyanc — post 12266
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تست کنید
+https://t.me/proxy?server=62.60.184.143&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.190.104&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+
+https://t.me/proxy?server=62.60.190.103&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+
+https://t.me/proxy?server=62.60.190.105&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+
+https://t.me/proxy?server=62.60.190.102&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12265
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+tg://proxy?server=62.60.190.103&port=2020&secret=00000000000000000000000000000000 @Tasiyanc
+</div>
+
+## tasiyanc — post 12264
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+tg://proxy?server=62.60.190.103&port=2020&secret=00000000000000000000000000000000
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 12263
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ShirOKhorshid-2026.12.28.apk
+</div>
+
+## tasiyanc — post 12262
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+از ری اکشن و ویو مشخصه ۱٪ وصلن
+</div>
+
+## tasiyanc — post 12261
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⏺ترامپ: ما 159 نقطه را در 27 استان ایران هدف قرار دادیم.
+
 
 
 @Tasiyanc
 </div>
 
-## tasiyanc — post 12246
+## tasiyanc — post 12260
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-فووووری
-ترامپ: مجتبی خامنه‌ای و احمد وحیدی را در یک مکان هدف قرار دادیم، اما نمی‌دانیم سرنوشت آنها چه شده است!
+با چی وصلید ؟
 </div>
 
-## tasiyanc — post 12245
+## tasiyanc — post 12259
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-بیاید گروهمون
-https://t.me/+DhVkjFb6qhZmYTFk
+🚨🚨حمله دوباره به تهران
 </div>
 
-## tasiyanc — post 12244
+## tasiyanc — post 12257
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-👑👔شاهزاده رضا پهلوی:
-تنها راه پایان جمهوری اسلامی، تضعیف نیروهای سپاه و بسیج و بازگشت مردم به خیابان است.
+🚨فوریییی به سایت اتمی فردو حمله شد
 </div>
 
-## tasiyanc — post 12243
+## tasiyanc — post 12256
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-باز دو تا کسکش فرصت طلب الان میاد کانفیگ فروشی را میندازه هر کسکشی هم میخواد باشه نخرید فعلا اوضاع مشخص شه.
-</div>
+پروکسی  نت ملی تاسیان
 
-## tasiyanc — post 12242
+پروکسی | سرور جدید | ایرانسل
+همراه‌اول | رایتل | مخابرات | دانلود
 
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دوستان عزیز از هیچ کسی فعلا کانفیگ نخرید چون فعلا هیچی مشخص نیست و همشون کلاهبرداری ان و پروتکل ها مشخص نیست ،امیدوارم یه بارم که شده به حرف من گوش بدید
-</div>
-
-## tasiyanc — post 12241
-
-<div align="center"><img src="files/post_12241_tasiyanc_12241.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 نت‌بلاکس از خبر قطعی کامل اینترنت در ایران خبر میده ؛
-
-داده‌های لحظه‌ای نشون می‌ده هم‌زمان با آغاز حملات نظامی مشترک آمریکا و اسرائیل علیه ایران، اینترنت کشور تقریباً به‌طور کامل قطع شده!
-</div>
-
-## tasiyanc — post 12240
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨راه آهن مشهد رو زدن
-</div>
-
-## tasiyanc — post 12239
-
-<div align="center"><img src="files/post_12239_tasiyanc_12239.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨🚨🚨فوری ؛ تسنیم:
-
-انّا لله و انّا الیه راجعون
-دکتر سعید جلیلی به شهادت رسید
-</div>
-
-## tasiyanc — post 12238
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨ترامپ به فاکس نیوز: عملیات نظامی علیه ایران برای مدت طولانی ادامه خواهد داشت، مهم نیست چه هزینه‌ای داشته باشد.
 
 @Tasiyanc
-</div>
-
-## tasiyanc — post 12237
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تموم شد آقا بخوابیم ، وضعیت اینترنتتون چطوره بگید
-</div>
-
-## tasiyanc — post 12236
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-آمریکا همزمان هم در ایران و هم درعراق عملیات اجرا میکند
-مقر ستاد حشد الشعبی
-دفتر فرمانده نیرو های مسلح کل عراق
-دفتر مرکزی حشد شعبی
-۲ تا از پایگاه های نظامی حشد شعبی هدف حمله قرار گرفتند.
-همچنان صدای انفجار در کربلا و بغداد ادامه دارد
-@Tasiyanc
-</div>
-
-## tasiyanc — post 12235
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ترامپ:
-فردا صبح، ساعت 9، در مار-آ-لاگو، یک کنفرانس خبری برگزار خواهد شد. در این کنفرانس، رئیس ستاد مشترک نیروهای مسلح، ژنرال کین، وزیر جنگ، پیټ هگست، مدیر سازمان سیا، جان رتکلیف، و مدیر سازمان اطلاعات ملی، جی کلیتون، درباره‌ی حملات بسیار موفقیت‌آمیز تاکنون به حامی اصلی تروریسم در جهان، جمهوری اسلامی ایران، بحث و اطلاعاتی را ارائه خواهند داد.
-من نیز در این کنفرانس حضور خواهم داشت.
-</div>
-
-## tasiyanc — post 12234
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ترور سعید جلیلی تأیید شد
-</div>
-
-## tasiyanc — post 12233
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴هشدار حمله موشکی در اورشلیم
-</div>
-
-## tasiyanc — post 12232
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-سرتیپ حبیب الله سیاری رئیس ستاد مشترک ارتش جمهوری اسلامی هم ترور شد
-</div>
-
-## tasiyanc — post 12231
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-صابرین نیوز: حجت الاسلام اژه‌ای به شهادت رسیدند ترور شد
-</div>
-
-## tasiyanc — post 12230
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-فوری / دکتر علی باقری کنی، معاون امور بین‌الملل شورای عالی امنیت ملی ایران ترور شد
-</div>
-
-## tasiyanc — post 12229
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-صابرین نیوز: حجت الاسلام اژه‌ای به شهادت رسیدند
-
-ترور شد
-</div>
-
-## tasiyanc — post 12228
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💢💢💢💢💢💢
 </div>
 

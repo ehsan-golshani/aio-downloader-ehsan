@@ -1,288 +1,351 @@
 # آرشیو کانال tasiyanc - صفحه 138
 
-📅 آخرین بروزرسانی: 1405/10/12 06:42
+📅 آخرین بروزرسانی: 1405/10/12 13:52
 
 ---
 
-## tasiyanc — post 8857
-
-<div align="center"><img src="files/post_8857_tasiyanc_8857.jpg" alt="Photo"></div>
+## tasiyanc — post 8890
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻 با این پرامپت هرچی عکس قدیمی و داغون دارید میتونید با کیفیت و زیبا کنید بدون تغییر چهره ها 🤖🤖
+🔺ایالات متحده آمریکا از تمامی شهروندانش خواسته هرچه سریع بدون وقفه خاورمیانه رو ترک کنن
 
-Prompt
-
-Restore this old photograph with maximum realism. Remove scratches, dust, stains, tears, blur, and noise while preserving the person's exact facial features, identity, expression, hairstyle, clothing, and original composition. Increase sharpness and resolution, recover fine skin and fabric details, correct fading, and balance lighting naturally. If the image is black and white, colorize it with historically accurate, natural colors. Produce a clean, ultra-realistic, high-resolution 8K restoration that looks like a modern professional photograph while keeping the original memory and authenticity intact.
-
-
-آموزش استفاده از پرامپت 👉
-
-✈️ @TASIYANC
+🔱 @TASIYANC
 </div>
 
-## tasiyanc — post 8856
+## tasiyanc — post 8888
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ اختصاصی نامحدود نپسترنت 🔐
+✅ سایت‌های کاربردی در زمان قطعی اینترنت
 
-سرور سرعتی تست شده مولتی لوکییشن 🌍
-
-آموزش اتصال 
-⛓
-
-اتصال امن برای همه 
-🇮🇷
-
-✔️ @TASIYANC ✅
+🔝 آپلود (انتقال متن، کانفیگ، فایل و برنامه)
+pastehub.ir
+m.ulni.ir
+uploadkon.ir
+picofile.com
+uupload.ir
+linklick.ir
+nixfile.com
+⬇️ دانلود فیلم و سریال (بدون سانسور)
+myf2m.info
+serialblog.blog.ir
+filmaz.ir
+movie-chi.ir (اشتراکی)
+filmjoo.xyz
+filmkio.run (اشتراکی)
+dls2.iran-gamecenter-host.com/DonyayeSerial
+simbaapp.ir (نیمه‌اشتراکی)
+movielix.ir (اشتراکی)
+kiamovie.ir (نیمه‌اشتراکی)
+📃 دانلود زیرنویس
+subkade.ir
+subzone.ir
+3fa.ir
+🎵 دانلود موسیقی
+radio.9craft.ir
+melovaz.ir
+behmelody.in
+📚 کتاب
+fidibo.com
+taaghche.com
+navaar.ir
+libra-books.com
+ebooksworld.ir
+🎮نرم‌افزار و بازی
+bazion.ir
+soft98.ir
+yasdl.com
+farsroid.com
+par30games.net
+gameq.ir
+cafebazaar.ir
+downloadha.com
+gold-team.org
+sarzamindownload.com
+dlfox.com
+🔎 جستجوگرهای داخلی
+zarebin.ir
+gerdoo.me
+shaadbin.ir
+2059.ir
+🤷‍♂️ هوش مصنوعی و Ai
+chat.boofai.com
+hooshang.ai
+chat.smartbytes.ir
+🌀مسیریابی
+neshan.org
+balad.ir
+🌐ترجمه و دیکشنری
+abadis.ir
+fastdic.com
+dic.b-amooz.com
+﻿
+🔱 @TASIYANC
 </div>
 
-## tasiyanc — post 8855
+## tasiyanc — post 8886
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴نت بلاکس : دولت ترکیه بصورت ناگهانی اینترنت کل مردم ترکیه رو قطع کرد.
+🔻پادگان چهارم شکاری دزفول تمامی سرباز هارو فرستادن مرخصی و به خانواده‌های نظامیا داخل پادگانم گفتن تخلیه کنید تا عصر.
+
+🔱 @Tasiyanc
+</div>
+
+## tasiyanc — post 8885
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔻 امریکا به شهروندانش در اردن و اسراییل هشدار تخلیه فوری ارسال کرده
+
 @Tasiyanc
 </div>
 
-## tasiyanc — post 8853
-
-## tasiyanc — post 8852
-
-<div align="center"><img src="files/post_8852_tasiyanc_8852.jpg" alt="Photo"></div>
+## tasiyanc — post 8883
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-معتبر ترین دانشگاه ها در سال 2026 🌐
+امروز August 1، روز دوست دختره 
+😞
 
 پروکسی متصل | پروکسی متصل
 
 
-✈️@TASIYANC ✅
+
+✈️@TASIYANC 
+✅
 </div>
 
-## tasiyanc — post 8851
-
-<div align="center"><video src="files/post_8851_tasiyanc_8851.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_8851_tasiyanc_8851.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+## tasiyanc — post 8882
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-«ویدیوی وایرال شده این روزها » صبحانه ای که برای سربازان ارتش آمریکا در میدان جنگ / بیرون مرزها دور از وطنشون « سرو » میشود
-
-پروکسی متصل | پروکسی متصل
-
-✈️@TASIYANC
+@TASIYANC ⚡ 04.ovpn
 </div>
 
-## tasiyanc — post 8850
+## tasiyanc — post 8881
+
+<div align="center"><video src="files/post_8881_tasiyanc_8881.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_8881_tasiyanc_8881.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔻کد های مخفی ChatGpt - Gemini 🤖🤖
-
-کد : 10x THINK - به سوالاتت دقیق تر و عمیق تر جواب میده
-
-کد : EL10 - پاسخ سوالاتت رو ساده توضیح میده ، انگار بچه ده ساله ای
-
-کد : KILL CRITIC - گذاشتن این کد در اول سوالاتت باعث میشه باهات صادقانه و رک باشه و موافق نباشه باهات
-کد : ALT3 - با این کد به جای یک جواب سه تا گزینه بهت میده بابت سوالاتت
+این برنامه کسایی که خنده های عجیب دارنو دعوت کرده - نتیجه رو ببینید🗿😂😂
 
 
-✈️@TASIYANC ✅
+
+✈️@TASIYANC 
+✅
 </div>
 
-## tasiyanc — post 8849
+## tasiyanc — post 8880
 
-<div align="center"><video src="files/post_8849_tasiyanc_8849.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+<div align="center"><video src="files/post_8880_tasiyanc_8880.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-<div align="center"><a href="files/post_8849_tasiyanc_8849.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><a href="files/post_8880_tasiyanc_8880.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-پاول دوروف مالک تلگرام میگه هیچ خانه، زمین، ملک، جت شخصی یا قایق تفریحی ندارد!!
+📌 آمار دیروز کانال تراست بت :
 
-✈️@TASIYANC ⭐️
+
+✅✅✅ 3.46
+⬅️
+✅✅✅ 3.94⬅️
+✅✅✅ 3.46⬅️
+✅✅✅ 4.67⬅️
+✅✅✅ 2.76⬅️
+✅✅✅ 7.43⬅️
+✅✅✅ 1.30⬅️
+
+👇بدو جوین شو فرم بعدی بگیر
+👇
+🆔 https://t.me/+Aq2Af6VNNE44M2Rk
+🆔 https://t.me/+Aq2Af6VNNE44M2Rk
 </div>
 
-## tasiyanc — post 8848
+## tasiyanc — post 8879
+
+<div align="center"><video src="files/post_8879_tasiyanc_8879.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_8879_tasiyanc_8879.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🇩🇪آپ اندروید سایت جهانی Melbet💥
+🔥بمب 100% آماده شد
+🔥
 
-🎁بونوس ورزشی هر چهارشنبه🔥
-💸واریز و برداشت متنوع💵
-⭕️بدون نیاز به فیلتر شکن⭕️
-R8
-🎁کد هدیه ثبت نام Melbet90 ✌️
-✔https://t.me/+x60dZGAgXTUxM2U0
+💵دریافتی از منبع خارجی Wiliam Hills 
+
+
+⬅️رایگان در کانال قرار گرفت
+
+⬅️فقط جوین شید و تمام
+
+➡️ https://t.me/+Aq2Af6VNNE44M2Rk
+➡️ https://t.me/+Aq2Af6VNNE44M2Rk
+a9
+
+⚠️عضویت رایگان به مدت و تعداد محدود زودتر جوین بده
+⚠️
 </div>
 
-## tasiyanc — post 8847
-
-<div align="center"><img src="files/post_8847_tasiyanc_8847.jpg" alt="Photo"></div>
+## tasiyanc — post 8878
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-👀دنبال سایت معتبر برای شرطبندی می‌گردید⁉️
-
-🎲سایت بین المللی و معتبر Melbet
-
-                                 👍😁😊🙂
-🥇واریز و برداشت ارزی و ریالی‼️
-🔥بونوس 100% اولین واریز‼️
-⚽️بونوس ورزشی هرچهارشنبه‼️
-🆗کازینو و انفجار با ضرایب جهانی‼️
-
-🎁کد هدیه ثبت نام :Melbet90
-
-🇩🇪دانلود اپلیکیشن MELBET👉
-
-🔗لینک وبسایت👉
-⭕️جهت استفاده از vpn از IP های آسیایی یا کانادا استفاده کنید.🇨🇦 🇹🇷
-✔ https://t.me/+x60dZGAgXTUxM2U0
+🔴 به تمام دیتاسنترها آماده باش داده شده تا در صورت وقوع جنگ٫ اینترنت سراسری قطع شود ( تایید / رد نمیشود)
+@Tasiyanc ✅
 </div>
 
-## tasiyanc — post 8845
+## tasiyanc — post 8877
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ حجم نامحدود نپسترنت🔐
-
-4 سرور سرعتی لوکییشن 🇮🇹
-
-تست شده روی همه نت ها 🛜🛜🛜🛜
-
-آموزش اتصال ⛓
-
-اتصال امن برای همه 🇮🇷
-
-✔️ @TASIYANC ✅
+کاخ سفید: ایران یادداشت تفاهم را نقض کرده، به کشتی‌ها شلیک نموده و سربازان آمریکایی را به قتل رسانده است @TASIYANC ⭐️
 </div>
 
-## tasiyanc — post 8844
-
-<div align="center"><video src="files/post_8844_tasiyanc_8844.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_8844_tasiyanc_8844.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+## tasiyanc — post 8875
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-موقعیت؛ ترامپ وقتی به کشتی‌ها حمله می‌شه تو هرمز :
+کاخ سفید: ایران یادداشت تفاهم را نقض کرده، به کشتی‌ها شلیک نموده و سربازان آمریکایی را به قتل رسانده است
 
 @TASIYANC ⭐️
 </div>
 
-## tasiyanc — post 8842
+## tasiyanc — post 8869
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ اختصاصی نت مود ( ویندوز و اندروید) 📱
+@TASIYANC ⚡ 04.ovpn
+</div>
 
-سرور  سرعتی پرمیوم ⚡️
+## tasiyanc — post 8865
 
-تست شده روی همه نت ها 🛜🛜🛜🛜
+<div align="center"><video src="files/post_8865_tasiyanc_8865.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-آموزش اتصال روی اندروید⛓
+<div align="center"><a href="files/post_8865_tasiyanc_8865.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
-آموزش اتصال روی ویندوز  ⛓
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ اختصاصی نامحدود OpenVpn 📶
 
-دانلود برنامه اندروید🕹
 
-دانلود برنامه برای ویندوز 💻
+تست شده تمام نت‌ها 
+🛜
+🛜
+🛜
+🛜🛜
 
-مناسب دانلود⬇️ وب‌گردی🔍 جمینای 🤖
+آموزش اتصال 
+⛓
+
+دانلود برای اندروید 
+🕹
+
+دانلود برای آیفون📱
+
+مناسب دانلود ، وبگردی ، Ai ، گیم
 
 اتصال امن برای همه 🇮🇷
 
-✔️ @TASIYANC ⭐️
+✔️ T.me/Tasiyanc
 </div>
 
-## tasiyanc — post 8840
+## tasiyanc — post 8863
+
+<div align="center"><video src="files/post_8863_tasiyanc_8863.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_8863_tasiyanc_8863.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-#کاربردی
+🔻با این پرامپت نویسنده و ویراستار حرفه‌ای خودت باش 
+🤖🤖
 
-با این دو سایت میتونید آهنگهای SoundCloud & Spotify رو دانلود کنید
-کافیه لینک آهنگ رو بدید تا براتون دانلود کنه با کیفیت دلخواه ، من شخصا با ساندکلاد زیاد حال میکنم
+⭕️ کافیه چند کلمه یا جمله بهش بدی پایینش پرامپت رو بزنی نتیجه عالی میشه !
 
-🎵 https://www.dltracks.com/en
+✔️PROMPT
 
-🎵https://spotmate.online/en1
+Act as a professional editor and copywriter.
+Your task is to rewrite the following text while preserving its original meaning and tone.
 
-@TASIYANC ⭐️
+Before rewriting:
+- Correct grammar, spelling, and punctuation mistakes.
+- Improve clarity and readability.
+- Enhance sentence flow and structure.
+- Replace weak or repetitive words with stronger, more natural alternatives.
+- Make the writing more engaging and emotionally compelling.
+- Remove unnecessary words or awkward phrasing.
+- Keep the author's intent unchanged.
+
+Provide:
+1. The polished version.
+2. A brief explanation of the key improvements you made.
+
+Text:
+[اینجا جمله یا کلمات را بنویس ]
+
+✈️@TASIYANC 
+✅
 </div>
 
-## tasiyanc — post 8839
+## tasiyanc — post 8862
+
+<div align="center"><img src="files/post_8862_tasiyanc_8862.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ برا ویندوز بزارم ؟
+🔻 تعویض پس زمینه و بالابردن کیفیت عکس
+( حرفه ای و طبیعی)
+
+Prompt
+Replace the background with a realistic environment while preserving the original subject, lighting, shadows, reflections and perspective. Blend everything naturally for a seamless result.
+﻿
+آموزش استفاده از پرامپت 
+👉
+
+
+✈️@TASIYANC 💠
 </div>
 
-## tasiyanc — post 8838
+## tasiyanc — post 8861
 
-<div align="center"><video src="files/post_8838_tasiyanc_8838.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_8838_tasiyanc_8838.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><img src="files/post_8861_tasiyanc_8861.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨سنای آمریکا با ۵۰ رأی مخالف در برابر ۴۹ رأی موافق
-طرح محدود کردن اختیارات ترامپ برای اقدام نظامی علیه ایران رو رد کرد
+🔻 بازسازی عکس یا فیلم های قدیمی - جدید آسیب دیده با حفظ هویت و نوستالژیک
 
-✈️@TASIYANC ⭐️
+prompt
+Restore this vintage film frame by removing scratches, dust, flicker, fading and damage while preserving authentic film grain, original contrast, natural texture and historical authenticity.
+
+آموزش استفاده از پرامپت 👉
+
+✈️@TASIYANC ⭐
 </div>
 
-## tasiyanc — post 8837
-
-<div align="center"><video src="files/post_8837_tasiyanc_8837.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_8837_tasiyanc_8837.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+## tasiyanc — post 8860
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 فوری : مدارس امسال از مهر باز نمیشن!
+⚠️حتما این بازی رو تست کنید:
 
-عمران عباسی، عضو کمیسیون آموزش مجلس:
+➡️ 🤩 🤩 🤩 🤩 🤩 👈
 
-قطعا تو مهرماه مدارس باز نمیشن.
-چون برگزاری آزمون‌ها تقریبا یک ماه تاخیر داشته.
-حالا همه تلاش‌مون رو می‌کنیم که اول آبان یا تو خودِ آبان ماه مدارس رو باز کنیم.
-✈️@TASIYANC ⭐️
+✅ دیگه حوصلت سر نمیره بهترین سرگرمی ممکن رو آوردم براتون 😍
+🙄 پر از بازی های سرگرم کننده آنلاین
 </div>
 
-## tasiyanc — post 8833
+## tasiyanc — post 8859
 
-<div align="center"><video src="files/post_8833_tasiyanc_8833.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_8833_tasiyanc_8833.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><img src="files/post_8859_tasiyanc_8859.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 امروز 8 مرداد، تولد جاویدنام آیدا حیدری هست، دانشجوی پزشکی 21 ساله‌، که در اعتراضات دی ماه، به قتل رسید.
+💖 معرفی یه بازی ساده و‌ #پولساز
 
-مادر آیدا بعد از فوت دخترش، هر شب به بالکن میره و زار زار گریه می‌کنه.
-⭐ @TASIYANC ⭐️
+➡️ 🤩 🤩 🤩 🤩 🤩 👈
+
+🖱این بازی اختصاصی فقط توی‌این‌سایت هست واقعا راحت میشه ازش کلی پول دراورد.💵💰
+
+🟢 بدون ریسک و بدون پول در بازی معروف #crash پول در بیار و با هر شارژ 2️⃣1️⃣🔣 موجودی خالص بگیر بدون قیدوشرط 🔥
+
+💖تنها سایت مورد تایید
+💻آدرس سایت مورد #‌اعتماد ما:
+🌐 betinja.bet
+🌐 betinja.bet
+کانال بونوس های رایگان g9
+@betinjabet
 </div>
 
-## tasiyanc — post 8832
-
-<div align="center"><img src="files/post_8832_tasiyanc_8832.jpg" alt="Photo"></div>
+## tasiyanc — post 8858
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-پست جدید مالک تلگرام پاول دروف توی چنل تلگرامش:
-
-عکس خودشو گذاشته نوشته به من میگن تروریست.
-بعد به طالبان میگن شرکای تجاری😂
-⭐ @TASIYANC ✅
-</div>
-
-## tasiyanc — post 8826
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ اختصاصی نامحدود اینجکتور📶
-
-مناسب گیم ، وبگردی ، دانلود ، پایداری بالا
-
-سرور سرعتی‌ لوکیشن ترکیه و ایتالیا 💥
-
-دانلود برای اندروید 🕹
-
-دانلود برای آیفون  📱
-
-آموزش اتصال ⛓
-
-اتصال امن برای همه 🇮🇷
-
-✔️ @TASIYANC 💠
+⚡𝐓𝐀𝐒𝐈𝐘𝐀𝐍_𝐕𝐈𝐏_𝐌𝐔𝐋𝐓𝐈⚡.npvt
 </div>
 

@@ -1,66 +1,176 @@
 # آرشیو کانال tasiyanc - صفحه 57
 
-📅 آخرین بروزرسانی: 1405/10/12 06:42
+📅 آخرین بروزرسانی: 1405/10/12 13:52
 
 ---
 
-## tasiyanc — post 10873
-
-<div align="center"><img src="files/post_10873_tasiyanc_10873.jpg" alt="Photo"></div>
+## tasiyanc — post 10893
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📢 تورنمنت پاییزی بری بت؛ 5️⃣🔣1️⃣ میلیارد تومان جایزه! 🏆
+🔵پشمی دیگه نمونده بریزه / دنیا داره پیشرفت می‌کنه ماشین پرنده میسازه و کلی چیز دیگه ، صداوسیمای ملی ما « خر » آورده وسط پخش زنده دارن شیرشو میدوشن!
 
-🙂 فقط 3️⃣ روز دیگر فرصت دارید از جوایز این تورنمنت بهره مند شوید 👾
-
-🃏 پاییز رو با یک رقابت داغ در کازینوی زنده Creedroomz شروع کن! 🎰
-
-🎁 هر هفته 0️⃣5️⃣7️⃣ میلیون تومان جایزه نقدی
-⏰ ۱ تا ۱۵ اکتبر
-🏆 جایزه برای 0️⃣5️⃣ نفر برتر
-👾 هرچه گردش مالی بیشتر، امتیاز بیشتر!
-
-🥳 بازی کن، امتیاز بگیر و برای جایزه‌های پاییزی رقابت کن!🛍
-
-🏢 ورود به سایت 👇
-⭐️ https://leworkcihsa.shop/fa/affiliates/?btag=914641_l303106
-
-✈️ کانال رسمی ما در تلگرام 👇🅰24
-⭐️ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 10871
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-درود بر دوستان و همراهان همیشگی
-
-درصورت شروع جنگ و قطعی نت به احتمال زیاد ۵ ادمین بگیرم و روبیکا رو دوباره راه بندازم و رایگان وصلتون کنم بدون گرفتن یک گران پول مثل دفعات قبل ❤️ فعلا چنل اصلی تاسیان داشته باشید اطلاع رسانی میشه
-</div>
-
-## tasiyanc — post 10870
-
-<div align="center"><video src="files/post_10870_tasiyanc_10870.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10870_tasiyanc_10870.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵روایت پشم افکن/ 10 بار بارداری برای دختری متولد 1385 !
-
-طبق روایت خانم دکتر، این دختر تاکنون ۳ سقط جنین و ۴ زایمان طبیعی داشته و حالا خودش را برای سومین سزارین آماده می‌کند!
-یعنی دختری که هنوز به ۲۰ سالگی نرسیده، چنین تجربه‌ای از بارداری و زایمان داشته است!
+استودیو رو با طویله اشتباه گرفتن؟! بعد انتظار دارن مردمم بشینن این محتوای سسشر نگاه کنن!
 
 ⚡ @Tasiyanc
 </div>
 
-## tasiyanc — post 10869
+## tasiyanc — post 10892
+
+<div align="center"><video src="files/post_10892_tasiyanc_10892.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10892_tasiyanc_10892.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G24🅰 🛒 ورود به سایت 👇 ✅ https://leworkcihsa.shop/fa/affiliates/…
+🔵امروز October 18، روزِ عزیزترین آدم زندگیمونه.
+
++ بفرست واسه کسی که برات مهمه
+
+⚡ @Tasiyanc
 </div>
 
-## tasiyanc — post 10868
+## tasiyanc — post 10891
 
-<div align="center"><img src="files/post_10868_tasiyanc_10868.jpg" alt="Photo"></div>
+<div align="center"><video src="files/post_10891_tasiyanc_10891.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10891_tasiyanc_10891.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵با دیدن این پشماتون دیگه ۱۰۰٪ می‌ریزه / دیشب تو تجمعات دلار فیک آتیش زدن و شعار مرگ بر دلار آمریکایی دادن مداح‌ میگه این کاغذ زندگی مردم رو نابود کرده!
+
+نابغه‌های اقتصاد! مشکل کاغذ دلاره یا سیاستی که با آمریکا شاخ‌به‌شاخ می‌شه؟ بعد هزینه‌ی عربده‌کشی‌های شمارو باید ما مردم معمولی بدیم
+با آمریکا گنده‌گویی می‌کنید، سفره‌ی مردم رو کوچک می‌کنید سر همین یه تیکه کاغذ ۵۰۰ درصد تورم کردید تو پاچه مردم بدبخت، بعد با سوزوندن دلار تقلبی ادای پیروزها رو درمیارید؟!
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 10890
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ ملوان - تراکتور 🌎 ساعت ۱۷:۰۰ ⚽️ سپاهان - شمس آذر قزوین 🌎 ساعت ۱۷:۳۰ ﻿ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! …
+</div>
+
+## tasiyanc — post 10889
+
+<div align="center"><img src="files/post_10889_tasiyanc_10889.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet
+
+🔥 مسابقات امروز 👍
+
+⚽️ ملوان - تراکتور
+🌎 ساعت ۱۷:۰۰
+⚽️ سپاهان - شمس آذر قزوین
+🌎 ساعت ۱۷:۳۰
+﻿
+💸 ضرایب ویژه و رقابتی
+⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
+
+🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
+
+✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
+🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
+
+کانال سایت:
+✅ https://t.me/BerryBetOfficial
+آدرس سایت:🅰r26
+🔗 https://rwqteyxoof.shop/fa/affiliates/?btag=914641_l303106
+</div>
+
+## tasiyanc — post 10888
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+#معرفی صرافی ایرانی
+
+🔵 این روزها که بحث تحریم صرافی‌ها و محدودیت دسترسی به دارایی‌های دیجیتال داغ شده، انتخاب محل مناسب برای تبدیل ارز اهمیت بیشتری پیدا کرده.
+پیشنهاد شخصی من برای تبدیل و معامله‌ی دارایی‌های دیجیتال، صرافی تبدیل هست. البته پیشنهاد می‌کنم مثل هر پلتفرم دیگه‌ای، قبل از استفاده شرایط و ریسک‌هاش رو بررسی کنید.
+
+🔗 https://tabdeal.org/
+
+
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 10887
+
+<div align="center"><video src="files/post_10887_tasiyanc_10887.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10887_tasiyanc_10887.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 یه شرکت چینی برای تبلیغ نوار بهداشتی، همچین شاهکاری ساخته که شدیداً وایرال شده و فروشش ترکونده!
+
+
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 10886
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📍🏢باشگاه کاربران رویال📍🏢 🦁به جمع کاربران لوکس ما بپیوندید🦁 ❤️‍🔥بری‌بت❤️‍🔥 😌از انواع امکانات باشگاه رویال بهره‌مند شوید.😌 🌟خدمات پشتیبانی اختصاصی دریافت نمایید.🌟 💡به بونوس‌های فوری دسترسی پیدا کنید.🚩 🔔درصد بیشتری بازگشت نقدی بگیرید.🍸 💻 ورود به سایت 👇 ⚫️ …
+</div>
+
+## tasiyanc — post 10885
+
+<div align="center"><video src="files/post_10885_tasiyanc_10885.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10885_tasiyanc_10885.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📍🏢باشگاه کاربران رویال📍🏢
+🦁به جمع کاربران لوکس ما بپیوندید🦁
+❤️‍🔥بری‌بت❤️‍🔥
+
+😌از انواع امکانات باشگاه رویال بهره‌مند شوید.😌
+🌟خدمات پشتیبانی اختصاصی دریافت نمایید.🌟
+💡به بونوس‌های فوری دسترسی پیدا کنید.🚩
+🔔درصد بیشتری بازگشت نقدی بگیرید.🍸
+
+💻 ورود به سایت 👇
+⚫️ https://rwqteyxoof.shop/fa/affiliates/?btag=914641_l303106
+🦁 کانال تلگرام: 🅰25
+⚫️https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 10884
+
+<div align="center"><video src="files/post_10884_tasiyanc_10884.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10884_tasiyanc_10884.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵پشماتون بریزه / ماجرای عجیب خیانت زن به شوهر پزشک ـ جراحش و گرفتن ۲۰ میلیارد تومان مهریه!
+
+• وکیل فریبا: فریبا و علی ۶ ماه بصورت پنهانی در پشت بام خونه رابطه جنسی برقرار میکردن که آخرش فریبا پیشنهاد میده از همسرم و همسرت طلاق بگیر باهم باشیم
+•در نهایت فریبا 20 میلیارد تومان مهریه گرفت و به علی میده؛ غافل از اینکه این سناریو اخاذی از قبل توسط همسر علی برنامه ریزی شده بود ،
+•علی و همسرش بعد دریافت پول سریع از ایران فرار میکنن و از ترکیه با فریبا تماس میگیرن میگن خسته نباشی کسخلت کردیم
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 10883
+
+<div align="center"><video src="files/post_10883_tasiyanc_10883.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10883_tasiyanc_10883.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 صداوسیما وقتی می‌بینه ایلان ماسک ماشین پرنده ساخته، سریع کارشناس میاره که بگه: «چیز خاصی نیست!»
+
+داداش شما اول یه ماشین بساز که وسط اتوبان خاموش نشه، بعد بیا درباره ماشین پرنده تسـلا نظر کارشناسی بده ...
+کلاً تو این مملکت هرچی رو نداریم، به جاش می‌گیم چیز مهمی نیست!
+
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 10882
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G25🅰 🛒 ورود به سایت 👇 ✅ https://rwqteyxoof.shop/fa/affiliates/?…
+</div>
+
+## tasiyanc — post 10881
+
+<div align="center"><img src="files/post_10881_tasiyanc_10881.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
@@ -74,75 +184,68 @@
 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
 
 🕔 همین حالا ثبت‌نام کن
-G24🅰
+G25🅰
 🛒 ورود به سایت 👇
-✅ https://leworkcihsa.shop/fa/affiliates/?btag=914641_l303106
+✅ https://rwqteyxoof.shop/fa/affiliates/?btag=914641_l303106
 
 ⚡️ کانال رسمی ما در تلگرام 👇
 ✅ https://t.me/BerryBetOfficial
 </div>
 
-## tasiyanc — post 10867
+## tasiyanc — post 10880
 
-<div align="center"><video src="files/post_10867_tasiyanc_10867.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10867_tasiyanc_10867.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><img src="files/post_10880_tasiyanc_10880.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 این چوپان اهل خراسان شمالی یه کوزه سکه طلا پیدا کرده، تحویل داده و با افتخار هم تعریف می‌کنه!
+حرکت پشم افکن دیگر از آموزش‌پرورش
 
-+بعضیا انقدر خنگن که اگه حماقت طلا بود، خودشون یه گنج ملی بودن!
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 10866
-
-<div align="center"><video src="files/post_10866_tasiyanc_10866.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10866_tasiyanc_10866.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵پشماتون فر بخوره / زن متاهل ایرانی که بازیگر فیلم‌های پورن بود با تتو های بدنش لو رفت !
-زن متأهلی که مخفیانه از طریق فیلم‌های پورن درآمدزایی می‌کرد، وقتی همسرش قضیه رو میفهمه با ویدیویی از خودش روبه‌رو میشه، همه‌چیز را انکار میکنه؛ تا اینکه تتوهای بدنش هویتش را لو میدن!
-یه بچه هم داشتن که با آزمایش DNA مشخص میشه باباش مرده نیست ، در نهایت فرار زن به دبی و ماندن مرد با شکایت و حقیقتی که زندگی‌اش را زیرورو کرد…
+🔵ظاهراً «آخوندک» هم زیادی حساسیت‌برانگیز بوده، تغییرش دادن به «راهِبَک»!
+وقتی به‌جای حل مشکلات کشور، دغدغه اینه که مبادا اسم یه حشره به کسی بربخوره!
 
 ⚡ @Tasiyanc
 </div>
 
-## tasiyanc — post 10865
+## tasiyanc — post 10879
 
-<div align="center"><img src="files/post_10865_tasiyanc_10865.jpg" alt="Photo"></div>
+<div align="center"><video src="files/post_10879_tasiyanc_10879.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 جنایتی تازه که مشهد رو در شوک فرو برد!
-
-یه دختر ۱۶ ساله به اسم یگانه حسین‌زایی توی مشهد، به فجیع‌ترین شکل ممکن توسط شوهرش به قتل رسید!
-تمام انگشتای یگانه و استخوان‌های دستش خرد شده بود! همچنان شوهرش با کابل جوری کتکش زده بود که کل بدنش کبود بود و چهره‌اش قابل تشخیص نبود!
-یگانه رو از ۱۰ سالگی به عقد پسرعمه‌اش درآورده بودن. یگانه از سه سالگی پدرشو از دست داد و مادرشم یگانه رو به مادر و پدربزرگش سپرد و خودش ازدواج کرد!
-پدربزرگِ یگانه وقتی فوت شد، اموالش به یگانه رسید، برای همین پسر عمه‌اش، باهاش ازدواج کرد تا اموالش رو بالا بکشه!
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 10864
-
-<div align="center"><video src="files/post_10864_tasiyanc_10864.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10864_tasiyanc_10864.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><a href="files/post_10879_tasiyanc_10879.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-همین حالا ثبت‌ نام کنید و از بونوس های جدید ما لذت ببرید
-💵
-🛍
-👆
+🔵 سازمان ملل هم نمی‌تونست این‌جوری داماد رو خلع‌سلاح کنه!
+
+مهریه و شروط عقد این عروس رسماً پکیج کامل تصاحب داماده:
+یه سرویس طلای کامل
+444 سکه تمام بهار آزادی
+تمام وسایل خونه
+نصف هر ملکی و املاکی و ماشین که بعد از ازدواج بخره
+تمام حقوقی مثل حق مسکن و حق طلاق برای عروس!
+فقط قلاده و دهن‌بند آقا داماد از قلم افتاده؛ وگرنه قرارداد از این کامل‌تر نمی‌شد!
+
+
+⚡ @Tasiyanc
 </div>
 
-## tasiyanc — post 10863
+## tasiyanc — post 10878
 
-<div align="center"><img src="files/post_10863_tasiyanc_10863.jpg" alt="Photo"></div>
+<div align="center"><video src="files/post_10878_tasiyanc_10878.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10878_tasiyanc_10878.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet 
+🔥 مسابقات امروز 
+👍 ⚽️ اسپانیول - اتلتیکو مادریو 
+🌎 ساعت ۱۵:۳۰ ⚽️ رئال بتیس - بارسلونا 
+🌎 ساعت ۲۰:۰۰ ﻿ 
+💸 ضرایب ویژه و رقابتی 
+⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 
+🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر…
+</div>
+
+## tasiyanc — post 10877
+
+<div align="center"><img src="files/post_10877_tasiyanc_10877.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ⚡ بری بت | BerryBet
@@ -151,13 +254,12 @@ G24🅰
 🔥 مسابقات امروز 
 👍
 
-⚽️ اینتراخت فرانکفورت - کلن
+⚽️ اسپانیول - اتلتیکو مادریو
 
-🌎 ساعت ۲۲:۰۰
-⚽️ دپورتیوولاکرونیا - لوانته
+🌎 ساعت ۱۵:۳۰
+⚽️ رئال بتیس - بارسلونا
 
-🌎 ساعت ۲۲:۳۰
-
+🌎 ساعت ۲۰:۰۰
 ﻿
 
 💸 ضرایب ویژه و رقابتی
@@ -175,139 +277,50 @@ G24🅰
 کانال سایت:
 
 ✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r24
+آدرس سایت:🅰r25
 
-🔗 https://leworkcihsa.shop/fa/affiliates/?btag=914641_l303106
+🔗 https://rwqteyxoof.shop/fa/affiliates/?btag=914641_l303106
 </div>
 
-## tasiyanc — post 10862
-
-<div align="center"><video src="files/post_10862_tasiyanc_10862.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10862_tasiyanc_10862.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+## tasiyanc — post 10876
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵بنابر اعلام ترامپ مادر تمام بمب‌ها یا GBU-43 غیر هسته ای رو قراره در حمله به ایران استفاده کنن
+🔵پشمی براتون نمی‌مونه بخونید / همسرش را به ۱۴ تکه تقسیم کرد؛ خانواده مقتول هم رضایت دادند!
 
-از صبح رسانه‌های بین‌المللی، خبری مبنی بر این منتشر کردن که آمریکا قصد داره توی جنگ پیش رو با ایران، از این بمب استفاده کنه!
-این بمب، سنگین ترین بمبه غیر هسته‌ای و شامل ۸.۵ تُن مواد منفجره‌اس! در دو جنگ اخیر، آمریکا معمولا با بمب‌های یک تنی مراکز نظامی رو مورد هدف قرار می‌داد!
-این یعنی شدت و انفجار چندین برابری نسبت به بمب‌های قبلی که تا حالا مثلش رو ندیدید!
-توی سال ۲۰۱۷، آمریکابا این بمب افغانستان رو مورد حمله قرار داد که میتونین شدت انفجار وحشتناکش رو ببینین!
+•مردی که همسرش را به اتهام خیانت به قتل رسانده و جسدش را تکه‌تکه کرده و داخل چمدان گذاشته بود، چند روز بعد خودش را در تهران به پلیس معرفی کرد.
+
+•اما شوکه‌کننده‌ترین بخش ماجرا، واکنش خانواده مقتول بود!
+قاتل پیش از جنایت، مدارکی از خیانت‌های همسرش جمع‌آوری کرده و به خانواده او داده بود. خانواده هم بارها به دخترشان تذکر داده بودند.
+اما وقتی پلیس خبر قتل دخترشان را به آن‌ها داد، همون لحظه اعلام رضایت کردند!
+حالا قاتل به‌دلیل جنبه عمومی جرم در زندان است و طبق روایت منتشرشده، احتمال آزادی او مطرح شده است.
+« منبع : وحید ناصری بازپرس دادسرای جنایی تهران »
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 10875
+
+<div align="center"><video src="files/post_10875_tasiyanc_10875.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10875_tasiyanc_10875.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵خودروی پرنده تسلا بالاخره رونمایی شد!
+
+​ایلان ماسک از نسل جدید Tesla Roadster پرده‌برداری کرد؛ خودرویی با تکنولوژی اسپیس‌ایکس که در رویداد رونمایی رسماً پرواز کرد و از روی چند ماشین گذشت!
+
+​💖 خلاصه مشخصات:
+💖 شتاب ۰ تا ۹۶: زیر ۱ ثانیه
+💖 فناوری: پیکره و پیشران‌های موشکی اسپیس‌ایکس
+💖زمان عرضه: سال ۲۰۲۸
+
 
 ⚡ @Tasiyanc
 </div>
 
-## tasiyanc — post 10861
-
-<div align="center"><video src="files/post_10861_tasiyanc_10861.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10861_tasiyanc_10861.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵مراسم های ختم پشم‌افکن با سبک‌های جدید در بالاشهر تهران!!
-
-مراسم سوگواری در ایران، به‌ویژه در تهران، در حال تجربه تغییراتی در شیوه برگزاری و پوشش شرکت‌کنندگانِ.!!!
-
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10860
+## tasiyanc — post 10874
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 📢 تورنمنت پاییزی بری بت؛ 5️⃣🔣1️⃣ میلیارد تومان جایزه! 🏆 🙂 فقط 3️⃣ روز دیگر فرصت دارید از جوایز این تورنمنت بهره مند شوید 👾 🃏 پاییز رو با یک رقابت داغ در کازینوی زنده Creedroomz شروع کن! 🎰 🎁 هر هفته 0️⃣5️⃣7️⃣ میلیون تومان جایزه نقدی ⏰ ۱ تا ۱۵ اکتبر 🏆 جایزه…
-</div>
-
-## tasiyanc — post 10859
-
-<div align="center"><img src="files/post_10859_tasiyanc_10859.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📢 تورنمنت پاییزی بری بت؛ 5️⃣🔣1️⃣ میلیارد تومان جایزه! 🏆
-
-🙂 فقط 3️⃣ روز دیگر فرصت دارید از جوایز این تورنمنت بهره مند شوید 👾
-
-🃏 پاییز رو با یک رقابت داغ در کازینوی زنده Creedroomz شروع کن! 🎰
-
-🎁 هر هفته 0️⃣5️⃣7️⃣ میلیون تومان جایزه نقدی
-⏰ ۱ تا ۱۵ اکتبر
-🏆 جایزه برای 0️⃣5️⃣ نفر برتر
-👾 هرچه گردش مالی بیشتر، امتیاز بیشتر!
-
-🥳 بازی کن، امتیاز بگیر و برای جایزه‌های پاییزی رقابت کن!🛍
-
-🏢 ورود به سایت 👇
-⭐️ https://leworkcihsa.shop/fa/affiliates/?btag=914641_l303106
-
-✈️ کانال رسمی ما در تلگرام 👇
-⭐️ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 10858
-
-<div align="center"><video src="files/post_10858_tasiyanc_10858.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10858_tasiyanc_10858.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 دیروز یه کشتی تو تنگه هرمز که پر از کانتینر موبایل آیفون و ادکلن بود رفت روی مین سپاه و منفجر شد.
-
-حالا مردم ایران ریختن اونجا و هر چی آیفون و ادکلن هست رو دارن غنیمت برمیدارن و با خودشون میارن داخل کشور.
-طبق گفته برخی منابع، یه ایرانی با خودش 300 تا آیفون و 1000 تا ادکلن آورده!
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10857
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-. ⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐 اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦 📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇 https://t.me/+EhV1Lz5aPVVlNWI0 https://t.me/+EhV1Lz5aPVVlNWI0 🎯نمونه سود…
-</div>
-
-## tasiyanc — post 10856
-
-<div align="center"><img src="files/post_10856_tasiyanc_10856.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-.
-⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐
-
-اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦
-
-📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇
-
-https://t.me/+EhV1Lz5aPVVlNWI0
-https://t.me/+EhV1Lz5aPVVlNWI0
-
-🎯نمونه سود 5 ملیونی ما از میکس فوتبال اروپا💵🅰g23
-</div>
-
-## tasiyanc — post 10855
-
-<div align="center"><video src="files/post_10855_tasiyanc_10855.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10855_tasiyanc_10855.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو وایرال شده / دیروز توی مشهد مَردی به مناسبت روز دختر، لندکروزِ 70 میلیارد تومنی رو برده بود جلوی یه مدرسه دخترونه تا اونا هرچیزی را که دلشون می‌خواد با ماژیک روی ماشین بِکشن...
-
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10854
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-برد دیناموزاگرب Odd:1.98 @Aron_tip
-</div>
-
-## tasiyanc — post 10853
-
-<div align="center"><img src="files/post_10853_tasiyanc_10853.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-برد دیناموزاگرب
-Odd:1.98
-@Aron_tip
 </div>
 

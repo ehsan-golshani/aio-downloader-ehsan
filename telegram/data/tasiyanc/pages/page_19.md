@@ -1,73 +1,109 @@
 # آرشیو کانال tasiyanc - صفحه 19
 
-📅 آخرین بروزرسانی: 1405/10/12 06:42
+📅 آخرین بروزرسانی: 1405/10/12 13:52
 
 ---
 
-## tasiyanc — post 11732
-
-<div align="center"><img src="files/post_11732_tasiyanc_11732.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨فوری، مهاجرانی سخنگوی دولت:
-
-با توجه به شیوع آنفولانزا و مدیریت مصرف انرژی، فردا [چهارشنبه] تمام مدارس، دانشگاه‌ و ادارات سراسر کشور تعطیله.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11731
-
-<div align="center"><video src="files/post_11731_tasiyanc_11731.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11731_tasiyanc_11731.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-اسپایدرمن🤩 اینو ببینه برگاش میریزه
-
-یه هموطن تو طبقه ۱۹، با پای برهنه و کفی اومده این ور پنجره، داره شیشه‌ی خونشو پاک میکنه😐
-
-یه بزار بمیرم راحت شم خاصی تو کاراشه
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11730
-
-<div align="center"><video src="files/post_11730_tasiyanc_11730.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11730_tasiyanc_11730.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 اقدام بوکسور سابق برای نجات مهماندار در جریان گروگان‌گیری در فرودگاه آلماتی
-
-موسی عبدالرحیم، بوکسور سابق ۵۲ ساله، در جریان حادثه گروگان‌گیری در فرودگاه آلماتی قزاقستان🇰🇿 ، داوطلب شد تا جای مهمانداری را که از سوی فرد مهاجم با چاقو تهدید می‌شد، به‌عنوان گروگان بگیرد.
-
-او سپس با دستان خالی برای خلع سلاح مهاجم اقدام کرد و تیغه چاقو را از دست او خارج کرد و پلیس هم وارد عمل شد فرد مهاجم بازداشت شد
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11729
+## tasiyanc — post 11758
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
 
 🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
-#شرطبندی r17🅰
+#شرطبندی
 📰 آموزش شارژ حساب با کریپتو
 📰 آموزش شارژ حساب ریالی در ریتزوبت
 </div>
 
-## tasiyanc — post 11728
+## tasiyanc — post 11757
 
-<div align="center"><img src="files/post_11728_tasiyanc_11728.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_11757_tasiyanc_11757.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🏀🏐🎾پیشبینی ورزشی و کازینو❤️♠️🎲
+💯😉👈فقط سایت معتبر و مطمئن ریتزوبت
+
+⭐️ 🟥🟥🟥🟥 بونوس اولین واریز
+👑 🟥🟥🟥🟥 ورزشی یکشنبه‌ ها
+
+💰درگاه کارت به کارت امن ریالی برای کاربران ایرانی
+🔄ضرایب رقابتی با سایت های جهانی
+👑داشتن گواهی نامه های معتبر اروپایی ریتزوبت
+🙂اپشن‌های جذاب و کامل بازی و فوتبال
+⭐پشتیبانی ۲۴ ساعته🏪
+⭐️انواع روش‌های شارژ
+
+👾اپلیکیشن موبایل برای اندروید👾
+
+🔐قدیمی با سالها سابقه درخشان و عالی👍
+
+💎ثبتنام کن، سرمایتو چندبرابر کن👇
+🌐 https://RitzoBet.com
+18🅰
+🌐پشتیبان فارسی سایت ریتزوبت 👇
+✅ @RitzoBetsupports
+</div>
+
+## tasiyanc — post 11752
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨 فوری / آیزونکوت توافق‌نامه تشکیل دولت اسراییل رو امضا کرد و فردا سوگندنامه نخست‌وزیری را اجرا خواهد کرد
+
+نتانیاهو رسما کنار رفت
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11751
+
+<div align="center"><img src="files/post_11751_tasiyanc_11751.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+شاهزاده رضا پهلوی:
+میخوایم یه سالگرد باشکوه برای جاویدنام های ۱۸ و ۱۹ دی بگیریم. دارم براش برنامه ریزی میکنم.
+
+
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11750
+
+<div align="center"><img src="files/post_11750_tasiyanc_11750.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+یکی از عجیب ترین پرونده های ایران:
+‌
+۱۳ سال پیش یعنی در سال ۱۳۹۲ یه پسر بچه به اسم «محمد امین وکیلی» در شهر «نقاب» خراسان رضوی، جلوی خونشون ربوده میشه.
+۲۴ ساعت بعد رباینده با خانواده تماس میگیره و اطلاع میده که در ازای ۵۰ میلیون تومن، بچه رو برمیگردونه
+در نهایت متهم به اسم «براتعلی» توی اسفراین توسط پلیس دستگیر میشه اما همون لحظه از ترس سکته میکنه و میمیره؛ بدون اینکه بگه محمد امین کجاست
+‌
+پسر بچه‌ای که تا به الان هم اثری ازش پیدا نشده و حتی خانواده‌اش از زنده یا مرده بودنش اطلاع ندارن.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11749
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
+
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
+#شرطبندی
+📰 آموزش شارژ حساب با کریپتو
+📰 آموزش شارژ حساب ریالی در ریتزوبت
+</div>
+
+## tasiyanc — post 11748
+
+<div align="center"><img src="files/post_11748_tasiyanc_11748.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ⚡️ ریتزوبت  ⚙️ آنلاین، آسان، مطمئن
 
-‌‌‌‌‌ 🔥منچسترسیتی_بارسلونا🔥
+‌‌‌‌‌ 🔥آرسنال_رئال مادرید🔥
 ⚽️🔥کسب‌درآمد با پیشبینی فوتبال 🔥⚽️
 
 🔹در سایت معتبر ریتزوبت🔹
@@ -84,226 +120,235 @@
 
 💎ثبتنام کن، سرمایتو چندبرابر کن👇
 🌐 https://RitzoBet.com
-
+G18🅰
 🌐پشتیبان فارسی سایت ریتزوبت 👇
 🟢@RitzoBetsupports
 </div>
 
-## tasiyanc — post 11727
+## tasiyanc — post 11747
 
-<div align="center"><video src="files/post_11727_tasiyanc_11727.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+<div align="center"><video src="files/post_11747_tasiyanc_11747.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-<div align="center"><a href="files/post_11727_tasiyanc_11727.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨شاید جالب باشه بدونید که فقط خانم‌ها ساعت بیولوژیکی ندارن؛ آقایون هم با افزایش سن، قدرت باروری و کیفیت اسپرمشون به‌تدریج کاهش پیدا می‌کنه.
-
-هرچقدر سن پدر بالاتر بره، احتمال بروز تغییرات ژنتیکی در اسپرم بیشتر می‌شه و در نتیجه، خطر بعضی بیماری‌ها و اختلالات در فرزند هم می‌تونه افزایش پیدا کنه.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11726
-
-<div align="center"><video src="files/post_11726_tasiyanc_11726.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11726_tasiyanc_11726.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><a href="files/post_11747_tasiyanc_11747.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-مردم شریف ایران این دو تا احمق بلاگر رو به Bmw رسوندن :)
+تنها جایی که ما پسرا با نظر پدر خودآزاری ایران موافقیم :
 
-مجددا میگم دم مردم فهیم😂 ایران گرم که با بازدید بالای استوری ها به پولدار شدن این کودن ها کمک میکنن و خودشونم تو حسرت یه ۲۰۷ یا پرشیا هستن .
+دیت اول غذا سفارش بدیم؟
+پدر خودازاری ایران: دیت اول غذا سفارش نمیدن، فقط قهوه!
 
-ایران هیچوقت درست نمیشه
-﻿
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11725
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰16 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11724
-
-<div align="center"><img src="files/post_11724_tasiyanc_11724.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷
-
-🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
-5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰16
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11723
-
-<div align="center"><img src="files/post_11723_tasiyanc_11723.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-پشماتون بریزه / یه دختر چینی🇨🇳 با درد وحشتناک شکم به اورژانس مراجعه کرد و به دکترا گفت چند روزه نتونسته مدفوع کنه و احساس می‌کنه شکمش داره می‌ترکه!
-
-دکترا اول فکر کردن با یه یبوست شدید طرفن، اما وقتی ازش عکس رادیولوژی گرفتن، از چیزی که دیدن شاخ درآوردن ، دختره یه شیشه نوشابه کوکاکولا رو تو خودش فرو کرده بوده و تحت عمل جراحی قرار گرفت
 
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11721
+## tasiyanc — post 11746
 
-<div align="center"><video src="files/post_11721_tasiyanc_11721.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+<div align="center"><video src="files/post_11746_tasiyanc_11746.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-<div align="center"><a href="files/post_11721_tasiyanc_11721.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><a href="files/post_11746_tasiyanc_11746.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو های عجیب نیلی افشار اکس پویان مختاری که جدیدا تو اون*لی فنز مشغول بکار جنـ*دگی شده
+🔴تو عراق🇮🇶 یه رستوران به اسم «کص ام‌کلثوم» باز شده و از دیروز تا حالا هموطنان پیجش رو ترکوندن😂
 
-مشاهده رسانه ها
+در اصلش کَص هست یعنی ساندویچ
+
+💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11720
-
-<div align="center"><video src="files/post_11720_tasiyanc_11720.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11720_tasiyanc_11720.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+## tasiyanc — post 11745
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-قسمتی از وضعیت اسفبار جامعه...
+❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
 
-مرد بعد از ۲۰ سال فهمیده عقیم بوده و از همون اول امکان بچه‌دار شدن نداشته؛ اما زنی که باهاش زندگی می‌کرده، با یکی از آشنایان رابطه داشته و سه بچه رو به اسم اون مرد جا زده!
-۲۰ سال طرف پدری کرده، زحمت کشیده و عشق ورزیده، در حالی که این زن جنده، تمام این سال‌ها با دروغ و خیانت زندگی‌ش رو به بازی گرفته!
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
+#شرطبندی
+📰 آموزش شارژ حساب با کریپتو
+📰 آموزش شارژ حساب ریالی در ریتزوبت
+</div>
 
+## tasiyanc — post 11744
+
+<div align="center"><img src="files/post_11744_tasiyanc_11744.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️⭕️. ⭕️⭕️. ⭕️⭕️
+
+میدونستی یک بار شارژ کنی
+،دوبار شارژ میشی⁉️😎
+
+🪐اولین پلتفرم جهانی و اسپانسر لیگ هلند
+🪐واریز آنی با کریپتو
+🪐 تسویه‌حساب سریع و مطمئن
+🪐 دسترسی آسان و بدون دردسر
+🪐 محیط حرفه‌ای برای شرط‌بندی و کازینو
+
+⚡️ بونوس 0️⃣0️⃣1️⃣🔤بونوس اولین واریز
+⚡️ بونوس 0️⃣0️⃣1️⃣🔤 ورزشی یکشنبه‌ ها
+⚡️ آپشن های متنوع با ضریب بالا
+
+🚀 همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
+
+👾 اپلیکیشن موبایل برای اندروید 👾
+
+🌐 https://RitzoBet.com
+🅰r18
+🛩پشتیبان فارسی سایت ریتزوبت 👇
+📱 @RitzoBetsupports
+</div>
+
+## tasiyanc — post 11743
+
+<div align="center"><img src="files/post_11743_tasiyanc_11743.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دختران ایران🇮🇷، تاریخ‌ساز شدند!
+
+برای نخستین بار، دختران پرافتخار ایرانی موفق شدند مدال طلای مسابقات جهانی نجات‌غریق را کسب کنند 🥇
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11742
+
+<div align="center"><video src="files/post_11742_tasiyanc_11742.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11742_tasiyanc_11742.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+این یکی از جذاب‌ترین ویدیوهاییه که امروز می‌بینی!
+
+این دختر کوچولو روزش رو نه با گوشی و PS5، بلکه با حیوانات، طبیعت و زندگی واقعی می‌گذرونه.
+ما هزاران سال در دل طبیعت، با تحرک، ارتباط با حیوانات و تعامل مستقیم با دنیای اطرافمون زندگی کردیم. سبک زندگی مدرن خیلی سریع تغییر کرده، اما نیازهای عمیق بدن و ذهن ما لزوماً باهاش تغییر نکرده.
 
 💋 ﻿@Tasiyanc
 </div>
 
-## tasiyanc — post 11719
+## tasiyanc — post 11741
 
-<div align="center"><img src="files/post_11719_tasiyanc_11719.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_11741_tasiyanc_11741.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚽️ دنیای گسترده رقابت‌های ورزشی در بت‌فوروارد! ⚽️
+🔥 می‌دونستید تیپیسترهای برتر تیپ رادار در هفته گذشته چند فرم وین ثبت کردند؟
 
-⏩ با پوشش بیش از ۳۵ هزار رقابت ورزشی در هفته و پشتیبانی از بیش از ۱۲۰ نوع رویداد ورزشی، بت‌فوروارد مجموعه‌ای گسترده از مسابقات داخلی و بین‌المللی را در دسترس کاربران قرار داده است.
+🥇 Rezake
+📝 تعداد فرم‌های ثبت‌شده: ۱۰
+☑️ تعداد فرم‌های وین: ۸
+📊 درصد موفقیت: ۸۰٪
 
-🔥 پوشش لحظه‌ای مسابقات، تنوع چشمگیر بازارهای پیش‌بینی، ضرایب متنوع و شگفت‌انگیز، در کنار ابزارهای پیشرفته تحلیل فوتبال، تجربه‌ای جامع و حرفه‌ای در بخش ورزشی بت‌فوروارد برای شما فراهم می‌کنند.
+🥈 Alitipster
+📝 تعداد فرم‌های ثبت‌شده: ۱۵
+☑️ تعداد فرم‌های وین: ۱۲
+📊 درصد موفقیت: ۸۰٪
 
-👍 همین حالا وارد بت‌فوروارد شوید و با گستردگی رقابت‌های ورزشی و امکانات حرفه‌ای این بخش بیشتر آشنا شوید!
+🥉 Tipster1one
+📝 تعداد فرم‌های ثبت‌شده: ۲۹
+☑️ تعداد فرم‌های وین: ۲۰
+📊 درصد موفقیت: ۶۹٪
 
-👍 ورود به سایت با فیلترشکن
+🚀 مجموعاً ۴۰ فرم وین از ۵۴ فرم ثبت‌شده توسط سه تیپیستر برتر هفته!
+🆔 @TipradarAi
 
-کلیک کنید BetForward.com
-کلیک کنید BetForward.com
+🎯 همین حالا وارد تیپ رادار شوید، و آخرین تیپ های امروز رو ببینید 👇
 
-🟢 دریافت سرورفیلترشکن رایگان
-📹 دانلود مستقیم اپلیکیشن بت‌فوروارد
-🅰g16
-💻 @BetForward
+😀 https://tipradar.ai/fa/football/tips
 </div>
 
-## tasiyanc — post 11718
+## tasiyanc — post 11740
 
-<div align="center"><img src="files/post_11718_tasiyanc_11718.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 آقامیری رئیس مرکز ملی فضای مجازی:
-
-قراره بزودی «اینترنت اسلامی» راه اندازی کنیم، طوری که فضای مجازی رنگ و بوی اسلام بگیره!
-مثلا تصویر حاج قاسم توی خیلی از پلتفرمای خارجی سانسور میشه که اصلا درست نیست.
-یا جوونا روزانه بین ۵-۸ ساعت توی فضای مجازی میچرخن که غیر قابل قبوله. بزودی با طرح «اینترنت اسلامی» ، یه سری محدودیت اعمال میکنیم!
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 11717
-
-<div align="center"><video src="files/post_11717_tasiyanc_11717.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11717_tasiyanc_11717.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><img src="files/post_11740_tasiyanc_11740.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-یه دختر توی قزاقستان🇰🇿 داشت توی خیابون راه می‌رفت که اتفاقی به یه پسر برخورد کرد و همین برخورد ساده تبدیل به دعوا شد! اما چیزی که ماجرا رو جالب‌تر کرد، واکنش رفیق بدلکارش بود که این شاهکار رو خلق کرد :
+🔴 رادان؛ فرمانده نیروی انتظامی:
 
+برخورد با بدحجابی و کافه ها و رستوران هایی که هنجارشکنی میکنن رو شروع کردیم. البته فعلا اول راهیم و به زودی برخوردها شدید میشه.
 
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11716
+## tasiyanc — post 11738
 
-<div align="center"><video src="files/post_11716_tasiyanc_11716.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11716_tasiyanc_11716.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><img src="files/post_11738_tasiyanc_11738.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-«پرویز فلاحتی‌پور» بازیگر معروف سینما امروز بر اثر عفونت ریه ( کرونا ) در سن ۶۹ سالگی فوت کرد
+این بانوی عزیزی که می‌بینید، میستی رابرتز، شهردار سابق شهری در ایالت لوئیزیانای آمریکاست!
 
-این سکانس چند ثانیه ای از این بازیگر خوب رو حتما ببینید
+ماجرا از یه مهمونی شروع شد؛ جایی که این عزیز با دوست ۱۶ ساله پسرش سکـ٬س کرد و پسر نوجوان ازش شکایت کرد.
 
-
+دادگاه محکومش کرد؛ در حالی که با حداکثر ۱۷ سال زندان روبه‌رو بود، حکم نهایی فقط ۹۰ روز حبس و ۵ هزار دلار جریمه شد!
+خوشبختانه این قورمه‌سبزی جاافتاده آمریکایی بعد از ۹۰ روز آب‌خنک خوردن، از زندان آزاد شد!
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11715
+## tasiyanc — post 11737
 
-<div align="center"><video src="files/post_11715_tasiyanc_11715.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11715_tasiyanc_11715.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><img src="files/post_11737_tasiyanc_11737.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴یه پدر حرومزاده، دختر پنج‌ساله‌اش رو می‌فرسته ته چاه ۸۰ متری!
+🚨 سویه جهش‌یافته کرونا🦠 به ۲۴ کشور جهان رسید!
 
-آخه پدر بی‌شرف، اگه اون پایین نفس بچه بگیره، اگه خفه بشه، اگه اتفاقی براش بیفته، کی قراره جواب این جنون رو بده؟! بچه پنج‌ساله رو با چه عقل و منطقی می‌فرستی ته چاه؟!
-این آدم باید از حق سرپرستی بچه محروم بشه.
-وقتی می‌گم جبر جغرافیایی، منظورم دقیقاً همینه؛ کودکی که باید توی پارک و مدرسه و زمین بازی باشه، سر از عمق ۸۰ متری چاه درمیاره!
-بعد همین دختر توی همین چرخه بزرگ می‌شه؛ فردا شاید زودتر از موعد شوهرش بدن، حق انتخاب رو ازش بگیرن و اسم همه این ظلم‌ها رو هم بذارن فرهنگ و سنت!
+نوع جدید ویروس کرونا با نام انگلیسی Perijove و شناسه علمی PJ.2.1، پس از شناسایی در دست‌کم ۲۴ کشور جهان، زیر ذره‌بین نهادهای بهداشتی قرار گرفته است و در بیشتر کشور ها بخاطر این ویروس مدارس و دانشگاه ها تعطیل شده است .
 
+میزان کشندگی چقدر است؟
+تا این لحظه شواهدی مبنی بر افزایش مرگ‌ومیر یا شدت بیماری ناشی از این سویه وجود ندارد. سازمان جهانی بهداشت (WHO) خطر بهداشت عمومی آن را در سطح جهانی متوسط ارزیابی کرده است؛ هرچند اطلاعات بالینی هنوز محدود است و دانشمندان و پزشکان در حال بررسی و تحقیق روی ویروس هستند .
+این سویه دارای حدود ۲۴ تغییر در پروتئین اسپایک است و دانشمندان همچنان در حال بررسی ویژگی‌های آن هستند.
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11714
+## tasiyanc — post 11736
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکشن رسمی سایت دربی بت
+❤️کامل‌ترین و حرفه‌ای ترین اپلیکیشن ما
 
-🌐 DerbyBet.com
-
-💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
-
-🆔 @DerbyBet
+🚀 وقتی شرط ‌هاتون رو توی ریتزوبت ثبت کنین ، علاوه بر ضرایب بالا ، هفتگی با کد های هدیه کسب درآمد میکنید 💚
+#شرطبندی g17🅰
+📰 آموزش شارژ حساب با کریپتو
+📰 آموزش شارژ حساب ریالی در ریتزوبت
 </div>
 
-## tasiyanc — post 11713
+## tasiyanc — post 11735
 
-<div align="center"><img src="files/post_11713_tasiyanc_11713.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_11735_tasiyanc_11735.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
-✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
+⭕️⭕️. ⭕️⭕️. ⭕️⭕️
 
-✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
+میدونستی یک بار شارژ کنی
+،دوبار شارژ میشی⁉️😎
 
-⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
-⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
-⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
-⬅️ برداشت‌های آنی و بدون معطلی
-⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r16
-✅ https://DerbyBet.com
-📩 @Derbybet
+🪐اولین پلتفرم جهانی و اسپانسر لیگ هلند
+🪐واریز آنی با کریپتو
+🪐 تسویه‌حساب سریع و مطمئن
+🪐 دسترسی آسان و بدون دردسر
+🪐 محیط حرفه‌ای برای شرط‌بندی و کازینو
+
+⚡️ بونوس 0️⃣0️⃣1️⃣🔤بونوس اولین واریز
+⚡️ بونوس 0️⃣0️⃣1️⃣🔤 ورزشی یکشنبه‌ ها
+⚡️ آپشن های متنوع با ضریب بالا
+
+🚀 همین حالا ثبت‌نام کن و تجربه‌ای متفاوت از شرط‌بندی آنلاین رو شروع کن.
+
+👾 اپلیکیشن موبایل برای اندروید 👾
+
+🌐 https://RitzoBet.com
+🅰g17
+🛩پشتیبان فارسی سایت ریتزوبت 👇
+📱 @RitzoBetsupports
 </div>
 
-## tasiyanc — post 11712
+## tasiyanc — post 11733
+
+<div align="center"><video src="files/post_11733_tasiyanc_11733.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11733_tasiyanc_11733.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵بیایید از آدمای باغیرت و پر از انگیزه، بلاگر بسازیم و حمایت کنیم !
+ویدیوی وایرال شده از پیرمرد ایرانی که موقع خواستگاری از دوس دخترش به جای زانو زدن جلوی دختره پاهاشو ۱۸۰ باز میکنه.
 
-+دختر هنرمند فومنی با وجود ۹۰ درصد معلولیت، با اراده‌ای ستودنی و دستان هنرمندش ثابت کرده که هیچ محدودیتی نمی‌تونه جلوی، استعداد و تلاش آدم رو بگیره.
-گاهی باید بیشتر از چهره‌های مزخرف و آدمای که دوزاری‌ان، به آدم‌هایی بها بدیم که با تمام سختی‌ها برای رؤیاهاشون می‌جنگن.
-ولی خب اینجا ایرانه ،امثال امیرمحمد ( سنی ناردن گوردیم) بی استعداد دلقک بلاگر میشن و آدمای با استعداد یا مسخره میشن یا توجهی بهشون میشه
-
-
+جنس شلوارش میزون بود واقن👍
 💋 @Tasiyanc
 </div>
 
