@@ -1,22 +1,234 @@
 # آرشیو کانال tasiyanc - صفحه 99
 
-📅 آخرین بروزرسانی: 1405/10/12 02:06
+📅 آخرین بروزرسانی: 1405/10/12 06:42
 
 ---
 
-## tasiyanc — post 9835
-
-<div align="center"><img src="files/post_9835_tasiyanc_9835.jpg" alt="Photo"></div>
+## tasiyanc — post 9860
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-قاتل سریالی ای که باید براش سر تعظیم فرود آورد 💀
+🚨 ترامپ (شاخ توییتر) :
 
-آقای توی عکس اسمش پدرو رودریگزه، و برزیلیه، یه باند خلافکار دوس دختر باردارشو به قتل میرسونن،اونم میفته دنبال این گروه و تمام اعضای این گروه که ۳۰ نفرو بودنو میکشه بعد از این قتل ها میفته زندان و چندین سال از عمرشو تو زندان میمونه
-تو زندان هم ۴۷ زندانی که اکثرشون پدوفیل و یا متجاوز بودن رو هم به قتل میرسونه، با اینکه یک قاتل سریالیه تو برزیل بشدت براش احترام قائلن.
-🩸 @Tasiyanc
+اکنون که این منطقه تحت کنترل ایالات متحده قرار دارد، آیا باید نام تنگه هرمز را به «تنگه ترامپ» تغییر دهیم؟ درست مانند خود آمریکا، این منطقه از همیشه داغ‌تر خواهد بود!
+
+
+💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 9834
+## tasiyanc — post 9859
+
+<div align="center"><img src="files/post_9859_tasiyanc_9859.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨فوری وزارت بهداشت هشدار داد
+
+ویروس جدیدی که مردم درگیرش شدن کروناست که دوباره شیوع پیدا کرده توی کشور!
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 9857
+
+<div align="center"><video src="files/post_9857_tasiyanc_9857.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_9857_tasiyanc_9857.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ  اختلال شکن OpenVpn 
+📶
+
+مناسب برای گیم - دانلود - Gemini & ChatGpt- اینستاگرام 
+📸 یوتوب 
+🎥
+
+آموزش اتصال 
+⛓
+
+دانلود برای اندروید 
+🕹
+
+دانلود برای آیفون
+📱
+
+درصورت ارور چند بار بزنید 
+⭕️
+
+🩸 T.me/Tasiyanc
+</div>
+
+## tasiyanc — post 9856
+
+<div align="center"><video src="files/post_9856_tasiyanc_9856.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_9856_tasiyanc_9856.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨
+🇺🇸 فرماندهی سنتکام به الجزیره درباره برخورد پهباد یا موشک به عروسی :
+
+ما گزارش‌های مربوط به هدف قرار گرفتن یک مراسم عروسی در ایران رو بررسی می‌کنیم و برخلاف سپاه پاسداران، غیرنظامیان رو هدف قرار نمی‌دیم.
+
+
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 9855
+
+<div align="center"><video src="files/post_9855_tasiyanc_9855.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_9855_tasiyanc_9855.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+شاید فکر کنید پسرا دنبال زیبایی و هیکل خوبن‌، ولی تنها چیزی که یه مرد میخواد همچین دختریه که تو هر شرایطی کنارش باشه.
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 9854
+
+<div align="center"><video src="files/post_9854_tasiyanc_9854.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_9854_tasiyanc_9854.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🇩🇪آپ اندروید سایت جهانی Melbet
+💥
+
+
+🎁بونوس ورزشی هر چهارشنبه
+🔥
+
+💸واریز و برداشت متنوع
+💵
+
+⭕️بدون نیاز به فیلتر شکن
+⭕️
+
+
+🎁کد هدیه ثبت نام Melbet90 
+✌️
+
+✔https://t.me/+x60dZGAgXTUxM2U0
+</div>
+
+## tasiyanc — post 9853
+
+<div align="center"><video src="files/post_9853_tasiyanc_9853.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_9853_tasiyanc_9853.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👀دنبال سایت معتبر برای شرطبندی می‌گردید
+⁉️
+
+
+🎲سایت بین المللی و معتبر Melbet
+
+                                 
+👍
+😁
+😊
+🙂
+
+🥇واریز و برداشت ارزی و ریالی
+‼️
+
+🔥بونوس 100% اولین واریز
+‼️
+
+⚽️بونوس ورزشی هرچهارشنبه
+‼️
+
+🆗کازینو و انفجار با ضرایب جهانی
+‼️
+
+
+🎁کد هدیه ثبت نام :Melbet90
+
+
+🇩🇪دانلود اپلیکیشن MELBET
+👉
+
+
+🔗لینک وبسایت
+👉
+
+⭕️جهت استفاده از vpn از IP های آسیایی یا کانادا استفاده کنید.
+🇨🇦 
+🇹🇷
+sg11
+
+✔ https://t.me/+x60dZGAgXTUxM2U0
+</div>
+
+## tasiyanc — post 9849
+
+<div align="center"><video src="files/post_9849_tasiyanc_9849.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_9849_tasiyanc_9849.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 وضعیت تعدادی از خونه های مسکونی کوهستک بعد از حملات دیشبِ آمریکا
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 9848
+
+<div align="center"><video src="files/post_9848_tasiyanc_9848.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_9848_tasiyanc_9848.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دختری که چند وقت قبل سر سفره عقد؛ داماد رو سوپرایز کرد و تمام مهریه‌شو تبدیل به ۱۴ شاخه گل رز کرد؛ پسره طلاقش داد و اونم با ۱۴ تا گل رز طبیعی برگشت خونه باباش.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 9846
+
+<div align="center"><video src="files/post_9846_tasiyanc_9846.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_9846_tasiyanc_9846.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دیروز توی تبریز برای اولین بار ایونت مد و فشن برگزار شد:
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 9845
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+فاجعه اقتصادی هر دلار 218000 طلای ۱۸ عیار 22.500.000 سکه تمام بهار 222.600.000 🩸 @Tasiyanc
+</div>
+
+## tasiyanc — post 9844
+
+<div align="center"><img src="files/post_9844_tasiyanc_9844.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دختره به دوست‌پسرش شک داشته و طی یه حرکت بشدت لاشیانه این پیام رو با شماره ناشناس به دوست‌پسرش داده 😂
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 9843
+
+<div align="center"><video src="files/post_9843_tasiyanc_9843.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_9843_tasiyanc_9843.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دخترا جدیدا یه چالش مد کردن که چهره عملی خودشونو کنار میزارن و برمیگردن به ورژن اصلی خودشون که نسبت به چهره عملی بسیار خوشگل تر هستن
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 9842
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 📲 اپلیکیشن اندروید سایت وی‌پاری 🔥
@@ -26,9 +238,9 @@
 💰آموزش شارژ با ارز دیجیتال
 </div>
 
-## tasiyanc — post 9833
+## tasiyanc — post 9841
 
-<div align="center"><img src="files/post_9833_tasiyanc_9833.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_9841_tasiyanc_9841.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔥 سایت جهانی WePari 🔥
@@ -60,200 +272,74 @@ til.ac/0L4vyJf
 ✅ @Wepari2
 </div>
 
-## tasiyanc — post 9832
-
-<div align="center"><video src="files/post_9832_tasiyanc_9832.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_9832_tasiyanc_9832.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+## tasiyanc — post 9840
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨لحظه ی برخورد موشک به پایگاه آمریکا در اردن
+🔐کانفیگ حجم نامحدود نپسترنت
 
+آموزش اتصال ⛓
+
+دانلود اندروید نسخه جدید  (نصب کنید)
+
+دانلود آیفون نسخه جدید 
+
+
+مناسب دانلود ⬇️ ترید 🤑 اینستاگرام 📸 جمنای 🤖
+
+
+
+🩸 @TASIYANC
+</div>
+
+## tasiyanc — post 9839
+
+<div align="center"><img src="files/post_9839_tasiyanc_9839.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨ترامپ:
+
+دنبال این نیستم ایران رو بکشم به میز مذاکره ؛ این مردم ایران پس کِی میخوان قیام کنن و بجنگن؟
 
 🩸@Tasiyanc
 </div>
 
-## tasiyanc — post 9831
+## tasiyanc — post 9838
 
-<div align="center"><video src="files/post_9831_tasiyanc_9831.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+<div align="center"><video src="files/post_9838_tasiyanc_9838.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-<div align="center"><a href="files/post_9831_tasiyanc_9831.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 تو وکیل آباد مشهد یه ماشین به تجمعات زده ٢٠ نفر کشته و زخمی شدن 
-🩸 @Tasiyanc
-</div>
-
-## tasiyanc — post 9830
-
-<div align="center"><video src="files/post_9830_tasiyanc_9830.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_9830_tasiyanc_9830.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><a href="files/post_9838_tasiyanc_9838.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 خبرگزاری تسنیم:
+🟠علی میررضایی خواننده‌ی معروف مازنی سحرگاه امروز اعدام شد
 
-نیروهای مسلح ایران یکی از بزرگترین عملیات موشکی خود را علیه پایگاه‌ها و منافع آمریکایی در منطقه انجام دادند.
-
++ علی چندی پیش در یکی از کافه ها با یکی درگیر شده و مرتکب قتل شده بود
 
 🩸 @Tasiyanc
 </div>
 
-## tasiyanc — post 9829
+## tasiyanc — post 9837
 
-<div align="center"><video src="files/post_9829_tasiyanc_9829.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+<div align="center"><video src="files/post_9837_tasiyanc_9837.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-<div align="center"><a href="files/post_9829_tasiyanc_9829.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><a href="files/post_9837_tasiyanc_9837.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 گزارش از اصابت موشک به پایگاه آمریکا در اردن
+قیمت دارو هارو ببینید نسبت به سال گذشته فاجعه بار کشیده بالا ...
 
 
 🩸 @Tasiyanc
 </div>
 
-## tasiyanc — post 9828
-
-<div align="center"><video src="files/post_9828_tasiyanc_9828.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_9828_tasiyanc_9828.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+## tasiyanc — post 9836
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨« تایید نشده» یک خودروی ناشناس در شهرک گلستان شیراز، زنانی در خیابان تجمعات شبانه کرده بودند، زیر گرفت!
+فاجعه اقتصادی
 
+هر دلار 218000
 
-🩸 @Tasiyanc
-</div>
+طلای ۱۸ عیار 22.500.000
 
-## tasiyanc — post 9827
-
-<div align="center"><video src="files/post_9827_tasiyanc_9827.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_9827_tasiyanc_9827.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 تو وکیل آباد مشهد یه ماشین به تجمعات زده ٢٠ نفر کشته و زخمی شدن 
-🩸 @Tasiyanc
-</div>
-
-## tasiyanc — post 9826
-
-<div align="center"><video src="files/post_9826_tasiyanc_9826.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_9826_tasiyanc_9826.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 تو وکیل آباد مشهد یه ماشین به تجمعات زده ٢٠ نفر کشته و زخمی شدن
-
-
-🩸 @Tasiyanc
-</div>
-
-## tasiyanc — post 9825
-
-<div align="center"><video src="files/post_9825_tasiyanc_9825.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_9825_tasiyanc_9825.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 ادعای ترامپ:
-
-حمله‌ای بزرگ در انتظار ایران است و اگر رخ دهد تنها بخشی اندکی از آن این کشور باقی خواهد ماند.
-
-
-🩸 @Tasiyanc
-</div>
-
-## tasiyanc — post 9823
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⏺هلال احمر : شمار شهدای حمله به مراسم عروسی به ۴ شهید و ۵۰ زخمی رسیده است ، یک کودک ۴ ساله نیز بین فوتی ها قرار دارد
-
-
-🩸 @Tasiyanc
-</div>
-
-## tasiyanc — post 9822
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-رسایی: هر چه سریعتر اینترنت رو قطع کنید
-
-
-🩸 @Tasiyanc
-</div>
-
-## tasiyanc — post 9821
-
-<div align="center"><video src="files/post_9821_tasiyanc_9821.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_9821_tasiyanc_9821.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨خبرگزاری مهر:
-
-پدافند شرق تهران فعال شده.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 9820
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-محاصره بی تاثیره ؟
-
-تانکر ترکرز: صادرات نفت خام جمهوری اسلامی در ماه آگوست (۳۰ روز گذشته) به صفر رسید
-
-
-🩸 @Tasiyanc
-</div>
-
-## tasiyanc — post 9819
-
-<div align="center"><video src="files/post_9819_tasiyanc_9819.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_9819_tasiyanc_9819.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 هم اکنون حملات موشکی از اکثر شهرهای ایران به سمت پایگاه‌های آمریکا
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 9818
-
-<div align="center"><img src="files/post_9818_tasiyanc_9818.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-هیچ جای نگرانی نیست، حجابش کامله!
-
-
-🩸 @Tasiyanc
-</div>
-
-## tasiyanc — post 9817
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴گویا توی کوهستک «هرمزگان» ترکش موشک امریکا به وسط عروسی برخورد کرده که هدف اصلی اسکله بود
-+ متاسفانه این حادثه کشته داده
-
-
-🩸 @Tasiyanc
-</div>
-
-## tasiyanc — post 9816
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تایید نشده - امشب سپاه یه موشک به سمت پایگاه های آمریکایی شلیک کرده که موشکه وسط راه دچار نقض میشه و وسط شهرِ خمین سقوط کرده:
-
-
-🩸 @Tasiyanc
-</div>
-
-## tasiyanc — post 9814
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨تسنیم:
-آغاز حملات موشکی ایران علیه پایگاه های آمریکایی در منطقه
+سکه تمام بهار 222.600.000
 
 🩸 @Tasiyanc
 </div>

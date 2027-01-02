@@ -1,182 +1,214 @@
 # آرشیو کانال tasiyanc - صفحه 155
 
-📅 آخرین بروزرسانی: 1405/10/12 02:06
+📅 آخرین بروزرسانی: 1405/10/12 06:42
 
 ---
 
-## tasiyanc — post 8310
+## tasiyanc — post 8346
+
+<div align="center"><img src="files/post_8346_tasiyanc_8346.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-فک کن با ربات دیتا بیس تیم خودمون با بانک اطلاعاتی خودمون بیاد اطلاعات فیک از ما بزارن با یه share contact کل اطلاعاتتو می‌دیدی به خودم که میخوای با من دشمنی کنی ، خود زنی تا کی ایرانی😐
+کوله‌ی دخترش رو انداخته بود،
+براش آواز هم می‌خوند تا خستگی مهد از تنش در بره...🫠💘
+
+@Tasiyanc✅
 </div>
 
-## tasiyanc — post 8309
+## tasiyanc — post 8345
+
+<div align="center"><img src="files/post_8345_tasiyanc_8345.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کاهش پهنای باند داره گزارش میشه کانفیگ مخصوص نت ملی رو بگیرید دریافت کانفیگ 👉
+امروز 18 July؛ روز ملی خوشگلا | Attractive Day هست🥹.
+
++این پست رو به خوشگل ترین فرد تو زندگیت بفرست و روزشو تبریک بگو.
+
+@Tasiyanc✅
 </div>
 
-## tasiyanc — post 8308
+## tasiyanc — post 8344
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨گزارش انفجار ۱۰ مین پیش در یزد از اعضای عزیز
+🔴رسمی : امتحانات نهایی لغو شد ولی باز هم فقط واسه 4 استان!
 
-@Tasiyanc ⭐️
+■ هرمزگان
+■ بوشهر
+■ خوزستان
+■ سیستان و بلوچستان
+
+- پایه یازدهم و دوازدهم
+- روزهای یکشنبه و دوشنبه، 28 و 29 تیر
+
+پروکسی |  پروکسی | پروکسی
+پروکسی |  پروکسی | پروکسی
+
+@Tasiyanc✅
 </div>
 
-## tasiyanc — post 8307
+## tasiyanc — post 8343
+
+<div align="center"><img src="files/post_8343_tasiyanc_8343.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-خاورمیانه آرومه امشب انگار؟
+یه خانواده بندرعباسی بچه‌شونو داخل یه تیکه کائوچو میذارن که کنار دریا بازی کنه
+حواس خانواده پرت میشه آب بچه رو میبره و نیروی دریایی ارتش این بچه رو لب مرز دریایی امارات پیدا میکنن و برمیگردونن🤣🤣
+
+@Tasiyanc✅
 </div>
 
-## tasiyanc — post 8306
+## tasiyanc — post 8342
+
+<div align="center"><img src="files/post_8342_tasiyanc_8342.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨⭕️ شنیده شدن صدای انفجار در اهواز
+معلم جلوی پروژکتور معلم کنار پروژکتور
 
-@Tasiyanc ⭐️
+
+@Tasiyanc✅
 </div>
 
-## tasiyanc — post 8305
+## tasiyanc — post 8341
+
+<div align="center"><img src="files/post_8341_tasiyanc_8341.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کاهش پهنای باند داره گزارش میشه
-کانفیگ مخصوص نت ملی رو بگیرید
+🔴10 فیلم معروفی که پایان‌بندی‌شون غافلگیرتون می‌کنه و پشماتون از دیدنشون میریزه:
 
-دریافت کانفیگ 👉
+▪️The Sixth Sense 1999
+▫️Se7en 1995
+▪️Fight Club 1999
+▫️The Prestige 2006
+▪️Shutter Island 2010
+▫️The Usual Suspects 1995
+▪️ Oldboy 2003
+▫️Primal Fear 1996
+▪️The Mist 2007
+▫️Incendies 2010
+
+@Tasiyanc✅
 </div>
 
-## tasiyanc — post 8303
+## tasiyanc — post 8339
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ اختصاصی نت مود 📱
+امروز 18 July، روز جهانی گوش دادن
+گوش دادن به آهنگ و چیزای دیگه مثل کسشرای رفیقته
 
-3سرور  سرعتی پرمیوم ⚡️
+@Tasiyanc ✅| مرجع کانفیگ
+</div>
+
+## tasiyanc — post 8335
+
+<div align="center"><img src="files/post_8335_tasiyanc_8335.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+زیبایي کوههای مریخيِ چابهارِ زیبا
+
+پروکسی | پروکسی | پروکسی | پروکسی
+
+@Tasiyanc ✅ | مرجع کانفیگ
+</div>
+
+## tasiyanc — post 8333
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⭕️ از امروز دوستان عزیزی ک لف میدن بن میشن که برنگردن به چنل فردا روزی نت قطع شه امیدوارم گله مند نباشن❤️ مدیریت مجموعه تاسیان
+</div>
+
+## tasiyanc — post 8324
+
+<div align="center"><img src="files/post_8324_tasiyanc_8324.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تفاوت‌های جنسی در دنیای جانوران 🦋
+
+پروکسی | پروکسی | پروکسی | پروکسی
+
+@Tasiyanc ✅ | مرجع کانفیگ
+</div>
+
+## tasiyanc — post 8323
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+وضعیت همراه اول/ایرانسل تو شهر شما چطوریه؟
+</div>
+
+## tasiyanc — post 8322
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+فیک نیوز زیاد شده ، اخبار رو از چنل خودمون دنبال کنین
+( رک بگم حمایت کنین جوین بدین 😂❤️)
+
+@TasiyanProxy
+@TasiyanProxy
+</div>
+
+## tasiyanc — post 8321
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+طرف کلا نمیدونه دیتاسنتر چیه هی تو چنلش میزنه در حال قطع شدن
+</div>
+
+## tasiyanc — post 8320
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کانفیگ حجم نامحدود نپسترنت 🔐
+
+6سرور سرعتی پرمیوم متد جدید ⚡️
 
 تست شده روی همه نت ها 🛜🛜🛜🛜
 
-آموزش اتصال روی اندروید ⛓
-آموزش اتصال روی ویندوز  ⛓
+آموزش اتصال ⛓
 
-دانلود برنامه اندروید 🕹
+دانلود اندروید 🕹
 
-دانلود برنامه برای ویندوز 💻
+دانلود آیفون 📱
 
-مناسب دانلود⬇️ وب‌گردی🔍 جمینای 🤖
+مناسب دانلود⬇️ وب‌گردی🔍 اینستاگرام 📸 جمینای 🤖
+
+
 
 اتصال امن برای همه 🇮🇷
 
 ✔️ T.me/Tasiyanc
 </div>
 
-## tasiyanc — post 8302
+## tasiyanc — post 8316
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-فاطمه مهاجرانی، سخنگوی دولت:
-
-دولت پزشکیان تا پای جان کنار مردم خونگرم جنوبه و از صبر و ایستادگیشون تو دوران متشنج جنگی تشکر میکنه
-
-@Tasiyanc ⭐️
+از قدیم گفتن مراقب تله مرغابی های زندگیت باش
 </div>
 
-## tasiyanc — post 8301
+## tasiyanc — post 8315
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 کویت اعلام کرد که موشک‌های بالستیک و پهپادهای ایرانی را که وارد فضای هوایی این کشور شده بودند، رهگیری کرده است.
+این ربات بصورت ناشناس ساخته بودم مجبور کردن اطلاع رسانی کنیم پست ها پاک میشه خواستم بگم جریانو فقط ❤️
+</div>
+
+## tasiyanc — post 8314
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+سرچ نامحدود ۲۰۰ استارز میکنم از پسفردا چون اینا می‌خوان اطلاعات بزارن ❤️
+</div>
+
+## tasiyanc — post 8313
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+فک کن با ربات دیتا بیس تیم خودمون با بانک اطلاعاتی خودمون بیاد اطلاعات فیک از ما بزارن با یه share contact کل اطلاعاتتو می‌دیدی به خودم که میخوای با من دشمنی کنی ، خود زنی تا کی ایرانی😐
+</div>
+
+## tasiyanc — post 8312
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨⭕️ ۴ انفجار در یزد شنیده شد
 
 @Tasiyanc ✅
 </div>
 
-## tasiyanc — post 8300
+## tasiyanc — post 8311
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⏺ صداوسیما : ۳ انفجار در سیریک شنیده شد.
-
-
-@Tasiyanc ✅
-</div>
-
-## tasiyanc — post 8299
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دولت عراق مجوز فعالیت استارلینک تو این کشور رو رسما امضا کرد
-.
-
-@Tasiyanc✅
-</div>
-
-## tasiyanc — post 8297
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴سپاه خورموج و اهواز مورد هدف موشکی.
-
-@Tasiyanc✅
-</div>
-
-## tasiyanc — post 8296
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨🚨 انفجار در اهواز
-
-@Tasiyanc ✅
-</div>
-
-## tasiyanc — post 8295
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴 هم اکنون آمریکا به بندرعباس،قشم،بوشهر و سیریک حمله کرد و صدای چندین انفجار تو این مناطق شنیده شد.
-
-@Tasiyanc✅
-</div>
-
-## tasiyanc — post 8294
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-صداوسیما واسه حسن نصرالله و اسماعیل هنیه واسه هرکدوم پنج روز روبان مشکی گذاشت و عزا عمومی اعلام کرد ولی واسه سربازهای کشور خودمون حتی یک روز عزا عمومی و یک پرچم مشکی نزد!!
-حالا فهمیدید وطن فروش های واقعی کیان؟
-
-@Tasiyanc✅
-</div>
-
-## tasiyanc — post 8293
-
-<div align="center"><img src="files/post_8293_tasiyanc_8293.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴فوری
-
-سنتکام از آغاز موج جدید حملات به ایران برای هفتمین شب متوالی خبر داد
-
-
-@Tasiyanc ✅
-</div>
-
-## tasiyanc — post 8291
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-آدرس ، کد ملی با ادرس
-</div>
-
-## tasiyanc — post 8290
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-مشخصات کامل بزاریم؟
-</div>
-
-## tasiyanc — post 8289
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-بعدیا بیان پیوی
-</div>
-
-## tasiyanc — post 8288
-
-<div align="center"><img src="files/post_8288_tasiyanc_8288.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-09197478492
-
-ثمینه جعفری ، مادر جنده اعظم
+فک کن با ربات دیتا بیس تیم خودمون با بانک اطلاعاتی خودمون بیاد اطلاعات فیک از ما بزارن با یه share contact کل اطلاعاتتو می‌دیدی به خودم که میخوای با من دشمنی کنی ، خود زنی تا کی ایرانی😐
 </div>
 

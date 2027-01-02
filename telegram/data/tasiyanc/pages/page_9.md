@@ -1,165 +1,257 @@
 # آرشیو کانال tasiyanc - صفحه 9
 
-📅 آخرین بروزرسانی: 1405/10/12 02:06
+📅 آخرین بروزرسانی: 1405/10/12 06:42
 
 ---
 
-## tasiyanc — post 11928
+## tasiyanc — post 11948
+
+<div align="center"><img src="files/post_11948_tasiyanc_11948.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-👑سایت بین المللی ژتون بت👑 🎖️معتبرترین سایت روسی فعال در ایران🎖️ 💎اسپانسر لیگ روسیه💎 ⛔شارژ از طریق کارت بانکی،ارز،ووچر ⛔تسویه حساب سریع و امن بدون احرازهویت 💎هدایا سایت جهانی ژتون بت: ➕واریز اول 100% بونوس😍 ➕15% فری بت هدیه برای شارژ بانکی ➕15% …
+🏆 برندگان 1.500.000 تومانی تیپ رادار مشخص شدند!
+
+🎉 تبریک به کاربرانی که در مسابقه حدس نتایج هفتگی تیپ رادار، نتیجه دقیق بازی را به‌درستی پیش‌بینی کردند.
+
+🎁 جایزه به‌صورت کد ووچر پریمیوم به ایمیل آن‌ها ارسال شد. ✅
+
+⚽️ شرکت در مسابقات کاملاً رایگان است و نیازی به پرداخت هیچ هزینه‌ای ندارد.
+
+🔒 همین حالا در مسابقه حدس نتایج هفته آینده شرکت کن:🅰g1
+
+🌐 https://tipradar.ai/fa/weekly-prediction
 </div>
 
-## tasiyanc — post 11927
-
-<div align="center"><img src="files/post_11927_tasiyanc_11927.jpg" alt="Photo"></div>
+## tasiyanc — post 11947
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-👑سایت بین المللی ژتون بت👑
+🔵مجموعه 66 سرور اختصاصی آلمان 🇩🇪پرسرعت برای اندروید و آیفون برنامه NPV Tunnel 🌟
 
-🎖️معتبرترین سایت روسی فعال در ایران🎖️
+تست شده با تمام اپراتورها و وای‌فای 🛜🛜🛜🛜
+با وارد کردن این فایل داخل نپستر 66 کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید
+آموزش اتصال
 
-💎اسپانسر لیگ روسیه💎
+برنامه اندروید🕹
 
-⛔شارژ از طریق کارت بانکی،ارز،ووچر
-⛔تسویه حساب سریع و امن بدون احرازهویت
+دانلود برنامه آیفون 📱
 
-💎هدایا سایت جهانی ژتون بت:
-➕واریز اول 100% بونوس😍
-➕15% فری بت هدیه برای شارژ بانکی
-➕15%  شارژ اضافی برای شارژ ارزی
 
-🎯ادرس ورود به سایت:
-https://jhet0n.online/fa/?btag=2786270
-💜فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،سنگاپور،فنلاند و..
-💖کانال اطلاع رسانی ما:👇🅰29
-🔔https://t.me/+wZXhBXGTHmsxMTk0
+⚡ @Tasiyanc
 </div>
 
-## tasiyanc — post 11924
+## tasiyanc — post 11946
 
-<div align="center"><img src="files/post_11924_tasiyanc_11924.jpg" alt="Photo"></div>
+<div align="center"><video src="files/post_11946_tasiyanc_11946.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11946_tasiyanc_11946.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-سریال پایتخت ۸، نوروز سال ۱۴۰۷ پخش خواهد شد.
+🔴 دیشب توی لرستان کل شهر غرق دود شده بود! همه فکر میکردن حمله شده تا اینکه مشخص میشه لرهای غیور انقد توی شب یلدا کباب سیخ کردن که کل شهرو غرق در دود کردن :))
+
+
+@Tasiyanc
+</div>
+
+## tasiyanc — post 11945
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📲 اپلیکشن رسمی سایت دربی بت
+
+🌐 DerbyBet.com
+
+💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
+
+🆔 @DerbyBet
+</div>
+
+## tasiyanc — post 11944
+
+<div align="center"><img src="files/post_11944_tasiyanc_11944.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
+✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
+
+✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
+
+⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
+⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
+⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
+⬅️ برداشت‌های آنی و بدون معطلی
+⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r1
+✅ https://DerbyBet.com
+📩 @Derbybet
+</div>
+
+## tasiyanc — post 11943
+
+<div align="center"><img src="files/post_11943_tasiyanc_11943.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴در ایران باستان فردای "شب یلدا"، روز برابری بود و همه از جمله پادشاه لباس ساده اى میپوشیدند تا یکسان باشند و کسی حق دستور دادن به دیگری را نداشت و کارها داوطلبانه انجام میگرفت!
+
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11923
+## tasiyanc — post 11942
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴رسمی : سه‌شنبه؛ یک دی کل کشور تعطیل شد
+❤️‍🔥 به دلیل برد سنگین $4000 دلاری دیشب - به 100 نفر اولی که جوین بدن 50دلار هدیه تعلق میگیره - عجله کن پس‼️
+اینجا هم پول درمیاری هم هدیه میگیری🚀
+https://t.me/+RwLfYa9xoVE4ZGVk
+</div>
 
-+سه‌شنبه اول دیماه، تمامی مدارس (بدون آموزش مجازی) ادارات و مراکز دولتی کشور تعطیل شد.
+## tasiyanc — post 11941
 
-شعب کشیک بانک‌ها، مراکز خدمات‌رسانی و انتظامی به فعالیت خودشون ادامه میدن
+<div align="center"><img src="files/post_11941_tasiyanc_11941.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💖میکس شرط بندی تهیه شده از تیپستر آمریکایی با ضریب 252 و درصد برد 100%🇺🇸
+
+🚀قیمت این میکس در چنل های خارجی به قیمت نجومی فروخته میشه که ما رایگانش کردیم💵
+
+
+💪اگ اهل شرط بندی و کازینو هستی این کانال اصلا از دست نده چون حسابی باهاش سود میکنی😍💵
+
+دریافت بصورت رایگان از کانال زیر 👇🅰30
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11940
+
+<div align="center"><video src="files/post_11940_tasiyanc_11940.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11940_tasiyanc_11940.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨خبرگزاری الحدث : ترور دو سردار سپاه در عراق به سبک ترور سردار سلیمانی با پهپاد آمریکایی 
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11939
+
+<div align="center"><video src="files/post_11939_tasiyanc_11939.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11939_tasiyanc_11939.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨خبرگزاری الحدث :
+
+ترور دو سردار سپاه در عراق به سبک ترور سردار سلیمانی با پهپادی آمریکایی
+
+
+💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11938
+
+<div align="center"><video src="files/post_11938_tasiyanc_11938.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11938_tasiyanc_11938.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔴 هوش‌ مصنوعی GPT6.3 Astar 🤖 داره آبروی همه رو میبره و تشخیص میده مردا تو مصاحبه با زنا کجای زنارو نگاه میکنن حالا تشخیصی داده رونالدو و مسی تو مصاحبه با مجری خانم همش داشتن ممه های مجریو دید میزدن :
+
+
+آپدیت جدید Open Ai واقعا ترکونده فعلا ده صفر از رقیباش زده جلو
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11922
-
-<div align="center"><video src="files/post_11922_tasiyanc_11922.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11922_tasiyanc_11922.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+## tasiyanc — post 11937
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیویی پربازدید از مزاحمت پسران «دهه ۴۰» جلوی مدارس دخترونه 😂
+🔥 می‌دونستید تیپیسترهای برتر تیپ رادار در هفته گذشته چند فرم وین ثبت کردند؟ 🥇 Rezake 📝 تعداد فرم‌های ثبت‌شده: ۱۰ ☑ تعداد فرم‌های وین: ۸ 📊 درصد موفقیت: ۸۰٪ 🥈 Alitipster 📝 تعداد فرم‌های ثبت‌شده: ۱۵ ☑ تعداد فرم‌های وین: ۱۲ 📊 درصد موفقیت: ۸۰٪ 🥉 Tipster1one…
+</div>
 
-من فکر میکردم فقط دهه شصتیا و هفتادیا از این کارا میکردن .
+## tasiyanc — post 11936
+
+<div align="center"><img src="files/post_11936_tasiyanc_11936.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔥 می‌دونستید تیپیسترهای برتر تیپ رادار در هفته گذشته چند فرم وین ثبت کردند؟
+
+🥇 Rezake
+📝 تعداد فرم‌های ثبت‌شده: ۱۰
+☑ تعداد فرم‌های وین: ۸
+📊 درصد موفقیت: ۸۰٪
+
+🥈 Alitipster
+📝 تعداد فرم‌های ثبت‌شده: ۱۵
+☑ تعداد فرم‌های وین: ۱۲
+📊 درصد موفقیت: ۸۰٪
+
+🥉 Tipster1one
+📝 تعداد فرم‌های ثبت‌شده: ۲۹
+☑ تعداد فرم‌های وین: ۲۰
+📊 درصد موفقیت: ۶۹٪
+
+🚀 مجموعاً ۴۰ فرم وین از ۵۴ فرم ثبت‌شده توسط سه تیپیستر برتر هفته!
+🆔 @TipradarAi
+
+🎯 همین حالا وارد تیپ رادار شوید، و آخرین تیپ های امروز رو ببینید 👇🅰g30
+🌐 https://tipradar.ai/fa/football/tips
+</div>
+
+## tasiyanc — post 11935
+
+<div align="center"><img src="files/post_11935_tasiyanc_11935.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨فوری؛ نتانیاهو: قرار بود امروز 21 دسامبر حمله‌ای گسترده به ایران انجام داده باشیم.
+
+نخستین تصمیمی که آیزنکوت و لیبرمن اتخاذ کردن، لغو حمله به ایران بود.
+۱۲ روز پیش دستور آماده‌سازی برای حمله‌ای گسترده به ایران رو صادر کردم.
+فرصت طلایی برای ضربه زدن به توانمندی‌های ایران رو از دست دادیم.
+ادامه محاصره دریایی در تنگه هرمز، مانع از توسعه توانمندی‌های نظامی ایران نخواهد شد.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11934
+
+<div align="center"><img src="files/post_11934_tasiyanc_11934.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+هه‌نگاو:
+طلبه «حسین تحریری» ۲۹ ساله اهل قم و ساکن مشهد به جرم کمک به مجروحان اعتراضات دی ماه در دادگاه ویژه روحانیت به اعـدام محکوم شد.
 
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11921
+## tasiyanc — post 11933
 
-<div align="center"><video src="files/post_11921_tasiyanc_11921.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+<div align="center"><video src="files/post_11933_tasiyanc_11933.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-<div align="center"><a href="files/post_11921_tasiyanc_11921.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><a href="files/post_11933_tasiyanc_11933.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴بالاخره علم انقد پیشرفت کرد که ایرانی جماعت بتونه با خیالت راحت، کف خیابون کاندوم خودش رو بخره و به خوبی و خوشی استفاده کنه :
+🔴ویدیوی وایرال شده در ۲۴ ساعت گذشته از حس حال زیبای ایران👑 پیش از انقلاب ( نزدیک به ۴۷ سال پیش)
 
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11920
+## tasiyanc — post 11932
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️ توی شرط‌بندی باختی؟ تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅ بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه. 📌 شرایط اولیه دریافت بیمه:…
+میکسمون عالی برد شد ❤️✅🅰r30 ✈️@Tabanii_Mafia
 </div>
 
-## tasiyanc — post 11919
+## tasiyanc — post 11931
 
-<div align="center"><img src="files/post_11919_tasiyanc_11919.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_11931_tasiyanc_11931.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️ توی شرط‌بندی باختی؟
-
-تا سقف 40% از مبلغ باختت رو به‌صورت تتر پس بگیر! 💸✅
-
-بیمه‌ی باخت پلی میان کاربران و سایت‌های شرط‌بندی معتبره و با استفاده از آفرهای ویژه، امکان دریافت کش‌بک بیشتر رو برای کاربران واجد شرایط فراهم می‌کنه.
-
-📌 شرایط اولیه دریافت بیمه:
-
-🎯 حداقل 0️⃣0️⃣1️⃣ دلار واریز
-🎯 حداقل 5️⃣2️⃣ دلار باخت
-
-اگر شرایط بالا رو داری، همین حالا وارد وب‌سایت شو، ثبت‌نام کن و برای بررسی درخواستت تیکت بزن. 👇
-#بیمه
-🛡 بیمه‌ی باخت؛ سبک جدید کش‌بک در دنیای شرط‌بندی🅰g29
-
-📲 @BimeLoss
-🌐 https://Bimeloss.com
+میکسمون عالی برد شد ❤️✅🅰r30
+✈️@Tabanii_Mafia
 </div>
 
-## tasiyanc — post 11918
-
-<div align="center"><video src="files/post_11918_tasiyanc_11918.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11918_tasiyanc_11918.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴تو تهران چندتا پسر دو پیک عرق خوردن مست شدن دعواشون میشه و اینجوری وسط خیابون دارن همدیگه رو میزنن،که آخرش چند نفر با شوکر میریزن سرشون اینا هم میرینن تو شلوارشون و الفرار!
-
-دو پیک کمتر زندگی بهتر
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11915
-
-<div align="center"><video src="files/post_11915_tasiyanc_11915.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11915_tasiyanc_11915.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴دو روز پیش یه دختر و پسر توی مشهد، موقع پخش سرود جمهوری اسلامی در نزدیکی تجمعات، به شهدا و سرود ملی توهین کرده بودن.
-
-در کمتر از ۲۴ساعت، جفتشون بازداشت شدن و دختره اومد جلوی دوربین و گفت:
-من طرفدار جمهوری اسلامیم و امنیت ما بخاطر شهداست.
-پسرم اعلام کرد دیگه هیچ ارتباطی با دختره نداره
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11914
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️☑️🅰r29 ✔️@Tipster_Mafiaa
-</div>
-
-## tasiyanc — post 11913
-
-<div align="center"><img src="files/post_11913_tasiyanc_11913.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-میکس عالی برد شد❤️☑️🅰r29
-✔️@Tipster_Mafiaa
-</div>
-
-## tasiyanc — post 11912
+## tasiyanc — post 11930
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 کانفیگ جدید اختصاصی پرسرعت OpenVPN 📱
@@ -177,102 +269,16 @@ https://jhet0n.online/fa/?btag=2786270
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11911
+## tasiyanc — post 11929
 
-<div align="center"><video src="files/post_11911_tasiyanc_11911.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+<div align="center"><video src="files/post_11929_tasiyanc_11929.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-<div align="center"><a href="files/post_11911_tasiyanc_11911.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴یه ویدیو وایرال شده وحشتناک از دکتری که داره میگه بیمار 12 سالم با نفخ شکم پیشم مراجعه کرده و فهمیدم حامله هست
-
-صدای گریه و التماس های دختر بچه هم پشت دوربین میاد که میگه توروخدا به خانوادم چیزی نگین پدرم متعصب و مذهبیه اول مامانم رو و بعد منو میکشه
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11910
-
-<div align="center"><img src="files/post_11910_tasiyanc_11910.jpg" alt="Photo"></div>
+<div align="center"><a href="files/post_11929_tasiyanc_11929.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴امروز ۲۹ آذر، روزِ پسره.
-این برای اولین باره که روز پسر به تقویم کشور اضافه شده
+🔴اظهارات‌ اخوند یونس ترابی راجب شب چله :
+شب یلدا منفورترین شب سال هست و مردم قبلا حالشون از این شب بهم میخورد. برای همین از روی عصبانیت میوه تابستونی رو توی زمستون میخوردن.
 
-تبریک به پسرای بامعرفت کانالمون  💚
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11909
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰28 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11908
-
-<div align="center"><img src="files/post_11908_tasiyanc_11908.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تبانی لو رفته از لیگ برتر ایران🇮🇷
-
-🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
-5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇🅰28
-https://t.me/+Kj9X7ZcvJe02NTVk
-https://t.me/+Kj9X7ZcvJe02NTVk
-</div>
-
-## tasiyanc — post 11906
-
-<div align="center"><video src="files/post_11906_tasiyanc_11906.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11906_tasiyanc_11906.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ایلان ماسک: تا ۴ـ۵ سال دیگه اصلا نیازی نیست پزشکی بخونین!
-
-تا ۵ سال دیگه ربات ها به کمک هوش مصنوعی، خیلی بهتر از پزشکای فعلی کارشون رو انجام میدن و دیگه نیازی به اونا نیست.
-اگرم میخواین پزشکی بخونین، فقط برای روابط اجتماعی توی اون محیطی که هستین خوبه.
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11905
-
-<div align="center"><video src="files/post_11905_tasiyanc_11905.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11905_tasiyanc_11905.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴توی وصیت‌نامه وارن بافت که کمتر از یک ماه پیش درگذشت، تقسیم اموال به این شکل انجام شده:
-
-- حدود ۰.۰۰۲٪ اموالش به دستیار و مدیر مالی ارشدش میرسه. (تقریبا ۲ میلیون دلار)
-- حدود ۰.۰۴٪ اموالش به فرزندانش میرسه. (تقریبا ۲۰ میلیون دلار)
-- حدود ۰.۰۶٪ اموالش به همسرش میرسه. (تقریبا ۱۰۰ میلیون دلار)
-- و در نهایت حدود ۹۹.۹٪ اموالش به خیریه‌ها اختصاص داده میشه. (بیش از ۱۵۰ میلیارد دلار!)
-
-حالا نکته داستان چیه که باعث میشه پشمای همه بریزه ؟
-خیریه‌هایی که تقریبا تمام اموال وارن بافت بهشون میرسه، توسط فرزندان خود بافت اداره میشن.
-در واقع وارن بافت با این کار باعث شد اداره اموالش دست خود فرزنداش بیفته، اما چون در قالب خیریه بهشون رسیده، دیگه از مالیات معاف میشن!
-
-خدابیامرز از اولش معامله‌گر خبره ای بود سر حکومت‌شون کلاه رف😂
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11904
-
-<div align="center"><video src="files/post_11904_tasiyanc_11904.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11904_tasiyanc_11904.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔴ویدیو عجیب «وایرال شده» از یه مهاجر زن هندی🇮🇳 که وسط مترو تورنتو
-🇨🇦 شلوارشو کشیده پایین داره میشاشه
-
-نکته عجیب ماجرا اینه وقتی رفتن به پلیس گزارش دادن ، کسی که فیلم گرفته متهم شده و به زن هندی چیزی نگفتن
 
 💋 @Tasiyanc
 </div>

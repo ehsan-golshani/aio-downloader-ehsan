@@ -1,8 +1,190 @@
 # آرشیو کانال FVpnProxy - صفحه 5
 
-📅 آخرین بروزرسانی: 1405/10/12 02:06
+📅 آخرین بروزرسانی: 1405/10/12 06:41
 
 ---
+
+## FVpnProxy — post 509
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+این لیست تست شده ، هیچ کدام برای ما نیست فقط ما داریم باز نشر می کنیم. از یک گیت هاب روسی . که یک سری ایرانی هم جزشون هست و اکثرا جواب میدن
+
+لیست سوم
+vless://6d49fae1-374d-313e-b360-1227b0ea8dea@s356.ccgfw.online:443?encryption=none&type=tcp&headerType=none&fp=chrome&host=s356.ccgfw.online&path=&flow=xtls-rprx-vision&security=tls&sni=09d7s356.ccgfw.online&serviceName=&mode=&alpn=#telegram:@FVPNProxy
+vless://6d49fae1-374d-313e-b360-1227b0ea8dea@s356.ccgfw.online:443?encryption=none&type=tcp&headerType=none&fp=random&host=s356.ccgfw.online&path=&flow=xtls-rprx-vision&security=tls&sni=u712032u09d7s356.ccgfw.online&serviceName=&mode=&alpn=#telegram:@FVPNProxy
+vless://6d49fae1-374d-313e-b360-1227b0ea8dea@s359.ccgfw.online:443?encryption=none&type=tcp&headerType=none&fp=random&host=s359.ccgfw.online&flow=xtls-rprx-vision&security=tls&sni=4da2s359.ccgfw.online#telegram:@FVPNProxy
+vless://6d49fae1-374d-313e-b360-1227b0ea8dea@s359.ccgfw.online:443?encryption=none&type=tcp&headerType=none&fp=random&host=s359.ccgfw.online&path=&flow=xtls-rprx-vision&security=tls&sni=u712032u4da2s359.ccgfw.online&serviceName=&mode=&alpn=#telegram:@FVPNProxy
+vless://301d514e-4aa0-47b0-ba44-a0cb891cd52f@213.218.212.4:443?type=tcp&security=reality&sni=www.samsung.com&fp=chrome&pbk=OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4&sid=a1b2c3d4#telegram:@FVPNProxy
+vless://7572659e-7322-4b33-9f17-bfa7a9d984bc@151.101.118.95:443?type=xhttp&headerType=none&security=tls&encryption=none&sni=127.0.0.1&fp=chrome&alpn=h3&path=%2F&host=ovh544.global.ssl.fastly.net&insecure=1#telegram:@FVPNProxy
+vless://0b69e501-28c8-4d44-f1f5-b36942226db6@47.82.183.252:56231?encryption=none&type=tcp&headerType=none#telegram:@FVPNProxy
+vless://Telegram%3A%40TuhinBroh@sgc.tdz-server.store:20378?path=%2F%40TuhinBroh&security=&encryption=none&type=ws#telegram:@FVPNProxy
+vless://535a5a50-66a7-40df-ba0c-3850a13409c6@aws-link27.liangxin1.xyz:443?flow=xtls-rprx-vision&fp=safari&headertype=none&pbk=a9I2uA3NNZA6uBAe3Tui9vZ8CG5MrMaYOifWrAdc0zg&security=reality&sid=a8609be8&sni=download-porter.hoyoverse.com&type=tcp#telegram:@FVPNProxy
+vless://3861a7d0-8fff-4e9e-a3d7-b96089d4ee0b@167.148.183.180:443?allowinsecure=0&fp=chrome&mode=auto&path=/&pbk=OgJz7oQ3aYL5w5mQjdMp0QgCTwRoPuj0LgEZlBtpTRY&security=reality&sid=6fce2d08&sni=static.gcore.pro&type=xhttp#telegram:@FVPNProxy
+</div>
+
+## FVpnProxy — post 508
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+این لیست تست شده ، هیچ کدام برای ما نیست فقط ما داریم باز نشر می کنیم. از یک گیت هاب روسی . که یک سری ایرانی هم جزشون هست و اکثرا جواب میدن
+
+لیست دوم
+
+vless://01ea3b87-b7b1-4aef-b24a-9c43fbd3b26f@fr-tx.sbrf-cdn342.ru:443?flow=xtls-rprx-vision&headertype=none&security=tls&sni=sub.sbrf-cdn342.ru&type=tcp#telegram:@FVPNProxy
+vless://AliTignal500GB@151.101.1.57:80?encryption=none&type=xhttp&path=%2FTignaliSWithYou&host=tignaltofan.global.ssl.fastly.net&mode=auto&extra=%7B%22mode%22%3A%22auto%22%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D#telegram:@FVPNProxy
+vless://InternetAzadRobot@151.101.1.57:80?encryption=none&type=xhttp&mode=auto&host=tignaltofan.global.ssl.fastly.net&path=/TignaliSWithYou&security=none#telegram:@FVPNProxy
+vless://InternetAzadRobot@151.101.128.223:80?encryption=none&security=none&type=xhttp&host=tignaltofan.global.ssl.fastly.net&path=%2FTignaliSWithYou&mode=auto&extra=%7B%22mode%22%3A%22auto%22%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D#telegram:@FVPNProxy
+vless://InternetAzadRobot@199.232.57.91:80?encryption=none&security=none&type=xhttp&host=tignaltofan.global.ssl.fastly.net&path=%2FTignaliSWithYou&mode=auto&extra=%7B%22mode%22%3A%22auto%22%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D#telegram:@FVPNProxy
+vless://76713d07-5a6b-49c2-abd8-bc450a2fa7fc@45.91.8.55:443?mode=gun&type=grpc&security=reality&sni=down.spectrum.vu&fp=chrome&pbk=ckd_LwbbFo8BYf9vT84B20P6EL1n6vl2yMxoXc6X4SA&sid=1b4e1a7d3c0f&serviceName=vless#telegram:@FVPNProxy
+vless://76713d07-5a6b-49c2-abd8-bc450a2fa7fc@45.91.8.55:443?mode=gun&type=grpc&security=reality&sni=down.spectrum.vu&fp=chrome&pbk=ckd_LwbbFo8BYf9vT84B20P6EL1n6vl2yMxoXc6X4SA&sid=f2a6d1c1e4b8&serviceName=vless#telegram:@FVPNProxy
+vless://6d49fae1-374d-313e-b360-1227b0ea8dea@s662.ccgfw.top:443?encryption=none&type=tcp&host=s662.ccgfw.top&flow=xtls-rprx-vision&security=tls&sni=u712032us662.ccgfw.top#telegram:@FVPNProxy
+vless://InternetAzadRobot@151.101.1.57:80?mode=auto&path=/login&security=none&encryption=none&extra={"mode":"auto","scMaxEachPostBytes":"1000000","xPaddingBytes":"100-1000"}&host=tignalz.global.ssl.fastly.net&type=xhttp#telegram:@FVPNProxy
+vless://384e0806-fcee-4f92-b671-bfc6a4794148@151.101.2.219:80?path=/&security=none&encryption=none&host=oijji.global.ssl.fastly.net&type=ws#telegram:@FVPNProxy
+</div>
+
+## FVpnProxy — post 507
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+این لیست تست شده ، هیچ کدام برای ما نیست فقط ما داریم باز نشر می کنیم. از یک گیت هاب روسی . که یک سری ایرانی هم جزشون هست و اکثرا جواب میدن
+
+لیست اول
+
+vless://2ee2b77f-e4cd-4e5d-af22-f9d919eeadd5@130.49.219.126:8443?type=tcp&headerType=none&security=tls&encryption=none&sni=at16.fastlanehosting.ru&fp=chrome&alpn=h2%2Chttp%2F1.1&insecure=0#telegram:@FVPNProxy
+vless://f4bad870-4b45-4a46-bec6-d05fa31df1cb@fi2.clgate.network:443?type=xhttp&headerType=none&security=reality&encryption=none&sni=m.twitch.tv&fp=chrome&pbk=r2B2KwffHmyjWrmwKmI0o3uW9UEsn2l_Ko0UmyTjKgM&path=%2F&host=m.twitch.tv#telegram:@FVPNProxy
+vless://7572659e-7322-4b33-9f17-bfa7a9d984bc@151.101.118.95:443?type=xhttp&headerType=none&security=tls&encryption=none&sni=127.0.0.1&fp=chrome&alpn=h3&path=%2F&host=ovh11.global.ssl.fastly.net&insecure=1#telegram:@FVPNProxy
+vless://7572659e-7322-4b33-9f17-bfa7a9d984bc@151.101.118.95:443?type=xhttp&headerType=none&security=tls&encryption=none&sni=127.0.0.1&fp=chrome&alpn=h3&path=%2F&host=ovh7.global.ssl.fastly.net&insecure=1#telegram:@FVPNProxy
+vless://7572659e-7322-4b33-9f17-bfa7a9d984bc@151.101.118.95:443?type=xhttp&headerType=none&security=tls&encryption=none&sni=127.0.0.1&fp=chrome&alpn=h3&path=/&host=ov10.global.ssl.fastly.net&insecure=1#telegram:@FVPNProxy
+vless://InternetAzadRobot@151.101.1.57:80?encryption=none&security=none&type=xhttp&host=shangulin.global.ssl.fastly.net&path=%2Flogin&mode=auto&extra=%7B%22mode%22%3A%22auto%22%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D#telegram:@FVPNProxy
+vless://TIGNAL@151.101.1.57:80?encryption=none&security=none&type=xhttp&host=shangulin.global.ssl.fastly.net&path=%2Flogin&mode=auto&extra=%7B%22mode%22%3A%22auto%22%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D#telegram:@FVPNProxy
+vless://01ea3b87-b7b1-4aef-b24a-9c43fbd3b26f@205.237.104.99:443?allowinsecure=0&flow=xtls-rprx-vision&security=tls&sni=sub.sbrf-cdn342.ru&type=tcp#telegram:@FVPNProxy
+vless://01ea3b87-b7b1-4aef-b24a-9c43fbd3b26f@205.237.104.99:443?flow=xtls-rprx-vision-udp443&security=tls&sni=sub.sbrf-cdn342.ru&type=tcp#telegram:@FVPNProxy
+vless://01ea3b87-b7b1-4aef-b24a-9c43fbd3b26f@fr-tx.sbrf-cdn342.ru:443?encryption=none&flow=xtls-rprx-vision-udp443&security=tls&sni=sub.sbrf-cdn342.ru&type=tcp&headerType=none#telegram:@FVPNProxy
+</div>
+
+## FVpnProxy — post 506
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+فقط خواستم آمار بگیرم ببینم با چه وضعیتی میایید .
+من فروشی ندارم. پس لطفا مجددا نپرسید
+
+از چند روز دیگه که وضعیت پایدار شد دوباره رایگان قرار میدم.
+🙏🌹
+</div>
+
+## FVpnProxy — post 505
+
+## FVpnProxy — post 504
+
+<div align="center"><img src="files/post_504_FVpnProxy_504.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ارسالی یکی از دوستان 🤣
+</div>
+
+## FVpnProxy — post 503
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+از قدیم گفتن :
+
+دندونای اسب پیشکشی رو که نمیشمرن
+
+
+دو سه روز ک این وضعیت به اصطلاح اتصال بین الملل تثبیت شد و مشخص شد ، چه پروتکلی بهتر جواب میده. براتون نامحدود
+تلگرام ، chatgpt ، gemini این سه مورد که مشخص شده بیشترین درخواست دارن قرار میدم.
+
+حالا باز هیترها میان فحاشی که داری منت میذاری 🤣
+لطف کنید تو کانالی که رایگان منت میذاره نمونید که فشار نخورید🤗
+
+آپدیت: فشار نخور ریکشن منفی بده 😅🤣
+</div>
+
+## FVpnProxy — post 501
+
+## FVpnProxy — post 500
+
+## FVpnProxy — post 499
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تشکر بابت همه پیام هاتون
+تا جایی ک تونستم تک تک جواب دادم و خواهم داد
+
+از حالا که نت بین الملل فیلتره شده وصل شده. برای اونایی که نمیخوان پول بدن بابت vpn سعی میکنم بازم رایگان سرور بذارم.
+
+دو راه داریم برای ادامه فعالیت (کاملا رایگان)
+
+1- از طریق ربات کلید خصوصی بدیم با حجم محدود روزانه حداکثر 500 مگ. همه چیز باز کنه . تعداد زیاده همین خودش خیلی میدونم بعد یه مدت مشکل ساز میشه همه بخوان استفاده کنن
+
+
+2- حجم نامحدود ولی فقط برای چند برنامه خاص ، مثل تلگرام، chatgpt، واتساپ - البته بازم کلید روزانه باید از ربات بگیرید.
+
+
+حالا نظرسنجی میذارم ببینم کدوم بیشترین طرفدار داره
+</div>
+
+## FVpnProxy — post 498
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+ایرانسل و همراه وصل شدن
+</div>
+
+## FVpnProxy — post 497
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+فقط برام یک چیز سوال شده!
+
+اگر جاسوس موساد، سیا، ام ای 6
+تو کانال داریم بیاد توضیح بده چرا نمیتونن نت خانگی بگیرن؟ یعنی براتون با این همه بودجه و امکانات سخته گرفتن یه نت خونگی؟
+
+
+الان تکلیف ایرانسل و همراه اول چیه، نت همه وصل شد جز ما!
+
+آقایون و خانم های جاسوس خارجی، لطفا نت خونگی بگیرید، اکثر مردم عادی با نت تلفن همراه میان.
+
+بخدا زشته برای دستگاه امنیتی خارجی نمیتونه نت خونگی برای جاسوس هاش بگیره
+</div>
+
+## FVpnProxy — post 496
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+دم اونایی که میان pv تشکر میکنن گرم
+بوس به همتون
+اصلا براتون مهم نباشه اینایی که لفت میدن
+
+اینترنت وصل بشه. اصلا ممبرها بشه صفر
+فدای سر همتون❤️🌹🙏😘
+</div>
+
+## FVpnProxy — post 495
+
+<div align="center"><img src="files/post_495_FVpnProxy_495.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+خب اینترنت وصل شد .
+دیگه احتیاجی به دنبال کانفیگ تو کانال اون کانال گشتن ندارید.
+با خیال راحت زندگی کنید
+
+همگی موفق باشید ❤️🌹🙏
+</div>
+
+## FVpnProxy — post 494
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+فاز اینایی که شنیدن اینترنت آزاد شده (اختلال) سریع لفت میدن دوست دارم 🤣
+</div>
+
+## FVpnProxy — post 493
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+فعلا اینترنت مخابرات همه چیز روش باز شده!
+😐😑
+
+تا اختلال هست استفاده کنید
+</div>
+
+## FVpnProxy — post 492
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+حاجی اینجور همه چیز باز شده چیزی فیلتر نیست. اختلاله فکر کنم 🤣
+</div>
 
 ## FVpnProxy — post 491
 
@@ -31,595 +213,5 @@
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 قبلا از اینکه spam بزنن عادی و راحت
-</div>
-
-## FVpnProxy — post 487
-
-<div align="center"><img src="files/post_487_FVpnProxy_487.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-وقتی کلید بهتون داده میشه طبق عکس برنامه حاوی دو کلید SecureID و Encryption key هست.
-خیلی راحت این فیلد با چیزی که بهتون داده شده پرکنید.
-توضیحات اتصال با تلگرام هم که تو عکس هست
-یک پروکسی بسازید و تمام
-</div>
-
-## FVpnProxy — post 486
-
-<div align="center"><img src="files/post_486_FVpnProxy_486.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-بابا این یعنی دسترسی بستیم کسی نتونه spam بزنه. خطا بن نیست
-وجدانن اذیت نکنید 🤣😅🤪
-</div>
-
-## FVpnProxy — post 485
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-تعداد 29 نفر که بیشترین تعداد اسپم زدن به ربات بن شدن.
-
-فعلا بخاطر spam این افراد که حدود 27 هاست ربات محدود شده😐😑
-فعلا چند صد نفری که تونستن کلید بگیرن استفاده کنن تا یه فکری به حال اینایی که spam میزنن بکنیم
-</div>
-
-## FVpnProxy — post 484
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-جهت اطلاع اونایی که میان فحش میدن چون کلید بات بهشون نداده!
-اولا سرور رایگان هست و پول ندادی که طلبکاری
-دوما سرور تحمل این همه آدم نداره پس باید یکجوری تعداد در هر دفعه کاهش بدیم تا اگه کسی وصل میشه بتونه یه دیتا ریز بگیره. هرچند همین 50 درصد هم خیلی بیشتر از توان هست!!!
-
-از الان هرکس ناراضی هست بیاد سرور اهدا کنه با دامنه. ما اون برای همه میذاریم کف کانال. همه بدون هیچ محدودیتی وصل بشن.
-فاکتور میدیم پرداخت بزنید.
-❤️😘
-</div>
-
-## FVpnProxy — post 483
-
-<div align="center"><img src="files/post_483_FVpnProxy_483.jpg" alt="Photo"></div>
-
-## FVpnProxy — post 482
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-خدایی یعنی چی اسپم میزنن بعضیا که ربات بیاد پایین؟
-فعلا قطع میکنم تا اینایی که اسپم زدن بن کنم
-
-آپدیت: فعلا دسترسی ربات قطع شد. به محض بن شدن تمام کسایی که اسپم زدن ربات باز میشه مجددا
-</div>
-
-## FVpnProxy — post 481
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-صبح همگی بخیر
-از امروز بطور آزمایشی میخواییم کانفیگ از طریق ربات بدیم.
-اینجور که 50 درصد از ممبرهای کانال بصورت کاملا تصادفی ربات بهشون کانفیگ میده
-لیست با هربار ریست سرور و تغییر کلید خالی میشه تا کسایی که نتونستن مجددا درخواست کلید بدن.
-
-
-@fvpnproxybot
-
-
-لطفا روی ربات اسپم نزنید.
-</div>
-
-## FVpnProxy — post 480
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-طرف به خودش زحمت نمیده نه کانال بخونه، نه دو خط که تو برنامه نوشته شده!
-
-یعنی چی هی میایین تو تلگرام آدرس و پورت چی بزنم؟!
-اگه برات سخته دو خط بخونی آقا استفاده نکن
-به فارسی نوشتیم زیر دکمه start چیکار کنی. از این واضح تر
-</div>
-
-## FVpnProxy — post 479
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-SecureID: 09giHff67ZGRUia1vMAehoKCe6zzqewTVcSIxfDMw=
-
-Encryption key:
-efb3f9c59c479e4aaef4f95587951a8d
-</div>
-
-## FVpnProxy — post 478
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کلید جدید:
-SecureID: 98j3YelC4343MIMwowFH5AF+pvRmpkDFfHBPpn7A==
-
-Encryption key:
-38f9dcd63df1a5ffdec6ea5f0d56f1b2
-</div>
-
-## FVpnProxy — post 477
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دی ان اس شیروخورشید:
-
-78.157.41.60
-185.141.106.238
-185.208.174.167
-185.53.142.174
-158.58.184.147
-185.137.25.146
-94.232.173.28
-185.208.175.228
-164.138.17.122
-80.191.243.226
-37.191.76.110
-85.133.167.108
-37.191.95.70
-185.255.91.60
-78.39.234.140
-109.72.197.1
-5.160.128.142
-5.160.13.85
-2.23.168.254
-92.122.166.232
-2.17.251.98
-23.39.148.245
-23.58.223.225
-95.101.111.138
-2.23.169.42
-</div>
-
-## FVpnProxy — post 476
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کلید سرور جدید:
-SecureID: 53FZDhMnXMVH1XEDztGu36RDBESJyShn2GCw==
-
-Encryption key: 5be7516f7e999c3e81cb59b73a88dab6
-</div>
-
-## FVpnProxy — post 475
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کلید جدید:
-SecureID: 82VB5RRvj99XG3k7doGblkoJswzUpkNIMz
-
-Encryption key: 5be7516f7e999c3e81cb59b73a88dab6
-</div>
-
-## FVpnProxy — post 474
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کلید جدید
-SecureID:
-86ru/cBwQMSnmwRpHr4maxjQ==
-
-Encryption key:
-8on7490113f1pfe991b4563blraw0lst
-</div>
-
-## FVpnProxy — post 473
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ایپی تست شده:
-
-2.23.168.250
-2.23.168.254
-2.23.170.80
-2.188.21.240
-2.21.2.26
-2.21.2.65
-2.21.2.106
-2.23.168.7
-2.23.168.47
-2.23.168.96
-2.23.168.144
-2.23.168.174
-2.23.168.213
-5.160.13.85
-5.160.128.142
-23.58.95.153
-23.221.28.5
-31.214.169.244
-37.191.76.110
-37.191.95.70
-37.255.133.30
-46.32.31.30
-50.7.4.107
-50.7.4.243
-50.7.4.244
-50.7.5.85
-63.141.252.203
-65.109.34.234
-78.39.234.140
-78.157.41.60
-80.191.243.226
-81.12.72.218
-81.91.145.2
-94.130.13.19
-109.72.197.1
-142.54.178.211
-151.101.64.223
-164.138.17.122
-172.234.159.32
-172.237.145.27
-178.252.128.66
-185.50.37.52
-185.88.178.196
-185.109.61.27
-185.137.25.214
-185.141.106.238
-185.208.174.167
-185.208.175.228
-185.255.91.60
-31.214.169.244
-185.109.61.27
-46.32.31.30
-37.255.133.30
-37.191.76.110
-80.191.243.226
-185.141.106.238
-81.12.72.218
-37.191.95.70
-63.141.252.203
-142.54.178.211
-5.160.13.85
-178.252.128.66
-94.130.13.19
-2.23.168.254
-2.23.168.144
-78.39.234.140
-109.72.197.1
-185.137.25.214
-2.23.168.7
-78.157.41.60
-2.23.168.96
-185.208.175.228
-81.91.145.2
-2.23.168.47
-185.255.91.60
-2.23.170.80
-2.23.168.213
-2.23.168.174
-65.109.34.234
-5.160.128.142
-23.77.7.74
-92.123.128.176
-104.109.250.232
-92.123.106.90
-92.123.102.160
-104.103.72.80
-96.16.248.159
-104.89.170.140
-184.86.103.158
-104.126.37.176
-72.246.28.215
-23.73.2.75
-184.51.133.123
-88.221.168.204
-88.221.169.205
-96.16.122.137
-104.103.72.50
-23.72.248.210
-80.191.243.226
-80.210.40.37
-2.16.19.136
-2.16.220.191
-2.16.220.194
-2.16.221.4
-2.16.221.37
-2.16.221.84
-2.16.221.116
-2.16.223.7
-2.188.21.240
-2.21.2.33
-2.21.2.42
-2.21.2.51
-2.21.2.80
-2.21.2.81
-2.21.2.99
-2.21.2.104
-2.21.2.105
-2.21.2.123
-2.23.41.22
-2.23.168.7
-2.23.168.47
-2.23.168.96
-2.23.168.144
-2.23.168.174
-2.23.168.213
-2.23.168.250
-2.23.168.254
-2.23.169.12
-2.23.169.42
-2.23.169.105
-2.23.169.111
-2.23.170.80
-23.34.75.229
-23.50.176.34
-23.197.216.67
-23.208.64.169
-23.208.176.67
-23.215.60.74
-23.221.29.186
-23.221.30.96
-31.214.169.244
-37.191.76.110
-37.191.95.70
-46.32.31.30
-50.7.4.107
-50.7.4.243
-50.7.4.244
-50.7.5.85
-63.141.252.203
-78.39.234.140
-78.157.41.60
-185.200.232.50
-185.208.174.167
-185.208.175.228
-185.255.91.60
-5.160.13.85
-5.160.128.142
-92.123.106.11
-92.123.106.42
-92.123.106.43
-92.123.106.90
-95.101.133.42
-104.103.65.5
-109.72.197.1
-142.54.178.211
-164.138.17.122
-172.237.127.6
-178.252.128.66
-184.26.54.19
-184.26.54.24
-184.84.221.34
-185.50.37.52
-185.88.178.196
-185.109.61.27
-185.141.106.238
-185.200.232.42
-185.200.232.43
-</div>
-
-## FVpnProxy — post 472
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دی ان اس شیروخورشید:
-
-2.17.251.98
-2.20.255.113
-2.21.239.21
-2.22.6.68
-2.23.168.7
-2.23.168.47
-2.23.168.96
-2.23.168.144
-2.23.168.174
-2.23.168.213
-2.23.169.105
-2.23.169.111
-2.23.169.207
-2.23.170.80
-23.2.13.152
-23.2.13.227
-23.40.63.69
-23.41.37.129
-23.46.188.71
-23.48.23.133
-23.48.23.178
-23.48.23.186
-23.48.23.195
-23.57.43.195
-23.59.235.208
-23.60.69.118
-23.65.119.52
-23.67.136.200
-23.67.136.202
-23.72.248.214
-23.73.2.141
-23.73.2.148
-23.73.2.161
-23.73.207.11
-23.79.20.249
-23.79.48.162
-23.211.49.252
-23.217.11.56
-23.219.1.4
-23.222.126.108
-65.109.34.234
-88.221.132.162
-88.221.168.5
-88.221.168.138
-88.221.213.81
-92.122.73.138
-92.122.166.141
-92.122.166.146
-92.122.166.168
-92.122.166.175
-92.122.166.182
-92.122.166.197
-92.122.166.234
-92.122.166.236
-92.122.166.237
-92.123.104.7
-92.123.104.67
-92.123.112.7
-92.123.189.41
-92.123.189.82
-95.100.69.108
-95.101.23.27
-96.7.218.219
-96.16.122.55
-96.16.122.66
-96.16.122.70
-96.16.122.74
-96.16.122.75
-96.16.122.77
-96.16.122.82
-96.16.122.83
-96.16.122.137
-96.16.122.146
-96.16.122.150
-96.16.122.154
-96.17.206.214
-96.17.207.12
-96.17.207.30
-96.17.207.137
-96.17.207.149
-96.17.207.151
-96.17.207.155
-96.17.222.31
-104.66.70.133
-104.78.170.186
-104.81.104.13
-104.81.108.10
-104.81.108.51
-104.83.5.65
-104.83.5.82
-104.83.5.201
-104.83.5.202
-104.83.5.203
-104.83.5.208
-104.83.5.216
-104.83.15.66
-104.94.100.73
-104.96.143.134
-104.103.90.156
-104.109.128.153
-104.109.250.232
-104.110.138.190
-104.110.191.57
-104.117.76.40
-104.121.0.17
-104.122.212.92
-104.126.37.185
-142.54.178.211
-151.101.0.223
-151.101.64.223
-151.101.128.223
-151.101.192.223
-172.237.127.6
-172.239.57.117
-173.222.200.5
-184.24.77.5
-184.24.77.7
-184.24.77.11
-184.24.77.16
-184.24.77.21
-184.24.77.29
-184.24.77.32
-184.24.77.36
-184.24.77.42
-184.51.252.4
-184.51.252.36
-184.51.252.38
-184.51.252.135
-184.51.252.152
-184.51.252.157
-184.86.251.12
-185.200.232.41
-185.200.232.42
-185.200.232.49
-185.200.232.50
-</div>
-
-## FVpnProxy — post 471
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-آیپی متصل شیر و خورشید:
-
-23.2.13.211
-184.51.252.36
-2.22.210.51
-2.23.118.153
-2.16.164.67
-95.100.177.52
-2.18.69.218
-2.23.168.47
-2.23.170.80
-2.23.168.144
-81.12.72.218
-80.191.243.226
-37.191.76.110
-23.216.77.73
-2.23.168.254
-95.100.177.112
-2.21.213.243
-2.23.168.144
-2.23.168.47
-2.16.168.113
-95.101.35.91
-2.20.254.217
-104.109.250.10
-2.23.168.47
-2.23.168.254
-184.51.252.36
-95.101.35.74
-23.200.88.76
-95.101.200.7
-2.23.168.96
-173.223.239.52
-2.23.168.174
-2.23.168.213
-5.160.13.85
-81.12.72.218
-2.23.168.96
-92.123.106.96
-2.23.168.144
-2.23.168.213
-2.23.168.254
-2.23.170.80
-185.109.61.27
-31.214.169.244
-2.21.2.58
-2.21.2.89
-2.23.168.7
-37.255.133.30
-104.103.65.50
-63.141.252.203
-142.54.178.211
-185.137.25.214
-185.200.232.40
-185.200.232.41
-185.200.232.49
-185.208.174.167
-178.252.128.66
-185.88.178.196
-185.142.158.162
-185.53.142.174
-164.138.17.122
-37.191.95.70
-185.208.175.228
-85.133.167.108
-185.50.37.52
-109.230.206.175
-5.160.128.142
-78.39.234.140
-78.38.174.2
-2.188.21.58
-217.219.162.200
-46.32.31.30
-185.141.105.139
-185.37.55.30
-94.232.173.28
-78.157.41.60
-2.186.121.65
-158.58.184.147
-93.115.127.9
-185.255.91.60
-2.188.21.138
-185.137.25.146
-185.141.106.238
-109.72.197.1
-89.32.197.226
-2.23.168.213
-2.23.168.174
-2.23.168.174
-2.23.168.96
-2.23.168.213
-2.23.168.7
-
-184.51.252.36
-2.23.168.47
-2.23.168.144
-23.203.134.243
-23.197.160.67
-95.100.133.75
-2.18.69.218
 </div>
 

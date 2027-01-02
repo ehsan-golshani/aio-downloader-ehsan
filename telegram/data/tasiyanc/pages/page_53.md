@@ -1,108 +1,27 @@
 # آرشیو کانال tasiyanc - صفحه 53
 
-📅 آخرین بروزرسانی: 1405/10/12 02:06
+📅 آخرین بروزرسانی: 1405/10/12 06:42
 
 ---
 
-## tasiyanc — post 10935
-
-<div align="center"><video src="files/post_10935_tasiyanc_10935.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10935_tasiyanc_10935.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+## tasiyanc — post 10956
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵تهران ، میدان تجریش و ترامپی که در وسط زمین و هوا زندانی شده است:
-
-دیشب توی میدون تجریش، یه نفر رو گذاشتن توی قفس و ماسک ترامپ زدن به صورتش تا بگن زندانیش کردیم
-
-⚡ @Tasiyanc
+⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ چادر ملو اردکان - استقلال 🌎 ساعت ۱۶:۰۰ ⚽️ الومینیوم اراک - ذوب اهن 🌎 ساعت ۲۰:۱۵ ﻿ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر…
 </div>
 
-## tasiyanc — post 10934
+## tasiyanc — post 10955
 
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G29🅰 🛒 ورود به سایت 👇 ✅ https://rwqteyxoof.shop/fa/affiliates/?…
-</div>
-
-## tasiyanc — post 10933
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
-
-💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰
-
-✅ شرط رایگان دریافت کن
-
-💯 کد طرح تشویقی: 888
-
-💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
-
-🕔 همین حالا ثبت‌نام کن
-G29🅰
-🛒 ورود به سایت 👇
-✅ https://rwqteyxoof.shop/fa/affiliates/?btag=914641_l303106
-
-⚡️ کانال رسمی ما در تلگرام 👇
-✅ https://t.me/BerryBetOfficial
-</div>
-
-## tasiyanc — post 10932
-
-<div align="center"><video src="files/post_10932_tasiyanc_10932.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10932_tasiyanc_10932.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 دختری که با هدف سرگرمی و کسب درآمد با مردهای مختلف از طریق برخی کانال های صیغه‌یابی اشنا میشد می‌رفت باهاشون سکس میکرد، پس از اطلاع از ابتلا به بیماری ایـــــدز ( HIV ) دچار مشکلات روانی شده و تو آسایشگاه روانی بستریه.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 10931
-
-<div align="center"><img src="files/post_10931_tasiyanc_10931.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 ایلان ماسک با این ادعای پشم‌ریزون دنیا رو تکون داد ❗️
-
-می‌گه تا ۶ الی ۱۲ ماه دیگه، قراره اولین ایمپلنت‌های بینایی نورالینک کاشته بشن؛ فناوری‌ای که شاید حتی به نابیناهای مادرزاد هم کمک کنه برای اولین بار دنیا رو ببینن!
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 10930
-
-<div align="center"><video src="files/post_10930_tasiyanc_10930.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10930_tasiyanc_10930.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵یه نفر به چند پیرمرد ماچا می‌ده و ازشون می‌پرسه به نظرتون این چیه؛ جواب‌هاشون حسابی سوژه شده
-
-یه نفرم جای ماچا میکروفون رو میخواست بخوره
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10929
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ کومو - منچستر یونایند 🌎 ساعت ۲۰:۱۵ ⚽️ لیل - گالاتاسرای 🌎 ساعت ۲۰:۱۵ ﻿ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪…
-</div>
-
-## tasiyanc — post 10928
-
-<div align="center"><img src="files/post_10928_tasiyanc_10928.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_10955_tasiyanc_10955.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ⚡ بری بت | BerryBet
 
 🔥 مسابقات امروز 👍
 
-⚽️ کومو - منچستر یونایند
-🌎 ساعت ۲۰:۱۵
-⚽️ لیل - گالاتاسرای
+⚽️ چادر ملو اردکان - استقلال
+🌎 ساعت ۱۶:۰۰
+⚽️ الومینیوم اراک - ذوب اهن
 🌎 ساعت ۲۰:۱۵
 ﻿
 💸 ضرایب ویژه و رقابتی
@@ -115,35 +34,110 @@ G29🅰
 
 کانال سایت:
 ✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r29
+آدرس سایت:🅰r1
 🔗 https://rwqteyxoof.shop/fa/affiliates/?btag=914641_l303106
 </div>
 
-## tasiyanc — post 10926
+## tasiyanc — post 10954
 
-<div align="center"><video src="files/post_10926_tasiyanc_10926.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+<div align="center"><video src="files/post_10954_tasiyanc_10954.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-<div align="center"><a href="files/post_10926_tasiyanc_10926.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><a href="files/post_10954_tasiyanc_10954.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 این خانوم دو روز پیش یه تبلیغ ساده واسه آنلاین‌شاپ پروتئینش گذاشت، ولی پستش نزدیک ۵ میلیون ویو خورد!
+🔵تو تهران ی دختر ۲۰ ساله بخاطر عشق فراوان با یه پیرمرد ۶۳ ساله ازدواج کرده
 
-دلیل وایرال شدنشم ظاهراً بیشتر از پروتئین، چاک کونشه مثل طالبی ورامین انداخت بیرون که تو ویدیو حسابی تو چشمه؛ خلاصه تبلیغ پروتئین بود، ولی ملت یه چیز دیگه دیدن!
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 10953
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑 بری بت، دنیای امکانات و آفرهای شگفت‌انگیز 🎁 0️⃣0️⃣1️⃣🔣بونوس خوش آمدگویی ورزشی 💰 کش بک روزانه و هفتگی 🌛 چرخ و فلک ویژه جام جهانی 💣 بالاترین ضرایب پیش بینی 📱 همین حالا در بری بت ثبت نام کنید تا بهترین‌ها را تجربه کنید 📱 🕸ورود به سایت: 👇 🪩 https:/…
+</div>
+
+## tasiyanc — post 10952
+
+<div align="center"><video src="files/post_10952_tasiyanc_10952.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10952_tasiyanc_10952.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑 بری بت، دنیای امکانات و آفرهای شگفت‌انگیز 🎁
 
 
+0️⃣0️⃣1️⃣🔣بونوس خوش آمدگویی ورزشی
+
+💰 کش بک روزانه و هفتگی
+
+🌛 چرخ و فلک ویژه جام جهانی
+
+💣 بالاترین ضرایب پیش بینی
+
+
+📱 همین حالا در بری بت ثبت نام کنید تا بهترین‌ها را تجربه کنید 📱
+
+🕸ورود به سایت: 👇
+🪩 https://rwqteyxoof.shop/fa/affiliates/?btag=914641_l303106
+
+🛫 کانال رسمی ما: 👇🅰30
+✅ https://t.me/BerryBetOfficial
+</div>
+
+## tasiyanc — post 10951
+
+<div align="center"><img src="files/post_10951_tasiyanc_10951.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🚨🚨🚨🚨فوری ‼️ تصویری منتسب به کانال سید مجتبی خامنه‌ای با اشاره به گزینه‌های احتمالی در صورت حمله آمریکا و اسرائیل
+
+در این تصویر، پهپاد، موشک، تنگه هرمز و جنگ منطقه‌ای تیک خورده‌اند. در کنار این موارد، نماد یک تأسیسات هسته‌ای هم دیده می‌شه که گمانه‌زنی‌هایی درباره گزینه بمب هسته‌ای رو مطرح کرده؛ با این حال، نمی‌شه این تصویر رو به‌تنهایی نشونه تهدید به استفاده از بمب اتم دونست.
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 10925
+## tasiyanc — post 10950
+
+<div align="center"><video src="files/post_10950_tasiyanc_10950.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10950_tasiyanc_10950.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن 28🅰 🛒 ورود به سایت 👇 ✅ https://rwqteyxoof.shop/fa/affiliates/?b…
+🔵فورررررری / سیستم «دست مرده روسی» برای جمهوری اسلامی فعال میشه؟!
+
+سیستم «دست مرده» به سازوکاری گفته می‌شه که در صورت کشته شدن فرماندهان کشور مورد حمله قرار گرفته که از پیش تعیین شده به چند کشور متخاصم بمب هسته‌ای میزنه. این سیستم بیشتر با روسیه شناخته می‌شه که در صورت کشته شدن فرماندهان روسی ۴۰۰۰ بمب هسته ای به سراسر پایتخت های اروپا و آمریکا ( NATO ) شلیک می‌شود ☠؛ اما فعال شدنش در ایران هنوز تأیید نشده و با توجه به توییت یکی از خبرنگاران حکومتی مطرح شده !
+بنظرتون ایران بمب اتم داره؟
+
+💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 10924
+## tasiyanc — post 10949
 
-<div align="center"><img src="files/post_10924_tasiyanc_10924.jpg" alt="Photo"></div>
+<div align="center"><video src="files/post_10949_tasiyanc_10949.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10949_tasiyanc_10949.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ایلان ماسک: احتمال دارد هوش مصنوعی به یک تهدید وجودی برای بشر تبدیل شود!
+
+اما در توان من نیست که بتوانم جلوی آن را بگیرم.
+
+بنابراین، من به این نتیجه رسیدم که دو گزینه پیش رو دارم: یا در این عرصه شرکت کنم یا فقط تماشا کنم.
+
+شرکت کردن در این عرصه جذاب‌تر از تماشا کردن است
+
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 10948
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن G30🅰 🛒 ورود به سایت 👇 ✅ https://rwqteyxoof.shop/fa/affiliates/?…
+</div>
+
+## tasiyanc — post 10947
+
+<div align="center"><img src="files/post_10947_tasiyanc_10947.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰
@@ -157,7 +151,7 @@ G29🅰
 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸
 
 🕔 همین حالا ثبت‌نام کن
-28🅰
+G30🅰
 🛒 ورود به سایت 👇
 ✅ https://rwqteyxoof.shop/fa/affiliates/?btag=914641_l303106
 
@@ -165,30 +159,120 @@ G29🅰
 ✅ https://t.me/BerryBetOfficial
 </div>
 
-## tasiyanc — post 10923
+## tasiyanc — post 10946
 
-<div align="center"><video src="files/post_10923_tasiyanc_10923.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+<div align="center"><video src="files/post_10946_tasiyanc_10946.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-<div align="center"><a href="files/post_10923_tasiyanc_10923.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><a href="files/post_10946_tasiyanc_10946.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 این یارو دیگه چه حرومزاده‌ایه؟!
+🔵 شرکت چینی Unitree از ربات بادیگارد خود با قابلیت اجرای حرکات رزمی و قدرت ضربات بالا رونمایی کرد.
 
-همکلاسی دبستانی دخترش می‌اومده خونه‌شون درس بخونه و بازی کنه، اینم بهش علاقه‌مند می‌شه؛ سال‌ها بعد زنشو طلاق می‌ده و با همون دختر ازدواج می‌کنه!
+طبق ویدئوی منتشرشده، این ربات قادر است ضربات قدرتمندی وارد کند که به بدنه خودرو آسیب می‌زند.
 
-خب کسکش مگه قحطی آدم اومده بود؟! 🤦🏻‍♂️ هم‌سن‌وسال خودت کم بود، رسیدی به همکلاسی بچه‌ت؟! این حجم از بی‌شرمی و عادی سازی اینجور کثافت کاریا دیگه واقن پشم ریزونه
+نکته قابل‌توجه، تأکید شرکت سازنده بر استفاده «دوستانه و ایمن» از این ربات است؛ هشداری که با توجه به توانایی‌های فیزیکی آن، اهمیت ویژه‌ای دارد
 ⚡ @Tasiyanc
 </div>
 
-## tasiyanc — post 10922
+## tasiyanc — post 10945
+
+<div align="center"><img src="files/post_10945_tasiyanc_10945.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵مهدی خراتیان کارشناس صداوسیما:
+
+«سامانهٔ پاسخ هسته‌ای خودکار فعال شد.»
+
+یعنی اگه آمریکا و اسرائیل به فرماندهان ارشد ایران حمله و اونارو ترور کنن، به صورت خودکار حتی بدون وجودشون، به اهداف از پیش تعیین شده حمله هسته‌ای صورت میگیره!
+
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 10943
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵پرزیدنت دونالد ترامپ:
+
+مذاکره با ایران تقریبا برام تموم شدست. به زودی اتفاقی در ایران رقم میزنیم. خیلیا فکر میکنن این اتفاق بعد از انتخابات میفته ولی خواهیم دید چه خواهد شد.
+
+قطعی اینترنت از رگ گردن نزدیک‌تره!!!!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 10942
+
+<div align="center"><video src="files/post_10942_tasiyanc_10942.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10942_tasiyanc_10942.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 امـروز ۳۰ مهر، روز پـسـره‍
+
+شما ثابت کردید که مردانگی به سن‌ُ سال نیست روزتون مبارک پسرای خوش‌قلب ایران‌زمین ...
+
+بفرست واسه پسر خوشگلت 🩵
+
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 10941
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ تراکتور - صنعت نفت آبادان 🌎 ساعت ۱۷:۰۰ ⚽️ یوونتوس - رن 🌎 ساعت ۲۰:۱۵ ﻿ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪…
+</div>
+
+## tasiyanc — post 10940
+
+<div align="center"><img src="files/post_10940_tasiyanc_10940.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+⚡ بری بت | BerryBet
+
+🔥 مسابقات امروز 👍
+
+⚽️ تراکتور - صنعت نفت آبادان
+🌎 ساعت ۱۷:۰۰
+⚽️ یوونتوس - رن
+🌎 ساعت ۲۰:۱۵
+﻿
+💸 ضرایب ویژه و رقابتی
+⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
+
+🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
+
+✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
+🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
+
+کانال سایت:
+✅ https://t.me/BerryBetOfficial
+آدرس سایت:🅰r30
+🔗 https://rwqteyxoof.shop/fa/affiliates/?btag=914641_l303106
+</div>
+
+## tasiyanc — post 10939
+
+<div align="center"><video src="files/post_10939_tasiyanc_10939.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_10939_tasiyanc_10939.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 حرف‌های این خانوم درباره برابری زن و مرد وایرال شده که میگه؛
+
+انقدر نگید زن و مرد برابرن؛ چون، ۹۰ درصد زن‌ها حقوقشون رو برای خودشون خرج می‌کنن، ولی مردا که کار می‌کنن باید خرج زن و بچه و کل خونه رو بدن و از کلی خواسته های خودشون میزنن تا خانوادشون تو رفاه باشه و چیزی کم نداشته باشن!
+
+⚡ @Tasiyanc
+</div>
+
+## tasiyanc — post 10938
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ⭐️ بونوس خوش‌آمدگویی NBA در بری بت! 🏆 اولین شرط ترکیبی NBA خودت رو ثبت کن و شانست رو برای دریافت شرط رایگان امتحان کن! 💰 حداقل شارژ و مبلغ شرط: ۱ میلیون تومان ✨ حداقل ۴ انتخاب با ضریب ۱.۹۲ یا بالاتر 🎁 در صورت باخت شرط اول، ۱۰۰٪ مبلغ شرطت رو تا سقف ۱۰ میلیون…
 </div>
 
-## tasiyanc — post 10921
+## tasiyanc — post 10937
 
-<div align="center"><img src="files/post_10921_tasiyanc_10921.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_10937_tasiyanc_10937.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 ⭐️ بونوس خوش‌آمدگویی NBA در بری بت!
@@ -202,101 +286,23 @@ G29🅰
 
 💬 همین حالا در بری بت ثبت‌نام کن و بونوس خوش‌آمدگویی NBA رو از دست نده!
 
-🛒 ورود به سایت 👇🅰g28
+🛒 ورود به سایت 👇🅰29
 ⭐️ https://rwqteyxoof.shop/fa/affiliates/?btag=914641_l303106
 
 🌐 کانال رسمی ما در تلگرام 👇
 ⭐️ https://t.me/BerryBetOfficial
 </div>
 
-## tasiyanc — post 10920
+## tasiyanc — post 10936
 
-<div align="center"><video src="files/post_10920_tasiyanc_10920.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+<div align="center"><video src="files/post_10936_tasiyanc_10936.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-<div align="center"><a href="files/post_10920_tasiyanc_10920.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 این ویدیو که طرف داره کمر یه دختر رو تتو می‌زنه، چند میلیون بازدید خورده!
-
-حالا اینکه دقیقاً چه گهی تو این ویدیو هست که ملت این‌جوری ریختن سرش، خودش جای بحث داره!
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10919
-
-<div align="center"><video src="files/post_10919_tasiyanc_10919.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10919_tasiyanc_10919.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><a href="files/post_10936_tasiyanc_10936.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨 فوری | کارشناس صداوسیما با یک نظریه تاریخی، علم نظامی جهان رو وارد عصر جدیدی کرد!
+🔵 این ویدیو از پاستیل خوردن نهال خانم خوشگل وایرال شده :
 
-استاد خوش‌چشم می‌فرمایند: «می‌تونیم مادر بمب‌ها رو با دوش پرتاب بزنیم!»
-
-کسکش، تو خودت می‌فهمی چه گهی داری می‌خوری یا فکر کردی ملت یه مشت احمقن که هر چرت‌وپرتی بلغور کنی باور کنن؟!
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 10918
-
-<div align="center"><video src="files/post_10918_tasiyanc_10918.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_10918_tasiyanc_10918.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو وایرال شده از کالاف وارفر4
-
-قسمت‌هایی از نسخه جدید مدرن وارفر ۴، شما در نقش سرباز کره شمالی🇰🇵 بازی می‌کنید؛ جایی که اگه اشتباهی به عکس کیم جونگ اون شلیک کنید، هم‌تیمی‌هاتون خودشون دخلتون رو میارن!
-
-بنظرم نکته جالبیه و دیکتاتوریه کیم رو به زیبایی به رخ جهان کشیده
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 10917
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ پاری سن ژرمن - بارسلونا 🌎 ساعت ۲۲:۳۰ ⚽️ لیورپول - ویارئال 🌎 ساعت ۲۲:۳۰ ﻿ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! …
-</div>
-
-## tasiyanc — post 10916
-
-<div align="center"><img src="files/post_10916_tasiyanc_10916.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ بری بت | BerryBet
-
-🔥 مسابقات امروز 👍
-
-⚽️ پاری سن ژرمن - بارسلونا
-🌎 ساعت ۲۲:۳۰
-⚽️ لیورپول - ویارئال
-🌎 ساعت ۲۲:۳۰
-﻿
-💸 ضرایب ویژه و رقابتی
-⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات
-
-🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!
-
-✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز
-🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت
-
-کانال سایت:
-✅ https://t.me/BerryBetOfficial
-آدرس سایت:🅰r28
-🔗 https://rwqteyxoof.shop/fa/affiliates/?btag=914641_l303106
-</div>
-
-## tasiyanc — post 10915
-
-<div align="center"><img src="files/post_10915_tasiyanc_10915.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵مارتینز ۴۹ ساله کل زندگیشو فروخت، ۲ هزار کیلومتر با اتوبوس رفت که به عشقش برسه، بعد فهمید عشقش یه مشت کد و الگوریتم بوده!
-
-روچا مارتینز ۴۹ ساله، همه اموالش رو پای به خاطر دختری به اسم جسیکا فروخت ، غافل از اینکه جسیکا اصلاً وجود خارجی نداشته و ساخته‌ی هوش مصنوعی بوده!؛ آخرشم، همون‌جا سکته کرده!
-
+این ویدیو رو ببینی،شاید دلت بخواد ازدواج کنی و دختر دار بشی
 
 ⚡ @Tasiyanc
 </div>

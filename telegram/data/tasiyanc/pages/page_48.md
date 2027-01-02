@@ -1,61 +1,24 @@
 # آرشیو کانال tasiyanc - صفحه 48
 
-📅 آخرین بروزرسانی: 1405/10/12 02:06
+📅 آخرین بروزرسانی: 1405/10/12 06:42
 
 ---
 
-## tasiyanc — post 11036
+## tasiyanc — post 11056
+
+<div align="center"><video src="files/post_11056_tasiyanc_11056.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11056_tasiyanc_11056.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✈️ اپلیکیشن MelBet 🥇
+🔵ویدیو وایرال شده از یه استخر پارتی تو شمال تهران:
 
-🎁 کد هدیه 100 دلاری: Sport100
 
-🔒 برای تعیین رمز ورود حداقل از 8 کاراکتر و حروف بزرگ و کوچک انگلیسی و اعداد انگلیسی استفاده کنید، مانند Hamid120
-
-🇮🇷 برای تغییر زبان برنامه، زبان موبایل خود را تغییر دهید.r6🅰
-✅ ورود به اپلیکیشن بدون فیلترشکن
-</div>
-
-## tasiyanc — post 11035
-
-<div align="center"><img src="files/post_11035_tasiyanc_11035.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-▶️ بازی فوووق حسااااس لیورپول و چلسی رو با آپشن های تخصصی در MelBet پیشبینی کنید! 🔥
-
-💵 امکان شارژ کارت بکارت و هات ووچر
-🎁 قرعه کشی و آفر های جذاب با جوایز ویژه
-🌐 دانلود مستقیم اپلیکیشن اندروید
-🤝 اسپانسر رسمی لالیگا
-🇮🇷 پشتیبانی از زبان فارسی
-✍️ حرفه ای، مطمئن و در کلاس جهانی پیشبینی کنید!
-
-برای ورود به سایت فیلترشکن خود را خاموش کنید!
-‌🌐 Link 🔜 MelBet1.net
-🌐‌ Link 🔜 MelBet1.net
-</div>
-
-## tasiyanc — post 11034
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو پر بازدید از یه طرفدار رئال رفته جلوی محل تمرین رئال مادرید و فیلم گرفته ببینه کدوم بازیکنا زودتر از بقیه می‌رسن؛ نفر اول هم مورینیوئه!
-
-ماشین‌هاشونم ببینید :)
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11033
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵آخرین آمار نتایج انتخابات اسرائیل:
-۴۹.۷ درصد آرا شمرده شده (حدود 3 میلیون رای) که ائتلاف نتانیاهو 56 کرسی؛ ائتلاف آیزنکوت 49 کرسی و احزاب عرب 15 کرسی رو بدست آوردن.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11032
+## tasiyanc — post 11055
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 📱 اپلیکیشن اندروید بدون فیلتر لنز بت 🚀
@@ -66,191 +29,264 @@
 نصب کنید و بدون نیاز به 🔤🔤🔤 وارد سایت شوید💬
 </div>
 
-## tasiyanc — post 11031
+## tasiyanc — post 11054
 
-<div align="center"><img src="files/post_11031_tasiyanc_11031.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_11054_tasiyanc_11054.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔣از اولین شارژ تا هر واریز بعدی،
-انواع بونوس‌ها و هدایای ورود🔣
+💥 با لنزبت، هیجان بازیها رو چندین برابر کن 🎯
 
-🆕 بونوس🔣0️⃣0️⃣2️⃣ خوش‌آمدگویی برای شروعی قدرتمند
+⛏️ بونوس 🛍0️⃣0️⃣2️⃣ خوش آمد گویی
+💯 بونوس 🔣0️⃣0️⃣1️⃣برای هر واریز
+🔝 بونوس🔤0️⃣0️⃣1️⃣ کازینو
+💰 کد هدیه0️⃣2️⃣🔤🔤 بعد از اولین واریز
+📇 امتیاز وفاداری با انواع بونوسهای روزانه مخصوص کاربران فعال لنزبت🍀
+🔤0️⃣3️⃣کش بگ هفتگی
+💵پشتیبانی از تمامی ارزهای دیجیتال و کارت به کارت آنلاین برای شارژ و برداشت
+🅰g7
+🔤🔤🔤🔤🔤🔤🔤
+
+📱 @lenzbet_official
+
+📱 https://www.lenzbet1.xyz
+</div>
+
+## tasiyanc — post 11053
+
+<div align="center"><img src="files/post_11053_tasiyanc_11053.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 ترویج بی‌بندوباری و لاشی‌گری توسط یه عده بلاگرنمای چِل پدر در اینستاگرام !
+
+یه عده تو اینستاگرام انگار نه تعهد حالیشونه، نه وفاداری؛ زن متأهل دوست‌پسر می‌گیره، بعد به خاطر همون یارو شوهرشو ول می‌کنه و طلاق می‌گیره!
+بعدم این چیزا رو می‌کشن وسط فضای مجازی، انگار نه انگار پای زندگی و احساسات آدمای دیگه وسطه!
+هر گوهی می‌خواین تو زندگی شخصیتون بخورین، ولی خیانت رو به اسم سبک زندگی مدرن به خورد بقیه ندین!
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11052
+
+<div align="center"><img src="files/post_11052_tasiyanc_11052.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 آدم‌خوار اوگاندایی که متهمه ۳۸ نفر رو کشته و خورده!
+
+مردی به نام «فرد موجولیزی» در اوگاندا به قتل و آدم‌خواری متهم شده؛ گفته می‌شه این جنایات طی ۱۵ سال، از ۲۰۱۰ تا ۲۰۲۵، اتفاق افتاده!
+
+طبق گزارش‌ها، اون با کمک همدستش وارد خونه قربانی‌ها می‌شده و بعد از قتل، اجسادشون رو می‌خورده.
+حالا این پرونده جنجالی در جهان خبرساز و وایرال شده و جزئیاتش همچنان در حال بررسیه!
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11051
+
+<div align="center"><img src="files/post_11051_tasiyanc_11051.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 کراش جدید آوردم براتون بانو « ریـحانه فـلاح » هستن مجری اینترنشنال
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11050
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🆕 اپلیکیشن MelBet 🔄
+
+🎁 کد هدیه 100 دلاری: Sport100
+
+🤝 اسپانسر رسمی جام جهانی
+🚨 کاملترین برنامه موبایل
+☄️ صرافی معتبر
+🤖 ربات راهنما
+
+🇮🇷 برای تغییر زبان برنامه، زبان موبایل خود را تغییر دهید.🅰r7
+✅ ورود به اپلیکیشن بدون فیلترشکن
+</div>
+
+## tasiyanc — post 11049
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔺 بانس‌های فوق خفن مل‌بت 🔺
+
+🫴 100 درصد پاداش اولین واریز
+😀 100 درصد بانس یکشنبه ها
+🎁 100 درصد بانس چهارشنبه ها
+🔹 هر روز 1 چرخش گردونه 1 یورویی
+😀 3 درصد باز پرداخت نقدی
+😀 بانس شرط رایگان 30 دلاری
+🎩 10 درصد باز پرداخت نقدی کازینو
+🎆 بانس هدیه روز تولد
+💵 و چندین بانس دیگر از جمله بانس خوش‌آمد گویی، بانس شرطبندی طولانی مدت، بانس 1750 یورویی کازینو و...
+
+💰 هنگام ثبت‌نام با وارد کردن کد هدیه Sport100 بانس 100 دلاری رایگان دریافت کنید!
+
+🆕 معرفی سایت و اپلیکیشن مل‌بت
+✅ ورود به سایت مل‌بت (فیلترشکن خاموش)
+</div>
+
+## tasiyanc — post 11048
+
+<div align="center"><video src="files/post_11048_tasiyanc_11048.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11048_tasiyanc_11048.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+👑7 آبان؛ روز بزرگداشت کوروش بزرگ👑
+
+از دل تاریخ، از میان قرن‌ها، نامی برخاسته که هنوز در رگ‌های این سرزمین جاری‌ست؛ کوروش بزرگ، نماد شکوه، آزادگی و عظمت ایران.
+ایران، سرزمین شیران و وارثان تمدنی کهن؛ خاکی که هر وجبش روایتگر هزاران سال افتخار است و نامش تا همیشه در قلب فرزندانش زنده خواهد ماند.
+7 آبان، بر تمام ایرانیان راستین و پاسداران هویت و تاریخ ایران‌زمین خجسته باد.
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11047
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+📱 اپلیکیشن اندروید بدون فیلتر لنز بت 🚀
+
+🛡 ثبت نام آسان و سریع✔️
+
+📱 اپلیکیشن را روی موبایل اندروید خود
+نصب کنید و بدون نیاز به 🔤🔤🔤 وارد سایت شوید💬
+</div>
+
+## tasiyanc — post 11046
+
+<div align="center"><img src="files/post_11046_tasiyanc_11046.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🎰 لنز بت بیشترین تنوع در بازیهای کازینویی ، هدایای متفاوت💥
+
+🔣با هر واریز، بونوسی متفاوت و پیشنهادی ویژه در انتظار شماست🔣
+
+🎁 بونوس🔣0️⃣0️⃣2️⃣ خوش‌آمدگویی برای شروعی قدرتمند
 💯 بونوس 🔤0️⃣0️⃣1️⃣روی هر واریز
 🎰 بونوس 🔤0️⃣0️⃣1️⃣مخصوص کازینو
-🔑 کد هدیه0️⃣2️⃣🔠🔠 بعد از واریز
 
+🏦 کد هدیه 0️⃣2️⃣🫡🔠بعد از واریز
 📈 امتیاز وفاداری و هدایای نقدی روزانه برای کاربران فعال
 💱 کش‌بک🔤0️⃣3️⃣ هفتگی
-💳 شارژ و برداشت با کارت‌به‌کارت آنلاین و ارز دیجیتال💵🅰5
+💳 شارژ و برداشت کارت‌به‌کارت آنلاین و ارز دیجیتال💵🅰6
 
 🔠🔠🔠🔠🔠🔠🔠
 
 📱@lenzbet_official
 
-📱 https://www.lenz89bet.online
+📱 https://l2enzbet.site/fa
 </div>
 
-## tasiyanc — post 11030
+## tasiyanc — post 11045
+
+<div align="center"><video src="files/post_11045_tasiyanc_11045.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11045_tasiyanc_11045.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-طبق برخی گزارشات رسانه های اسراییل بی‌بی نتانیاهو از آیزنکوت پیشی گرفته
-</div>
+🔵 سکانس پایانی یک دیکتاتور؛ از قدرت مطلق تا اعدام به جرم جنایت علیه بشریت!
 
-## tasiyanc — post 11029
-
-<div align="center"><img src="files/post_11029_tasiyanc_11029.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵تصویر منتشر شده از شبکه ۱۴ اسراییل هم‌اکنون از شمارش آرا :
-
-جناح راست که لیکود (نتانياهو) : 60
-
-جناح چپ (آیزنکوت) : 43
-
-+نتانیاهو فعلا پیشتازه
-</div>
-
-## tasiyanc — post 11028
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-نظرتون درباره انتخابات اسراییل چیه؟ زیر کامنتا بگید کی برنده میشه و جنگ میشه یا نه
-</div>
-
-## tasiyanc — post 11027
-
-<div align="center"><video src="files/post_11027_tasiyanc_11027.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11027_tasiyanc_11027.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵بی‌بی نتانیاهو پاشده رفته تو یه کاباره میکروفون گرفته دستش میگه الان وقت کصکلک بازی نیست پاشید برید رای بدید
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11026
-
-<div align="center"><video src="files/post_11026_tasiyanc_11026.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11026_tasiyanc_11026.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵جدیدا چون برای ماساژ دادن جنس مخالف مجوز صادر نمی‌کنن، بعضی‌ها خدمات ماساژ رو به‌صورت خصوصی و در منزل مشتری انجام می‌دن؛ یعنی ماساژور خانم برای آقا یا ماساژور آقا برای خانم به محل موردنظر می‌ره.
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11025
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✈️ اپلیکیشن اندروید Wepari 🥇
-
-🎁 کد هدیه 100 دلاری: Top100
-
-با ثبت یک میلیون شرط روی :
-
-برد مساوی استقلال 🔵
-
-برنده 2.000.000 میلیون شوید 🔹
-
-✍️ ورود به کانال اطلاع رسانی وی پاری ✈️
-</div>
-
-## tasiyanc — post 11024
-
-<div align="center"><img src="files/post_11024_tasiyanc_11024.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-دیدار فوق حساااااس شباب الاهلی🇰🇼 و استقلال 🔵رو با آپشن های تخصصی در wepari پیشبینی کنید! 🔥
-
-🆕 واریز اول و دوم 2 برابر شارژ شوید🎁
-
-🔥شنبه بونوس 100%
-🔥 دوشنبه بونوس 50%
-
-🤖دانلود اپلیکیشن بدون فیلتر 🚀
-
-🎁 کد هدیه 100 دلاری: Top100
-
-🌐 آدرس ورود به سایت پیش بینی وی پاری
-🌐 آدرس ورود به سایت پیش بینی وی پاری
-🌐 آدرس ورود به سایت پیش بینی وی پاری
-
-بازپرداخت شرط میکس در صورت تک باخت شدن پیش‌بینی ها 💸🅰g5
-</div>
-
-## tasiyanc — post 11023
-
-<div align="center"><video src="files/post_11023_tasiyanc_11023.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11023_tasiyanc_11023.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 اشتباه مرگبار اپراتور جرثقیل وسط اجرای تئاتر!
-
-قرار بود بازیگر نقش عیسی مسیح رو توی نمایش، ۳ متر از زمین بلند کنن؛ اما اپراتور جرثقیل دستورالعمل رو اشتباه خوند و به‌جای ۳ متر، اونو تا ارتفاع ۳۰ متری بالا برد!
-بازیگر همون بالا از هوش رفت و اجرای تئاتر به یه کابوس واقعی تبدیل شد!
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11022
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 از ساعت 8:30 صبح، رای گیری تو اسرائیل شروع شده و نتایج اولیه انتخابات امشب حوالی ساعت 23 کم کم منتشر میشه؛ ـ طبق نظرسنجی‌های قبل از انتخابات، شانس نتانیاهو به پایین ترین مقدار در تاریخ رسیده و بنظر میرسه گادی ایزنکوت، فرمانده سابق ارتش اسرائیل و مخالف قاطع…
-</div>
-
-## tasiyanc — post 11021
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚨فوری آیزنکوت رقیب انتخاباتی نتانیاهو :
-
-مردم ایران باید خودشون از داخل رژیمشون تغییر ایجاد کنن؛ اینکه ما بخوایم با حمله ی نظامی رژیم ایران رو تغییر بدیم کار درستی نیست، ما نباید دخالتی کنیم این به خود مردم ایران بستگی داره که میخوان چیکار کنن.
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 11020
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 از ساعت 8:30 صبح، رای گیری تو اسرائیل شروع شده و نتایج اولیه انتخابات امشب حوالی ساعت 23 کم کم منتشر میشه؛ ـ طبق نظرسنجی‌های قبل از انتخابات، شانس نتانیاهو به پایین ترین مقدار در تاریخ رسیده و بنظر میرسه گادی ایزنکوت، فرمانده سابق ارتش اسرائیل و مخالف قاطع…
-</div>
-
-## tasiyanc — post 11019
-
-<div align="center"><img src="files/post_11019_tasiyanc_11019.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 از ساعت 8:30 صبح، رای گیری تو اسرائیل شروع شده و نتایج اولیه انتخابات امشب حوالی ساعت 23 کم کم منتشر میشه؛
-ـ طبق نظرسنجی‌های قبل از انتخابات، شانس نتانیاهو به پایین ترین مقدار در تاریخ رسیده و بنظر میرسه گادی ایزنکوت، فرمانده سابق ارتش اسرائیل و مخالف قاطع حمله به ایران نخست وزیر بعدی اسرائیله.
-ـ ترامپ هم به رویترز اعلام کرده که اگه اسرائیل رهبری غیر از نتانیاهو داشته باشه، آمریکا مجبور میشه به‌تنهایی با ایران مقابله کنه و من اصلاً تمایلی به این کار ندارم
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11018
-
-<div align="center"><video src="files/post_11018_tasiyanc_11018.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11018_tasiyanc_11018.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو پر بازدید از ترسناک‌ترین سیارات کشف‌شده در کیهان؛ سیاراتی عجیب و باورنکردنی که هرگز تصورش را هم نمی‌کردید وجود داشته باشند !
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11017
-
-<div align="center"><video src="files/post_11017_tasiyanc_11017.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11017_tasiyanc_11017.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 مومیایی روزالیا لومباردو ، دختر کوچکی که پس از بیش از ۱۰۰ سال هنوز چهره‌ای شبیه به زمان حیاتش دارد!
-
-روزالیا در سال ۱۹۲۰، در حدود دو سالگی بر اثر ذات‌الریه از دنیا رفت؛ اما پدرش که نتوانست با مرگ دختر کوچکش کنار بیاد به کمک روش خاص مومیایی‌سازی،تونسته تا به امروز چهره دخترش را حفظ کند
-مومیایی او در دخمه‌های کاپوچین شهر پالرمو در ایتالیا نگهداری می‌شه؛ جایی که بازدیدکننده‌ها با دیدن چهره‌ی این کودک، انگار با تصویری از گذشته روبه‌رو می‌شن…
-بیش از یک قرن گذشته، اما چهره‌ی کوچکش هنوز یادآور زندگی کوتاهی‌ست که خیلی زود به پایان رسید.
+صدام حسین، مردی که بیش از دو دهه بر عراق حکومت کرد و روزگاری قدرتش منطقه رو تحت‌تأثیر قرار می‌داد، سرانجام بعد از حمله آمریکا به عراق در سال ۲۰۰۳ سقوط کرد و محاکمه شد.
+حکومتی که با جنگ ایران و عراق، حمله به کویت و سرکوب مخالفان گره خورده بود، در نهایت به دادگاه و حکم اعدام ختم شد؛ حکمی که در ۳۰ دسامبر ۲۰۰۶ اجرا شد.
+📌 تاریخ بارها نشون داده که هیچ قدرتی همیشگی نیست…
 
 💋@Tasiyanc
+</div>
+
+## tasiyanc — post 11044
+
+<div align="center"><img src="files/post_11044_tasiyanc_11044.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 خوشتیپ‌ترین مردای جهان در سال ۲۰۲۶ معرفی شدن؛ ایران حتی تو لیست هم نیست!
+
+طبق این رتبه‌بندی، مردای اسپانیا 🇪🇸رتبه اول رو گرفتن؛ اما خبری از ایران توی این لیست نیست!
+
+ما رو کلاً از قلم انداختن یا سلیقه‌شون مشکل داره؟
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11043
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+. ❌ مثل آماتورا بت می‌زنی، بعد باختتو می‌ندازی گردن شانس؟ 😐 📊 آمار سیاوش جلو چشمته؛ ببین، بررسی کن، بعد تصمیم بگیر.✈️👇🅰g6 https://t.me/+VmekrTukXnphNmU0 https://t.me/+VmekrTukXnphNmU0 🎯 سود 3 ملیونی از میکس لیگ برتر 🇮🇷💵
+</div>
+
+## tasiyanc — post 11042
+
+<div align="center"><img src="files/post_11042_tasiyanc_11042.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+.
+❌ مثل آماتورا بت می‌زنی، بعد باختتو می‌ندازی گردن شانس؟ 😐
+
+📊 آمار سیاوش جلو چشمته؛ ببین، بررسی کن، بعد تصمیم بگیر.✈️👇🅰g6
+
+https://t.me/+VmekrTukXnphNmU0
+https://t.me/+VmekrTukXnphNmU0
+
+🎯 سود 3 ملیونی از میکس لیگ برتر 🇮🇷💵
+</div>
+
+## tasiyanc — post 11041
+
+<div align="center"><img src="files/post_11041_tasiyanc_11041.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+کری پَکِر قمار باز حرفه ای استرالیایی که چند وقت پیش توی بازی بلک جک ۴۰ میلیون دلار برنده شد عشقی ۱ میلیون دلارشو داد به گارسون رستوران تا حالشو ببره.
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11040
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیو وایرال شده 24 ساعت اخیر از رفتار پسرا داخل و خارج خونه، پیش دختر مورد علاقه‌شون :)) 💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11039
+
+<div align="center"><video src="files/post_11039_tasiyanc_11039.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11039_tasiyanc_11039.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵ویدیو وایرال شده 24 ساعت اخیر از رفتار پسرا داخل و خارج خونه، پیش دختر مورد علاقه‌شون :))
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11038
+
+<div align="center"><video src="files/post_11038_tasiyanc_11038.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11038_tasiyanc_11038.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵 نقی بیا پشمات بریزه !
+
+نیکا، دختر نقی معمولی تو سریال «پایتخت»، با یه غول وارد رابطه شده؛ حالا هم دستشو گرفته برده کلینیک زیبایی که ممه های پسرو لیفت کنه و شکمشو کوچیک‌تر کنه!
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11037
+
+<div align="center"><img src="files/post_11037_tasiyanc_11037.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵  کانال 14 اسرائیل:
+
+نتانیاهو به 62 کرسی رسید و پیروز انتخابات شد!
+
+💋 @Tasiyanc
 </div>
 

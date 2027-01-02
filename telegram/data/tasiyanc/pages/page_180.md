@@ -1,41 +1,20 @@
 # آرشیو کانال tasiyanc - صفحه 180
 
-📅 آخرین بروزرسانی: 1405/10/12 02:06
+📅 آخرین بروزرسانی: 1405/10/12 06:42
 
 ---
 
-## tasiyanc — post 7402
+## tasiyanc — post 7433
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-ساب لینک اختصاصی نامحدود 🚀
-
-🔻https://raw.githubusercontent.com/navidtasiyan-debug/Tasiyanc/main/@Tasiyanc.txt
-
-130 کانفیگ پروتکل Trojan سرعتی
-( هر دوازده ساعت آپدیت خواهد شد )
-
-
-آموزش ویدیویی اضافه کردن ساب 💘
-
-
-@Tasiyanc 💠 | اتصال امن
+چطوریددد؟
 </div>
 
-## tasiyanc — post 7400
+## tasiyanc — post 7432
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-چیزی نشده همراه اول اختلال میخوره .....😡
-</div>
+🔑Password :  @Tasiyanc
 
-## tasiyanc — post 7399
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-FAST ⚡⚡🔥.npvt
-</div>
-
-## tasiyanc — post 7393
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 🔐 کانفیگ حجم نامحدود
 
 ۳ سرور سرعتی ⚡️
@@ -50,21 +29,17 @@ FAST ⚡⚡🔥.npvt
  💘@Tasiyanc |  تاسیان اتصال امن
 </div>
 
-## tasiyanc — post 7392
+## tasiyanc — post 7431
+
+<div align="center"><video src="files/post_7431_tasiyanc_7431.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_7431_tasiyanc_7431.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⭕️⭕️ هم اکنون حملات آمریکا به سیریک
-</div>
+🔑Password : @Tasiyanc
 
-## tasiyanc — post 7391
 
-<div align="center"><video src="files/post_7391_tasiyanc_7391.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_7391_tasiyanc_7391.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔐 کانفیگ حجم نامحدود سرور 
-🇮🇹
+🔐 کانفیگ حجم نامحدود
 
 ۳ سرور سرعتی 
 ⚡️
@@ -86,172 +61,125 @@ FAST ⚡⚡🔥.npvt
 💘@Tasiyanc |  تاسیان اتصال امن
 </div>
 
-## tasiyanc — post 7390
-
-<div align="center"><video src="files/post_7390_tasiyanc_7390.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_7390_tasiyanc_7390.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+## tasiyanc — post 7430
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔐 کانفیگ حجم نامحدود مولتی SV
+🏆صعود چگونه محقق خواهد شد؟
 
-4سرور سرعتی 
-⚡️
+به یکی از اتفاقات زیر نیاز دارد تا به عنوان یکی از تیم های سوم صعود کند
 
-دانلود برنامه 
-🕹 IOS 
-📱 Android 
+1.شکست کرواسی برابر غنا
+2.شکست نخوردن ازبکستان برابر کنگو
+3.عدم تساوی در دیدار اتریش و الجزایر
 
-آموزش اتصال 
-⛓
-
-مناسب دانلود
-⬇️ وب‌گردی
-🔍 جمینای 
-🤖
-
-
- 
-💘@Tasiyanc |  تاسیان اتصال امن
+@Tasiyanc 💠
 </div>
 
-## tasiyanc — post 7389
+## tasiyanc — post 7429
+
+<div align="center"><video src="files/post_7429_tasiyanc_7429.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_7429_tasiyanc_7429.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ نت مود 
-📱
-
-سرور سرعتی مناسب وب‌گردی و ..⚡
-
-آموزش اتصال 
-⛓
-@Tasiyanc 
-💠
+آقای رضاییان هنوز نمیدونی چرا بدشانسی میارید؟ 😒
+@Tasiyanc 💠
 </div>
 
-## tasiyanc — post 7381
+## tasiyanc — post 7428
 
-## tasiyanc — post 7379
+<div align="center"><img src="files/post_7428_tasiyanc_7428.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🚀🍓@tasiyanc.conf
+😐😐😐
+@Tasiyanc 💠
 </div>
 
-## tasiyanc — post 7378
+## tasiyanc — post 7421
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡️اختصاصی وایرگارد نامحدود مخصوص گیم،وب‌گردی 👑
-
-دانلود 📱 WG tunnel 🕹 iOS WG
-
-آموزش اتصال ⛓
-
-T.me/Tasiyanc ✅
+آفسایدددددددددد
 </div>
 
-## tasiyanc — post 7377
+## tasiyanc — post 7420
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔐 کانفیگ حجم نامحدود سرور 🇩🇪
-
-4سرور سرعتی ⚡️
-
-دانلود برنامه 🕹 IOS 📱 Android 
-
-آموزش اتصال ⛓
-
-مناسب دانلود⬇️ وب‌گردی🔍 جمینای 🤖
-
-
- 💘@Tasiyanc | تاسیان اتصال امن
+فک کنم بره وار
 </div>
 
-## tasiyanc — post 7368
+## tasiyanc — post 7419
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-پروفایل چنل عوض شد
-مرسی از آرمان موسس بانک خاورمیانه
+گگگگگگگگگگگگگللللللللل ایران
 </div>
 
-## tasiyanc — post 7357
+## tasiyanc — post 7418
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ نپسترنت 
-🔐
-
-۴ سرور نامحدود سرعتی ⚡️
-
-آموزش اتصال 💘
+صلاح تعویض شد 😐
 </div>
 
-## tasiyanc — post 7356
-
-<div align="center"><img src="files/post_7356_tasiyanc_7356.jpg" alt="Photo"></div>
+## tasiyanc — post 7417
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-⚡ Summer Vip.npvt
+𝗧 𝗔 𝗦 𝗜 𝗬 𝗔 𝗡 pinned «ساب لینک اختصاصی نامحدود 🚀 🔻https://raw.githubusercontent.com/navidtasiyan-debug/Tasiyanc/main/@Tasiyanc.txt 130 کانفیگ پروتکل Trojan سرعتی ( هر دوازده ساعت آپدیت خواهد شد ) آموزش ویدیویی اضافه کردن ساب 💘 @Tasiyanc 💠 | اتصال امن»
 </div>
 
-## tasiyanc — post 7355
+## tasiyanc — post 7416
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🏆پخش زنده مسابقات جام جهانی 2026
-
-https://roxiestreams.su/soccer
-
-https://streamcorner.fyi/fifa-world-cup
-
-https://totalsportek.tips/football
-
-https://www.bintv.net
-
-https://soccerstreams.sbs
-
-https://strumyk.net
-سایت هایی که باز نمیشه رو باید با وی پی ان باز کنید
-💘@Tasiyanc | تاسیان
+خدایی گل خوبی زد رامین
 </div>
 
-## tasiyanc — post 7352
+## tasiyanc — post 7415
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-Melody 🚀.npvt
+گلللللللللللللللل رامین
 </div>
 
-## tasiyanc — post 7351
-
-<div align="center"><video src="files/post_7351_tasiyanc_7351.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_7351_tasiyanc_7351.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+## tasiyanc — post 7414
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔐 کانفیگ حجم نامحدود مولتی لوکیشن
-
-3سرور سرعتی ⚡️
-
-دانلود برنامه 
-🕹 IOS 
-📱 Android 
-
-آموزش اتصال 💘
-
-مناسب دانلود⬇️ وب‌گردی🔍 جمینای 🤖
-
-
- 💘@Tasiyanc | تاسیان
+پنالتی رو خراب می‌کنه طارمی
 </div>
 
-## tasiyanc — post 7350
+## tasiyanc — post 7413
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ دارک تانل رو از این به بعد تو گروه تاسیان میزارم پین میکنم یکم دیگه ۲.۳ تا می‌زارم ، هرکی خواست جوین بشه لینک عوض میشه https://t.me/+DhVkjFb6qhZmYTFk
+پنالتیییی ایران
 </div>
 
-## tasiyanc — post 7349
+## tasiyanc — post 7412
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-کانفیگ دارک تانل رو از این به بعد تو گروه تاسیان میزارم پین میکنم
-یکم دیگه ۲.۳ تا می‌زارم ، هرکی خواست جوین بشه لینک عوض میشه
-https://t.me/+DhVkjFb6qhZmYTFk
+گلللللللللللللللللللل مصرررررر 🇪🇬
+</div>
+
+## tasiyanc — post 7411
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+بیدارید؟
+</div>
+
+## tasiyanc — post 7409
+
+<div align="center"><img src="files/post_7409_tasiyanc_7409.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+هوادارای حاضر در استادیوم با پرچم های رنگارنگ
+@Tasiyanc
+</div>
+
+## tasiyanc — post 7405
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+https://t.me/TasiyanProxy/1840
+نتیجه بازی رو پیش بینی دقیق کنید کانفیگ بگیرید ، باید عضو چنل پروکسی باشید تا جایزه رو بگیرید
+</div>
+
+## tasiyanc — post 7403
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+چه وضع ریکشن به این پخت پز😐😐😐
 </div>
 

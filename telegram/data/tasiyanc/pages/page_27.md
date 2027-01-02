@@ -1,93 +1,177 @@
 # آرشیو کانال tasiyanc - صفحه 27
 
-📅 آخرین بروزرسانی: 1405/10/12 02:06
+📅 آخرین بروزرسانی: 1405/10/12 06:42
 
 ---
 
-## tasiyanc — post 11539
+## tasiyanc — post 11559
 
-<div align="center"><video src="files/post_11539_tasiyanc_11539.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11539_tasiyanc_11539.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><img src="files/post_11559_tasiyanc_11559.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵روایـت تلـخ خانم دکتر از دخـتر دانشـجو که قـربانی اعـتمادش شد
-دو سه ماه پیش یه بیمار داشتم که دختر دانشجو بود و بدون ازدواج حامله شده بود قضیه رو که جویا شدم گفت:
-یکی از پسرای پولدار دانشگاهمون بهم گفت یه مهمونی هست تو خونمون و دعوتم کرد، لحظه اخر همه کنسل کردن،
-ولی من با پسره و دو تا از دوستاش رفتم خونشون و درینک خوردیم و بعدش بیهوش شدم تا اینکه تو یکی از بیابونای اطراف شهر به‌هوش اومدم و بعدش متوجه شدم هر سه نفرشون بهم تجاوز کردن و الانم حاملم.
-بخاطر ترس از پدر و مادرمم جرئت شکایت کرده و پزشک قانونی رفتن نداشتم.
-💋 @Tasiyanc
-</div>
+💬 آپدیت جدید تلگرام؛ ممکنه طرف پیامتو دیده باشه ولی هنوز سین نخوره!
 
-## tasiyanc — post 11538
+تلگرام یه تغییر سمت سرور اعمال کرده که اگه با کسی چت می‌کنید و توی لیست مخاطب‌های همدیگه نیستید، تا وقتی طرف به پیامتون جواب نده، ممکنه همچنان پیام شما یک تیک باقی بمونه!
 
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-📲 اپلیکشن رسمی سایت دربی بت
-
-🌐 DerbyBet.com
-
-💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥
-
-🆔 @DerbyBet
-</div>
-
-## tasiyanc — post 11537
-
-<div align="center"><img src="files/post_11537_tasiyanc_11537.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!
-✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!
-
-✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:
-
-⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها
-⬅️ پشتیبانی کامل از همه ارزهای دیجیتال
-⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر
-⬅️ برداشت‌های آنی و بدون معطلی
-⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم
-_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
-✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r4
-✅ https://DerbyBet.com
-📩 @Derbybet
-</div>
-
-## tasiyanc — post 11536
-
-<div align="center"><video src="files/post_11536_tasiyanc_11536.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11536_tasiyanc_11536.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 یک پرستار می‌گه دیشب با گریه شیفتش رو ترک کرده؛ از شدت تعداد مسمومیت‌ها با مشروبات تقلبی، به‌خصوص هوفنبرگ و جوجو، دیگه طاقت نیاورده.
-
-به گفته او، حتی یک دختر ۱۸ ساله هم در میان مسموم‌شدگان جانش رو از دست داده.
-این هشدار رو جدی بگیرید؛ متانول می‌تونه به کوری دائمی و مرگ ختم بشه.
+یعنی طرف می‌تونه پیام رو ببینه، حتی ری‌اکشن بزنه، اما تا وقتی جوابتون رو نداده، برای شما همچنان یک تیک نمایش داده بشه و متوجه سین شدن پیام نشید.
+این تغییر به‌صورت سیستمی و سمت سرور برای کاربران اعمال شده، اما ظاهراً یه سری استثناها و شرط‌وشروط هم داره؛ از جمله برای شروع‌کننده چت و پیام‌های بعدی بین دو طرف. فعلاً منطق دقیق این قابلیت کاملاً مشخص نیست و به نظر می‌رسه تلگرام هنوز همه جزئیاتش رو روشن نکرده.
+پس از این به بعد، یه تیک تو تلگرام لزوماً به معنی ندیده شدن پیامت نیست!
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11535
+## tasiyanc — post 11558
+
+<div align="center"><img src="files/post_11558_tasiyanc_11558.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵اخیراً دخترکشی انگار داره به یه اتفاق تکراری تبدیل می‌شه؛ یه سری پدر، مادر و برادر که نه لیاقت اسم خانواده رو دارن و نه حتی حق دارن درباره جون یه انسان تصمیم بگیرن.
+🔵 تکان‌دهنده ترین تصاویر دنیا؛ ۹۱۸ نفر در یکی از هولناک‌ترین خودکشی‌های دسته‌جمعی تاریخ، با سیـ‌انور جان خودشون رو از دست دادن!
 
-بچه هر چقدر هم خطا کنه، هیچ پدر، مادر یا برادری حق نداره حتی کوچک‌ترین آسیبی بهش بزنه، چه برسه به اینکه جونش رو بگیره.
-ننگ و لعنت به کسانی که با اسم خانواده، دست به قتل می‌زنن و بی‌رحمانه فرزند یا خواهر خودشون رو می‌کشن.
-هر خطایی، تأکید می‌کنم هر خطایی که از یک دختر سر بزنه، مجوز کشتن اون نیست. کاش قبل از بچه‌دار شدن، بعضی آدم‌ها از نظر روانی و صلاحیت فرزندپروری بررسی می‌شدن تا ما و بقیه ادمین‌ها مجبور نبودیم هر روز خبر این جنایت‌های دردناک رو منتشر کنیم.
-خدا می‌دونه فردا قراره خبر قتل کدوم دختر رو به شما مخابره کنیم. این وضعیت واقعاً دردناک و فاجعه‌باره و هیچ توجیهی نداره. تا وقتی قانون تغییر نکنه، برخورد جدی با قاتلان صورت نگیره و امنیت دختران تضمین نشه، این چرخه لعنتی ادامه پیدا می‌کنه.
+شاید با دیدن این عکس‌ها فکر کنید با انبوهی از زباله روبه‌رو هستید، اما این‌ها پیکر انسان‌هایی هستن که حدود ۴۰ سال پیش در فاجعه جونزتاون جان باختن.
+جیم جونز، رهبر یک فرقه، با سوءاستفاده از نفوذ و کنترل روانی اعضا، بهشون القا کرده بود که دنیا علیه اون‌هاست و راهی جز مرگ وجود نداره. در نهایت صدها نفر در یک خ*ودکشی دسته‌جمعی با س*یانور جان خودشون رو از دست دادن؛
+فاجعه‌ای که هنوز یکی از تلخ‌ترین نمونه‌های سوءاستفاده از قدرت و شست‌وشوی فکری در تاریخه.
+
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11534
+## tasiyanc — post 11557
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵لـباس بانو دانیل یابلونکا، نماینده اسرائیل🇮🇱، در مسابقات دختر شایسته جهان در پورتوریکو واکنش‌برانگیز و جنجالی شد.
+
+دانیل روز شنبه، با لباسی که تصویر بیت‌المقدس و واژه «صلح» به زبان‌های انگلیسی، عربی و عبری روی آن نقش بسته بود روی صحنه رفت.
+اعتراضات حاضرین در این مسابقات بخاطر جنگ جدیدی هست که اسرائیل علیه غزه آغاز کرده
+
+
+💋﻿ @Tasiyanc
+</div>
+
+## tasiyanc — post 11556
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣  شارژ اضافی برای…
+</div>
+
+## tasiyanc — post 11555
+
+<div align="center"><img src="files/post_11555_tasiyanc_11555.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+💎سایت بین المللی ژتون بت💎
+
+🆗معتبرترین سایت روسی فعال در ایران🆗
+
+⭐️شارژ از طریق کارت بانکی،ارز،ووچر
+⭐️تسویه حساب سریع و امن بدون احرازهویت
+
+➡️هدایا سایت جهانی ژتون بت:
+واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍
+5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی
+5️⃣1️⃣🔣  شارژ اضافی برای شارژ ارزی
+0️⃣0️⃣1️⃣ اسپین رایگان هفتگی
+0️⃣2️⃣🔣 برگشت باخت روزانه برای بازی های کازینویی
+0️⃣2️⃣🔣برگشت باخت هفتگی برای شرط بندی ورزشی
+
+🤩دنیای هدایا بینظیر در ژتون بت🙂
+
+🖥️ادرس ورود به سایت:
+https://jhet0n.online/fa/?btag=2786270
+🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
+💖کانال اطلاع رسانی:👇🅰g5
+🔔https://t.me/+wZXhBXGTHmsxMTk0
+</div>
+
+## tasiyanc — post 11554
+
+<div align="center"><video src="files/post_11554_tasiyanc_11554.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11554_tasiyanc_11554.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵«ویدیو وایرال شده» از بدل نتانیاهو آقای « علیاهو» که رفته مراسم تشییع زنده‌یاد نیکخواه ، مردم بازیگرا و ... ول کردن ریختن سرش باهاش عکس میگیرن :
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11553
+
+<div align="center"><video src="files/post_11553_tasiyanc_11553.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11553_tasiyanc_11553.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵پشـماتون بـریزه ، یه نـفر از خـانواده این دخـترخانم کلاهـبرداری میکنه، اینا بعد چند سال رفتن تو دادگـاه، بالاخره حکم جـلبش رو میگیرن و با پـلیس میرن سراغ کلاهبرداره که بگیرنش؛
+پلـیس از این دخترخانـم خوشش میاد و همون‌جا ازش خواستگاری می‌کنه که بابای دختره جواب منفی میده، پلیسه هم متهمو ول‌میکنه فرار کنه
+
+
+
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11552
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅میکس VIP امشب به صورت رایگان‼️                باضریب⬅️1.98📊 گذاشتماینجا حتما استفاده کنید💎 💵خودم 500دلار زدم که میشه 990دلار🔥                                  ⬇️👇⬇️             🚫فرم VIP رایگان شرطبندی↙️ ◀️رفقا اینجا(آرون تیپ) عضو گیری محدوده 👇🅰r5 @ARON_TIP…
+</div>
+
+## tasiyanc — post 11551
+
+<div align="center"><img src="files/post_11551_tasiyanc_11551.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+✅میکس VIP امشب به صورت رایگان‼️
+        
+     
+باضریب⬅️1.98📊 گذاشتماینجا حتما استفاده کنید💎
+
+💵خودم 500دلار زدم که میشه 990دلار🔥
+                                 ⬇️👇⬇️
+            🚫فرم VIP رایگان شرطبندی↙️
+
+◀️رفقا اینجا(آرون تیپ) عضو گیری محدوده 👇🅰r5
+
+@ARON_TIP @ARON_TIP  @ARON_TIP
+            💎💯   100درصد وینه💯💎
+</div>
+
+## tasiyanc — post 11550
+
+<div align="center"><video src="files/post_11550_tasiyanc_11550.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11550_tasiyanc_11550.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵زن جـوان که هـوس خـیانـت زده به سرش، برای اولین بار با دوست‌پسرش توی یه خونه قرار گذاشته بود، به محض ورود با شـوهر خودش روبه‌رو میشه
+
+اما چیزی که خیلی آزارم داد، واکنش این جیندا خانم بود؛ به‌جای اینکه بابت خیانت و پنهان‌کاری خودش توضیح بده، طلبکارانه به مرد اعتراض میکنه که چرا با جعل هویت فریبش داده!
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11549
+
+<div align="center"><video src="files/post_11549_tasiyanc_11549.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11549_tasiyanc_11549.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵پشـم‌ریزون‌ترین اتفاق تاریخ ف‍ـوتبال؛ داور سوری✌️ بازی مست کرده بود! 😂
+
+داور دیدار گل‌گهر و الجزیره، بین دو نیمه تعویض شد و داور چهارم جاش رو گرفت!
+گفته می‌شه ناظر بازی بین دو نیمه متوجه وضعیت غیرعادی داور شده؛ جالب‌تر اینکه مهدی رحمتی، سرمربی گل‌گهر هم اواخر نیمه اول رو به نیمکت تیمش گفته بود: «داور مسته!»
+💋 @Tasiyanc
+</div>
+
+## tasiyanc — post 11548
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 . ⭕️ بسه دیگه؛ این‌قدر پولتونو دو دستی تقدیم سایتای شرطبندی نکنید!😐 اگه میخای مثه من با پول شرطبندی جوجه بازی کنی 😞🔞💦 📊 حرف اضافه نداریم؛ بیا پیش عمو سیاوش، کارو از نزدیک ببین⭐👇 https://t.me/+Qej4hrwIZsU0NmQ0 https://t.me/+Qej4hrwIZsU0NmQ0 🎯نمونه سود…
 </div>
 
-## tasiyanc — post 11533
+## tasiyanc — post 11547
 
-<div align="center"><img src="files/post_11533_tasiyanc_11533.jpg" alt="Photo"></div>
+<div align="center"><img src="files/post_11547_tasiyanc_11547.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
 .
@@ -100,227 +184,93 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 https://t.me/+Qej4hrwIZsU0NmQ0
 https://t.me/+Qej4hrwIZsU0NmQ0
 
-🎯نمونه سود 5 ملیونی ما از میکس فوتبال اروپا💵🅰3
+🎯نمونه سود 5 ملیونی ما از میکس فوتبال اروپا💵🅰4
 </div>
 
-## tasiyanc — post 11532
+## tasiyanc — post 11546
 
-<div align="center"><video src="files/post_11532_tasiyanc_11532.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+<div align="center"><video src="files/post_11546_tasiyanc_11546.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-<div align="center"><a href="files/post_11532_tasiyanc_11532.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><a href="files/post_11546_tasiyanc_11546.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵 آدم‌ربایی وحشتناک در شیراز؛ دزدیدن آرتین ۹ ساله و درخواست ۲۰ میلیارد باج!
+🔵 نسـخه ایرانــی شکیــــرا هــم آنلـاک شـد !
 
-چند فرد مسلح در روز روشن و جلوی چشم مادرش، آرتین کامکار ۹ ساله رو ربودن و حالا برای آزاد کردن این بچه، از خانواده‌اش ۲۰ میلیارد تومان پول می‌خوان!
-آدم چقدر باید بی‌شرف و سنگدل باشه ؟
+شکـیرا خبر نداره تو ایــران یه بـدل داره که با اجـــراهای تولــد داره حسابـی وایـرال میشه ؛
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11531
+## tasiyanc — post 11545
 
-<div align="center"><video src="files/post_11531_tasiyanc_11531.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11531_tasiyanc_11531.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><img src="files/post_11545_tasiyanc_11545.jpg" alt="Photo"></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵صحنه‌های باورنکردنی از واکنش‌های عجیب حس ششم انسان!
-
-گاهی بدن انسان پیش از آنکه چشم فرصت دیدن و مغز فرصت تحلیل داشته باشد، خطر را تشخیص می‌دهد و واکنشی برق‌آسا نشان می‌دهد؛ انگار غریزه، چند قدم از بینایی جلوتر حرکت می‌کند!
-
-
+🔵دیـشب بانو « جـنیـفر بـارتو » نماینده پورتوریکو، به عنوان زیـباتـرین زن جــهان در سال ۲۰۲۶ انتخـاب شد و تاج ملکه زیبایی رو گذاشت روی سرش؛ رقابتی که نماینده کشورهای مختلف توش حضور داشتن و در نهایت این عنوان به پورتوریکو رسید.
 
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11530
+## tasiyanc — post 11544
 
-<div align="center"><video src="files/post_11530_tasiyanc_11530.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+<div align="center"><video src="files/post_11544_tasiyanc_11544.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
 
-<div align="center"><a href="files/post_11530_tasiyanc_11530.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+<div align="center"><a href="files/post_11544_tasiyanc_11544.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵یه پسر به شوخی زنگ می‌زنه به مادر دختره که بره «خواستگاری» ولی مادر دختر از همون اول چنان لیست توقعاتش رو می‌ذاره وسط که پسره نمی‌دونه داره خواستگاری می‌کنه یا پیش‌فاکتور خرید عروس می‌گیره!
+🔵این بلاگر خانم با چند حرکت ساده نشون می‌ده چقدر چیزی که تو فضای مجازی می‌بینیم با واقعیت فرق داره؛ از چهره بزک‌شده و فیلترخورده تا ظاهر واقعی.
 
-همین توقعات زیاد تو جامعه ای که اقتصادش داغونه باعث شده پسرا تن به ازدواج ندن.
+جالب اینجاست که چهره طبیعی خودش هم هیچ مشکلی نداره، اتفاقاً به‌نظر زنده‌تر و دوست‌داشتنی‌تره؛ ولی اختلاف بین این دو چهره واقعاً زیاده. خلاصه اینستاگرام رو با واقعیت اشتباه نگیرید، خیلی چیزا اون چیزی نیست که بهتون نشون میدن.
+💋﻿ @Tasiyanc
+</div>
 
+## tasiyanc — post 11543
 
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷 🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅ 5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇g4🅰 https://t.me/+Kj9X7ZcvJe02NTVk https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11542
+
+<div align="center"><img src="files/post_11542_tasiyanc_11542.jpg" alt="Photo"></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+تبانی لو رفته از لیگ برتر ایران🇮🇷
+
+🚀نتیجه دقیق صد درصدی از منبع معتبر که لیمیت داشت 5.7 دلار خودم 10 بار این شرطو ثبت کردم✅
+5 میل خریدم بصورت رایگان براتون آپلود کردم تو کانال زیر👇g4🅰
+https://t.me/+Kj9X7ZcvJe02NTVk
+https://t.me/+Kj9X7ZcvJe02NTVk
+</div>
+
+## tasiyanc — post 11541
+
+<div align="center"><video src="files/post_11541_tasiyanc_11541.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11541_tasiyanc_11541.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
+
+<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
+🔵چه خبرتونه ناموسا ؟ یـه زن تو تـهران بـا قـرص بـرنـج شوهـرشو به قتل رسونده؛
+
+تو مصاحبه با خبرنگار میگه:
+شوهرم سال ۱۴۰۰ سال با یه زن دیگه به من خیانت کرده بود و از اون بعد دیگه رابطه‌ای نداشتیم و اختلاف بینمون زیاد بود
+منم برای اینکه بهش اسیب بزنم رفتم قرص برنج خریدم و یک چهارمشو انداختم تو کپسول قرصی که هر روز صبح میخورد تا کشته بشه
+البته قصد کشتنش رو نداشتم فقط میخواستم بهش آسیب بزنم حتی پشیمون شدم خواستم برگردم قرص رو بردارم نخوره ولی سرکار بودم دیگه.
+اگه میدونستم موقعیت شغلیم خراب میشه هیچ وقت قرص برنج بهش نمیدادم.
 💋 @Tasiyanc
 </div>
 
-## tasiyanc — post 11529
+## tasiyanc — post 11540
+
+<div align="center"><video src="files/post_11540_tasiyanc_11540.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
+
+<div align="center"><a href="files/post_11540_tasiyanc_11540.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
 
 <div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖سایت بین المللی ژتون بت
-💖 
-🎖️معتبرترین سایت روسی فعال در ایران
-🎖️ 
-⛔شارژ از طریق کارت بانکی،ارز،ووچر 
-⛔تسویه حساب سریع و امن بدون احرازهویت 
-💎هدایا سایت جهانی ژتون بت: 
-➕واریز اول 100% بونوس
-😍 
-➕15% فری بت هدیه برای شارژ بانکی 
-➕15%  شارژ اضافی برای شارژ ارزی 
-➕100…
-</div>
+🔵چندتا از دخترای مملکت‌مون که دانشجو بودن از بس که تعداد نفراتشون بالا بوده، یه فکر بکر به سرشون میزنه؛
 
-## tasiyanc — post 11528
+و با وانت اسنپ به سمت دانشگاه راهی میشن:
 
-<div align="center"><video src="files/post_11528_tasiyanc_11528.webm" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11528_tasiyanc_11528.webm" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-💖سایت بین المللی ژتون بت
-💖
-
-
-🎖️معتبرترین سایت روسی فعال در ایران
-🎖️
-
-
-⛔شارژ از طریق کارت بانکی،ارز،ووچر
-
-⛔تسویه حساب سریع و امن بدون احرازهویت
-
-
-💎هدایا سایت جهانی ژتون بت:
-
-➕واریز اول 100% بونوس
-😍
-
-➕15% فری بت هدیه برای شارژ بانکی
-
-➕15%  شارژ اضافی برای شارژ ارزی
-
-➕100 اسپین رایگان هفتگی
-
-➕20% برگشت باخت روزانه برای بازی های کازینویی
-
-➕20% برگشت باخت هفتگی برای شرط بندی ورزشی
-
-
-🤩دنیای هدایا بی نظیر در ژتون بت
-
-
-🖥️ادرس ورود به سایت:🅰g3
-https://jhet0n.online/fa/?btag=2786270
-
-🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..
-
-💖کانال اطلاع رسانی:
-👇
-
-🔔https://t.me/+wZXhBXGTHmsxMTk0
-</div>
-
-## tasiyanc — post 11526
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵این مردک شُل‌مغز رو احتمالاً خیلی‌هاتون دیدید؛ همونی که به «پدر تشریفات خودآزاری ایران» معروف شده!
-
-کاری که این آقا می‌کنه و دکانی که برای خودش باز کرده، عملاً هیچ فرقی با پکیج‌فروش‌های اینستاگرامی نداره
-فقط به‌جای فروختن دوره و پکیج، با ادا و اطوار و نمایش‌های عجیب‌وغریب دنبال جلب توجهه!
-کافیه ببینید برای خوردن یه نارنگی چه نمایش مسخره‌ای راه می‌اندازه و چه گند و کثافتی به میز می‌زنه!
-اما بخش خنده‌دار ماجرا اینجاست که یه عده شُل‌مغز تر از خودش هم متعصبانه ازش دفاع می‌کنن
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11525
-
-<div align="center"><img src="files/post_11525_tasiyanc_11525.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-قیمت هر تتر رسیده به 285000 تومان 😐
-
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11524
-
-<div align="center"><video src="files/post_11524_tasiyanc_11524.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11524_tasiyanc_11524.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیوی وایرال‌شده از «ایونت مد و هنر » در نیاوران تهران
-
-جایی که ترکیب مد، هنر و استایل‌های متفاوت حسابی مورد توجه قرار گرفته.
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11523
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅میکس VIP امشب بصورت رایگان‼️                باضریب⬅️2.46📊 گذاشتماینجا حتما استفاده کنید💎 💵خودم 500دلار زدم که میشه 1323دلار🔥                                  ⬇️👇⬇️             🚫فرم VIP رایگان شرطبندی↙️ ◀️رفقا اینجا(آرون تیپ) عضو گیری محدوده 👇🅰r3 @ARON_TIP…
-</div>
-
-## tasiyanc — post 11522
-
-<div align="center"><img src="files/post_11522_tasiyanc_11522.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-✅میکس VIP امشب بصورت رایگان‼️
-        
-     
-باضریب⬅️2.46📊 گذاشتماینجا حتما استفاده کنید💎
-
-💵خودم 500دلار زدم که میشه 1323دلار🔥
-                                 ⬇️👇⬇️
-            🚫فرم VIP رایگان شرطبندی↙️
-
-◀️رفقا اینجا(آرون تیپ) عضو گیری محدوده 👇🅰r3
-
-@ARON_TIP @ARON_TIP  @ARON_TIP
-            💎💯   100درصد وینه💯💎
-</div>
-
-## tasiyanc — post 11521
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵مجموعه ۹ سرور اختصاصی روسیه 🇷🇺 پرسرعت برای اندروید و آیفون برنامه NPV Tunnel 🌟
-
-تست شده با تمام اوپراتورها و وای‌فای 🛜🛜🛜🛜
-با وارد کردن این فایل داخل نپستر ۹ کانفیگ جدید داخل برنامه اضافه میشود , کانفیگ های قبلی که کار نمی‌کنند پاک کنید
-آموزش اتصال ⚡
-
-برنامه اندروید🕹
-
-دانلود برنامه آیفون 📱
-
-
-⚡ @Tasiyanc
-</div>
-
-## tasiyanc — post 11520
-
-<div align="center"><img src="files/post_11520_tasiyanc_11520.jpg" alt="Photo"></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵چه خبره ؟! یه جنایت هولناک دیگه از طرف پدر و مادر ؛ این‌بار در سنندج...
-
-«هلیا فتاحی» دختر ۱۶ ساله اهل سنندج، ۳۰ آبان به دست پدر و مادرش و به دلایل ناموسی به قتل رسیده.
-پدر و مادر « هلیا » با قرص خواب‌آور اورا بیهوش کرده و با قرار دادن بالش روی صورت خفه‌اش میکنن و بچه کشته میشه ، و بعدش میرن خودشونو تحویل میدن و با افتخار میگن کشتیم
-+برخی از دوستای هلیا میگن که از دوس‌پسرش حامله بوده، که ما نمی‌تونیم این موضوع رو تایید یا تکذیب کنیم
-
-💋 @Tasiyanc
-</div>
-
-## tasiyanc — post 11519
-
-<div align="center"><video src="files/post_11519_tasiyanc_11519.mp4" controls style="max-width:100%; border-radius:12px;"></video></div>
-
-<div align="center"><a href="files/post_11519_tasiyanc_11519.mp4" target="_blank" style="color:#2ea4d9;">🎬 دانلود ویدیو</a></div>
-
-<div dir="rtl" style="font-family: Vazirmatn, Tahoma, sans-serif;">
-🔵ویدیو وایرال شده از جا انداختن مهره‌های یه شیر!
-
-الکس، شیر بازیگوشی که چند جای گردن و کمرش مهره‌ها از جا دررفته بود، توسط یه دکتر متخصص ارتوپدی حیوانات معالجه میشه و مهره‌هاش رو جا میندازه
-الکس هم بعد از درمان، از درد خلاص میشه و انگار حسابی حالش جا میاد.
 💋 @Tasiyanc
 </div>
 
